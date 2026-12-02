@@ -4,7 +4,7 @@ description: "O que saber antes de visitar a Ilha Grande, por quem mora aqui: se
 lang: "pt"
 slug: "dicas-praticas-ilha-grande"
 translationKey: "faq"
-updatedDate: 2026-06-10
+updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Tem caixa eletrônico na Ilha Grande?"
@@ -12,7 +12,7 @@ faq:
   - q: "Pode beber a água da torneira na Ilha Grande?"
     a: "Não — como no resto do Brasil, a água da torneira não é potável. A água de nascente da ilha é linda, mas o tratamento e a distribuição são precários. Beba água engarrafada e evite gelo em refrigerantes, sucos e smoothies, pois o gelo é feito com a mesma água. Escovar os dentes e tomar banho é tranquilo."
   - q: "O que é a Taxa Viva Angra e quanto custa?"
-    a: "É uma taxa ambiental de acesso, paga por QR code. É R$50 se você tiver uma hospedagem legalizada e registrada reservada, ou R$100 caso contrário. Paga-se ao embarcar para a ilha, ou ao desembarcar da barca pública. Crianças, maiores de 60 anos e moradores não pagam — só turistas. E não caia na tentação de ofertas para driblar a taxa embarcando em pontos não oficiais: um problema legal custa muito mais caro do que a própria taxa."
+    a: "É a taxa ambiental de acesso de Angra dos Reis — mas hoje não se paga: a cobrança está suspensa desde 10 de novembro de 2026, depois que a Prefeitura rescindiu o contrato com a empresa que operava o sistema, e no início de dezembro ela confirmou que não há previsão de retorno. Não tem QR code pra pagar nem comprovante pra guardar. Quando era cobrada, custava R$50 com hospedagem legalizada e registrada reservada, ou R$100 caso contrário; crianças, maiores de 60 anos e moradores não pagavam. Se a cobrança voltar, confira na hora de reservar — e, enquanto estiver suspensa, desconfie de quem quiser te cobrar a taxa."
   - q: "Tem sinal de celular e Wi-Fi?"
     a: "Perto da costa e da vila os três operadores (Claro, TIM, Vivo) funcionam, mas o sinal cai assim que você se afasta para o interior ou praias mais distantes — por isso a Claro é a única que eu recomendo, de longe a mais confiável. O Wi-Fi da vila é irregular: bom para mensagens, ruim para trabalho remoto sério. Para trabalhar online, escolha um lugar com Starlink (ainda raro na vila)."
   - q: "Os mosquitos são um problema na Ilha Grande?"
@@ -57,15 +57,16 @@ Uma coisa para colocar no orçamento: a ilha é **bem mais cara que o continente
 - **Wi-Fi** na vila: mais ou menos. Chega por rádio, serve para mensagens e planejamento, mas não é confiável para trabalho remoto de verdade.
 - Se você **precisa trabalhar online**, escolha uma hospedagem com **Starlink**. Ainda é raro na vila (nossa pousada tem duas antenas Starlink), então pergunte antes de reservar.
 
-## A Taxa Viva Angra (taxa de acesso)
+## A Taxa Viva Angra (taxa de acesso): hoje não se cobra
 
-Angra dos Reis cobra uma **taxa ambiental de acesso**, paga por **QR code**:
+Angra dos Reis cobrava uma **taxa ambiental de acesso** — mas **a cobrança está suspensa**:
 
-- **R$50** se você tiver uma hospedagem legalizada e registrada reservada; **R$100** caso contrário.
-- Paga-se **ao embarcar** para a ilha, ou **ao desembarcar** da barca pública.
-- **Crianças, visitantes acima de 60 anos e moradores não pagam** — só turistas.
+- A taxa **deixou de ser cobrada em 10 de novembro de 2026**, quando a Prefeitura rescindiu o contrato com a empresa que operava o sistema de cobrança.
+- No início de dezembro de 2026, a Prefeitura confirmou que **não há previsão** de retorno da cobrança.
+- Enquanto estiver suspensa, **não se paga nada**: nem QR code, nem comprovante, nem na chegada nem na saída. Desconfie de quem quiser te cobrar a taxa no cais.
+- Se a cobrança voltar, a referência era **R$50** com hospedagem legalizada e registrada reservada, **R$100** caso contrário; crianças, maiores de 60 anos e moradores não pagavam.
 
-Você recebe um **bilhete com QR code — guarde no celular**, porque vai precisar dele de novo **na saída** da ilha, não só na chegada. Ter a confirmação da reserva à mão também ajuda. (Valores e regras podem mudar, confira ao reservar.)
+(Valores e regras podem mudar — confira como estão as coisas na hora de reservar.)
 
 ## Água: sempre engarrafada, sem gelo
 

@@ -4,7 +4,7 @@ description: "A local's guide to the best beaches of Ilha Grande, Brazil — fro
 lang: "en"
 slug: "ilha-grande-beaches"
 translationKey: "beaches"
-updatedDate: 2026-11-20
+updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "How many beaches does Ilha Grande have?"
@@ -35,9 +35,9 @@ If you only have a few days, the short answer is: **Lopes Mendes** for the iconi
 
 ## Beaches you can walk to from Abraão
 
-Vila do Abraão is your base on the island, and it's the one place you can set off from on foot. Almost everything else on Ilha Grande arrives by boat — but there's a surprising stretch of coast you can reach with nothing more than good shoes and a bottle of water. Here's where I'd point you, by feel first; the planning numbers are tucked into a *Good to know* line under each walk.
+Vila do Abraão is your base on the island, and it's the one place you can set off from on foot. Almost everything else on Ilha Grande arrives by boat — but there's a surprising stretch of coast you can reach with nothing more than good shoes and a bottle of water. Here's where I'd point you, by feel first; the planning numbers are tucked in under each walk.
 
-One thing before you go: the beaches **north** of Abraão are gloriously wild — no vendors, no kiosks, nowhere to buy a drink or a snack — so bring your own food and water. The beaches **east** of town have more structure, and I've flagged exactly where you can eat.
+One thing before you go: the beaches **north** of Abraão are gloriously wild — no vendors, no kiosks, nowhere to buy a drink or a snack. The beaches **east** of town have more structure, and I've flagged exactly where you can eat.
 
 ### Heading north: Praia Preta & Praia do Galego
 
@@ -50,14 +50,14 @@ A flat, easy stroll and the closest escape from the village — wild little beac
 
 ### Heading east: Júlia, Crena & Abraãozinho
 
-Follow the coastal trail east and you thread together a handful of beaches, finishing at one of my favourite spots for a relaxed day out. The path is enjoyable but a little intricate and rugged — it keeps you on your toes, the effort is medium-low, and there's one quirky stretch I'll describe below.
+Follow the coastal trail east and you thread together a handful of beaches, finishing at one of my favourite spots for a relaxed day out. The path is enjoyable but a little intricate and rugged — fairly easy overall, effort medium-low, it keeps you on your toes — and slippery if it has rained.
+
+The one quirky stretch: at one point illegal houses blocked the original path, so a short scramble takes you down to the beach and along a narrow cliff-side passage (a *cornice*), with steps and slippery rocks fitted with fixed ropes. It's good fun, though not for everyone — and worth it.
 
 - **Praia da Júlia** — the first stop, with a *parador* (beach bar). It's the loud, party-leaning one — crowded, pricey, music turned up — fine for the buzz, but **not where I'd eat**. *~15 min.*
 - **Comprida & Bica** — two tiny beaches just after Júlia, not especially pretty; most people simply pass through.
 - **Praia da Crena** *(left fork)* — a calm bay of flat, "ironed" water, made for swimming, stand-up paddle and kayak; laid-back, sometimes with someone strumming a guitar — a little *luau* feel. *~30 min.*
 - **Abraãozinho** *(right fork)* — my pick of the three for a relaxed day **and a meal**: a long, wide sweep of sand, gentle waves and beautifully clear water, chilled lounge music that's natural and never invasive, and **restaurants** — two Brazilian places at one end and a very good Argentine bar-restaurant at the other. There's also a fixed taxi-boat stop. *~30 min.*
-
-> **Good to know.** Fairly easy walking, but intricate and rugged — and slippery if it has rained. At one point illegal houses blocked the original path, so a short scramble takes you down to the beach and along a narrow cliff-side passage (a *cornice*), with steps and slippery rocks fitted with fixed ropes. It's good fun, though not for everyone — and worth it.
 
 > ⚠️ **Tides — check the crossing on the day.** The tide doesn't rise at a fixed hour: it changes every day, and at high tide the water covers some stretches of the coastal path. Before you set off, look at that day's tide table or ask at your accommodation, and make sure the path will be clear both on the way out and on the way back. If you find it covered, or you're in any doubt, don't cross on foot: the taxi-boat is the alternative.
 
@@ -87,7 +87,26 @@ Some of the island's most famous beaches are also reachable on foot from Abraão
 
 The one everyone comes for — and it lives up to it. Nearly **3 km of fine, pale sand** so fine it almost squeaks underfoot, backed by preserved Atlantic forest and lapped by clear, shallow water. It's regularly listed among the best beaches in Brazil (and the world). There's gentle **surf**, which makes it a favourite with beginner surfers, and only a couple of rustic huts selling drinks and snacks — almost no development.
 
-Boats can't land at Lopes Mendes itself. The usual way is a **schooner (escuna) from Abraão to Praia do Pouso** (around R$70 round trip) or a faster **taxi boat** (around R$100 round trip) — see the day-planner below for exact times and one-way fares, then the short **T11 trail (~1 km, 30–40 min)** over the headland. You can also walk the whole way on **T10 + T11**. See the full route in our [trails guide](/ilha-grande-trails/).
+Boats can't land at Lopes Mendes itself — whichever way you come, you finish on foot. There are two ways in:
+
+- **On foot** — trails **T10 + T11** (the Lopes Mendes trails), **2h30–3h15 one way** depending on your pace. A real, fairly demanding forest hike, not a stroll; the return leg is the slower, harder part. See the full route in our [trails guide](/ilha-grande-trails/).
+- **By boat** — two services cross from **Abraão** to the Lopes Mendes side: the **escuna** (a schooner — scheduled and cheaper) and the **taxi-boat** (faster). From where you land it's a short walk to **Praia do Pouso**, then trail **T11/T12** (**~1 km, 30–40 min**) over the headland to the beach.
+
+| Boat | Leaves from | Departs | Crossing | Drops you at | One-way | Round trip |
+|---|---|---|---|---|---|---|
+| **Escuna** | Abraão main pier (cais principal) | **10:30** all year *(+9:30 & 11:30 high season)* | ~50 min | **Praia dos Mangues**, ~50 m from Pouso | **R$35** | **R$70** |
+| **Taxi-boat** | Abraão | from **~10:30** *(see note)* | **~15 min** | **Praia do Pouso** | **R$60** | **R$100** |
+
+The escuna **return leaves from Mangues** (the beach right next to Pouso — you walk back over) at **3:30 pm** all year *(+4:30 & 5:30 in high season, for the long summer evenings)*.
+
+> **Book it right — and what to avoid**
+>
+> - **Go in the morning.** It isn't worth heading over after noon — and at midday Brazil stops for lunch, so the waterfront empties out.
+> - **Book through the official channel only:** the **escuna** at its ticket desk, or the taxi-boat through the official **Central de Táxi-Boat**. The official taxi-boats are **yellow-and-black** and give you a **wristband** so they know to collect you for the return.
+> - **Never grab a random taxi-boat off the waterfront.** You risk paying for a round trip and simply never being picked up — then paying again to get back. It really happens, whatever locals tell you.
+> - **Your taxi-boat return time is fixed when you buy** (3, 4 or 5 pm, picked up back at **Praia do Pouso**) — stick to it. They plan their boats around it; turn up for a later one and if it's full, they won't take you.
+
+**A note on taxi-boat timing:** they advertise a departure every 30 minutes from 9 am, but each boat needs a minimum group before it goes — so realistically count on **~10:30** for your first dependable crossing, then every 30 minutes until noon.
 
 ### Dois Rios
 
@@ -164,8 +183,8 @@ This is the showstopper side — the wild Atlantic coast, the most sought-after 
 
 > **A word on Dois Rios by boat.** Reaching it by boat means transferring to a local village boat out in open sea, and the tiny kitchen wasn't built for a tour group — waits can eat into your stop. **I'd walk to Dois Rios rather than rush it on the boat — see the trails guide.** The village, its rivers and the old prison museum deserve unhurried hours, not a hurried lunch.
 
-**Volta à Ilha** is the grand tour — the full loop right around the island, and the longest day on the water. You feel the sheer scale and wildness of the place. It links **Caxadaço** (clifftop viewpoint) with two of the south's finest beaches, **Parnaioca** (spectacular turquoise water) and **Aventureiro** (home of the famously 90°-leaning palm older travellers will recognise from an old Windows wallpaper), then finishes the marine half at **Meros** (a snorkelling bay where fishermen rest their boats, so fish gather close to shore). The west-shore marine life is the quiet star of this one.
-*Stops: Caxadaço · Parnaioca · Aventureiro · Meros · lunch.*
+**Volta à Ilha** is the grand tour — the full loop right around the island, and the longest day on the water. You feel the sheer scale and wildness of the place. Two of the south's finest beaches are on the route — **Parnaioca** and **Aventureiro** — and the marine half finishes at **Meros**, where the west-shore marine life is the quiet star.
+*Stops: Caxadaço (clifftop viewpoint) · Parnaioca (spectacular turquoise water) · Aventureiro (the famously 90°-leaning palm from the old Windows wallpaper) · Meros (fishermen rest their boats here, so fish gather close to shore) · lunch.*
 
 > **Lunch — bring your own.** On nearly every tour, lunch is **not included**, and the lunch spot is a captive audience picked by the sailor — no Booking or Google reviews keeping it honest — so value and quality can be uneven. My advice: pack your own sandwiches, fruit, snacks and drinks, and don't be shy about it. If you do eat out, mind the basics — this is Brazil, the tap water isn't drinkable, and I'd be wary of shrimp or ice. Nobody wants to spend the back half of their holiday unwell.
 
@@ -229,7 +248,8 @@ Prices below are **rough, per person and fluctuate** with the season — treat t
 | **Jerónimo** (traineira) | Freguesias, Lagoa Azul, Saco do Céu | 09:30, ~7–8 h (flexible) | ~R$250 | **Included** |
 | **Caipirinha** (escuna/galleon) | Party cruise, free caipirinha | 11:30–17:30 | Ask when booking | Optional (paid/pre-bought) |
 | **Passeio do Índio** (Canadian canoe) | Plankton by night, custom by day | ~5–6 am start (flexible) | Ask when booking | Ask when booking |
-| **Private hire** (boat to suit) | Fully personalised, up to 10 pax | Custom (no return after ~5:30 pm) | ~R$1,500/trip (~R$1,400–2,000) | Ask when booking |
+
+**Private hire is priced per boat, not per person:** about **R$1,500 per trip** (~R$1,400–2,000), a total you split between up to 10 passengers. Hours are custom (no return after ~5:30 pm); lunch: ask when booking.
 
 I haven't named operators here on purpose — boats and prices change hands often here. Any of the agencies along the Abraão waterfront sells these same tours; the table above tells you what to expect, and for the full-day tours, insist on a lancha.
 
@@ -263,31 +283,11 @@ Short trip? You can still hit the best of the island. Here's the no-fuss version
 - **Day 2 — A boat tour.** If the day's grey, make it the **Volta à Ilha** (the full island loop). If it's bright, save the loop and pick a sunnier tour instead.
 - **Day 3 (if you get it) — the Historic Circuit (trail T1).** Flat, easy, and good for everyone.
 
-**Four days?** Add a second boat tour — **Gruta do Acaiá** (the sea-cave tour) or **Ilhas Paradisíacas** (the Angra islands). More on both below.
+**Four days?** Add a second boat tour — **Gruta do Acaiá** (the sea-cave tour) or **Ilhas Paradisíacas** (the Angra islands). More on both in "Let the sky decide your plan," just below.
 
 ### The one must-do: Lopes Mendes
 
-Whatever else your trip includes, see **Lopes Mendes.** There are two ways in: walk it, or take a boat and walk only the last bit.
-
-- **On foot** — trails **T10 + T11** (the Lopes Mendes trails), **2h30–3h15 one way** depending on your pace — a real, fairly demanding forest hike, not a stroll; the return leg is the slower, harder part.
-
-**By boat.** Two services cross from **Abraão** to the Lopes Mendes side: the **escuna** (a schooner — scheduled and cheaper) and the **taxi-boat** (faster). Either way, from where you land it's a short walk to **Praia do Pouso**, then trail **T11/T12** (**~1 km**) over to the beach.
-
-| Boat | Leaves from | Departs | Crossing | Drops you at | One-way | Round trip |
-|---|---|---|---|---|---|---|
-| **Escuna** | Abraão main pier (cais principal) | **10:30** all year *(+9:30 & 11:30 high season)* | ~50 min | **Praia dos Mangues**, ~50 m from Pouso | **R$35** | **R$70** |
-| **Taxi-boat** | Abraão | from **~10:30** *(see note)* | **~15 min** | **Praia do Pouso** | **R$60** | **R$100** |
-
-The escuna **return leaves from Mangues** (the beach right next to Pouso — you walk back over) at **3:30 pm** all year *(+4:30 & 5:30 in high season, for the long summer evenings)*.
-
-> **Book it right — and what to avoid**
->
-> - **Go in the morning.** It isn't worth heading over after noon — and at midday Brazil stops for lunch, so the waterfront empties out.
-> - **Book through the official channel only:** the **escuna** at its ticket desk, or the taxi-boat through the official **Central de Táxi-Boat**. The official taxi-boats are **yellow-and-black** and give you a **wristband** so they know to collect you for the return.
-> - **Never grab a random taxi-boat off the waterfront.** You risk paying for a round trip and simply never being picked up — then paying again to get back. It really happens, whatever locals tell you.
-> - **Your taxi-boat return time is fixed when you buy** (3, 4 or 5 pm, picked up back at **Praia do Pouso**) — stick to it. They plan their boats around it; turn up for a later one and if it's full, they won't take you.
-
-**A note on taxi-boat timing:** they advertise a departure every 30 minutes from 9 am, but each boat needs a minimum group before it goes — so realistically count on **~10:30** for your first dependable crossing, then every 30 minutes until noon.
+Whatever else your trip includes, see **Lopes Mendes.** Two ways in: walk trails **T10 + T11** (a real hike, **2h30–3h15** one way), or cross by boat from Abraão and walk only the last kilometre. All the timetables, fares and booking warnings are in the **Lopes Mendes** section under "The big names," above.
 
 **Weather:** Lopes Mendes is lovely even on a cloudy day — don't waste a grey morning waiting for sun. Just don't take the **walking** route in the rain or the day after heavy rain; take the boat instead.
 
@@ -299,7 +299,7 @@ The smartest way to spend your days here is to let the weather choose the order.
 
 - **Your second boat day → pick by what you want.**
   - **Want adventure → Gruta do Acaiá** *(the sea-cave tour).* Two lagoons where you'll tire of counting fish, plus a luminescent cave you won't find anywhere else. **About 7 hours, ~R$200.**
-  - **Want postcard-perfect, Caribbean-like islands → Ilhas Paradisíacas** *(the Angra islands).* Calm, gorgeous water, a great snorkel stop at **Botinas**, and the headline stop, **Ilha da Piedade** — the famous "Ilha de Caras." **10:30–17:30, ~R$170–180.**
+  - **Want postcard-perfect, Caribbean-like islands → Ilhas Paradisíacas** *(the Angra islands).* Calm, gorgeous water, the four islets of **Cataguás**, the emerald **Praia do Dentista**, a great snorkel stop at **Botinas** — plus the symbolic **Ilha da Piedade**, the famous "Ilha de Caras." **10:30–17:30, ~R$170–180.**
 
 - **A spare or extra day → take it easy on land.**
   - **The Historic Circuit (trail T1)** *(the flat historic loop)* is excellent for everyone — including travellers who are tired, older, or want a gentler day — because it's flat and easy.
@@ -314,4 +314,4 @@ You can do the highlights in two or three days, but a few extra days turn a good
 
 - **Weather isn't guaranteed.** Sun comes and goes here, so the more days you have, the more good-weather days you'll catch — and the easier it is to let the sky decide your plan.
 - **There's far more to do than you'd think.** Beaches, trails and boat tours stack up fast; spare days rarely go to waste.
-- **It spreads your travel cost.** Getting here isn't cheap (the trip in and out, plus the flat **R$50 Taxa Viva Angra** — the same whether you stay 2 days or 30), and those are fixed costs. Like a long-haul flight, the longer you stay, the more worthwhile each day becomes — three days barely repays the effort; a week or two truly earns it. The day-to-day, food included, is the cheap part.
+- **It spreads your travel cost.** Getting here isn't cheap (the trip in and out — the same price whether you stay 2 days or 30; the **Taxa Viva Angra** access fee has been suspended since November 2026), and those are fixed costs. Like a long-haul flight, the longer you stay, the more worthwhile each day becomes — three days barely repays the effort; a week or two truly earns it. The day-to-day, food included, is the cheap part.

@@ -4,13 +4,13 @@ description: "A local's guide to hiking Ilha Grande: the five best marked trails
 lang: "en"
 slug: "ilha-grande-trails"
 translationKey: "trails"
-updatedDate: 2026-11-20
+updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Do you have to pay to hike on Ilha Grande?"
     a: "No. The trails are free. They cross the Ilha Grande State Park (a protected area), so you simply follow the marked paths — just respect the signage and carry out your rubbish."
   - q: "Do I need a guide?"
-    a: "For most trails, no — they are well marked and you can walk them on your own. The big exception is Pico do Papagaio: the forest is dense and easy to get lost in, so a local guide is strongly recommended. People have needed rescue there."
+    a: "For most trails, no — they are well marked and you can walk them on your own. The exception is Pico do Papagaio: by day you can climb it without a guide (though one is strongly recommended); for the night-time sunrise climb, an INEA-accredited guide is required by law. The forest is dense, it's easy to get lost, and people have needed rescue there."
   - q: "Which is the best trail for a first visit?"
     a: "Lopes Mendes (for the beach payoff) and the Historic Circuit T1 (easy, full of history) are the two best starting points. Pico do Papagaio is only for fit, prepared hikers."
   - q: "How are the trails marked?"
@@ -21,23 +21,25 @@ faq:
 
 Ilha Grande is, before anything else, a hiking island. There are no cars — just a network of **marked forest trails** (the numbered "T" trails, T1 to T16) that link Vila do Abraão to empty beaches, waterfalls, 19th-century ruins and a 982-metre peak. Almost every walk starts a few minutes from the Abraão pier, and they are all **free**.
 
-Below are the **five trails I'd send any guest on**, from an easy family stroll to a serious all-day climb. For most of them you don't need a guide — just water, decent shoes and an early start. The one real exception is Pico do Papagaio, where a local guide is strongly recommended.
+Below are the **five trails I'd send any guest on**, from an easy family stroll to a serious all-day climb. For most of them you don't need a guide — just water, decent shoes and an early start. The one real exception is Pico do Papagaio: by day a local guide is strongly recommended; for the night-time sunrise climb, one is required by law.
 
 ## The five trails at a glance
 
-| Trail | Distance | Time | Difficulty | Why go | Route |
+| Trail | Distance | Walking time | Difficulty | Why go | Route |
 |---|---|---|---|---|---|
-| **Lopes Mendes** (T10 + T11) | ~7.2 km | 2h30–3h15 | Moderate–Hard | The island's iconic beach | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abrao-x-lopes-mendes-192228271) |
-| **Dois Rios** (T14) | ~7 km | ~2.5 h | Moderate | History + a wild beach | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abraao-x-dois-rios-100261143) |
+| **Lopes Mendes** (T10 + T11) | ~7.2 km one way | 2h30–3h15 one way · 5–6 h round trip | Moderate–Hard | The island's iconic beach | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abrao-x-lopes-mendes-192228271) |
+| **Dois Rios** (T14) | ~7.2 km one way | ~2h30 one way · ~5 h round trip | Moderate | History + a wild beach | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abraao-x-dois-rios-100261143) |
 | **Feiticeira** (T1 + T2) | ~6.4 km | 90 min–2 h | Moderate | Ruins, waterfall, beach | [Wikiloc](https://www.wikiloc.com/hiking-trails/vila-do-abraao-x-cachoeira-feiticeira-x-praia-da-feiticeira-96855064) |
-| **Pico do Papagaio** (T13) | ~12 km round | 6–8 h | Hard (guide!) | The big summit view | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/ilha-grande-rj-abraao-x-pico-do-papagaio-x-abraao-175144779) |
+| **Pico do Papagaio** (T13) | ~12 km round trip | 5–7 h round trip (plus time at the top) | Hard (guide!) | The big summit view | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/ilha-grande-rj-abraao-x-pico-do-papagaio-x-abraao-175144779) |
 | **Historic Circuit** (T1) | ~1.8–3 km | 1–2 h | Easy–Moderate | History, easy, family | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abraao-x-praia-preta-x-ruinas-186822608) |
 
-## Before you go: safety & what to bring
+*To compare rows, check each cell's basis: **one way** is a single leg — double it if you walk back; **round trip** and **full loop** already cover the whole route.*
+
+## Before you go: the practical stuff
 
 The trails are wonderful but it is still real rainforest — and the island has a few honest quirks worth knowing before you set off. None of this is meant to worry you: Ilha Grande is one of the most peaceful places I know. It's just the stuff I'd tell a guest over breakfast.
 
-**On the trail.**
+### On the trail
 
 - **Start early** — before 8–10am. You avoid the heat, the afternoon rain and the risk of finishing in the dark.
 - **Carry at least 2 litres of water** per person. Most trails have no drinking water.
@@ -45,30 +47,27 @@ The trails are wonderful but it is still real rainforest — and the island has 
 - **Check the forecast** before leaving, and tell someone your plan.
 - **Respect the markings** and don't leave the signed trail — this is how people get lost.
 
-**Health & bugs.**
+### Health & bugs
 
-- **Pack repellent and sunscreen, and reapply both.** There are plenty of mosquitoes here, but the good news is bigger: **no endemic diseases and no current outbreaks** — the bites are a nuisance, not a danger. The sunscreen matters because the open beaches and summits give you very little shade.
+**Pack repellent and sunscreen, and reapply both.** There are plenty of mosquitoes here, but the good news is bigger: **no endemic diseases and no current outbreaks** — the bites are a nuisance, not a danger. The sunscreen matters because the open beaches and summits give you very little shade.
 
-**Money.**
+### Money
 
 - **No ATMs on the island** — and changing foreign currency here is a poor deal, so sort out any cash you want on the mainland before you cross.
-- **You don't need to ration cash for the way back.** The boat back from Lopes Mendes, for example, **takes card** — and if there's no phone signal out there (usually there isn't), they board you anyway and charge you back in Abraão, where the signal is fine.
+- **You don't need to ration cash for the way back.** The boat back from Lopes Mendes, for example, **takes card**. And if there's no phone signal out there (usually there isn't), they board you anyway and charge you back in Abraão, where the signal is fine.
 - **Set a daily card limit if you like** — never a bad idea anywhere in Brazil. Beyond that, relax: the island is extremely peaceful, with no scams, no theft, no robbery.
 
-**Pay the Taxa Viva (Angra's visitor fee) — don't dodge it.**
+> ⛵ **Booking a boat tour?** Two golden rules. **Buy inside a physical agency and sign there** — never off a phone number handed to you on the street: if a street deal goes wrong, nobody takes responsibility (they promise a big boat and you end up in a small one). And **have them confirm what type of boat will take you**: a taxi-boat (all of them are the nimble "CF" hull) is fine for a short hop, but for a proper full-day tour or the **Volta à Ilha**, pay a little more for a bigger, steadier **lancha**. The full difference is in the boat-tours section of the [beaches guide](/ilha-grande-beaches/).
 
-Don't be tempted by offers to skip the fee by boarding at clandestine (unofficial) spots — a legal problem in a foreign country costs far more than a fee of about 8 euros. Full details (price, QR code, who's exempt) are in the [practical FAQ](/ilha-grande-travel-tips/).
+### The Taxa Viva (Angra's visitor fee), currently suspended
 
-**Booking a boat tour.**
+The fee is not being charged: collection was suspended on November 10, 2026 and there's no date for it to resume, so for now there's nothing to pay and no QR code to keep — and be wary of anyone trying to charge you it. Details and updates are in the [practical FAQ](/ilha-grande-travel-tips/).
 
-- **Buy inside a physical agency and sign there** — never off a phone number handed to you on the street. If a street deal goes wrong, nobody takes responsibility: they promise a big boat and you end up in a small one.
-- **Always ask what type of boat will take you, and have them confirm it.** As a rule of thumb: a taxi-boat (all of them are the nimble "CF" hull) is fine for a short hop, but for a proper full-day tour or the **Volta à Ilha**, pay a little more for a bigger, steadier **lancha**. The full difference is in the boat-tours section of the [beaches guide](/ilha-grande-beaches/).
-
-**A point of local pride.**
+### A point of local pride
 
 Brazil is one of the most beautifully diverse countries on earth — most Brazilians are Black or mixed-race — and here on the island people of every background live side by side in peace. Come with that same openness and you'll be welcomed like family. The law backs that up, too: racism is a serious crime in Brazil — the same plain heads-up I'd give about any other law of the land — so this is a place where everyone is free to simply be themselves.
 
-**Reserve rules — what to avoid.**
+### Reserve rules
 
 This is a strict ecological reserve, and you'll see signs everywhere. On the beaches it is strictly forbidden to **light fires, barbecue, sell, or offer services**, and bad behaviour is punished by law just as it would be anywhere. For almost every visitor this is a non-issue: the crowd here is calm and low-key — this is not a party, yacht or blowout destination. Just respect the rules and the reserve will look after you back.
 
@@ -89,6 +88,7 @@ We have a saying at the pousada: *"if you don't know what to do today, go to Lop
 ### What to avoid
 
 - **Don't underestimate the full-day round trip on foot.** Both ways it's five to six hours of trail before any beach time. Unless you want the long hike, walk one way and take a boat the other.
+- **Don't set off without the official return wristband.** It's what gets a boat to collect you — pick it up before you leave; without it, you're walking back.
 - **Don't miss the last boat.** Start early so you reach the beach with plenty of margin — if you walk in and miss the return boat, you're walking back, and the forest gets dark fast.
 - **Don't take the trail lightly after rain.** It gets slippery — slow down, especially on the descents.
 - **Don't arrive empty-handed.** Carry at least 2 litres of water per person and your own food: the beach is kept wild and the open sand has little shade. And mind the open-sea surf — it's gentle but it's real swell.
@@ -105,7 +105,7 @@ It's also a place with an unusual past. **A coffee plantation, then a vast *faze
 
 **Getting there.** From Abraão take the **Estrada de Dois Rios** and simply keep going straight — that's the whole navigation. It's a wide gravel road cut into the mountain, built in the prison era to move staff and prisoners by truck and minibus. Don't let the warnings below scare you off: it's wide and flat-ish, topping out at only 235 m — no scramble, and any reasonably fit walker can do it. When you arrive, the food is **caiçara** — the fishermen cook what they catch; you eat with the two cola-dark rivers spilling into the sea on either side and the jungle pressing in on the empty houses behind you.
 
-> **The thing nobody warns you about: getting back.** On foot, Dois Rios is a *full* day — about **2h30 each way, roughly 5 hours of walking** all told. There is **no scheduled boat back to Abraão.** Sometimes an informal boat runs, but it's expensive — around **R$150–R$200 per person** (with luck, several people splitting it, maybe ~R$100). And that nominal **~4:30 PM** boat is **not guaranteed**: if it can't gather enough money for fuel, it simply won't leave, even with two people begging it to. So plan to walk back, and **leave Dois Rios by 15:30 at the latest** — one hour before the boat's notional departure — or darkness will catch you on the trail.
+> **The thing nobody warns you about: getting back.** On foot, Dois Rios is a *full* day — about **2h30 each way, roughly 5 hours of walking** all told. There is **no scheduled boat back to Abraão.** Sometimes an informal boat runs, but it's expensive: around **R$150–R$200 per person**. With luck, several people splitting it, maybe ~R$100. And that nominal **~4:30 PM** boat is **not guaranteed**: if it can't gather enough money for fuel, it simply won't leave, even with two people begging it to. So plan to walk back, and **leave Dois Rios by 15:30 at the latest** — one hour before the boat's notional departure — or darkness will catch you on the trail.
 >
 > **A simple day that works:** leave Abraão ~**08:00** → arrive ~**10:30** → a few hours on the beach and at the museum → start walking back by **15:30** → back in Abraão ~**18:00**, in daylight. Carry enough water and food for the whole day — there's nowhere to refill or buy along the way.
 
@@ -115,7 +115,7 @@ It's also a place with an unusual past. **A coffee plantation, then a vast *faze
 
 - **Don't take "the shortcut."** The original indigenous footpath runs alongside the gravel road — about 3.2 km shorter, and tempting for it — but it's no longer cleared, so it's overgrown and effectively impassable. Stick to the wide road and keep straight.
 - **Don't count on a boat home.** Treat any lift back as a bonus, never your plan (see the return box above).
-- **Don't leave it late.** Walk out by 15:30 — later and you'll be on the trail after dark, with no services and no easy way out.
+- **Don't leave it late.** Walk out by 15:30 — see the return box.
 
 ## Feiticeira
 
@@ -127,14 +127,17 @@ In an Ilha Grande summer the forest turns into a sauna. The temperature can touc
 
 **The route, leg by leg.** It begins on **trail T1**, at the **entrance of the Ilha Grande State Park**, where you'll spot a **yellow ranger booth** (*guarita amarela*) and the first fork.
 
-| Leg | What you do | ~Time |
-|---|---|---|
-| **1. First fork (at the booth)** | **Left** = gentle climb to the old **aqueduct**, passing the 19th-century **Lazareto ruins** (an old quarantine hospital). (**Right** stays at sea level out to **Praia Preta** & **Praia do Galego** — an optional beach add-on, best done on the way out.) | — |
-| **2. The aqueduct** | The natural decision point: carry on, or turn back? A fine place to stop, an honest place to commit. | — |
-| **3. The climb** | One sustained climb to a max of only **~160 m**, then a descent almost back to sea level. | — |
-| **4. Second fork (near the bottom)** | **Left** climbs you back up to the cold roar of the **Cachoeira da Feiticeira** — plunge straight in and swim. Hugely worth it. | — |
-| **5. To the beach** | Rejoin **T2** and head **north** to **Praia de Feiticeira**. | — |
-| **6. Totals** | To the beach with the waterfall: **~1h40–2h** one way. Back without it: **~1h20–1h40**. | **moderate** |
+| Leg | What you do |
+|---|---|
+| **1. First fork (at the booth)** | **Left**: a gentle climb to the old **aqueduct**, passing the 19th-century **Lazareto ruins** (an old quarantine hospital). |
+| **2. The aqueduct** | The natural decision point: carry on, or turn back? A fine place to stop, an honest place to commit. |
+| **3. The climb** | One sustained climb to a max of only **~160 m**, then a descent almost back to sea level. |
+| **4. Second fork (near the bottom)** | **Left** climbs you back up to the cold roar of the **Cachoeira da Feiticeira** — plunge straight in and swim. Hugely worth it. |
+| **5. To the beach** | Rejoin **T2** and head **north** to **Praia de Feiticeira**. |
+
+*Note:* at the first fork, **right** stays at sea level out to **Praia Preta** and **Praia do Galego** — an optional beach add-on, best done on the way out.
+
+**Totals:** to the beach with the waterfall, **~1h40–2h** one way; back without it, **~1h20–1h40**.
 
 You arrive at **Praia de Feiticeira** sweaty from the climb and salt-hungry: a small, very pretty cove with boats bobbing offshore — and an easy way home.
 
@@ -178,13 +181,15 @@ If you do it **by day**, set off between 7 and 9 AM, walk the Estrada Dois Rios 
 
 If you want the **sunrise**, this is the rule: since March 2023 (INEA Resolution No. 273), nobody may enter the trail **between 5 PM and 7 AM** without a tourism guide or visitor conductor **accredited by INEA for Ilha Grande State Park**. Not just any guide from any agency will do, and being listed on CADASTUR is not enough either: the guide has to be on the park's accredited list, which you can check at the park headquarters and on INEA's website. Each guide may take at most 6 people, and you'll sign a liability waiver. The accredited guides are specifically trained for this climb, and that training is the whole point.
 
-> ⚠️ **Everything you need before you go.**
->
-> - **Why the guide is genuinely needed — this isn't an upsell.** There are **12 forks and junctions** on the way up that only the guides know how to read. By day you can follow the more-trodden path; at night it is very hard to see, and there have been many reports of people getting lost. And if something goes wrong, the emergency number is **193 (fire brigade)** — but don't count on help arriving quickly: you're in dense forest, hours on foot from the village. Heading up alone in the dark is a serious irresponsibility, and I won't recommend it.
-> - **How to find a guide.** It's easy — search Google Maps or Instagram and go with the best-reviewed one; I'd favour the older, experienced guides. Before you pay, check that the guide is **accredited by INEA** for the park: being listed on **CADASTUR** (Brazil's national tourism registry) is not enough for the night climb. Almost any agency in Abraão will sell you the climb — often reselling the same guides — so sort it out yourself rather than relying on your hotel. *And yes, we locals have a favourite: I won't name him here — he doesn't pay me a cent, and I'd rather keep your trust — but his reviews will give him away.*
-> - **Tell your guide about any medical condition.** If you have **hypoglycemia, diabetes, a tendency to panic attacks** or anything similar, say so *before* you set off so they can keep an eye on you. A 2 AM hard climb is no place to be brave about it.
-> - **💰 What it costs.** Roughly **R$230–R$380 per person** to be guided up for sunrise and looked after on the way — money very well spent.
-> - **Bring trekking poles for the descent.** Everyone fixates on the climb, but going down is where your weight multiplies on your knees and ankles — and you arrive at it either after a sleepless night or after a hot, sunny climb. Most of the day's risk lives on the descent, not the ascent.
+### Before you climb
+
+> ⚠️ **The warning that matters.** Between **5 PM and 7 AM**, an INEA-accredited guide is **mandatory** — and if something goes wrong, the emergency number is **193 (fire brigade)**. But don't count on help arriving quickly: you're in dense forest, hours on foot from the village. Heading up alone in the dark is a serious irresponsibility, and I won't recommend it.
+
+- **Why the guide is genuinely needed — this isn't an upsell.** There are **12 forks and junctions** on the way up that only the guides know how to read. By day you can follow the more-trodden path; at night it is very hard to see, and there have been many reports of people getting lost.
+- **How to find a guide.** It's easy — search Google Maps or Instagram and go with the best-reviewed one; I'd favour the older, experienced guides. Before you pay, check that the guide is **accredited by INEA** for the park: being listed on **CADASTUR** (Brazil's national tourism registry) is not enough for the night climb. Almost any agency in Abraão will sell you the climb — often reselling the same guides — so sort it out yourself rather than relying on your hotel. *And yes, we locals have a favourite: I won't name him here — he doesn't pay me a cent, and I'd rather keep your trust — but his reviews will give him away.*
+- **Tell your guide about any medical condition.** If you have **hypoglycemia, diabetes, a tendency to panic attacks** or anything similar, say so *before* you set off so they can keep an eye on you. A 2 AM hard climb is no place to be brave about it.
+- **💰 What it costs.** Roughly **R$230–R$380 per person** to be guided up for sunrise and looked after on the way — money very well spent.
+- **Bring trekking poles for the descent.** Everyone fixates on the climb, but going down is where your weight multiplies on your knees and ankles — and you arrive at it either after a sleepless night or after a hot, sunny climb. Most of the day's risk lives on the descent, not the ascent.
 
 Up top, before the colours come, it's cold and almost silent — just wind, the first birds waking the forest below you, and the people who climbed it with you.
 
@@ -232,7 +237,7 @@ You've met all five now — so here's the honest, quick way to pick yours.
 
 Find the row that sounds like your day, then check the time and effort fit.
 
-| If you want… | Walk the… | Time | Effort |
+| If you want… | Walk the… | Time | Effort & watch-outs |
 |---|---|---|---|
 | Something short and easy — with kids or grandparents, or a first walk | **Historic Circuit (T1)** — the island's history in the Lazareto ruins | ~1 h | Easy, flat · kids YES |
 | *The* famous beach — that turquoise postcard, a big beach day | **Lopes Mendes** — walk one way, boat the other | ~half day | Moderate walk + boat leg |

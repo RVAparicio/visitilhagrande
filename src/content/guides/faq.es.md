@@ -4,7 +4,7 @@ description: "Lo que hay que saber antes de visitar Ilha Grande, por un local: s
 lang: "es"
 slug: "info-practica-ilha-grande"
 translationKey: "faq"
-updatedDate: 2026-06-10
+updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "¿Hay cajeros automáticos en Ilha Grande?"
@@ -12,7 +12,7 @@ faq:
   - q: "¿Se puede tomar el agua de la canilla en Ilha Grande?"
     a: "No — como en el resto de Brasil, el agua de la canilla no es potable. El agua de vertiente de la isla es hermosa, pero el tratamiento y la distribución son precarios. Tomá agua embotellada y evitá el hielo en gaseosas, jugos y licuados, porque el hielo se hace con la misma agua. Cepillarte los dientes y bañarte está bien."
   - q: "¿Qué es la Taxa Viva Angra y cuánto cuesta?"
-    a: "Es una tasa ambiental de acceso, que se paga con QR. Son R$50 si tenés un alojamiento legalizado y registrado reservado, o R$100 si no (unos 10–20 €). Se paga al embarcar hacia la isla, o al desembarcar de la barca pública. Niños, mayores de 60 y moradores no pagan — solo turistas. Y no caigas en la tentación de las ofertas para esquivar la tasa embarcando en puntos no oficiales: un problema legal cuesta muchísimo más que la tasa misma."
+    a: "Es la tasa ambiental de acceso de Angra dos Reis — pero hoy no se paga: el cobro está suspendido desde el 10 de noviembre de 2026, tras la rescisión del contrato con la empresa que operaba el sistema, y a inicios de diciembre la Prefeitura confirmó que no hay fecha para retomarlo. No hay QR que pagar ni comprobante que guardar. Cuando se cobraba eran R$50 con alojamiento legalizado y registrado reservado, o R$100 si no (unos 10–20 €); niños, mayores de 60 y moradores no pagaban. Si el cobro vuelve, chequealo al reservar — y mientras siga suspendida, desconfiá de quien te la quiera cobrar."
   - q: "¿Hay señal de celular y Wi-Fi?"
     a: "Cerca de la costa y la villa los tres operadores (Claro, TIM, Vivo) andan, pero la señal cae apenas te alejás hacia el interior o playas más remotas — por eso Claro es el único que recomiendo, de lejos el más confiable. El Wi-Fi de la villa es irregular: sirve para mensajes, no para trabajo remoto serio. Si necesitás trabajar online, elegí un lugar con Starlink (todavía raro en la villa)."
   - q: "¿Los mosquitos son un problema en Ilha Grande?"
@@ -57,15 +57,16 @@ Algo para presupuestar: la isla es **bastante más cara que el continente**, sob
 - **Wi-Fi** en la villa: más o menos. Llega por radio, sirve para mensajes y para planear, pero no es confiable para trabajo remoto en serio.
 - Si **necesitás trabajar online**, elegí un alojamiento con **Starlink**. Todavía es raro en la villa (nuestra posada tiene dos antenas Starlink), así que preguntá antes de reservar.
 
-## La Taxa Viva Angra (tasa de acceso)
+## La Taxa Viva Angra (tasa de acceso): hoy no se cobra
 
-Angra dos Reis cobra una **tasa ambiental de acceso**, que se paga con **QR**:
+Angra dos Reis cobraba una **tasa ambiental de acceso** — pero **el cobro está suspendido**:
 
-- **R$50** si tenés un alojamiento legalizado y registrado reservado; **R$100** si no (unos **10–20 €**, según el cambio).
-- Se paga **al embarcar** hacia la isla, o **al desembarcar** de la barca pública.
-- **Niños, visitantes mayores de 60 y moradores no pagan** — solo turistas.
+- La tasa **dejó de cobrarse el 10 de noviembre de 2026**, cuando la Prefeitura rescindió el contrato con la empresa que operaba el sistema de cobro.
+- A inicios de diciembre de 2026, la Prefeitura confirmó que **no hay fecha prevista** para retomar el cobro.
+- Mientras siga suspendida, **no se paga nada**: ni QR, ni comprobante, ni al llegar ni al salir. Desconfiá de quien te la quiera cobrar en el muelle.
+- Si el cobro vuelve, la referencia era **R$50** con alojamiento legalizado y registrado reservado, **R$100** si no (unos **10–20 €**); niños, mayores de 60 y moradores no pagaban.
 
-Te dan un **billete con QR — guardalo en el celular**, porque lo vas a necesitar de nuevo **al salir** de la isla, no solo al llegar. Tener la confirmación de la reserva a mano también ayuda. (Los valores y las reglas pueden cambiar, chequealo al reservar.)
+(Los valores y las reglas pueden cambiar — chequeá cómo está la cosa al reservar.)
 
 ## Agua: siempre embotellada, sin hielo
 

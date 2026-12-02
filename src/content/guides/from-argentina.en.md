@@ -8,7 +8,7 @@ updatedDate: 2026-07-13
 author: "Ricardo Aparicio"
 faq:
   - q: "How do I get from Rio de Janeiro to Ilha Grande?"
-    a: "You reach the coast and then cross by boat — the island has no cars, bridges or airport, and everyone lands at the same pier in Vila do Abraão. From Rio, the easiest way is a shared transfer (a van by road plus a speedboat for the crossing), door to pier, about 3.5 to 4.5 hours. The cheapest is the Costa Verde bus from the Novo Rio terminal to Conceição de Jacareí or Angra dos Reis, then a speedboat."
+    a: "You reach the coast and then cross by boat — the island has no cars, bridges or airport, and everyone lands at the same pier in Vila do Abraão. From Rio, the easiest way is a shared transfer (a van by road plus a speedboat for the crossing), door to pier, about 3 hours in low season (3.5 to 4 in high season). The cheapest is the Costa Verde bus from the Novo Rio terminal to Conceição de Jacareí or Angra dos Reis, then a speedboat."
   - q: "Should I pay by card or bring cash on Ilha Grande?"
     a: "In Brazil, Pix — the instant bank transfer — is king, and it's usually the cheapest way to pay. If you use a card, ask to be charged in reais, not your home currency: 'dynamic currency conversion' quietly adds a bad exchange rate on top of your bank's fee. There is no ATM or exchange office on the island, so bring some reais in cash before you cross."
   - q: "How many nights should I stay on Ilha Grande?"
@@ -25,22 +25,26 @@ If you're planning to reach **Ilha Grande from Rio de Janeiro**, this guide is f
 
 One thing worth understanding before you book anything: **Ilha Grande is unlike any other beach spot in Brazil.** It isn't Rio, and it isn't one of those resort towns where you step off the plane and you're already on the sand. It's an **isolated island** — no cars, no bridges, no airport. Everything moves **on foot or by boat**.
 
-What does that mean in practice? Two things. First, you **will** make at least one transfer to get here — there's no way around it. Second, some day the island **will "cost you" one**: you might get a day of bad weather stuck indoors, or a boat tour that can't sail because the sea won't allow it. In Rio you go for seven days and you're in Rio for seven days, full stop; here the rhythm is different — and that's exactly the charm. So the first thing to sort out isn't the flight or the hotel, it's **how many nights you give it** (spoiler: more than you're thinking).
+What does that mean in practice? Two things. First, you **will** make at least one transfer to get here — there's no way around it. Second, some day the island **will "cost you" one**: you might get a day of bad weather stuck indoors, or a boat tour that can't sail because the sea won't allow it. In Rio you go for seven days and you're in Rio for seven days, full stop; here the rhythm is different — and that's exactly the charm. So the first thing to sort out isn't the flight or the hotel, it's **how many nights you give it** (spoiler: five at minimum — the why is below).
 
 ## Getting from Rio to Ilha Grande
 
-Rio de Janeiro is your gateway — you fly into **Galeão (GIG)**, Rio's international airport, and cross to the island from there. Here's the detail that changes the trip, and it's **different going out and coming back**:
+Rio de Janeiro is your gateway — you fly into **Galeão (GIG)**, Rio's international airport, and cross to the island from there. Here's the detail that changes the trip, and it's **different going out and coming back**. The numbers below are for the **trip out (Rio → island)**:
 
-| Leg (going out) | Best option | Rough price |
+| Your group | Best option | Rough price per person |
 |---|---|---|
-| **As a couple** | Shared transfer, door to pier | ~R$200 per person |
-| **Three or more** | Uber to the Conceição de Jacareí pier + speedboat | ~R$230 for the car, plus boat |
+| **A couple** | Shared transfer, door to pier | ~R$200 |
+| **Three or more** | Uber to the Conceição de Jacareí pier + speedboat | ≈ R$58–77 (a ~R$230 car split 3–4 ways) + boat |
 
-> Prices are approximate and change with the season — treat them as a guide, not a quote.
+> Prices are approximate and change with the season — treat them as a guide, not a quote. Boat prices, with schedules and ports, are in the main guide linked below.
 
-**On the way out**, if you're a couple, a shared transfer door-to-pier and you can forget about the logistics. If you're three or more, Rio has Ubers to spare: it usually pays to ride down to the pier at Conceição de Jacareí and take the speedboat from there. One tip: set the exact pier and route in the app, so no driver can overcharge you "because the destination was somewhere else."
+**Door to pier, the trip out takes ~3 hours in low season (3.5–4 in high season).**
+
+**On the way out**, if you're a couple, take the shared transfer door-to-pier and forget about the logistics. If you're three or more, Rio has Ubers to spare: it usually pays to ride down to the pier at Conceição de Jacareí and take the speedboat from there. One tip: set the exact pier and route in the app, so no driver can overcharge you "because the destination was somewhere else."
 
 **On the way back (island → Rio), take the transfer — always**, because here Uber turns on you. Conceição and Angra have nothing like Rio's supply of cars, and there's a hustle: drivers mark themselves "available" half an hour before the boat lands, then vanish the moment they see it come in — and whoever's left charges a fortune. The transfer, by contrast, leaves at a fixed time and three hours later you're at your hotel door in Rio, in one piece.
+
+**On a budget?** The cheapest route is the Costa Verde bus from the Novo Rio terminal to Conceição de Jacareí or Angra dos Reis, then a speedboat.
 
 > 🧭 The full step-by-step of every route — ports, schedules, boat and bus prices — is in our main guide: **[How to get to Ilha Grande](/how-to-get-to-ilha-grande/)**. Here we've given you the verdict for arriving via Rio.
 
@@ -55,7 +59,7 @@ Rio de Janeiro is your gateway — you fly into **Galeão (GIG)**, Rio's interna
 
 **Stay at least five nights.** And if you can, **seven or more** is ideal. With five, the odds work in your favour: one may be rainy and the rest are usually spectacular. With two or three, if you hit bad weather, you leave without ever seeing the island.
 
-**And sleep in Vila do Abraão.** It's the hub: everything leaves on foot from here — restaurants, caiçara and international food, live music, four supermarkets. There are beautiful corners to spend a day (Araçatiba, Bananal, Praia Vermelha), but to *sleep* they leave you isolated, with one boat a day and everything pricier. More on this in our guide to [where to stay on Ilha Grande](/where-to-stay-ilha-grande/).
+**And sleep in Vila do Abraão.** It's the hub: everything leaves on foot from here — restaurants, caiçara and international food, live music, four supermarkets. There are beautiful corners to spend a day (Araçatiba, Bananal, Praia Vermelha), but sleeping there leaves you isolated, with one boat a day and everything pricier. More on this in our guide to [where to stay on Ilha Grande](/where-to-stay-ilha-grande/).
 
 ## Common mistakes (so you don't make them)
 

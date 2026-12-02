@@ -8,7 +8,7 @@ updatedDate: 2026-07-13
 author: "Ricardo Aparicio"
 faq:
   - q: "Como chego a Ilha Grande saindo do Rio de Janeiro?"
-    a: "O mais cômodo é um transfer compartilhado (van por terra + lancha na travessia), porta a cais até Vila do Abraão, em cerca de 3,5 a 4,5 horas. Mais barato: ônibus Costa Verde da rodoviária Novo Rio até Conceição de Jacareí ou Angra, e de lá uma lancha. A ilha não tem carros, pontes nem aeroporto — só se chega de barco, sempre no cais de Vila do Abraão."
+    a: "O mais cômodo é um transfer compartilhado (van por terra + lancha na travessia), porta a cais até Vila do Abraão, em cerca de 3 horas na baixa temporada (3h30 a 4h na alta). Mais barato: ônibus Costa Verde da rodoviária Novo Rio até Conceição de Jacareí ou Angra, e de lá uma lancha. A ilha não tem carros, pontes nem aeroporto — só se chega de barco, sempre no cais de Vila do Abraão."
   - q: "E saindo de São Paulo?"
     a: "Não há barco direto de São Paulo. O caminho é ônibus da rodoviária do Tietê até Angra dos Reis — cerca de 7,5 horas — e de lá a lancha até Abraão. O truque é pegar o ônibus noturno: sai de SP por volta das 22h e chega em Angra de manhã, com o dia inteiro para atravessar."
   - q: "Preciso levar dinheiro? Tem caixa eletrônico na ilha?"
@@ -25,24 +25,28 @@ Se você está pensando em ir a **Ilha Grande saindo do Rio ou de São Paulo**, 
 
 Vale entender uma coisa antes de comprar qualquer coisa: **Ilha Grande não se parece com nenhum outro destino do litoral.** Não é como passar uns dias em Cabo Frio, em Búzios ou em Floripa, onde você desce do carro ou do ônibus e já está no lugar. É uma ilha **isolada**: não tem carros, não tem pontes, não tem aeroporto — aqui tudo se move **a pé ou de barco**.
 
-O que isso significa na prática? Duas coisas. Que você **vai fazer uma travessia** de qualquer jeito. E que algum dia o tempo (ou o mar) vai "custar" um dia seu: pode pegar uma diária de chuva preso na vila, ou perder um passeio porque o mar não deixou. No Rio você vai sete dias e passa sete dias no Rio, ponto; aqui o ritmo é outro — e é justamente essa a graça. Por isso a primeira coisa a resolver não é o transporte nem a pousada, e sim **quantas noites você reserva pra ilha** (spoiler: mais do que você está pensando).
+O que isso significa na prática? Duas coisas. Que você **vai fazer uma travessia** de qualquer jeito. E que algum dia o tempo (ou o mar) vai "custar" um dia seu: pode pegar uma diária de chuva preso na vila, ou perder um passeio porque o mar não deixou. No Rio você vai sete dias e passa sete dias no Rio, ponto; aqui o ritmo é outro — e é justamente essa a graça. Por isso a primeira coisa a resolver não é o transporte nem a pousada, e sim **quantas noites você reserva pra ilha** (spoiler: no mínimo cinco — o porquê vem logo abaixo).
 
 ## Como chegar a Ilha Grande
 
 ### Saindo do Rio de Janeiro
 
-Aqui está o detalhe que muda a viagem, e ele é **diferente na ida e na volta**:
+Aqui está o detalhe que muda a viagem, e ele é **diferente na ida e na volta**. Os números abaixo são da **ida (Rio → ilha)**:
 
-| Trecho (ida) | O que compensa | Preço aprox. |
+| Quem viaja | O que compensa | Preço aprox. por pessoa |
 |---|---|---|
-| **Casal** | Transfer compartilhado, porta a cais | ~R$200 por pessoa |
-| **3 pessoas ou mais** | Uber até o cais de Conceição de Jacareí + lancha | ~R$230 o carro + lancha |
+| **Casal** | Transfer compartilhado, porta a cais | ~R$200 |
+| **3 pessoas ou mais** | Uber até o cais de Conceição de Jacareí + lancha | ≈ R$58–77 (carro de ~R$230 dividido por 3 ou 4) + lancha |
 
-> Os preços são aproximados e mudam conforme a temporada — use como referência, não como orçamento.
+> Os preços são aproximados e mudam conforme a temporada — use como referência, não como orçamento. O preço da lancha, com horários e portos, está no guia geral linkado logo abaixo.
+
+**De porta a cais, a ida leva ~3 horas na baixa temporada (3h30–4h na alta).**
 
 Na **ida**, se forem **um casal**, o transfer porta a cais resolve tudo e você não pensa em mais nada. Se forem **três ou mais**, no Rio tem Uber de sobra: costuma compensar descer até o cais de Conceição de Jacareí e pegar a lancha ali. Uma dica: marque bem na app o cais exato e a quilometragem, pra ninguém te cobrar a mais "porque o destino era outro".
 
 Na **volta (ilha → Rio) é transfer, sempre**, porque aqui o Uber te ferra. Em Conceição ou em Angra não tem nem sombra dos carros que tem no Rio, e rola uma esperteza: eles se marcam "disponíveis" meia hora antes de o barco chegar e, quando veem a embarcação entrar, somem — o que sobra te cobra um absurdo. O transfer, ao contrário, sai em horário fixo e três horas depois você está na porta do seu hotel no Rio, inteiro.
+
+**Quer economizar?** A rota mais barata é o ônibus **Costa Verde** da rodoviária Novo Rio até Conceição de Jacareí ou Angra, e de lá a lancha.
 
 > 🧭 O passo a passo completo de todas as rotas — portos, horários, preços de lanchas e ônibus — está no nosso guia geral: **[Como chegar a Ilha Grande](/pt/como-chegar-na-ilha-grande/)**. Aqui a gente te dá o veredito de quem sai do Rio ou de SP.
 

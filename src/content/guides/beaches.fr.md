@@ -4,7 +4,7 @@ description: "Le guide d'un local pour les plus belles plages d'Ilha Grande, Br�
 lang: "fr"
 slug: "plages-ilha-grande"
 translationKey: "beaches"
-updatedDate: 2026-11-20
+updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Combien de plages compte Ilha Grande ?"
@@ -35,9 +35,9 @@ Si vous n'avez que quelques jours, en résumé : **Lopes Mendes** pour la plage 
 
 ## Les plages accessibles à pied depuis Abraão
 
-Vila do Abraão est votre camp de base sur l'île, et c'est le seul endroit d'où vous pouvez partir à pied. Presque tout le reste d'Ilha Grande se rejoint en bateau — mais il existe un tronçon de côte étonnant que l'on atteint avec rien de plus que de bonnes chaussures et une bouteille d'eau. Voici où je vous orienterais, à l'instinct d'abord ; les chiffres pratiques sont glissés dans une ligne *Bon à savoir* sous chaque balade.
+Vila do Abraão est votre camp de base sur l'île, et c'est le seul endroit d'où vous pouvez partir à pied. Presque tout le reste d'Ilha Grande se rejoint en bateau — mais il existe un tronçon de côte étonnant que l'on atteint avec rien de plus que de bonnes chaussures et une bouteille d'eau. Voici où je vous orienterais, à l'instinct d'abord ; les chiffres pratiques sont glissés sous chaque balade.
 
-Une chose avant de partir : les plages **au nord** d'Abraão sont magnifiquement sauvages — pas de vendeurs, pas de kiosques, nulle part où acheter une boisson ou un en-cas — alors emportez votre propre nourriture et de l'eau. Les plages **à l'est** du bourg sont mieux équipées, et je vous indique précisément où manger.
+Une chose avant de partir : les plages **au nord** d'Abraão sont magnifiquement sauvages — pas de vendeurs, pas de kiosques, nulle part où acheter une boisson ou un en-cas. Les plages **à l'est** du bourg sont mieux équipées, et je vous indique précisément où manger.
 
 ### Cap au nord : Praia Preta et Praia do Galego
 
@@ -50,18 +50,18 @@ Une promenade plate et facile, l'escapade la plus proche du village — de petit
 
 ### Cap à l'est : Júlia, Crena et Abraãozinho
 
-Suivez le sentier côtier vers l'est et vous enchaînez une poignée de plages, pour finir dans l'un de mes coins préférés pour une journée détente. Le chemin est agréable mais un peu sinueux et accidenté — il vous tient en éveil, l'effort est moyen-faible, et il y a un passage insolite que je décris ci-dessous.
+Suivez le sentier côtier vers l'est et vous enchaînez une poignée de plages, pour finir dans l'un de mes coins préférés pour une journée détente. Le chemin est agréable mais un peu sinueux et accidenté — assez facile dans l'ensemble, effort moyen-faible, il vous tient en éveil — et glissant s'il a plu.
+
+Le passage insolite : à un endroit, des maisons illégales ont bloqué le chemin d'origine, si bien qu'une courte descente vous mène jusqu'à la plage puis le long d'un étroit passage à flanc de falaise (une *corniche*), avec des marches et des rochers glissants équipés de cordes fixes. C'est bien amusant, même si ce n'est pas pour tout le monde — et ça en vaut la peine.
 
 - **Praia da Júlia** — la première étape, avec un *parador* (bar de plage). C'est la plus bruyante et festive — bondée, chère, la musique à fond — sympa pour l'ambiance, mais **pas là que je mangerais**. *~15 min.*
 - **Comprida et Bica** — deux toutes petites plages juste après Júlia, sans grand charme ; la plupart des gens ne font que les traverser.
 - **Praia da Crena** *(embranchement de gauche)* — une baie calme à l'eau plate, « repassée », faite pour la baignade, le stand-up paddle et le kayak ; une ambiance décontractée, parfois quelqu'un qui gratte une guitare — un petit air de *luau*. *~30 min.*
 - **Abraãozinho** *(embranchement de droite)* — mon choix des trois pour une journée détente **et un repas** : une longue et large étendue de sable, des vagues douces et une eau merveilleusement claire, une musique lounge naturelle et jamais envahissante, et des **restaurants** — deux établissements brésiliens à une extrémité et un très bon bar-restaurant argentin à l'autre. Il y a aussi un arrêt fixe de taxi-bateau. *~30 min.*
 
-> **Bon à savoir.** Marche assez facile, mais sinueuse et accidentée — et glissante s'il a plu. À un endroit, des maisons illégales ont bloqué le chemin d'origine, si bien qu'une courte descente vous mène jusqu'à la plage puis le long d'un étroit passage à flanc de falaise (une *corniche*), avec des marches et des rochers glissants équipés de cordes fixes. C'est bien amusant, même si ce n'est pas pour tout le monde — et ça en vaut la peine.
-
 > ⚠️ **Marées — vérifiez le passage le jour même.** La marée ne monte pas à heure fixe : elle change chaque jour, et à marée haute l'eau recouvre certains tronçons du sentier côtier. Avant de partir, consultez l'horaire des marées du jour ou demandez à votre hébergement, et assurez-vous que le passage sera dégagé à l'aller comme au retour. Si vous le trouvez recouvert, ou au moindre doute, ne traversez pas à pied : le taxi-boat est l'alternative.
 
-> 🚤 **Taxi-bateau (Crena / Abraãozinho).** Environ **50 R$ l'aller-retour**. Les bateaux officiels sont **noir et jaune**. Ils circulent à partir de **9 h 30** environ (pas avant — il leur faut un nombre minimum de passagers), partent entre **9 h 30 et 13 h**, et reviennent jusque vers **17 h 30–18 h**. Ne partez pas à 17 h 30 en comptant sur un retour. Les horaires de départ sont fixes (vous ne pouvez pas demander à une excursion partagée de partir plus tôt ou de rentrer plus tard — c'est à ça que sert la location privée) ; réservez donc un jour ou deux à l'avance, les bonnes se remplissent vite.
+> 🚤 **Taxi-bateau (Crena / Abraãozinho).** Environ **50 R$ l'aller-retour**. Les bateaux officiels sont **noir et jaune**. Ils circulent à partir de **9 h 30** environ (pas avant — il leur faut un nombre minimum de passagers), partent entre **9 h 30 et 13 h**, et reviennent jusque vers **17 h 30–18 h**. Ne partez pas à 17 h 30 en comptant sur un retour. Une excellente option : **faire l'aller à pied et rentrer en bateau.**
 
 ### La balade de la cascade : Cachoeira da Feiticeira
 
@@ -87,7 +87,26 @@ Certaines des plages les plus célèbres de l'île sont elles aussi accessibles 
 
 Celle pour laquelle tout le monde vient — et elle est à la hauteur. Près de **3 km de sable fin et pâle**, si fin qu'il crisse presque sous les pieds, adossé à une forêt atlantique préservée et baigné d'une eau claire et peu profonde. Elle figure régulièrement parmi les plus belles plages du Brésil (et du monde). Une **houle douce** en fait une favorite des surfeurs débutants, et il n'y a que quelques cabanes rustiques vendant boissons et en-cas — presque aucun aménagement.
 
-Les bateaux ne peuvent pas accoster à Lopes Mendes même. On prend en général une **goélette (escuna) d'Abraão à la Praia do Pouso** (environ 70 R$ aller-retour) ou un **taxi-boat** plus rapide (environ 100 R$ aller-retour) — voir les horaires exacts et les tarifs aller simple dans le planificateur de journées ci-dessous, puis le court **sentier T11 (~1 km, 30–40 min)** par-dessus la pointe. On peut aussi faire toute la marche par **T10 + T11**. Voir l'itinéraire complet dans notre [guide des sentiers](/fr/sentiers-ilha-grande/).
+Les bateaux ne peuvent pas accoster à Lopes Mendes même — quel que soit le chemin, on termine à pied. Il y a deux façons d'y accéder :
+
+- **À pied** — sentiers **T10 + T11** (les sentiers de Lopes Mendes), **2h30–3h15 à l'aller** selon votre rythme. Une vraie randonnée en forêt, plutôt exigeante, pas une simple promenade ; le retour est la partie la plus lente et la plus difficile. Voir l'itinéraire complet dans notre [guide des sentiers](/fr/sentiers-ilha-grande/).
+- **En bateau** — deux services traversent depuis **Abraão** jusqu'au côté de Lopes Mendes : l'**escuna** (avec horaires fixes, moins chère) et le **taxi-boat** (plus rapide). Depuis le point de débarquement, une courte marche vous mène à **Praia do Pouso**, puis le sentier **T11/T12** (**~1 km, 30–40 min**) par-dessus la pointe jusqu'à la plage.
+
+| Bateau | Départ depuis | Heure de départ | Traversée | Vous dépose à | Aller simple | Aller-retour |
+|---|---|---|---|---|---|---|
+| **Escuna** | Embarcadère principal d'Abraão (cais principal) | **10h30** toute l'année *(+9h30 et 11h30 en haute saison)* | ~50 min | **Praia dos Mangues**, à ~50 m de Pouso | **35 R$** | **70 R$** |
+| **Taxi-boat** | Abraão | à partir de **~10h30** *(voir note)* | **~15 min** | **Praia do Pouso** | **60 R$** | **100 R$** |
+
+Le retour de l'escuna **part de Mangues** (la plage juste à côté de Pouso — vous y revenez à pied) à **15h30** toute l'année *(+16h30 et 17h30 en haute saison, pour les longues soirées d'été)*.
+
+> **Bien réserver — et ce qu'il faut éviter**
+>
+> - **Partez le matin.** Cela ne vaut pas la peine de traverser après midi — et à midi, le Brésil s'arrête pour déjeuner, si bien que le front de mer se vide.
+> - **Réservez uniquement par le canal officiel :** l'**escuna** à son guichet, ou le taxi-boat via la **Central de Táxi-Boat** officielle. Les taxi-boats officiels sont **jaune et noir** et vous remettent un **bracelet**, pour qu'ils sachent qu'ils doivent venir vous chercher au retour.
+> - **Ne prenez jamais un taxi-boat au hasard sur le front de mer.** Vous risquez de payer un aller-retour et de tout simplement ne jamais être récupéré — puis de payer à nouveau pour rentrer. Cela arrive vraiment, quoi qu'en disent les habitants.
+> - **L'heure de votre retour en taxi-boat est fixée au moment de l'achat** (15h, 16h ou 17h, récupération à la Praia do Pouso) — tenez-vous-y. Ils organisent leurs bateaux en fonction de cela ; si vous vous présentez pour un horaire plus tardif et qu'il est complet, ils ne vous prendront pas.
+
+**Une note sur les horaires des taxi-boats :** ils annoncent un départ toutes les 30 minutes à partir de 9h, mais chaque bateau a besoin d'un groupe minimum avant de partir — donc, de façon réaliste, comptez sur **~10h30** pour votre première traversée fiable, puis toutes les 30 minutes jusqu'à midi.
 
 ### Dois Rios
 
@@ -153,7 +172,7 @@ La plus grande partie d'Ilha Grande ne voit jamais de route. Les plages qui vous
 
 Quelques-uns de ces endroits sont aussi accessibles à pied (et pour l'un d'eux je vous y encouragerais vivement — j'en reparle plus bas), mais le sud en pleine mer, les lagunes paisibles du nord et les îles extérieures de l'archipel d'Angra sont le pays du bateau. Toutes les excursions partent de l'embarcadère d'**Abraão**, à quelques minutes du village.
 
-> **Avant de réserver.** Considérez chaque excursion en bateau comme votre **journée entière** — elles commencent en fin de matinée et reviennent en fin d'après-midi, alors ne prévoyez que le petit-déjeuner et le dîner autour d'elles. Chaque excursion enchaîne environ **cinq escales** (à peu près quatre plages ou sites plus une halte déjeuner, autour d'une heure chacune). Et rappelez-vous : **les bateaux ne peuvent pas naviguer après la tombée de la nuit**, donc personne ne rentre plus tard que vers 17 h 30. Partez tôt, et réservez un jour ou deux à l'avance — les bonnes excursions se remplissent vite.
+> **Avant de réserver.** Considérez chaque excursion en bateau comme votre **journée entière** — elles commencent en fin de matinée et reviennent en fin d'après-midi, alors ne prévoyez que le petit-déjeuner et le dîner autour d'elles. Chaque excursion enchaîne environ **cinq escales** (à peu près quatre plages ou sites plus une halte déjeuner, autour d'une heure chacune). Et rappelez-vous : **les bateaux ne peuvent pas naviguer après la tombée de la nuit**, donc personne ne rentre plus tard que vers 17 h 30. Les horaires de départ sont fixes (vous ne pouvez pas demander à une excursion partagée de partir plus tôt ou de rentrer plus tard — c'est à ça que sert la location privée) ; réservez donc simplement un jour ou deux à l'avance — les bonnes excursions se remplissent vite.
 
 ### Le sud en pleine mer : les plages de l'Atlantique (Super Sul, Volta à Ilha)
 
@@ -164,8 +183,8 @@ C'est le côté grandiose — la côte atlantique sauvage, l'eau la plus recherc
 
 > **Un mot sur Dois Rios en bateau.** Y accéder en bateau implique de transborder sur un bateau du village en pleine mer, et la minuscule cuisine n'a pas été conçue pour un groupe d'excursionnistes — l'attente peut grignoter votre escale. **Je préférerais marcher jusqu'à Dois Rios plutôt que de l'expédier en bateau — voir le guide des sentiers.** Le village, ses rivières et l'ancien musée de la prison méritent des heures sans hâte, pas un déjeuner précipité.
 
-**Volta à Ilha** est le grand tour — la boucle complète tout autour de l'île, et la plus longue journée sur l'eau. On ressent toute l'ampleur et la sauvagerie de l'endroit. Elle relie **Caxadaço** (point de vue en haut de falaise) à deux des plus belles plages du sud, **Parnaioca** (eau turquoise spectaculaire) et **Aventureiro** (où se trouve le fameux palmier penché à 90° que les voyageurs plus âgés reconnaîtront d'un ancien fond d'écran Windows), puis termine la partie marine à **Meros** (une baie de snorkeling où les pêcheurs amarrent leurs bateaux, si bien que les poissons se rassemblent près du rivage). La vie marine de la côte ouest est la star discrète de cette excursion.
-*Escales : Caxadaço · Parnaioca · Aventureiro · Meros · déjeuner.*
+**Volta à Ilha** est le grand tour — la boucle complète tout autour de l'île, et la plus longue journée sur l'eau. On ressent toute l'ampleur et la sauvagerie de l'endroit. Deux des plus belles plages du sud sont sur le parcours — **Parnaioca** et **Aventureiro** — et la partie marine se termine à **Meros**, où la vie marine de la côte ouest est la star discrète de l'excursion.
+*Escales : Caxadaço (point de vue en haut de falaise) · Parnaioca (eau turquoise spectaculaire) · Aventureiro (le fameux palmier penché à 90°, celui de l'ancien fond d'écran Windows) · Meros (les pêcheurs y amarrent leurs bateaux, si bien que les poissons se rassemblent près du rivage) · déjeuner.*
 
 > **Le déjeuner — apportez le vôtre.** Sur presque toutes les excursions, le déjeuner n'est **pas inclus**, et le lieu de la halte est un public captif choisi par le marin — pas d'avis Booking ou Google pour garantir l'honnêteté — donc le rapport qualité-prix peut être inégal. Mon conseil : préparez vos propres sandwichs, fruits, en-cas et boissons, et n'ayez aucune gêne à le faire. Si vous mangez à l'extérieur, faites attention aux bases — nous sommes au Brésil, l'eau du robinet n'est pas potable, et je me méfierais des crevettes ou des glaçons. Personne n'a envie de passer la seconde moitié de ses vacances mal en point.
 
@@ -191,7 +210,7 @@ Ce sont les îles qui inondent votre fil — ces clichés au turquoise dégradé
 
 **Praia do Dentista (Ilha da Gipóia) — le joyau émeraude.** C'est celle que la plupart des visiteurs sacrent la plus belle de toutes les îles paradisiaques, et je ne vais pas les contredire. L'eau y est d'un vert presque émeraude, très particulier, qui ne ressemble à rien d'autre sur le reste du parcours — tiède, limpide, le genre où l'on entre et d'où l'on ne veut plus sortir. C'est une longue plage, et elle mérite d'être arpentée d'un bout à l'autre : au centre, le sable est moyen à grossier et légèrement jaunâtre, mais aux pointes sèches il devient blanchâtre — raison suffisante pour marcher jusqu'aux extrémités.
 
-> **Prenez soin de ce qui n'est pas à vous — comme si c'était le vôtre.** La signature de Dentista, c'était autrefois un palmier centenaire qui poussait presque à l'horizontale au-dessus du sable avant de se redresser — la carte postale préférée de chaque influenceur et de chaque couple de passage. Il y a quelques années, des jeunes y ont grimpé et sauté dessus, et il s'est brisé. Il n'est plus là aujourd'hui. Mais ce qui m'est resté, ce n'est pas la perte — c'est d'avoir vu les habitants, des gens nés et grandis sur ces eaux, en larmes, tous ensemble en train de soulever ce palmier, de l'attelle, d'essayer de le sauver. Un palmier, oui. Mais il était *à eux* : l'équivalent, pour leur enfance, d'un jouet précieux, là où ils avaient tendu des hamacs, grimpé, chuté et grandi. Cela m'a touché jusqu'à l'os et m'a rapproché de cette communauté. Alors voici la seule chose que je vous demanderais : prenez soin du patrimoine des autres comme s'il était le vôtre — parce que lorsque tout le monde en prend soin, il cesse d'appartenir à quelqu'un et se met à nous appartenir à tous.
+> **Prenez soin de ce qui n'est pas à vous — comme si c'était le vôtre.** La signature de Dentista, c'était autrefois un palmier centenaire qui poussait presque à l'horizontale au-dessus du sable avant de se redresser — la carte postale préférée de chaque influenceur et de chaque couple de passage. Il y a quelques années, des jeunes y ont grimpé et sauté dessus, et il s'est brisé. Il n'est plus là aujourd'hui. Mais ce qui m'est resté, ce n'est pas la perte — c'est d'avoir vu les habitants, des gens nés et grandis sur ces eaux, en larmes, tous ensemble en train de soulever ce palmier, de lui poser une attelle, d'essayer de le sauver. Un palmier, oui. Mais il était *à eux* : l'équivalent, pour leur enfance, d'un jouet précieux, là où ils avaient tendu des hamacs, grimpé, chuté et grandi. Cela m'a touché jusqu'à l'os et m'a rapproché de cette communauté. Alors voici la seule chose que je vous demanderais : prenez soin du patrimoine des autres comme s'il était le vôtre — parce que lorsque tout le monde en prend soin, il cesse d'appartenir à quelqu'un et se met à nous appartenir à tous.
 
 **Botinas — le meilleur snorkeling, sans plage.** Deux petits îlots, vaguement en forme de bottes, d'où le nom — mais ce sont en réalité des îles **sans plage** : imaginez deux rochers coiffés chacun de ce qui ressemble à un bouquet de palmiers. Si l'on s'y arrête, c'est pour l'eau entre les deux : super-cristalline, tiède, avec des bancs de poissons de toutes les couleurs. L'un des plus beaux spots de snorkeling de tout le parcours.
 
@@ -229,7 +248,8 @@ Les prix ci-dessous sont **indicatifs, par personne et fluctuent** selon la sais
 | **Jerónimo** (traineira) | Freguesias, Lagoa Azul, Saco do Céu | 09h30, ~7–8 h (flexible) | ~250 R$ | **Inclus** |
 | **Caipirinha** (escuna/galion) | Croisière festive, caipirinha gratuite | 11h30–17h30 | À demander à la réservation | En option (payé/acheté à l'avance) |
 | **Passeio do Índio** (canoë canadien) | Plancton la nuit, sur mesure le jour | Départ ~5–6 h (flexible) | À demander à la réservation | À demander à la réservation |
-| **Location privée** (bateau au choix) | Entièrement personnalisée, jusqu'à 10 pers. | Sur mesure (pas de retour après ~17h30) | ~1 500 R$/sortie (~1 400–2 000 R$) | À demander à la réservation |
+
+**La location privée se paie au bateau, pas à la personne :** environ **1 500 R$ la sortie** (~1 400–2 000 R$), un total à partager entre jusqu'à 10 passagers. Horaires sur mesure (pas de retour après ~17 h 30) ; déjeuner : à demander à la réservation.
 
 Je n'ai volontairement pas nommé d'opérateurs ici — les bateaux et les prix changent souvent de mains dans le coin. N'importe quelle agence du front de mer d'Abraão vend ces mêmes excursions ; le tableau ci-dessus vous dit à quoi vous attendre, et pour les excursions à la journée, insistez pour une lancha.
 
@@ -263,31 +283,11 @@ Court séjour ? Vous pouvez quand même profiter du meilleur de l'île. Voici la
 - **Jour 2 — Une excursion en bateau.** Si la journée est grise, optez pour la **Volta à Ilha** (le tour complet de l'île). Si le ciel est dégagé, gardez le tour pour plus tard et choisissez plutôt une excursion mieux ensoleillée.
 - **Jour 3 (si vous l'avez) — le Circuit Historique (sentier T1).** Plat, facile, et parfait pour tout le monde.
 
-**Quatre jours ?** Ajoutez une deuxième excursion en bateau — la **Gruta do Acaiá** (l'excursion de la grotte marine) ou les **Ilhas Paradisíacas** (les îles d'Angra). Plus de détails sur les deux ci-dessous.
+**Quatre jours ?** Ajoutez une deuxième excursion en bateau — la **Gruta do Acaiá** (l'excursion de la grotte marine) ou les **Ilhas Paradisíacas** (les îles d'Angra). Plus de détails sur les deux dans « Laissez le ciel décider de votre plan », juste en dessous.
 
 ### L'incontournable absolu : Lopes Mendes
 
-Quoi que comporte par ailleurs votre voyage, allez voir **Lopes Mendes.** Il y a deux façons d'y accéder : à pied, ou en bateau en ne marchant que la dernière portion.
-
-- **À pied** — sentiers **T10 + T11** (les sentiers de Lopes Mendes), **2h30–3h15 à l'aller** selon votre rythme — une vraie randonnée en forêt, plutôt exigeante, pas une simple promenade ; le retour est la partie la plus lente et la plus difficile.
-
-**En bateau.** Deux services traversent depuis **Abraão** jusqu'au côté de Lopes Mendes : l'**escuna** (avec horaires fixes, moins chère) et le **taxi-boat** (plus rapide). Dans les deux cas, depuis le point de débarquement, une courte marche vous mène à **Praia do Pouso**, puis le sentier **T11/T12** (**~1 km**) jusqu'à la plage.
-
-| Bateau | Départ depuis | Heure de départ | Traversée | Vous dépose à | Aller simple | Aller-retour |
-|---|---|---|---|---|---|---|
-| **Escuna** | Embarcadère principal d'Abraão (cais principal) | **10h30** toute l'année *(+9h30 et 11h30 en haute saison)* | ~50 min | **Praia dos Mangues**, à ~50 m de Pouso | **35 R$** | **70 R$** |
-| **Taxi-boat** | Abraão | à partir de **~10h30** *(voir note)* | **~15 min** | **Praia do Pouso** | **60 R$** | **100 R$** |
-
-Le retour de l'escuna **part de Mangues** (la plage juste à côté de Pouso — vous y revenez à pied) à **15h30** toute l'année *(+16h30 et 17h30 en haute saison, pour les longues soirées d'été)*.
-
-> **Bien réserver — et ce qu'il faut éviter**
->
-> - **Partez le matin.** Cela ne vaut pas la peine de traverser après midi — et à midi, le Brésil s'arrête pour déjeuner, si bien que le front de mer se vide.
-> - **Réservez uniquement par le canal officiel :** l'**escuna** à son guichet, ou le taxi-boat via la **Central de Táxi-Boat** officielle. Les taxi-boats officiels sont **jaune et noir** et vous remettent un **bracelet**, pour qu'ils sachent qu'ils doivent venir vous chercher au retour.
-> - **Ne prenez jamais un taxi-boat au hasard sur le front de mer.** Vous risquez de payer un aller-retour et de tout simplement ne jamais être récupéré — puis de payer à nouveau pour rentrer. Cela arrive vraiment, quoi qu'en disent les habitants.
-> - **L'heure de votre retour en taxi-boat est fixée au moment de l'achat** (15h, 16h ou 17h, récupération à la Praia do Pouso) — tenez-vous-y. Ils organisent leurs bateaux en fonction de cela ; si vous vous présentez pour un horaire plus tardif et qu'il est complet, ils ne vous prendront pas.
-
-**Une note sur les horaires des taxi-boats :** ils annoncent un départ toutes les 30 minutes à partir de 9h, mais chaque bateau a besoin d'un groupe minimum avant de partir — donc, de façon réaliste, comptez sur **~10h30** pour votre première traversée fiable, puis toutes les 30 minutes jusqu'à midi.
+Quoi que comporte par ailleurs votre voyage, allez voir **Lopes Mendes.** Deux façons d'y accéder : à pied par les sentiers **T10 + T11** (une vraie randonnée, **2h30–3h15 à l'aller**), ou en bateau depuis Abraão en ne marchant que le dernier kilomètre. Tous les horaires, tarifs et conseils de réservation se trouvent dans la section **Lopes Mendes**, sous « Les incontournables », plus haut.
 
 **Météo :** Lopes Mendes est magnifique même par temps nuageux — alors ne gâchez pas une matinée grise à attendre le soleil. Évitez simplement l'itinéraire **à pied** sous la pluie ou le lendemain de fortes pluies ; prenez le bateau à la place.
 
@@ -299,7 +299,7 @@ La meilleure façon d'organiser vos journées ici, c'est de laisser la météo e
 
 - **Votre deuxième journée en bateau → choisissez selon vos envies.**
   - **Envie d'aventure → Gruta do Acaiá** *(l'excursion de la grotte marine).* Deux lagunes où vous vous lasserez de compter les poissons, plus une grotte luminescente que vous ne trouverez nulle part ailleurs. **Environ 7 heures, ~200 R$.**
-  - **Envie d'îles dignes d'une carte postale, aux airs de Caraïbes → Ilhas Paradisíacas** *(les îles d'Angra).* Une eau calme et splendide, une superbe halte snorkeling à **Botinas**, et le clou du spectacle, **Ilha da Piedade** — la fameuse « Ilha de Caras ». **10 h 30–17 h 30, ~170–180 R$.**
+  - **Envie d'îles dignes d'une carte postale, aux airs de Caraïbes → Ilhas Paradisíacas** *(les îles d'Angra).* Une eau calme et splendide, les quatre îlots de **Cataguás**, l'émeraude **Praia do Dentista**, une superbe halte snorkeling à **Botinas** — plus la symbolique **Ilha da Piedade**, la fameuse « Ilha de Caras ». **10 h 30–17 h 30, ~170–180 R$.**
 
 - **Une journée libre ou supplémentaire → prenez-la tranquille sur terre.**
   - **Le Circuit Historique (sentier T1)** *(la boucle historique plate)* est excellent pour tout le monde — y compris les voyageurs fatigués, plus âgés ou en quête d'une journée plus douce — car il est plat et facile.
@@ -314,4 +314,4 @@ Vous pouvez faire les incontournables en deux ou trois jours, mais quelques jour
 
 - **La météo n'est jamais garantie.** Le soleil va et vient ici, donc plus vous avez de jours, plus vous attraperez de journées de beau temps — et plus il est facile de laisser le ciel décider de votre plan.
 - **Il y a bien plus à faire que vous ne le pensez.** Plages, sentiers et excursions en bateau s'accumulent vite ; les jours libres sont rarement perdus.
-- **Cela répartit le coût du voyage.** Venir ici n'est pas bon marché (le trajet aller-retour, plus la **Taxa Viva Angra forfaitaire de 50 R$** — la même que vous restiez 2 jours ou 30), et ce sont des coûts fixes. Comme pour un vol long-courrier, plus vous restez longtemps, plus chaque jour devient rentable — trois jours suffisent à peine à amortir l'effort ; une semaine ou deux le justifient pleinement. Le quotidien, repas compris, c'est la partie bon marché.
+- **Cela répartit le coût du voyage.** Venir ici n'est pas bon marché (le trajet aller-retour — le même prix que vous restiez 2 jours ou 30 ; la **Taxa Viva Angra**, l'écotaxe d'accès, est suspendue depuis novembre 2026), et ce sont des coûts fixes. Comme pour un vol long-courrier, plus vous restez longtemps, plus chaque jour devient rentable — trois jours suffisent à peine à amortir l'effort ; une semaine ou deux le justifient pleinement. Le quotidien, repas compris, c'est la partie bon marché.

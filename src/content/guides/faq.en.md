@@ -4,7 +4,7 @@ description: "The practical things to know before visiting Ilha Grande, from a l
 lang: "en"
 slug: "ilha-grande-travel-tips"
 translationKey: "faq"
-updatedDate: 2026-06-10
+updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Are there ATMs on Ilha Grande?"
@@ -12,7 +12,7 @@ faq:
   - q: "Can you drink the tap water on Ilha Grande?"
     a: "No — like in the rest of Brazil, tap water isn't safe to drink. The island's spring water is lovely but the treatment and distribution are precarious. Always drink bottled water and avoid ice in soft drinks, juices and smoothies, since the ice is made from the same water. Brushing your teeth and showering are fine."
   - q: "What is the Taxa Viva Angra and how much is it?"
-    a: "It's an environmental access fee, paid by QR code. It's R$50 if you have a registered, legal accommodation booked, or R$100 otherwise (roughly €10–20). You pay it when you board the boat to the island, or on disembarking the public ferry. Children, over-60s and residents don't pay — only tourists. And don't be tempted by offers to dodge the fee by boarding at unofficial spots — a legal problem costs far more than the fee itself."
+    a: "It's Angra dos Reis's environmental access fee — but right now you don't pay it: collection has been suspended since November 10, 2026, after the city terminated the contract with the company that ran the system, and in early December the city confirmed there is no date for it to resume. There's no QR code to pay and no receipt to keep. When it was charged, it was R$50 with a registered, legal accommodation booked, or R$100 otherwise (roughly €10–20); children, over-60s and residents were exempt. If collection resumes, double-check when you book — and while it stays suspended, be wary of anyone trying to charge you the fee."
   - q: "Is there mobile signal and Wi-Fi?"
     a: "Near the coast and the village all three networks (Claro, TIM, Vivo) work, but coverage drops as soon as you head inland or to remoter beaches — so Claro is the only one I'd recommend, by far the most reliable. Village Wi-Fi is patchy: fine for messaging, but not for serious remote work. If you need to work online, choose a place with Starlink (still uncommon in the village)."
   - q: "Are mosquitoes a problem on Ilha Grande?"
@@ -57,15 +57,16 @@ One thing to budget for: the island is **noticeably more expensive than the main
 - **Wi-Fi** in the village is so-so: it arrives by radio link and is fine for messaging and planning, but not dependable for serious remote work.
 - If you **need to work online**, choose accommodation with **Starlink**. It's still uncommon in the village (our pousada runs two Starlink antennas), so ask before you book.
 
-## The Taxa Viva Angra (access fee)
+## The Taxa Viva Angra (access fee): currently not charged
 
-Angra dos Reis charges an **environmental access fee**, paid by **QR code**:
+Angra dos Reis used to charge an **environmental access fee** — but **collection is suspended**:
 
-- **R$50** if you have a registered, legal accommodation booked; **R$100** if not (roughly **€10–20**, depending on the rate).
-- You pay it **when you board the boat** to the island, or **on disembarking** the public ferry (*barca*).
-- **Children, visitors over 60, and residents don't pay** — only tourists.
+- The fee **stopped being charged on November 10, 2026**, when the city terminated the contract with the company that ran the collection system.
+- In early December 2026, the city confirmed there is **no date set** for collection to resume.
+- While it stays suspended, **you pay nothing**: no QR code, no receipt, neither on arrival nor on departure. Be wary of anyone trying to charge you the fee on the pier.
+- If collection resumes, the reference was **R$50** with a registered, legal accommodation booked, **R$100** if not (roughly **€10–20**); children, visitors over 60 and residents were exempt.
 
-You're issued a **QR-code ticket — keep it on your phone**, because you'll need it again **when you leave** the island, not just on arrival. Having your booking confirmation saved helps too. (Rates and rules can change, so double-check when you book.)
+(Rates and rules can change — double-check how things stand when you book.)
 
 ## Drinking water: always bottled, skip the ice
 

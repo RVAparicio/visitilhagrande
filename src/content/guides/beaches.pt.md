@@ -4,7 +4,7 @@ description: "O guia de quem mora aqui para as melhores praias da Ilha Grande, B
 lang: "pt"
 slug: "praias-ilha-grande"
 translationKey: "beaches"
-updatedDate: 2026-11-20
+updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Quantas praias tem a Ilha Grande?"
@@ -35,9 +35,9 @@ Se você tem só alguns dias, em resumo: **Lopes Mendes** pela praia icônica, *
 
 ## Praias acessíveis a pé desde o Abraão
 
-A Vila do Abraão é a sua base na ilha, e é o único lugar de onde dá para partir a pé. Quase todo o resto da Ilha Grande se alcança de barco — mas há um trecho surpreendente de costa que você consegue chegar com nada além de um bom calçado e uma garrafa d'água. Aqui vão minhas sugestões, primeiro pelo sentimento; os números para planejamento estão guardados numa linha *Bom saber* sob cada caminhada.
+A Vila do Abraão é a sua base na ilha, e é o único lugar de onde dá para partir a pé. Quase todo o resto da Ilha Grande se alcança de barco — mas há um trecho surpreendente de costa que você consegue chegar com nada além de um bom calçado e uma garrafa d'água. Aqui vão minhas sugestões, primeiro pelo sentimento; os números para planejamento estão logo abaixo de cada caminhada.
 
-Uma coisa antes de sair: as praias **ao norte** do Abraão são gloriosamente selvagens — sem vendedores, sem quiosques, nenhum lugar para comprar uma bebida ou um lanche — então leve a sua própria comida e água. As praias **a leste** da vila têm mais estrutura, e marquei exatamente onde dá para comer.
+Uma coisa antes de sair: as praias **ao norte** do Abraão são gloriosamente selvagens — sem vendedores, sem quiosques, nenhum lugar para comprar uma bebida ou um lanche. As praias **a leste** da vila têm mais estrutura, e marquei exatamente onde dá para comer.
 
 ### Rumo ao norte: Praia Preta e Praia do Galego
 
@@ -50,14 +50,14 @@ Uma caminhada plana e tranquila, e o escape mais próximo da vila — praiazinha
 
 ### Rumo a leste: Júlia, Crena e Abraãozinho
 
-Siga a trilha costeira em direção ao leste e você vai costurando uma série de praias, terminando num dos meus lugares preferidos para um dia relaxado. O caminho é agradável, mas um pouco intrincado e acidentado — exige atenção, o esforço é médio-baixo, e há um trecho peculiar que descrevo abaixo.
+Siga a trilha costeira em direção ao leste e você vai costurando uma série de praias, terminando num dos meus lugares preferidos para um dia relaxado. O caminho é agradável, mas um pouco intrincado e acidentado — bastante fácil no geral, esforço médio-baixo, exige atenção — e escorregadio se tiver chovido.
+
+O trecho peculiar: em certo ponto, casas irregulares bloquearam o caminho original, então uma curta descida te leva até a praia e por uma passagem estreita junto ao costão (uma *cornija*), com degraus e pedras escorregadias equipadas com cordas fixas. É bem divertido, embora não seja para todos — e vale a pena.
 
 - **Praia da Júlia** — a primeira parada, com um *parador* (bar de praia). É a mais barulhenta e festeira — lotada, cara, com a música no volume máximo — boa para o agito, mas **não é onde eu comeria**. *~15 min.*
 - **Comprida e Bica** — duas praiazinhas logo depois da Júlia, não especialmente bonitas; a maioria das pessoas simplesmente passa por elas.
 - **Praia da Crena** *(bifurcação à esquerda)* — uma enseada calma de água plana, "passada a ferro", feita para nadar, stand-up paddle e caiaque; um clima tranquilo, às vezes com alguém dedilhando um violão — um arzinho de *luau*. *~30 min.*
 - **Abraãozinho** *(bifurcação à direita)* — a minha escolha das três para um dia relaxado **e uma refeição**: uma faixa longa e larga de areia, ondas suaves e água lindamente cristalina, música lounge tranquila e nada invasiva, e **restaurantes** — dois lugares brasileiros em uma extremidade e um ótimo bar-restaurante argentino na outra. Há também um ponto fixo de táxi-boat. *~30 min.*
-
-> **Bom saber.** Caminhada bastante fácil, mas intrincada e acidentada — e escorregadia se tiver chovido. Em certo ponto, casas irregulares bloquearam o caminho original, então uma curta descida te leva até a praia e por uma passagem estreita junto ao costão (uma *cornija*), com degraus e pedras escorregadias equipadas com cordas fixas. É bem divertido, embora não seja para todos — e vale a pena.
 
 > ⚠️ **Marés — confirme a passagem no próprio dia.** A maré não sobe em hora fixa: muda todos os dias, e na maré alta a água cobre alguns trechos do caminho costeiro. Antes de sair, consulte a tábua de marés daquele dia ou pergunte na sua hospedagem, e confirme que a passagem vai estar livre tanto na ida quanto na volta. Se encontrar o trecho coberto, ou se tiver dúvida, não atravesse a pé: o táxi-boat é a alternativa.
 
@@ -87,7 +87,26 @@ Algumas das praias mais famosas da ilha também são alcançáveis a pé desde o
 
 A praia por que todo mundo vem — e que cumpre o que promete. Quase **3 km de areia fina e clara**, tão fina que quase "canta" sob os pés, com mata atlântica preservada atrás e água clara e rasa. Está sempre nas listas das melhores praias do Brasil (e do mundo). Tem **ondas suaves**, que a tornam queridinha dos surfistas iniciantes, e só algumas barracas rústicas vendendo bebida e petiscos — quase nenhuma estrutura.
 
-Os barcos não atracam na própria Lopes Mendes. O jeito mais comum é uma **escuna do Abraão até a Praia do Pouso** (cerca de R$70 ida e volta) ou um **táxi-boat** mais rápido (cerca de R$100 ida e volta) — veja os horários exatos e as tarifas só de ida no planejador de dias abaixo, e depois a curta **trilha T11 (~1 km, 30–40 min)** por cima do costão. Você também pode fazer todo o caminho pela **T10 + T11**. Veja o trajeto completo no nosso [guia de trilhas](/pt/trilhas-ilha-grande/).
+Os barcos não atracam na própria Lopes Mendes — seja qual for o caminho, você termina a pé. Há duas formas de chegar:
+
+- **A pé** — trilhas **T10 + T11** (as trilhas de Lopes Mendes), **2h30–3h15 só de ida** dependendo do seu ritmo. Uma trilha de mata de verdade, bem puxada, nada de passeio tranquilo; a volta é a parte mais lenta e mais difícil. Veja o trajeto completo no nosso [guia de trilhas](/pt/trilhas-ilha-grande/).
+- **De barco** — dois serviços fazem a travessia do **Abraão** até o lado de Lopes Mendes: a **escuna** (com horário marcado, mais barata) e o **táxi-boat** (mais rápido). De onde você desembarca é uma curta caminhada até a **Praia do Pouso**, e depois a trilha **T11/T12** (**~1 km, 30–40 min**) por cima do costão até a praia.
+
+| Barco | Sai de | Saída | Travessia | Deixa você em | Só ida | Ida e volta |
+|---|---|---|---|---|---|---|
+| **Escuna** | Cais principal do Abraão | **10h30** o ano todo *(+9h30 e 11h30 na alta temporada)* | ~50 min | **Praia dos Mangues**, a ~50 m do Pouso | **R$35** | **R$70** |
+| **Táxi-boat** | Abraão | a partir das **~10h30** *(veja a nota)* | **~15 min** | **Praia do Pouso** | **R$60** | **R$100** |
+
+A volta da escuna **sai do Mangues** (a praia bem ao lado do Pouso — você atravessa a pé de volta) às **15h30** o ano todo *(+16h30 e 17h30 na alta temporada, para aproveitar os longos entardeceres de verão)*.
+
+> **Reserve do jeito certo — e o que evitar**
+>
+> - **Vá de manhã.** Não vale a pena atravessar depois do meio-dia — e na hora do almoço o Brasil para para almoçar, então a orla fica vazia.
+> - **Reserve apenas pelo canal oficial:** a **escuna** na bilheteria dela, ou o táxi-boat pela **Central de Táxi-Boat** oficial. Os táxi-boats oficiais são **amarelo e preto** e dão a você uma **pulseira**, assim eles sabem que precisam buscá-lo na volta.
+> - **Nunca pegue um táxi-boat qualquer na orla.** Você corre o risco de pagar pela ida e volta e simplesmente nunca ser buscado — e aí pagar de novo para voltar. Isso acontece de verdade, digam o que os locais disserem.
+> - **O horário da sua volta de táxi-boat é definido na hora da compra** (15h, 16h ou 17h, com retirada na própria Praia do Pouso) — respeite-o. Eles organizam os barcos com base nele; se você aparecer para um horário mais tarde e estiver lotado, não vão levá-lo.
+
+**Uma observação sobre os horários do táxi-boat:** eles anunciam uma saída a cada 30 minutos a partir das 9h, mas cada barco precisa de um grupo mínimo antes de partir — então, na prática, conte com **~10h30** para a sua primeira travessia garantida, e depois a cada 30 minutos até o meio-dia.
 
 ### Dois Rios
 
@@ -164,8 +183,8 @@ A **Super Sul** é a coletânea dos destaques do sul num único dia: um rápido 
 
 > **Uma palavra sobre Dois Rios de barco.** Chegar lá de barco significa fazer uma transferência para um barco local da vila em mar aberto, e a cozinha minúscula não foi feita para um grupo de passeio — as esperas podem comer boa parte da sua parada. **Eu iria a pé até Dois Rios em vez de correr no barco — veja o guia de trilhas.** A vila, seus rios e o antigo museu do presídio merecem horas sem pressa, não um almoço apressado.
 
-A **Volta à Ilha** é o grande passeio — a volta completa em torno de toda a ilha, e o dia mais longo na água. Você sente a escala e a natureza selvagem do lugar. Ela liga o **Caxadaço** (mirante no alto do penhasco) a duas das melhores praias do sul, **Parnaioca** (água turquesa espetacular) e **Aventureiro** (lar da famosa palmeira inclinada a 90°, que os viajantes mais experientes vão reconhecer de um antigo papel de parede do Windows), e depois encerra a parte marítima em **Meros** (uma baía de mergulho onde os pescadores deixam seus barcos descansando, então os peixes se juntam perto da costa). A vida marinha da costa oeste é a estrela discreta deste passeio.
-*Paradas: Caxadaço · Parnaioca · Aventureiro · Meros · almoço.*
+A **Volta à Ilha** é o grande passeio — a volta completa em torno de toda a ilha, e o dia mais longo na água. Você sente a escala e a natureza selvagem do lugar. Duas das melhores praias do sul estão no roteiro — **Parnaioca** e **Aventureiro** — e a parte marítima termina em **Meros**, onde a vida marinha da costa oeste é a estrela discreta do passeio.
+*Paradas: Caxadaço (mirante no alto do penhasco) · Parnaioca (água turquesa espetacular) · Aventureiro (a famosa palmeira inclinada a 90°, aquela do antigo papel de parede do Windows) · Meros (os pescadores deixam os barcos descansando aqui, então os peixes se juntam perto da costa) · almoço.*
 
 > **Almoço — leve o seu.** Em quase todos os passeios, o almoço **não está incluído**, e o ponto de almoço é uma plateia cativa escolhida pelo marinheiro — sem avaliações no Booking ou no Google para manter o lugar honesto — então o custo-benefício e a qualidade podem ser irregulares. Meu conselho: leve seus próprios sanduíches, frutas, lanches e bebidas, e não tenha vergonha disso. Se você comer fora, atenção ao básico — isto é o Brasil, a água da torneira não é potável, e eu desconfiaria de camarão ou gelo. Ninguém quer passar a segunda metade das férias passando mal.
 
@@ -229,7 +248,8 @@ Os preços abaixo são **aproximados, por pessoa e oscilam** conforme a temporad
 | **Jerónimo** (traineira) | Freguesias, Lagoa Azul, Saco do Céu | 09h30, ~7–8 h (flexível) | ~R$250 | **Incluído** |
 | **Caipirinha** (escuna/galeão) | Cruzeiro festivo, caipirinha grátis | 11h30–17h30 | Consultar na reserva | Opcional (pago/comprado antes) |
 | **Passeio do Índio** (canoa canadense) | Plâncton à noite, sob medida de dia | Saída ~5–6h (flexível) | Consultar na reserva | Consultar na reserva |
-| **Fretamento privado** (barco sob medida) | Totalmente personalizado, até 10 pessoas | Sob medida (sem retorno depois das ~17h30) | ~R$1.500/passeio (~R$1.400–2.000) | Consultar na reserva |
+
+**O fretamento privado tem preço por barco, não por pessoa:** cerca de **R$1.500 por passeio** (~R$1.400–2.000), um total que você divide entre até 10 passageiros. Horário sob medida (sem retorno depois das ~17h30); almoço: consultar na reserva.
 
 Não citei nomes de operadores de propósito — barcos e preços mudam de mãos com frequência por aqui. Qualquer agência da orla do Abraão vende esses mesmos passeios; a tabela acima diz o que esperar e, para os passeios de dia inteiro, insista numa lancha.
 
@@ -263,31 +283,11 @@ Viagem curta? Mesmo assim dá para conhecer o melhor da ilha. Aqui vai a versão
 - **Dia 2 — Um passeio de barco.** Se o dia estiver cinzento, faça a **Volta à Ilha** (o circuito completo pela ilha). Se estiver ensolarado, deixe a volta para outra hora e escolha um passeio que aproveite melhor o sol.
 - **Dia 3 (se você tiver) — o Circuito Histórico (trilha T1).** Plano, fácil e bom para todo mundo.
 
-**Quatro dias?** Acrescente um segundo passeio de barco — a **Gruta do Acaiá** (o passeio à gruta marinha) ou as **Ilhas Paradisíacas** (as ilhas de Angra). Mais sobre os dois logo abaixo.
+**Quatro dias?** Acrescente um segundo passeio de barco — a **Gruta do Acaiá** (o passeio à gruta marinha) ou as **Ilhas Paradisíacas** (as ilhas de Angra). Mais sobre os dois em "Deixe o céu decidir o seu roteiro", logo abaixo.
 
 ### O passeio imperdível: Lopes Mendes
 
-Não importa o que mais o seu roteiro inclua, conheça **Lopes Mendes.** Há duas formas de chegar: caminhando, ou de barco, fazendo a pé apenas o último trecho.
-
-- **A pé** — trilhas **T10 + T11** (as trilhas de Lopes Mendes), **2h30–3h15 só de ida** dependendo do seu ritmo — uma trilha de mata de verdade, bem puxada, nada de passeio tranquilo; a volta é a parte mais lenta e mais difícil.
-
-**De barco.** Dois serviços fazem a travessia do **Abraão** até o lado de Lopes Mendes: a **escuna** (com horário marcado, mais barata) e o **táxi-boat** (mais rápido). De qualquer forma, de onde você desembarca é uma curta caminhada até a **Praia do Pouso**, e depois a trilha **T11/T12** (**~1 km**) até a praia.
-
-| Barco | Sai de | Saída | Travessia | Deixa você em | Só ida | Ida e volta |
-|---|---|---|---|---|---|---|
-| **Escuna** | Cais principal do Abraão | **10h30** o ano todo *(+9h30 e 11h30 na alta temporada)* | ~50 min | **Praia dos Mangues**, a ~50 m do Pouso | **R$35** | **R$70** |
-| **Táxi-boat** | Abraão | a partir das **~10h30** *(veja a nota)* | **~15 min** | **Praia do Pouso** | **R$60** | **R$100** |
-
-A volta da escuna **sai do Mangues** (a praia bem ao lado do Pouso — você atravessa a pé de volta) às **15h30** o ano todo *(+16h30 e 17h30 na alta temporada, para aproveitar os longos entardeceres de verão)*.
-
-> **Reserve do jeito certo — e o que evitar**
->
-> - **Vá de manhã.** Não vale a pena atravessar depois do meio-dia — e na hora do almoço o Brasil para para almoçar, então a orla fica vazia.
-> - **Reserve apenas pelo canal oficial:** a **escuna** na bilheteria dela, ou o táxi-boat pela **Central de Táxi-Boat** oficial. Os táxi-boats oficiais são **amarelo e preto** e dão a você uma **pulseira**, assim eles sabem que precisam buscá-lo na volta.
-> - **Nunca pegue um táxi-boat qualquer na orla.** Você corre o risco de pagar pela ida e volta e simplesmente nunca ser buscado — e aí pagar de novo para voltar. Isso acontece de verdade, digam o que os locais disserem.
-> - **O horário da sua volta de táxi-boat é definido na hora da compra** (15h, 16h ou 17h, com retirada na própria Praia do Pouso) — respeite-o. Eles organizam os barcos com base nele; se você aparecer para um horário mais tarde e estiver lotado, não vão levá-lo.
-
-**Uma observação sobre os horários do táxi-boat:** eles anunciam uma saída a cada 30 minutos a partir das 9h, mas cada barco precisa de um grupo mínimo antes de partir — então, na prática, conte com **~10h30** para a sua primeira travessia garantida, e depois a cada 30 minutos até o meio-dia.
+Não importa o que mais o seu roteiro inclua, conheça **Lopes Mendes.** Há duas formas de chegar: caminhando pelas trilhas **T10 + T11** (uma trilha de verdade, **2h30–3h15 só de ida**), ou de barco a partir do Abraão, fazendo a pé apenas o último quilômetro. Todos os horários, tarifas e avisos de reserva estão na seção **Lopes Mendes**, em "As mais famosas", mais acima.
 
 **Clima:** Lopes Mendes é linda mesmo em dia nublado — então não desperdice uma manhã cinzenta esperando o sol aparecer. Só não faça o trajeto **a pé** na chuva ou no dia seguinte a uma chuva forte; nesses casos, vá de barco.
 
@@ -299,7 +299,7 @@ A maneira mais inteligente de organizar os dias aqui é deixar o tempo escolher 
 
 - **Seu segundo dia de barco → escolha pelo que você quer.**
   - **Quer aventura → Gruta do Acaiá** *(o passeio à gruta marinha).* Duas lagoas onde você vai cansar de contar peixes, mais uma gruta luminescente que você não encontra em nenhum outro lugar. **Cerca de 7 horas, ~R$200.**
-  - **Quer ilhas de cartão-postal, com cara de Caribe → Ilhas Paradisíacas** *(as ilhas de Angra).* Água calma e deslumbrante, uma ótima parada de mergulho com snorkel em **Botinas** e a parada principal, a **Ilha da Piedade** — a famosa "Ilha de Caras." **10h30–17h30, ~R$170–180.**
+  - **Quer ilhas de cartão-postal, com cara de Caribe → Ilhas Paradisíacas** *(as ilhas de Angra).* Água calma e deslumbrante, as quatro ilhotas de **Cataguás**, a esmeralda **Praia do Dentista**, uma ótima parada de mergulho com snorkel em **Botinas** — e a simbólica **Ilha da Piedade**, a famosa "Ilha de Caras." **10h30–17h30, ~R$170–180.**
 
 - **Um dia livre ou extra → pegue leve em terra.**
   - **O Circuito Histórico (trilha T1)** *(o circuito histórico plano)* é excelente para todos — inclusive para quem está cansado, é mais idoso ou quer um dia mais tranquilo — porque é plano e fácil.
@@ -314,4 +314,4 @@ Você consegue ver os destaques em dois ou três dias, mas alguns dias a mais tr
 
 - **O tempo não é garantido.** O sol vai e vem por aqui, então quanto mais dias você tiver, mais dias de bom tempo vai pegar — e mais fácil fica deixar o céu decidir o seu roteiro.
 - **Há muito mais para fazer do que você imagina.** Praias, trilhas e passeios de barco se acumulam rápido; dias extras raramente são desperdiçados.
-- **Isso dilui o seu custo de viagem.** Chegar até aqui não é barato (a ida e a volta, mais a **Taxa Viva Angra de R$50 fixos** — a mesma quer você fique 2 dias ou 30), e esses são custos fixos. Como num voo de longa distância, quanto mais tempo você fica, mais cada dia compensa — três dias mal pagam o esforço; uma semana ou duas valem de verdade. O dia a dia, alimentação incluída, é a parte barata.
+- **Isso dilui o seu custo de viagem.** Chegar até aqui não é barato (a ida e a volta — o mesmo preço quer você fique 2 dias ou 30; a **Taxa Viva Angra** de acesso está suspensa desde novembro de 2026), e esses são custos fixos. Como num voo de longa distância, quanto mais tempo você fica, mais cada dia compensa — três dias mal pagam o esforço; uma semana ou duas valem de verdade. O dia a dia, alimentação incluída, é a parte barata.

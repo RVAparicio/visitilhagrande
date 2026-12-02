@@ -4,7 +4,7 @@ description: "Ce qu'il faut savoir avant de visiter Ilha Grande, par un local : 
 lang: "fr"
 slug: "infos-pratiques-ilha-grande"
 translationKey: "faq"
-updatedDate: 2026-06-10
+updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Y a-t-il des distributeurs (ATM) à Ilha Grande ?"
@@ -12,7 +12,7 @@ faq:
   - q: "Peut-on boire l'eau du robinet à Ilha Grande ?"
     a: "Non — comme dans le reste du Brésil, l'eau du robinet n'est pas potable. L'eau de source de l'île est belle, mais le traitement et la distribution sont précaires. Buvez de l'eau en bouteille et évitez la glace dans les sodas, jus et smoothies, car elle est faite avec la même eau. Se brosser les dents et se doucher ne posent pas de problème."
   - q: "Qu'est-ce que la Taxa Viva Angra et combien coûte-t-elle ?"
-    a: "C'est une taxe d'accès environnementale, payée par QR code. Elle est de 50 R$ si vous avez réservé un hébergement enregistré et légal, sinon 100 R$ (environ 10–20 €). On la paie en embarquant pour l'île, ou en débarquant du ferry public. Les enfants, les plus de 60 ans et les résidents ne paient pas — seuls les touristes. Et ne vous laissez pas tenter par les offres d'esquiver la taxe en embarquant à des points non officiels : un ennui judiciaire coûte bien plus cher que la taxe elle-même."
+    a: "C'est la taxe d'accès environnementale d'Angra dos Reis — mais pour l'instant on ne la paie pas : la perception est suspendue depuis le 10 novembre 2026, après la résiliation du contrat avec l'entreprise qui gérait le système, et début décembre la mairie a confirmé qu'aucune date de reprise n'est prévue. Il n'y a ni QR code à payer ni justificatif à garder. Quand elle était perçue, c'était 50 R$ avec un hébergement enregistré et légal réservé, sinon 100 R$ (environ 10–20 €) ; enfants, plus de 60 ans et résidents étaient exemptés. Si la perception reprend, revérifiez au moment de réserver — et tant qu'elle est suspendue, méfiez-vous de quiconque voudrait vous la faire payer."
   - q: "Y a-t-il du réseau mobile et du Wi-Fi ?"
     a: "Près de la côte et du village, les trois réseaux (Claro, TIM, Vivo) fonctionnent, mais la couverture chute dès qu'on s'éloigne vers l'intérieur ou les plages reculées — Claro est donc le seul que je recommande, de loin le plus fiable. Le Wi-Fi du village est aléatoire : bon pour les messages, pas pour le télétravail sérieux. Pour travailler en ligne, choisissez un endroit avec Starlink (encore rare dans le village)."
   - q: "Les moustiques sont-ils un problème à Ilha Grande ?"
@@ -57,15 +57,16 @@ Une chose à budgéter : l'île est **nettement plus chère que le continent**, 
 - **Wi-Fi** au village : moyen. Il arrive par liaison radio, suffisant pour les messages et la planification, mais pas fiable pour du vrai télétravail.
 - Si vous **devez travailler en ligne**, choisissez un hébergement avec **Starlink**. C'est encore rare dans le village (notre pousada a deux antennes Starlink), alors demandez avant de réserver.
 
-## La Taxa Viva Angra (taxe d'accès)
+## La Taxa Viva Angra (taxe d'accès) : non perçue actuellement
 
-Angra dos Reis prélève une **taxe d'accès environnementale**, payée par **QR code** :
+Angra dos Reis prélevait une **taxe d'accès environnementale** — mais **la perception est suspendue** :
 
-- **50 R$** si vous avez réservé un hébergement enregistré et légal ; **100 R$** sinon (environ **10–20 €**, selon le taux).
-- Vous la payez **en embarquant** pour l'île, ou **en débarquant** du ferry public (*barca*).
-- **Les enfants, les visiteurs de plus de 60 ans et les résidents ne paient pas** — seuls les touristes.
+- La taxe **a cessé d'être perçue le 10 novembre 2026**, quand la mairie a résilié le contrat avec l'entreprise qui gérait le système de perception.
+- Début décembre 2026, la mairie a confirmé qu'**aucune date de reprise n'est prévue**.
+- Tant qu'elle est suspendue, **on ne paie rien** : ni QR code, ni justificatif, ni à l'arrivée ni au départ. Méfiez-vous de quiconque voudrait vous la faire payer sur le quai.
+- Si la perception reprend, la référence était **50 R$** avec un hébergement enregistré et légal réservé, **100 R$** sinon (environ **10–20 €**) ; enfants, plus de 60 ans et résidents étaient exemptés.
 
-On vous remet un **billet avec QR code — gardez-le sur votre téléphone**, car vous en aurez besoin à nouveau **au départ** de l'île, pas seulement à l'arrivée. Avoir sa confirmation de réservation sous la main aide aussi. (Les tarifs et les règles peuvent changer, vérifiez au moment de réserver.)
+(Les tarifs et les règles peuvent changer — vérifiez où en sont les choses au moment de réserver.)
 
 ## L'eau : toujours en bouteille, sans glace
 

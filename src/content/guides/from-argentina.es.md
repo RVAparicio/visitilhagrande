@@ -8,7 +8,7 @@ updatedDate: 2026-07-13
 author: "Ricardo Aparicio"
 faq:
   - q: "¿Cómo llego a Ilha Grande desde Argentina?"
-    a: "Volás directo a Río de Janeiro desde Buenos Aires, Córdoba o Rosario (Aerolíneas, GOL, LATAM, JetSMART o Flybondi) y de Río cruzás a la isla en barco. Ilha Grande no tiene autos, ni puentes, ni aeropuerto: siempre se entra en barco, al muelle de Vila do Abraão."
+    a: "Volás directo a Río de Janeiro desde Buenos Aires, Córdoba o Rosario (Aerolíneas, GOL, LATAM, JetSMART o Flybondi) y de Río cruzás a la isla en barco: de puerta a muelle son unas 3 horas en temporada baja (3:30 a 4 en alta). Ilha Grande no tiene autos, ni puentes, ni aeropuerto: siempre se entra en barco, al muelle de Vila do Abraão."
   - q: "¿Conviene pagar con tarjeta de crédito argentina en Brasil?"
     a: "No es lo más conveniente. Pagando en pesos con tarjeta te aplican la percepción del 30% a cuenta de Ganancias, además del dólar tarjeta. Lo más eficiente es pagar en reales por Pix (con apps tipo Belo, que convierten al momento): esquivás la percepción."
   - q: "¿Necesito llevar dólares o efectivo a Ilha Grande?"
@@ -25,7 +25,7 @@ Si estás pensando en venir a **Ilha Grande desde Argentina**, esta guía es par
 
 Algo que conviene entender antes de comprar nada: **Ilha Grande no se parece a ningún otro destino de Brasil.** No es como ir a Río, a Camboriú o a Florianópolis, donde bajás del avión y ya estás en el lugar. Es una isla **aislada**: no hay autos, no hay puentes, no hay aeropuerto — acá todo se mueve **caminando o en bote**.
 
-¿Qué significa en la práctica? Dos cosas. Que **sí o sí** vas a hacer un trasbordo para llegar. Y que **sí o sí** algún día se te va a "perder": te puede tocar una jornada de mal clima encerrado, o quedarte sin salir a una excursión porque el mar no da. En Río vas siete días y estás siete días en Río, punto; acá el ritmo es otro — y esa es, justamente, la gracia. Por eso lo primero que conviene resolver no es el vuelo ni el hotel, sino **cuántas noches le dedicás** (spoiler: más de las que estás pensando).
+¿Qué significa en la práctica? Dos cosas. Que **sí o sí** vas a hacer un trasbordo para llegar. Y que **sí o sí** algún día se te va a "perder": te puede tocar una jornada de mal clima encerrado, o quedarte sin salir a una excursión porque el mar no da. En Río vas siete días y estás siete días en Río, punto; acá el ritmo es otro — y esa es, justamente, la gracia. Por eso lo primero que conviene resolver no es el vuelo ni el hotel, sino **cuántas noches le dedicás** (spoiler: cinco como mínimo — abajo el porqué).
 
 ## Cómo llegar a Ilha Grande desde Argentina
 
@@ -35,14 +35,16 @@ Desde Argentina hay **vuelos directos a Río de Janeiro** —y no solo desde Bue
 
 ### De Río de Janeiro a Ilha Grande
 
-Acá está el detalle que a los argentinos les cambia el viaje: el tramo Río–isla se resuelve distinto en la ida y en la vuelta.
+Acá está el detalle que a los argentinos les cambia el viaje: el tramo Río–isla se resuelve distinto en la ida y en la vuelta. Los números de abajo son para la **ida (Río → isla)**:
 
-| Tramo (ida) | Lo que conviene | Precio aprox. |
+| Quiénes viajan | Lo que conviene | Precio aprox. por persona |
 |---|---|---|
-| **En pareja** | Transfer compartido, puerta a muelle | ~R$200 p/persona |
-| **3 personas o más** | Uber al muelle de Conceição de Jacareí + lancha | ~R$230 el auto + lancha |
+| **En pareja** | Transfer compartido, puerta a muelle | ~R$200 |
+| **3 personas o más** | Uber al muelle de Conceição de Jacareí + lancha | ≈ R$58–77 (el auto, ~R$230, dividido entre 3 o 4) + lancha |
 
-> Los precios son aproximados y cambian con la temporada — tomalos como referencia, no como presupuesto.
+> Los precios son aproximados y cambian con la temporada — tomalos como referencia, no como presupuesto. El precio de la lancha, con horarios y puertos, está en la guía general enlazada más abajo.
+
+**De puerta a muelle, la ida lleva ~3 horas en temporada baja (3:30–4 en alta).**
 
 En la **ida**, si son una pareja, con el transfer puerta a muelle te olvidás de todo. Si son tres o más, en Río hay Uber de sobra: suele convenir bajar hasta el muelle de Conceição de Jacareí y ahí tomar la lancha. Un truco: cargá bien en la app el muelle exacto y el kilometraje, así nadie te sobrecobra "porque el destino era otro".
 
@@ -50,9 +52,9 @@ En la **vuelta (isla → Río) el transfer es sí o sí**, porque acá el Uber t
 
 > 🧭 El paso a paso completo de todas las rutas —puertos, horarios, precios de lanchas y buses— lo tenés en nuestra guía general: **[Cómo llegar a Ilha Grande](/es/como-llegar-a-ilha-grande/)**. Acá te damos el veredicto para el que viene desde Argentina.
 
-### El ómnibus (una grata sorpresa)
+### La opción económica: el ómnibus
 
-¿Y si en algún tramo te toca —o elegís— el ómnibus, por ejemplo de Río hacia la costa? Quedate tranquilo: para lo que son los micros en Argentina, los brasileños son **una nave espacial**. Cómodos, puntuales, impecables. Lo único bravo es la terminal Novo Rio, que es un caos; pero el viaje en sí es de lo más llevadero. (Venir en micro desde Buenos Aires, en cambio, son 3.500 km y dos días arriba del bondi: eso dejáselo al vuelo, que ya lo resuelve.)
+Si querés gastar lo mínimo, la ruta más barata es el **bus de la Costa Verde desde la terminal Novo Rio hasta Conceição de Jacareí o Angra**, y de ahí la lancha. Y quedate tranquilo: para lo que son los micros en Argentina, los brasileños son **una nave espacial** — cómodos, puntuales, impecables. Lo único bravo es la terminal Novo Rio, que es un caos; el viaje en sí es de lo más llevadero. (Venir en micro desde Buenos Aires, en cambio, son 3.500 km y dos días arriba del bondi: eso dejáselo al vuelo, que ya lo resuelve.)
 
 ## La plata: el tema del que nadie te avisa
 
@@ -81,7 +83,11 @@ La solución es simple, y son dos pasos:
 
 ## ¿Venís desde Chile?
 
-Casi todo lo de arriba te sirve igual. Volás directo Santiago–Río (LATAM, JetSMART, Sky — unas 4 horas, desde ~USD 200 ida y vuelta), sin escala en Buenos Aires, y de ahí seguís el mismo camino. Una diferencia a tu favor: en Chile no tenés el drama del dólar tarjeta argentino, pero igual el Pix te conviene por el tipo de cambio. Y un consejo de búsqueda: escribí **"Ilha Grande"** con hache — "Isla Grande" te lleva a Chiloé, que es otra cosa.
+Casi todo lo de arriba te sirve igual. Tres diferencias puntuales:
+
+- **El vuelo:** volás directo Santiago–Río (LATAM, JetSMART, Sky — unas 4 horas, desde ~USD 200 ida y vuelta), sin escala en Buenos Aires, y de ahí seguís el mismo camino.
+- **La plata:** en Chile no tenés el drama del dólar tarjeta argentino, pero igual el Pix te conviene por el tipo de cambio.
+- **Al buscar:** escribí **"Ilha Grande"** con hache — "Isla Grande" te lleva a Chiloé, que es otra cosa.
 
 ## Una nota de transparencia
 

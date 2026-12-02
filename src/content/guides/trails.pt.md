@@ -4,13 +4,13 @@ description: "O guia de quem mora aqui para fazer trilhas na Ilha Grande: as cin
 lang: "pt"
 slug: "trilhas-ilha-grande"
 translationKey: "trails"
-updatedDate: 2026-11-20
+updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Precisa pagar para fazer as trilhas na Ilha Grande?"
     a: "Não. As trilhas são gratuitas. Elas cruzam o Parque Estadual da Ilha Grande (área protegida): basta seguir os caminhos sinalizados, respeitar a sinalização e levar seu lixo de volta."
   - q: "Preciso de guia?"
-    a: "Na maioria das trilhas, não — são bem sinalizadas e dá para fazer por conta própria. A grande exceção é o Pico do Papagaio: a mata é fechada e é fácil se perder, então um guia local é muito recomendado. Já houve gente que precisou ser resgatada lá."
+    a: "Na maioria das trilhas, não — são bem sinalizadas e dá para fazer por conta própria. A exceção é o Pico do Papagaio: de dia dá para subir sem guia (embora seja muito recomendado); para a subida noturna do amanhecer, o guia credenciado pelo Inea é obrigatório por lei. A mata é fechada, é fácil se perder e já houve gente que precisou ser resgatada lá."
   - q: "Qual é a melhor trilha para a primeira visita?"
     a: "Lopes Mendes (pela praia de recompensa) e o Circuito Histórico T1 (fácil, cheio de história) são os dois melhores pontos de partida. O Pico do Papagaio é só para quem está em boa forma e bem preparado."
   - q: "Como as trilhas são sinalizadas?"
@@ -21,23 +21,25 @@ faq:
 
 A Ilha Grande é, antes de tudo, uma ilha de trilhas. Não há carros — só uma rede de **trilhas sinalizadas na mata** (as trilhas numeradas 'T', de T1 a T16) que ligam a Vila do Abraão a praias vazias, cachoeiras, ruínas do século XIX e um pico de 982 metros. Quase toda caminhada começa a poucos minutos do cais do Abraão, e todas são **gratuitas**.
 
-Estas são as **cinco trilhas que eu indicaria a qualquer hóspede**, do passeio fácil em família à subida pesada de um dia inteiro. Na maioria você não precisa de guia — só água, calçado decente e sair cedo. A única exceção real é o Pico do Papagaio, onde um guia local é muito recomendado.
+Estas são as **cinco trilhas que eu indicaria a qualquer hóspede**, do passeio fácil em família à subida pesada de um dia inteiro. Na maioria você não precisa de guia — só água, calçado decente e sair cedo. A única exceção real é o Pico do Papagaio: de dia um guia local é muito recomendado; para a subida noturna do amanhecer, ele é obrigatório por lei.
 
 ## As cinco trilhas num relance
 
-| Trilha | Distância | Tempo | Dificuldade | Por que ir | Mapa |
+| Trilha | Distância | Tempo de caminhada | Dificuldade | Por que ir | Mapa |
 |---|---|---|---|---|---|
-| **Lopes Mendes** (T10 + T11) | ~7,2 km | 2h30–3h15 | Moderada–Difícil | A praia icônica da ilha | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abrao-x-lopes-mendes-192228271) |
-| **Dois Rios** (T14) | ~7 km | ~2,5 h | Moderada | História + uma praia selvagem | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abraao-x-dois-rios-100261143) |
+| **Lopes Mendes** (T10 + T11) | ~7,2 km só ida | 2h30–3h15 só ida · 5–6 h ida e volta | Moderada–Difícil | A praia icônica da ilha | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abrao-x-lopes-mendes-192228271) |
+| **Dois Rios** (T14) | ~7,2 km só ida | ~2h30 só ida · ~5 h ida e volta | Moderada | História + uma praia selvagem | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abraao-x-dois-rios-100261143) |
 | **Feiticeira** (T1 + T2) | ~6,4 km | 90 min–2 h | Moderada | Ruínas, cachoeira, praia | [Wikiloc](https://www.wikiloc.com/hiking-trails/vila-do-abraao-x-cachoeira-feiticeira-x-praia-da-feiticeira-96855064) |
-| **Pico do Papagaio** (T13) | ~12 km ida/volta | 6–8 h | Difícil (guia!) | A grande vista do topo | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/ilha-grande-rj-abraao-x-pico-do-papagaio-x-abraao-175144779) |
+| **Pico do Papagaio** (T13) | ~12 km ida e volta | 5–7 h ida e volta (mais o cume) | Difícil (guia!) | A grande vista do topo | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/ilha-grande-rj-abraao-x-pico-do-papagaio-x-abraao-175144779) |
 | **Circuito Histórico** (T1) | ~1,8–3 km | 1–2 h | Fácil–Moderada | História, fácil, família | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abraao-x-praia-preta-x-ruinas-186822608) |
 
-## Antes de ir: segurança e o que levar
+*Para comparar as linhas, olhe a base de cada célula: **só ida** é um único trecho — se voltar a pé, conte o dobro; **ida e volta** e **circuito completo** já são o percurso inteiro.*
+
+## Antes de ir: o lado prático
 
 As trilhas são maravilhosas, mas continua sendo mata atlântica de verdade — e a ilha tem algumas manias honestas que vale conhecer antes de você botar o pé na estrada. Nada disso é para te assustar: a Ilha Grande é um dos lugares mais tranquilos que eu conheço. É só o tipo de coisa que eu contaria a um hóspede no café da manhã.
 
-**Na trilha.**
+### Na trilha
 
 - **Saia cedo** — antes das 8h–10h. Você evita o calor, a chuva da tarde e o risco de terminar no escuro.
 - **Leve pelo menos 2 litros de água** por pessoa. A maioria das trilhas não tem água potável.
@@ -45,30 +47,27 @@ As trilhas são maravilhosas, mas continua sendo mata atlântica de verdade — 
 - **Veja a previsão do tempo** antes de sair e avise alguém do seu trajeto.
 - **Respeite a sinalização** e não saia da trilha demarcada — é assim que as pessoas se perdem.
 
-**Saúde e insetos.**
+### Saúde e insetos
 
-- **Leve repelente e protetor solar, e reaplique os dois.** Tem muito mosquito por aqui, mas a notícia boa é maior: **nenhuma doença endêmica e nenhum surto em andamento** — as picadas são um incômodo, não um perigo. O protetor importa porque as praias abertas e os cumes te dão pouquíssima sombra.
+**Leve repelente e protetor solar, e reaplique os dois.** Tem muito mosquito por aqui, mas a notícia boa é maior: **nenhuma doença endêmica e nenhum surto em andamento** — as picadas são um incômodo, não um perigo. O protetor importa porque as praias abertas e os cumes te dão pouquíssima sombra.
 
-**Dinheiro.**
+### Dinheiro
 
 - **Não há caixas eletrônicos na ilha** — e trocar moeda estrangeira aqui é um péssimo negócio, então resolva qualquer dinheiro que você queira ainda no continente, antes de atravessar.
-- **Você não precisa racionar dinheiro para a volta.** O barco de volta de Lopes Mendes, por exemplo, **aceita cartão** — e se não houver sinal de celular lá fora (em geral não há), eles te embarcam mesmo assim e fazem a cobrança no Abraão, onde o sinal pega bem.
+- **Você não precisa racionar dinheiro para a volta.** O barco de volta de Lopes Mendes, por exemplo, **aceita cartão**. E se não houver sinal de celular lá fora (em geral não há), eles te embarcam mesmo assim e fazem a cobrança no Abraão, onde o sinal pega bem.
 - **Defina um limite diário no cartão, se quiser** — nunca é má ideia em qualquer lugar do Brasil. Fora isso, relaxe: a ilha é extremamente tranquila, sem golpes, sem furtos, sem assaltos.
 
-**Pague a Taxa Viva (a taxa de visitante de Angra) — não tente fugir.**
+> ⛵ **Vai reservar um passeio de barco?** Duas regras de ouro. **Compre dentro de uma agência física e assine ali** — nunca a partir de um número de telefone que te entregam na rua: se algo der errado num combinado de rua, ninguém assume a responsabilidade (prometem um barco grande e você acaba num pequeno). E **peça que confirmem que tipo de barco vai te levar**: um barco-táxi (todos eles são o casco ágil "CF") serve para uma travessia curta, mas para um passeio de dia inteiro de verdade ou a **Volta à Ilha**, pague um pouco mais por uma **lancha** maior e mais estável. A diferença toda está na seção de passeios de barco do [guia de praias](/pt/praias-ilha-grande/).
 
-Não caia na tentação de driblar a taxa embarcando ou desembarcando em pontos clandestinos (não oficiais) — um problema legal custa muito mais caro do que uma taxa de uns 8 euros. Todos os detalhes (preço, QR code, quem é isento) estão nas nossas [dicas práticas](/pt/dicas-praticas-ilha-grande/).
+### A Taxa Viva (a taxa de visitante de Angra), hoje suspensa
 
-**Reservando um passeio de barco.**
+A taxa não está sendo cobrada: a cobrança foi suspensa em 10 de novembro de 2026 e não há previsão de retorno, então por enquanto não há nada a pagar nem QR code pra guardar — e desconfie de quem quiser te cobrar. Os detalhes e as novidades estão nas nossas [dicas práticas](/pt/dicas-praticas-ilha-grande/).
 
-- **Compre dentro de uma agência física e assine ali** — nunca a partir de um número de telefone que te entregam na rua. Se algo der errado num combinado de rua, ninguém assume a responsabilidade: prometem um barco grande e você acaba num pequeno.
-- **Sempre pergunte que tipo de barco vai te levar, e peça que confirmem.** Como regra geral: um barco-táxi (todos eles são o casco ágil "CF") serve para uma travessia curta, mas para um passeio de dia inteiro de verdade ou a **Volta à Ilha**, pague um pouco mais por uma **lancha** maior e mais estável. A diferença toda está na seção de passeios de barco do [guia de praias](/pt/praias-ilha-grande/).
-
-**Um ponto de orgulho local.**
+### Um ponto de orgulho local
 
 O Brasil é um dos países mais lindamente diversos do planeta — a maioria dos brasileiros é negra ou parda — e aqui na ilha gente de toda origem convive em paz. Venha com essa mesma abertura e você vai ser acolhido como família. E essa harmonia é protegida pela lei: racismo é crime sério no Brasil — o mesmo tipo de aviso que eu daria sobre qualquer outra lei daqui — ou seja, este é um lugar onde cada um é livre para simplesmente ser quem é.
 
-**Regras da reserva — o que evitar.**
+### Regras da reserva
 
 Esta é uma reserva ecológica rigorosa, e você vai ver placas por toda parte. Nas praias é terminantemente proibido **fazer fogo, churrasco, vender ou oferecer serviços**, e o mau comportamento é punido por lei como seria em qualquer lugar. Para quase todo visitante isso é um não-problema: o público aqui é calmo e discreto — este não é destino de festa, de iate nem de farra. Basta respeitar as regras e a reserva cuida de você de volta.
 
@@ -89,6 +88,7 @@ Temos um ditado na pousada: *"se você não sabe o que fazer hoje, vá para Lope
 ### O que evitar
 
 - **Não subestime o bate-volta de um dia inteiro a pé.** Nos dois sentidos, são cinco a seis horas de trilha antes de qualquer tempo de praia. A não ser que você queira mesmo a caminhada longa, vá a pé por um lado e volte de barco pelo outro.
+- **Não saia sem a pulseira oficial de retorno.** É ela que garante que um barco te recolha — pegue antes de sair; sem ela, a volta é a pé.
 - **Não perca o último barco.** Saia cedo para chegar à praia com folga — se você for a pé e perder o barco da volta, vai voltar a pé, e a mata escurece rápido.
 - **Não encare a trilha com leveza depois de chuva.** Ela fica escorregadia — vá com calma, principalmente nas descidas.
 - **Não chegue de mãos vazias.** Leve pelo menos 2 litros de água por pessoa e a sua própria comida: a praia é mantida selvagem e a areia aberta tem pouca sombra. E cuidado com as ondas do mar aberto — são suaves, mas é swell de verdade.
@@ -105,7 +105,7 @@ Temos um ditado na pousada: *"se você não sabe o que fazer hoje, vá para Lope
 
 **Como chegar.** Do Abraão, pegue a **Estrada de Dois Rios** e simplesmente siga em frente — é toda a navegação que você precisa. É uma estrada larga de terra cravada na montanha, construída na época do presídio para levar funcionários e presos de caminhão e micro-ônibus. Não se assuste com os avisos abaixo: é larga e mais ou menos plana, chegando no máximo a 235 m — nada de escalada, e qualquer caminhante em forma razoável dá conta. Quando você chega, a comida é **caiçara** — os pescadores cozinham o que pescam; você come com os dois rios cor de refrigerante desaguando no mar dos dois lados e a mata avançando sobre as casas vazias atrás de você.
 
-> **O que ninguém te avisa: a volta.** A pé, Dois Rios é um dia *inteiro* — cerca de **2h30 cada trecho, algo como 5 horas de caminhada** no total. **Não existe barco com horário marcado de volta para o Abraão.** Às vezes aparece um barco informal, mas é caro — uns **R$150–R$200 por pessoa** (com sorte, várias pessoas dividindo, talvez ~R$100). E aquele suposto barco das **16h30** **não é garantido**: se não juntar dinheiro suficiente para o combustível, ele simplesmente não sai, mesmo com duas pessoas implorando. Então planeje voltar a pé e **saia de Dois Rios até as 15h30, no máximo** — uma hora antes da partida hipotética do barco — ou o escuro te pega na trilha.
+> **O que ninguém te avisa: a volta.** A pé, Dois Rios é um dia *inteiro* — cerca de **2h30 cada trecho, algo como 5 horas de caminhada** no total. **Não existe barco com horário marcado de volta para o Abraão.** Às vezes aparece um barco informal, mas é caro: uns **R$150–R$200 por pessoa**. Com sorte, com várias pessoas dividindo, talvez ~R$100. E aquele suposto barco das **16h30** **não é garantido**: se não juntar dinheiro suficiente para o combustível, ele simplesmente não sai, mesmo com duas pessoas implorando. Então planeje voltar a pé e **saia de Dois Rios até as 15h30, no máximo** — uma hora antes da partida hipotética do barco — ou o escuro te pega na trilha.
 >
 > **Um dia simples que funciona:** saia do Abraão por volta das **8h00** → chega ~**10h30** → algumas horas na praia e no museu → comece a voltar até as **15h30** → de volta no Abraão ~**18h00**, com luz do dia. Leve água e comida suficientes para o dia todo — não há onde reabastecer nem comprar no caminho.
 
@@ -115,7 +115,7 @@ Temos um ditado na pousada: *"se você não sabe o que fazer hoje, vá para Lope
 
 - **Não pegue "o atalho".** A antiga trilha indígena corre paralela à estrada de terra — uns 3,2 km mais curta, e tentadora justamente por isso — mas não é mais limpa, então está tomada pelo mato e praticamente intransitável. Fique na estrada larga e siga sempre em frente.
 - **Não conte com barco de volta.** Trate qualquer carona de volta como bônus, nunca como o seu plano (veja o quadro da volta acima).
-- **Não deixe para tarde.** Saia a pé até as 15h30 — mais tarde e você vai estar na trilha depois de escurecer, sem nenhum serviço e sem saída fácil.
+- **Não deixe para tarde.** Saia até as 15h30 — veja o quadro da volta.
 
 ## Feiticeira
 
@@ -127,14 +127,17 @@ No verão da Ilha Grande, a mata vira uma sauna. A temperatura pode chegar aos *
 
 **O trajeto, trecho a trecho.** Começa na **trilha T1**, na **entrada do Parque Estadual da Ilha Grande**, onde você vai avistar uma **guarita amarela** e a primeira bifurcação.
 
-| Trecho | O que você faz | ~Tempo |
-|---|---|---|
-| **1. Primeira bifurcação (na guarita)** | **À esquerda** = subida suave até o antigo **aqueduto**, passando pelas **ruínas do Lazareto** (um antigo hospital de quarentena do século XIX). (**À direita** segue no nível do mar até a **Praia Preta** e a **Praia do Galego** — um acréscimo opcional de praia, melhor na ida.) | — |
-| **2. O aqueduto** | O ponto de decisão natural: continuar ou voltar? Um bom lugar para parar e um lugar honesto para se comprometer. | — |
-| **3. A subida** | Uma única subida contínua até no máximo apenas **~160 m**, e depois uma descida de volta para quase o nível do mar. | — |
-| **4. Segunda bifurcação (perto do fim)** | **À esquerda**, sobe de novo até o estrondo frio da **Cachoeira da Feiticeira** — dá para mergulhar direto e nadar. Vale muito a pena. | — |
-| **5. Até a praia** | Volte à **T2** e siga para o **norte** até a **Praia de Feiticeira**. | — |
-| **6. Totais** | Até a praia com a cachoeira: **~1h40–2h** só na ida. Na volta sem ela: **~1h20–1h40**. | **moderada** |
+| Trecho | O que você faz |
+|---|---|
+| **1. Primeira bifurcação (na guarita)** | **À esquerda**: subida suave até o antigo **aqueduto**, passando pelas **ruínas do Lazareto** (um antigo hospital de quarentena do século XIX). |
+| **2. O aqueduto** | O ponto de decisão natural: continuar ou voltar? Um bom lugar para parar e um lugar honesto para se comprometer. |
+| **3. A subida** | Uma única subida contínua até no máximo apenas **~160 m**, e depois uma descida de volta para quase o nível do mar. |
+| **4. Segunda bifurcação (perto do fim)** | **À esquerda**, sobe de novo até o estrondo frio da **Cachoeira da Feiticeira** — dá para mergulhar direto e nadar. Vale muito a pena. |
+| **5. Até a praia** | Volte à **T2** e siga para o **norte** até a **Praia de Feiticeira**. |
+
+*Nota:* na primeira bifurcação, **à direita** o caminho segue no nível do mar até a **Praia Preta** e a **Praia do Galego** — um acréscimo opcional de praia, melhor na ida.
+
+**Totais:** até a praia com a cachoeira, **~1h40–2h** só na ida; na volta sem ela, **~1h20–1h40**.
 
 Você chega à **Praia de Feiticeira** suado da subida e com vontade de mar: uma enseada pequena e muito bonita, barcos balançando ao largo — e uma volta fácil.
 
@@ -178,13 +181,15 @@ Se você fizer **de dia**, saia entre 7h e 9h, percorra a Estrada de Dois Rios a
 
 Se você quer o **amanhecer**, a regra é esta: desde março de 2023 (Resolução Inea nº 273), ninguém pode entrar na trilha **das 17h às 7h** sem um guia de turismo ou condutor de visitantes **credenciado pelo Inea para atuar no Parque Estadual da Ilha Grande**. Não serve um guia qualquer de uma agência qualquer, e também não basta estar no CADASTUR: ele precisa constar da lista de credenciados do parque, disponível na sede do parque e no site do Inea. Cada guia pode levar no máximo 6 pessoas, e você vai assinar um termo de responsabilidade. Os guias credenciados são treinados especificamente para essa subida, e esse treinamento é justamente o ponto.
 
-> ⚠️ **Tudo o que você precisa antes de ir.**
->
-> - **Por que o guia é realmente necessário — isto não é jogada de venda.** São **12 bifurcações e cruzamentos** no caminho de subida que só os guias sabem ler. De dia dá para seguir o caminho mais pisado; à noite é muito difícil enxergar, e há muitos relatos de gente que se perdeu. E, se algo der errado, o número de emergência é o **193 (Corpo de Bombeiros)** — mas não conte com socorro rápido: você está em mata fechada, a horas de caminhada da vila. Subir sozinho no escuro é uma irresponsabilidade séria, e eu não vou recomendar.
-> - **Como achar um guia.** É fácil — procure no Google Maps ou no Instagram e fique com o mais bem avaliado; eu preferiria os guias mais antigos e experientes. Antes de pagar, confirme que ele é **credenciado pelo Inea** para o parque: estar no **CADASTUR** (o cadastro nacional de turismo) não basta para a subida noturna. Quase toda agência de Abraão vai te vender a subida — muitas vezes revendendo os mesmos guias — então resolva por conta própria em vez de depender da sua pousada. *E sim, nós, os locais, temos um favorito: não vou dizer o nome aqui — ele não me paga nada, e eu prefiro manter a sua confiança — mas as avaliações dele vão entregar quem é.*
-> - **Conte ao seu guia qualquer condição de saúde.** Se você tem **hipoglicemia, diabetes, tendência a crises de pânico** ou algo parecido, conte *antes* de sair para que ele fique de olho em você. Uma subida pesada às 2h da manhã não é hora de bancar o valente.
-> - **💰 Quanto custa.** Algo em torno de **R$230–R$380 por pessoa** para ser guiado ao amanhecer e cuidado no caminho — dinheiro muito bem gasto.
-> - **Leve bastões de trekking para a descida.** Todo mundo fica obcecado com a subida, mas é na descida que o seu peso se multiplica sobre os joelhos e tornozelos — e você chega nela ou depois de uma noite sem dormir ou depois de uma subida quente e ensolarada. A maior parte do risco do dia mora na descida, não na subida.
+### Antes de subir
+
+> ⚠️ **O aviso que importa.** Das **17h às 7h**, o guia credenciado pelo Inea é **obrigatório** — e, se algo der errado, o número de emergência é o **193 (Corpo de Bombeiros)**. Mas não conte com socorro rápido: você está em mata fechada, a horas de caminhada da vila. Subir sozinho no escuro é uma irresponsabilidade séria, e eu não vou recomendar.
+
+- **Por que o guia é realmente necessário — isto não é jogada de venda.** São **12 bifurcações e cruzamentos** no caminho de subida que só os guias sabem ler. De dia dá para seguir o caminho mais pisado; à noite é muito difícil enxergar, e há muitos relatos de gente que se perdeu.
+- **Como achar um guia.** É fácil — procure no Google Maps ou no Instagram e fique com o mais bem avaliado; eu preferiria os guias mais antigos e experientes. Antes de pagar, confirme que ele é **credenciado pelo Inea** para o parque: estar no **CADASTUR** (o cadastro nacional de turismo) não basta para a subida noturna. Quase toda agência de Abraão vai te vender a subida — muitas vezes revendendo os mesmos guias — então resolva por conta própria em vez de depender da sua pousada. *E sim, nós, os locais, temos um favorito: não vou dizer o nome aqui — ele não me paga nada, e eu prefiro manter a sua confiança — mas as avaliações dele vão entregar quem é.*
+- **Conte ao seu guia qualquer condição de saúde.** Se você tem **hipoglicemia, diabetes, tendência a crises de pânico** ou algo parecido, conte *antes* de sair para que ele fique de olho em você. Uma subida pesada às 2h da manhã não é hora de bancar o valente.
+- **💰 Quanto custa.** Algo em torno de **R$230–R$380 por pessoa** para ser guiado ao amanhecer e cuidado no caminho — dinheiro muito bem gasto.
+- **Leve bastões de trekking para a descida.** Todo mundo fica obcecado com a subida, mas é na descida que o seu peso se multiplica sobre os joelhos e tornozelos — e você chega nela ou depois de uma noite sem dormir ou depois de uma subida quente e ensolarada. A maior parte do risco do dia mora na descida, não na subida.
 
 Lá em cima, antes de as cores chegarem, faz frio e quase silêncio — só o vento, os primeiros pássaros acordando a floresta abaixo de você, e as pessoas que subiram com você.
 
@@ -232,7 +237,7 @@ Agora que você já conhece as cinco, aqui vai o jeito honesto e rápido de esco
 
 Ache a linha que mais soa como o seu dia e confira se o tempo e o esforço cabem para você.
 
-| Se você quer… | Faça a… | Tempo | Esforço |
+| Se você quer… | Faça a… | Tempo | Esforço e pontos de atenção |
 |---|---|---|---|
 | Algo curto e fácil — com crianças ou com os avós, ou a primeira trilha | **Circuito Histórico (T1)** — a história da ilha nas ruínas do Lazareto | ~1 h | Fácil, plana · crianças SIM |
 | *A* praia famosa — aquele cartão-postal turquesa, um dia inteiro de praia | **Lopes Mendes** — vá a pé por um lado e volte de barco pelo outro | ~meio dia | Moderada, caminhada + barco |

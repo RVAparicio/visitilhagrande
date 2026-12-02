@@ -4,13 +4,13 @@ description: "La guía de un local para hacer senderismo en Ilha Grande: los cin
 lang: "es"
 slug: "senderos-ilha-grande"
 translationKey: "trails"
-updatedDate: 2026-11-20
+updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "¿Hay que pagar para hacer los senderos en Ilha Grande?"
     a: "No. Los senderos son gratuitos. Cruzan el Parque Estadual da Ilha Grande (un área protegida): solo seguís los caminos señalizados, respetás la señalización y te llevás tu basura."
   - q: "¿Necesito guía?"
-    a: "En la mayoría de los senderos, no — están bien señalizados y se hacen por tu cuenta. La gran excepción es el Pico do Papagaio: la selva es densa y es fácil perderse, así que un guía local es muy recomendable. Ya hubo gente que necesitó ser rescatada ahí."
+    a: "En la mayoría de los senderos, no — están bien señalizados y se hacen por tu cuenta. La excepción es el Pico do Papagaio: de día se puede subir sin guía (aunque es muy recomendable); para la subida nocturna del amanecer, el guía acreditado por el INEA es obligatorio por ley. La selva es densa, es fácil perderse y ya hubo gente que necesitó ser rescatada ahí."
   - q: "¿Cuál es el mejor sendero para una primera visita?"
     a: "Lopes Mendes (por la playa de recompensa) y el Circuito Histórico T1 (fácil, lleno de historia) son los dos mejores puntos de partida. El Pico do Papagaio es solo para quien está en forma y bien preparado."
   - q: "¿Cómo están señalizados los senderos?"
@@ -21,23 +21,25 @@ faq:
 
 Ilha Grande es, ante todo, una isla de senderismo. No hay autos — solo una red de **senderos señalizados en la selva** (los senderos numerados 'T', de T1 a T16) que conectan Vila do Abraão con playas vacías, cascadas, ruinas del siglo XIX y un pico de 982 metros. Casi toda caminata empieza a pocos minutos del muelle de Abraão, y todas son **gratuitas**.
 
-Estos son los **cinco senderos que le recomendaría a cualquier huésped**, desde el paseo fácil en familia hasta la subida dura de un día entero. Para la mayoría no necesitás guía — solo agua, calzado decente y salir temprano. La única excepción real es el Pico do Papagaio, donde un guía local es muy recomendable.
+Estos son los **cinco senderos que le recomendaría a cualquier huésped**, desde el paseo fácil en familia hasta la subida dura de un día entero. Para la mayoría no necesitás guía — solo agua, calzado decente y salir temprano. La única excepción real es el Pico do Papagaio: de día un guía local es muy recomendable; para la subida nocturna del amanecer, es obligatorio por ley.
 
 ## Los cinco senderos de un vistazo
 
-| Sendero | Distancia | Tiempo | Dificultad | Por qué ir | Mapa |
+| Sendero | Distancia | Tiempo de caminata | Dificultad | Por qué ir | Mapa |
 |---|---|---|---|---|---|
-| **Lopes Mendes** (T10 + T11) | ~7,2 km | 2h30–3h15 | Moderada–Difícil | La playa icónica de la isla | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abrao-x-lopes-mendes-192228271) |
-| **Dois Rios** (T14) | ~7 km | ~2,5 h | Moderada | Historia + una playa salvaje | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abraao-x-dois-rios-100261143) |
+| **Lopes Mendes** (T10 + T11) | ~7,2 km solo ida | 2h30–3h15 solo ida · 5–6 h ida y vuelta | Moderada–Difícil | La playa icónica de la isla | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abrao-x-lopes-mendes-192228271) |
+| **Dois Rios** (T14) | ~7,2 km solo ida | ~2h30 solo ida · ~5 h ida y vuelta | Moderada | Historia + una playa salvaje | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abraao-x-dois-rios-100261143) |
 | **Feiticeira** (T1 + T2) | ~6,4 km | 90 min–2 h | Moderada | Ruinas, cascada, playa | [Wikiloc](https://www.wikiloc.com/hiking-trails/vila-do-abraao-x-cachoeira-feiticeira-x-praia-da-feiticeira-96855064) |
-| **Pico do Papagaio** (T13) | ~12 km ida/vuelta | 6–8 h | Difícil (¡guía!) | La gran vista de la cima | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/ilha-grande-rj-abraao-x-pico-do-papagaio-x-abraao-175144779) |
+| **Pico do Papagaio** (T13) | ~12 km ida y vuelta | 5–7 h ida y vuelta (más la cima) | Difícil (¡guía!) | La gran vista de la cima | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/ilha-grande-rj-abraao-x-pico-do-papagaio-x-abraao-175144779) |
 | **Circuito Histórico** (T1) | ~1,8–3 km | 1–2 h | Fácil–Moderada | Historia, fácil, familia | [Wikiloc](https://pt.wikiloc.com/trilhas-trekking/abraao-x-praia-preta-x-ruinas-186822608) |
 
-## Antes de ir: seguridad y qué llevar
+*Para comparar filas, mirá la base de cada celda: **solo ida** es un solo tramo — si volvés a pie, contá el doble; **ida y vuelta** y **circuito completo** ya son el recorrido entero.*
+
+## Antes de ir: lo práctico
 
 Los senderos son maravillosos, pero sigue siendo selva atlántica de verdad — y la isla tiene un par de mañas honestas que conviene conocer antes de salir. Nada de esto es para preocuparte: Ilha Grande es uno de los lugares más tranquilos que conozco. Es solo lo que te contaría un anfitrión mientras desayunás.
 
-**En el sendero.**
+### En el sendero
 
 - **Salí temprano** — antes de las 8h–10h. Evitás el calor, la lluvia de la tarde y el riesgo de terminar de noche.
 - **Llevá al menos 2 litros de agua** por persona. La mayoría de los senderos no tiene agua potable.
@@ -45,30 +47,27 @@ Los senderos son maravillosos, pero sigue siendo selva atlántica de verdad — 
 - **Revisá el pronóstico** antes de salir y avisale a alguien tu recorrido.
 - **Respetá la señalización** y no te salgas del sendero marcado — así es como la gente se pierde.
 
-**Salud y bichos.**
+### Salud y bichos
 
-- **Llevá repelente y protector solar, y reaplicá los dos.** Acá hay mosquitos de sobra, pero la buena noticia es mayor: **no hay enfermedades endémicas ni brotes activos** — las picaduras son una molestia, no un peligro. El protector importa porque las playas abiertas y las cimas te dan muy poca sombra.
+**Llevá repelente y protector solar, y reaplicá los dos.** Acá hay mosquitos de sobra, pero la buena noticia es mayor: **no hay enfermedades endémicas ni brotes activos** — las picaduras son una molestia, no un peligro. El protector importa porque las playas abiertas y las cimas te dan muy poca sombra.
 
-**Plata.**
+### Dinero
 
 - **En la isla no hay cajeros automáticos** — y cambiar moneda extranjera acá es un mal negocio, así que resolvé en el continente el efectivo que quieras tener antes de cruzar.
-- **No hace falta que raciones efectivo para la vuelta.** El barco de regreso desde Lopes Mendes, por ejemplo, **acepta tarjeta** — y si allá afuera no hay señal de celular (casi nunca la hay), igual te embarcan y te cobran de vuelta en Abraão, donde la señal anda bien.
+- **No hace falta que raciones efectivo para la vuelta.** El barco de regreso desde Lopes Mendes, por ejemplo, **acepta tarjeta**. Y si allá afuera no hay señal de celular (casi nunca la hay), igual te embarcan y te cobran de vuelta en Abraão, donde la señal anda bien.
 - **Ponele un límite diario a la tarjeta si querés** — nunca está de más en cualquier parte de Brasil. Más allá de eso, quedate tranquilo: la isla es tranquilísima, sin estafas, sin robos, sin asaltos.
 
-**Pagá la Taxa Viva (la tasa de visitante de Angra) — no la esquives.**
+> ⛵ **¿Vas a reservar un paseo en barco?** Dos reglas de oro. **Comprá dentro de una agencia física y firmá ahí** — nunca por un número de teléfono que te pasan en la calle: si algo sale mal con un trato callejero, nadie se hace responsable (te prometen un barco grande y terminás en uno chico). Y **pedí que te confirmen qué tipo de barco te va a llevar**: un taxi-boat (todos son el casco ágil "CF") sirve para un trayecto corto, pero para un paseo de día entero en serio o la **Volta à Ilha**, pagá un poco más por una **lancha** más grande y estable. Toda la diferencia está en la sección de paseos en barco de la [guía de playas](/es/playas-ilha-grande/).
 
-No caigas en la tentación de saltarte la tasa embarcando o desembarcando en puntos clandestinos: un problema legal te cuesta muchísimo más que una tasa de unos 8 euros. Todos los detalles (precio, código QR, quién está exento) están en la [FAQ práctica](/es/info-practica-ilha-grande/).
+### La Taxa Viva (la tasa de visitante de Angra), hoy suspendida
 
-**Reservar un paseo en barco.**
+La tasa no se está cobrando: el cobro se suspendió el 10 de noviembre de 2026 y no hay fecha de retorno, así que por ahora no tenés nada que pagar ni ningún QR que guardar — y desconfiá de quien te la quiera cobrar. Los detalles y novedades están en la [FAQ práctica](/es/info-practica-ilha-grande/).
 
-- **Comprá dentro de una agencia física y firmá ahí** — nunca por un número de teléfono que te pasan en la calle. Si algo sale mal con un trato callejero, nadie se hace responsable: te prometen un barco grande y terminás en uno chico.
-- **Preguntá siempre qué tipo de barco te va a llevar, y que te lo confirmen.** Como regla general: un taxi-boat (todos son el casco ágil "CF") sirve para un trayecto corto, pero para un paseo de día entero en serio o la **Volta à Ilha**, pagá un poco más por una **lancha** más grande y estable. Toda la diferencia está en la sección de paseos en barco de la [guía de playas](/es/playas-ilha-grande/).
-
-**Un punto de orgullo local.**
+### Un punto de orgullo local
 
 Brasil es uno de los países más hermosamente diversos del planeta — la mayoría de los brasileños son negros o mestizos — y acá en la isla conviven en paz personas de todo origen. Vení con esa misma apertura y te van a recibir como de la familia. Y esa armonía está protegida por la ley: el racismo es un delito serio en Brasil — el mismo tipo de aviso que te daría sobre cualquier otra ley del lugar — así que este es un sitio donde cada quien es libre de ser, simplemente, quien es.
 
-**Reglas de la reserva — qué evitar.**
+### Reglas de la reserva
 
 Esta es una reserva ecológica estricta, y vas a ver carteles por todos lados. En las playas está terminantemente prohibido **hacer fuego, asados, vender u ofrecer servicios**, y el mal comportamiento se castiga por ley igual que en cualquier parte. Para casi todos los visitantes esto ni se nota: la gente acá es tranquila y de bajo perfil — este no es un destino de fiesta, ni de yates, ni de descontrol. Respetá las reglas y la reserva te va a cuidar a vos.
 
@@ -89,6 +88,7 @@ Tenemos un dicho en la pousada: *"si no sabés qué hacer hoy, andá a Lopes Men
 ### Qué evitar
 
 - **No subestimes la ida y vuelta a pie de día entero.** De los dos lados son cinco a seis horas de sendero antes de cualquier rato de playa. A menos que quieras la caminata larga, caminá para un lado y tomá un barco para el otro.
+- **No salgas sin la pulsera oficial de regreso.** Es la que hace que el barco te pase a buscar — pedila antes de arrancar; sin ella, la vuelta es caminando.
 - **No te pierdas el último barco.** Salí temprano para llegar a la playa con margen — si entrás a pie y perdés el barco de la vuelta, te volvés caminando, y la selva oscurece rápido.
 - **No te tomes el sendero a la ligera después de la lluvia.** Resbala — bajá el ritmo, sobre todo en las bajadas.
 - **No llegues con las manos vacías.** Llevá al menos 2 litros de agua por persona y tu propia comida: la playa se mantiene salvaje y la arena abierta tiene poca sombra. Y ojo con las olas del mar abierto — suaves, pero es swell de verdad.
@@ -105,7 +105,7 @@ Es, además, un sitio con un pasado fuera de lo común. **Una plantación de caf
 
 **Cómo llegar.** Desde Abraão tomás la **Estrada de Dois Rios** y simplemente seguís derecho — esa es toda la navegación. Es un camino ancho de ripio tallado en la montaña, construido en la época de la prisión para mover personal y presos en camión y minibús. No te asustes con las advertencias de abajo: es ancho y bastante plano, con un máximo de apenas 235 m — nada de trepar, y cualquier caminante en forma razonable lo hace. Cuando llegás, la comida es **caiçara** — los pescadores cocinan lo que pescan; comés con los dos ríos color cola desembocando en el mar a cada lado y la selva avanzando sobre las casas vacías a tus espaldas.
 
-> **Lo que nadie te advierte: la vuelta.** A pie, Dois Rios es un día *entero* — unas **2h30 cada tramo, cerca de 5 horas de caminata** en total. **No hay barco con horario de vuelta a Abraão.** A veces sale un barco informal, pero es caro — alrededor de **R$150–R$200 por persona** (con suerte, dividiendo entre varios, quizás ~R$100). Y ese barco nominal de las **~16:30** **no está garantizado**: si no junta plata suficiente para el combustible, simplemente no sale, aunque dos personas le rueguen. Así que planeá volver a pie y **salí de Dois Rios a las 15:30 a más tardar** — una hora antes de la supuesta salida del barco — o la oscuridad te agarra en el sendero.
+> **Lo que nadie te advierte: la vuelta.** A pie, Dois Rios es un día *entero* — unas **2h30 cada tramo, cerca de 5 horas de caminata** en total. **No hay barco con horario de vuelta a Abraão.** A veces sale un barco informal, pero es caro: alrededor de **R$150–R$200 por persona**. Con suerte, dividiendo entre varios, quizás ~R$100. Y ese barco nominal de las **~16:30** **no está garantizado**: si no junta plata suficiente para el combustible, simplemente no sale, aunque dos personas le rueguen. Así que planeá volver a pie y **salí de Dois Rios a las 15:30 a más tardar** — una hora antes de la supuesta salida del barco — o la oscuridad te agarra en el sendero.
 >
 > **Un día simple que funciona:** salí de Abraão a las **8:00** → llegás ~**10:30** → unas horas en la playa y en el museo → empezá a volver a las **15:30** → de regreso en Abraão ~**18:00**, con luz de día. Llevá agua y comida suficientes para todo el día — no hay dónde reabastecerse ni comprar en el camino.
 
@@ -115,7 +115,7 @@ Es, además, un sitio con un pasado fuera de lo común. **Una plantación de caf
 
 - **No tomes "el atajo".** El sendero indígena original corre paralelo al camino de ripio — unos 3,2 km más corto, y tentador justamente por eso — pero ya no se limpia, así que está tapado de vegetación y es prácticamente intransitable. Quedate en el camino ancho y seguí derecho.
 - **No cuentes con un barco de vuelta.** Tomá cualquier vuelta en barco como un extra, nunca como tu plan (ver el recuadro de la vuelta arriba).
-- **No te demores.** Salí a pie antes de las 15:30 — más tarde y vas a estar en el sendero después del anochecer, sin servicios y sin una salida fácil.
+- **No te demores.** Salí a las 15:30 — ver el recuadro de la vuelta.
 
 ## Feiticeira
 
@@ -127,14 +127,17 @@ En un verano de Ilha Grande la selva se vuelve un sauna. La temperatura puede ro
 
 **El recorrido, tramo a tramo.** Arranca en el **sendero T1**, en la **entrada del Parque Estadual de Ilha Grande**, donde vas a ver una **caseta amarilla de guardaparques** (*guarita amarela*) y la primera bifurcación.
 
-| Tramo | Qué hacés | ~Tiempo |
-|---|---|---|
-| **1. Primera bifurcación (en la caseta)** | **A la izquierda** = subida suave hasta el viejo **acueducto**, pasando por las **ruinas del Lazareto** (un viejo hospital de cuarentena del siglo XIX). (**A la derecha** se queda a nivel del mar hacia la **Praia Preta** y la **Praia do Galego** — un agregado de playa opcional, mejor a la ida.) | — |
-| **2. El acueducto** | El punto natural de decisión: ¿seguir o volver? Un buen lugar para parar, y un lugar honesto para comprometerte. | — |
-| **3. La subida** | Una única subida sostenida hasta un máximo de apenas **~160 m**, y después un descenso de vuelta casi al nivel del mar. | — |
-| **4. Segunda bifurcación (cerca del final)** | **A la izquierda**, subís de nuevo hasta el rugido frío de la **Cachoeira da Feiticeira** — tirate directo y nadá. Vale enormemente la pena. | — |
-| **5. Hasta la playa** | Volvé al **T2** y andá hacia el **norte**, a la **Praia de Feiticeira**. | — |
-| **6. Totales** | Hasta la playa con la cascada: **~1h40–2h** de ida. La vuelta sin ella: **~1h20–1h40**. | **moderada** |
+| Tramo | Qué hacés |
+|---|---|
+| **1. Primera bifurcación (en la caseta)** | **A la izquierda**: subida suave hasta el viejo **acueducto**, pasando por las **ruinas del Lazareto** (un viejo hospital de cuarentena del siglo XIX). |
+| **2. El acueducto** | El punto natural de decisión: ¿seguir o volver? Un buen lugar para parar, y un lugar honesto para comprometerte. |
+| **3. La subida** | Una única subida sostenida hasta un máximo de apenas **~160 m**, y después un descenso de vuelta casi al nivel del mar. |
+| **4. Segunda bifurcación (cerca del final)** | **A la izquierda**, subís de nuevo hasta el rugido frío de la **Cachoeira da Feiticeira** — tirate directo y nadá. Vale enormemente la pena. |
+| **5. Hasta la playa** | Volvé al **T2** y andá hacia el **norte**, a la **Praia de Feiticeira**. |
+
+*Nota:* en la primera bifurcación, **a la derecha** el camino se queda a nivel del mar hacia la **Praia Preta** y la **Praia do Galego** — un agregado de playa opcional, mejor a la ida.
+
+**Totales:** hasta la playa con la cascada, **~1h40–2h** de ida; la vuelta sin la cascada, **~1h20–1h40**.
 
 Llegás a la **Praia de Feiticeira** transpirado de la subida y con ganas de mar: una caleta chiquita y muy linda, los barcos meciéndose mar adentro — y una vuelta fácil.
 
@@ -178,13 +181,15 @@ Si lo hacés **de día**, salí entre las 7 y las 9 h, caminá la Estrada Dois R
 
 Si querés el **amanecer**, la regla es esta: desde marzo de 2023 (Resolución INEA n.º 273), nadie puede entrar al sendero **entre las 17:00 y las 07:00** sin un guía de turismo o conductor de visitantes **acreditado por el INEA para el Parque Estadual da Ilha Grande**. No sirve cualquier guía de cualquier agencia, y tampoco alcanza con que figure en CADASTUR: tiene que estar en la lista de acreditados del parque, que se consulta en la sede del parque y en el sitio del INEA. Cada guía puede llevar como máximo 6 personas, y vas a firmar un término de responsabilidad. Los guías acreditados están específicamente entrenados para esta subida, y ese entrenamiento es justamente el punto.
 
-> ⚠️ **Todo lo que necesitás antes de ir.**
->
-> - **Por qué un guía es realmente necesario — esto no es para venderte nada.** Hay **12 bifurcaciones y cruces** en la subida que solo los guías saben leer. De día podés seguir el camino más pisado; de noche se ve muy poco, y hay muchos reportes de gente que se perdió. Y si algo sale mal, el número de emergencias es el **193 (Bomberos)** — pero no cuentes con que la ayuda llegue rápido: estás en selva cerrada, a horas de caminata del pueblo. Subir solo en la oscuridad es una irresponsabilidad seria, y no te lo voy a recomendar.
-> - **Cómo encontrar un guía.** Es fácil — buscá en Google Maps o Instagram y quedate con el de mejores reseñas; yo me inclinaría por los guías más veteranos y con experiencia. Antes de pagar, confirmá que esté **acreditado por el INEA** para el parque: figurar en **CADASTUR** (el registro nacional de turismo) no alcanza para la subida nocturna. Casi cualquier agencia de Abraão te va a vender la subida — muchas veces revendiendo a los mismos guías — así que gestionalo vos en vez de depender de tu alojamiento. *Y sí, los locales tenemos un favorito: no lo voy a nombrar acá — no me paga un peso, y prefiero cuidar tu confianza — pero sus reseñas lo van a delatar.*
-> - **Contale a tu guía cualquier condición médica.** Si tenés **hipoglucemia, diabetes, tendencia a ataques de pánico** o algo parecido, decíselo *antes* de salir para que pueda estar atento a vos. Una subida dura a las 2 de la madrugada no es lugar para hacerse el valiente.
-> - **💰 Cuánto cuesta.** Alrededor de **R$230–R$380 por persona** para que te guíen al amanecer y te cuiden en el camino — plata muy bien gastada.
-> - **Llevá bastones de trekking para la bajada.** Todo el mundo se obsesiona con la subida, pero es bajando cuando tu peso se multiplica sobre rodillas y tobillos — y llegás a ese momento o después de una noche sin dormir o después de una subida calurosa bajo el sol. La mayor parte del riesgo del día vive en la bajada, no en la subida.
+### Antes de subir
+
+> ⚠️ **La advertencia que importa.** Entre las **17:00 y las 07:00**, el guía acreditado por el INEA es **obligatorio** — y si algo sale mal, el número de emergencias es el **193 (Bomberos)**. Pero no cuentes con que la ayuda llegue rápido: estás en selva cerrada, a horas de caminata del pueblo. Subir solo en la oscuridad es una irresponsabilidad seria, y no te lo voy a recomendar.
+
+- **Por qué un guía es realmente necesario — esto no es para venderte nada.** Hay **12 bifurcaciones y cruces** en la subida que solo los guías saben leer. De día podés seguir el camino más pisado; de noche se ve muy poco, y hay muchos reportes de gente que se perdió.
+- **Cómo encontrar un guía.** Es fácil — buscá en Google Maps o Instagram y quedate con el de mejores reseñas; yo me inclinaría por los guías más veteranos y con experiencia. Antes de pagar, confirmá que esté **acreditado por el INEA** para el parque: figurar en **CADASTUR** (el registro nacional de turismo) no alcanza para la subida nocturna. Casi cualquier agencia de Abraão te va a vender la subida — muchas veces revendiendo a los mismos guías — así que gestionalo vos en vez de depender de tu alojamiento. *Y sí, los locales tenemos un favorito: no lo voy a nombrar acá — no me paga un peso, y prefiero cuidar tu confianza — pero sus reseñas lo van a delatar.*
+- **Contale a tu guía cualquier condición médica.** Si tenés **hipoglucemia, diabetes, tendencia a ataques de pánico** o algo parecido, decíselo *antes* de salir para que pueda estar atento a vos. Una subida dura a las 2 de la madrugada no es lugar para hacerse el valiente.
+- **💰 Cuánto cuesta.** Alrededor de **R$230–R$380 por persona** para que te guíen al amanecer y te cuiden en el camino — plata muy bien gastada.
+- **Llevá bastones de trekking para la bajada.** Todo el mundo se obsesiona con la subida, pero es bajando cuando tu peso se multiplica sobre rodillas y tobillos — y llegás a ese momento o después de una noche sin dormir o después de una subida calurosa bajo el sol. La mayor parte del riesgo del día vive en la bajada, no en la subida.
 
 Arriba, antes de que lleguen los colores, hace frío y hay casi silencio — solo el viento, los primeros pájaros despertando el bosque debajo tuyo, y la gente que subió con vos.
 
@@ -232,7 +237,7 @@ Ya conociste los cinco — así que acá va la forma honesta y rápida de elegir
 
 Encontrá la fila que más se parezca a tu día y fijate si el tiempo y el esfuerzo te cierran.
 
-| Si querés… | Caminá el… | Tiempo | Esfuerzo |
+| Si querés… | Caminá el… | Tiempo | Esfuerzo y ojo con |
 |---|---|---|---|
 | Algo corto y fácil — con chicos o abuelos, o tu primera caminata | **Circuito Histórico (T1)** — la historia de la isla en las ruinas del Lazareto | ~1 h | Fácil, llano · chicos SÍ |
 | *La* playa famosa — esa postal turquesa, un gran día de playa | **Lopes Mendes** — caminá la ida y volvé en barco | ~medio día | Moderada, caminata + barco |

@@ -8,7 +8,7 @@ updatedDate: 2026-07-13
 author: "Ricardo Aparicio"
 faq:
   - q: "Comment aller de Rio de Janeiro à Ilha Grande ?"
-    a: "On rejoint la côte, puis on traverse en bateau : l'île n'a ni voitures, ni ponts, ni aéroport, et tout le monde débarque au même endroit, le quai de Vila do Abraão. Le plus simple depuis Rio est un transfert partagé (une navette par la route puis une vedette), porte à quai, en 3,5 à 4,5 heures environ. Le moins cher : le bus Costa Verde depuis la gare routière Novo Rio jusqu'à Conceição de Jacareí ou Angra dos Reis, puis une vedette."
+    a: "On rejoint la côte, puis on traverse en bateau : l'île n'a ni voitures, ni ponts, ni aéroport, et tout le monde débarque au même endroit, le quai de Vila do Abraão. Le plus simple depuis Rio est un transfert partagé (une navette par la route puis une vedette), porte à quai, en 3 heures environ en basse saison (3h30 à 4 h en haute). Le moins cher : le bus Costa Verde depuis la gare routière Novo Rio jusqu'à Conceição de Jacareí ou Angra dos Reis, puis une vedette."
   - q: "Faut-il payer par carte ou emporter des espèces au Brésil ?"
     a: "Au Brésil, le Pix (le virement bancaire instantané) est roi et souvent le moyen le moins cher. Si vous payez par carte, demandez à être débité en réais, pas dans votre monnaie : la « conversion dynamique » ajoute un mauvais taux par-dessus les frais de votre banque. Il n'y a ni distributeur ni bureau de change sur l'île : emportez quelques réais en espèces avant de traverser."
   - q: "Combien de nuits rester à Ilha Grande ?"
@@ -25,18 +25,20 @@ Si vous préparez votre trajet **de Rio de Janeiro à Ilha Grande**, ce guide es
 
 Une chose à comprendre avant de réserver quoi que ce soit : **Ilha Grande ne ressemble à aucune autre destination du Brésil.** Ce n'est pas Rio, ce n'est pas une plage où l'on se pose en descendant de l'avion, et ce n'est pas un resort dont on pousse la porte. C'est une île **isolée** : ni voitures, ni ponts, ni aéroport — ici, tout se déplace **à pied ou en bateau**.
 
-Concrètement, cela veut dire deux choses. D'abord, vous ferez **forcément** une correspondance pour arriver. Ensuite, il y aura **forcément** une journée qui « se perd » : une journée de mauvais temps enfermé, ou une sortie annulée parce que la mer ne le permet pas. À Rio, vous restez sept jours et vous passez sept jours à Rio, point. Ici, le rythme est autre — et c'est justement tout l'intérêt. C'est pourquoi la première chose à régler n'est ni le vol ni l'hôtel, mais **le nombre de nuits que vous accordez à l'île** (indice : plus que vous ne le pensez).
+Concrètement, cela veut dire deux choses. D'abord, vous ferez **forcément** une correspondance pour arriver. Ensuite, il y aura **forcément** une journée qui « se perd » : une journée de mauvais temps enfermé, ou une sortie annulée parce que la mer ne le permet pas. À Rio, vous restez sept jours et vous passez sept jours à Rio, point. Ici, le rythme est autre — et c'est justement tout l'intérêt. C'est pourquoi la première chose à régler n'est ni le vol ni l'hôtel, mais **le nombre de nuits que vous accordez à l'île** (indice : cinq au minimum — le pourquoi un peu plus bas).
 
 ## Aller de Rio à Ilha Grande
 
-La plupart des voyageurs internationaux atterrissent à **Rio de Janeiro** (aéroport de Galeão, GIG) : c'est votre porte d'entrée. De là, on rejoint la côte et l'on **traverse en bateau**, pour débarquer au quai de **Vila do Abraão**. Le détail qui change le voyage, c'est qu'il se joue **différemment à l'aller et au retour**.
+La plupart des voyageurs internationaux atterrissent à **Rio de Janeiro** (aéroport de Galeão, GIG) : c'est votre porte d'entrée. De là, on rejoint la côte et l'on **traverse en bateau**, pour débarquer au quai de **Vila do Abraão**. Le détail qui change le voyage, c'est qu'il se joue **différemment à l'aller et au retour**. Les chiffres ci-dessous valent pour l'**aller (Rio → île)** :
 
-| Trajet (aller) | Le meilleur choix | Prix indicatif |
+| Votre groupe | Le meilleur choix | Prix indicatif par personne |
 |---|---|---|
-| **En couple** | Transfert partagé, porte à quai | ~200 R$ / personne |
-| **À trois ou plus** | Uber jusqu'au quai de Conceição de Jacareí + vedette | ~230 R$ la voiture + vedette |
+| **En couple** | Transfert partagé, porte à quai | ~200 R$ |
+| **À trois ou plus** | Uber jusqu'au quai de Conceição de Jacareí + vedette | ≈ 58–77 R$ (voiture à ~230 R$ divisée par 3 ou 4) + vedette |
 
-> Les prix sont indicatifs et varient selon la saison — à prendre comme repère, pas comme budget.
+> Les prix sont indicatifs et varient selon la saison — à prendre comme repère, pas comme budget. Le prix des vedettes, avec horaires et ports, figure dans le guide principal en lien plus bas.
+
+**De porte à quai, comptez ~3 heures en basse saison (3h30–4 h en haute) pour l’aller.**
 
 À l'**aller**, pour un couple, le transfert porte à quai vous évite d'y penser. À trois ou plus, Rio ne manque pas d'Uber : il revient souvent mieux de descendre jusqu'au quai de Conceição de Jacareí et d'y prendre la vedette. Une astuce : indiquez bien le quai exact et l'itinéraire dans l'appli, pour que personne ne vous surfacture « parce que la destination était ailleurs ».
 
