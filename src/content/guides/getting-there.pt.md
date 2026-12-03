@@ -153,7 +153,7 @@ Por que tão pouco? Porque isso aqui não é travessia de oceano aberto: a ilha 
 
 > ✈️ **Voando de São Paulo para o Rio para pegar o transfer?** A margem que importa é a do voo, não a do mar: se o voo da manhã atrasar, você perde a janela do transfer e dorme no Rio. Chegue com folga — ou resolva tudo com o ônibus noturno, que já te deixa em Angra de manhã cedo.
 
-> 🌧️ **A honestidade completa:** se você vem por 3 dias e a previsão anuncia temporal para todos eles, pense duas vezes. Sem passeio de barco e com chuva, a ilha rende pouco. Melhor mudar a data se puder — a ilha não vai a lugar nenhum.
+> 🌧️ **A honestidade completa:** se você vem por 3 dias e a previsão anuncia temporal para todos eles, pense duas vezes. Sem [passeio de barco](/pt/passeios-de-barco-ilha-grande/) e com chuva, a ilha rende pouco. Melhor mudar a data se puder — a ilha não vai a lugar nenhum.
 
 ## Algumas dicas de quem mora aqui que poupam dor de cabeça
 

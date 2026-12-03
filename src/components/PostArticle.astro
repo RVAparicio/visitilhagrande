@@ -1,0 +1,169 @@
+---
+// Plantilla de las ENTRADAS del blog (colección posts):
+// migas → etiqueta → H1 → autor → hero ancho → ficha rápida (montada sobre el
+// borde de la foto) → índice (columna lateral en escritorio ancho) → texto →
+// caja de autor → relacionados (3) → volver al hub principal.
+// El color del tipo (playa / sendero / paseo) llega por data-kind (costa.css).
+// Sin foto: cabecera tipográfica sobre el tinte del tipo, cortada por la costa.
+import { render } from 'astro:content';
+import { Image, getImage } from 'astro:assets';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AuthorBox from './AuthorBox.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import Byline from './Byline.astro';
+import Toc from './Toc.astro';
+import Faq from './Faq.astro';
+import PostCard from './PostCard.astro';
+import PostCards from './PostCards.astro';
+import Coast from './Coast.astro';
+import avatar from '../assets/richard-avatar.jpg';
+import { findPost, getAlternates, hubLink, kindLabel, type Post } from '../lib/content';
+import { breadcrumbSchema } from '../lib/schema';
+import { localizedPath } from '../i18n/config';
+import { routes } from '../i18n/routes';
+import { t, tf } from '../i18n/ui';
+
+interface Props {
+  entry: Post;
+  posts: Post[];
+}
+const { entry, posts } = Astro.props;
+const { data } = entry;
+const { Content, headings } = await render(entry);
+const site = Astro.site!;
+const lang = data.lang;
+
+const alternates = getAlternates(posts, data.translationKey);
+const canonical = new URL(localizedPath(lang, data.slug), site).href;
+const homeUrl = new URL(localizedPath(lang, ''), site).href;
+const hub = hubLink(data.hubs[0], lang);
+const hubUrl = new URL(hub.href, site).href;
+const aboutUrl = new URL(localizedPath(lang, routes.about[lang]), site).href;
+
+// Imagen social 1200×630 recortada de la hero; sin hero, la postal del hub.
+const OG_BY_HUB = { beaches: '/og/beaches.jpg', trails: '/og/trails.jpg' } as const;
+const og = data.hero
+  ? (await getImage({ src: data.hero, width: 1200, height: 630, fit: 'cover', format: 'jpg' })).src
+  : OG_BY_HUB[data.hubs[0]];
+const ogUrl = new URL(og, site).href;
+
+// Avatar chico para los «consejos de local» del cuerpo (rehype-blog.mjs los marca).
+const avatarSrc = (await getImage({ src: avatar, width: 96, height: 96, fit: 'cover', format: 'webp' })).src;
+
+const related = data.related
+  .map((k) => findPost(posts, k, lang))
+  .filter((p) => p !== undefined && p.id !== entry.id)
+  .slice(0, 3) as Post[];
+
+const schemas: object[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: data.title,
+    description: data.description,
+    image: [ogUrl],
+    author: { '@type': 'Person', name: data.author, url: aboutUrl },
+    publisher: { '@id': `${site.origin}/#organization` },
+    inLanguage: lang,
+    datePublished: data.publishedDate.toISOString(),
+    dateModified: data.updatedDate.toISOString(),
+    mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+  },
+  breadcrumbSchema([
+    { name: t(lang, 'nav_home'), url: homeUrl },
+    { name: hub.label, url: hubUrl },
+    { name: data.title, url: canonical },
+  ]),
+];
+if (data.faq && data.faq.length > 0) {
+  schemas.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: data.faq.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
+  });
+}
+---
+<BaseLayout
+  lang={lang}
+  title={data.title}
+  description={data.description}
+  path={data.slug}
+  alternates={alternates}
+  extraSchemas={schemas}
+  ogImage={og}
+  ogType="article"
+>
+  <article class="article article--post" data-kind={data.kind} style={`--avatar: url(${avatarSrc})`}>
+    <div class="read-progress" aria-hidden="true"></div>
+    <div class:list={[{ 'post-band': !data.hero }]}>
+      <header class="article__head">
+        <Breadcrumbs
+          lang={lang}
+          items={[
+            { label: t(lang, 'nav_home'), href: localizedPath(lang, '') },
+            { label: hub.label, href: hub.href },
+            { label: data.title },
+          ]}
+        />
+        <p class="tag">{kindLabel(entry)}</p>
+        <h1>{data.title}</h1>
+        <Byline lang={lang} author={data.author} updated={data.updatedDate} />
+      </header>
+      {!data.hero && <Coast class="post-band__coast" />}
+    </div>
+
+    {data.hero && (
+      <figure class="post-hero">
+        <Image
+          src={data.hero}
+          alt={data.heroAlt ?? ''}
+          widths={[640, 960, 1280, 1600, 1920]}
+          sizes="(min-width: 84rem) 81rem, 100vw"
+          loading="eager"
+          fetchpriority="high"
+          style={`view-transition-name: vt-${data.translationKey}`}
+        />
+      </figure>
+    )}
+
+    <dl class:list={['facts', 'post-facts', { 'post-facts--plain': !data.hero }]} aria-label={t(lang, 'facts_title')}>
+      {data.facts.map((f) => (
+        <div class="facts__item"><dt>{f.label}</dt><dd>{f.value}</dd></div>
+      ))}
+    </dl>
+
+    <div class="post-layout">
+      <div class="post-layout__toc">
+        <Toc lang={lang} headings={headings} />
+      </div>
+      <div class="prose post-body">
+        <Content components={{ PostCards }} />
+      </div>
+    </div>
+  </article>
+
+  <div class="prose prose--after" data-kind={data.kind}>
+    <AuthorBox lang={lang} author={data.author} />
+    <Faq lang={lang} items={data.faq} />
+  </div>
+
+  {related.length > 0 && (
+    <section class="related" aria-labelledby="related-title">
+      <Coast class="related__coast" fill="var(--c-voice)" flip />
+      <div class="container">
+        <h2 id="related-title">{t(lang, 'related_title')}</h2>
+        <div class="card-grid">
+          {related.map((p) => <PostCard post={p} vt class="reveal" />)}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <p class="back-to-hub">
+    <a href={hub.href}><span aria-hidden="true">←</span> {tf(lang, 'back_to_hub', hub.label)}</a>
+  </p>
+</BaseLayout>

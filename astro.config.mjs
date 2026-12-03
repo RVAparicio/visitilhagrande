@@ -2,12 +2,20 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
+import rehypeBlog from './src/lib/rehype-blog.mjs';
+import { sitemapAlternates } from './src/lib/sitemap-alternates.mjs';
+
+const SITE = 'https://visitilhagrande.com';
+
+// Versiones por idioma de cada URL, agrupadas por translationKey (no por path:
+// los slugs cambian entre idiomas, ej. /ilha-grande-beaches/ ↔ /es/playas-ilha-grande/).
+const alternates = sitemapAlternates(SITE);
 
 // https://astro.build/config
 export default defineConfig({
   // Dominio final del sitio. Se usa para generar URLs absolutas
   // en el sitemap, el hreflang y los datos estructurados (JSON-LD).
-  site: 'https://visitilhagrande.com',
+  site: SITE,
 
   // Configuración de los 4 idiomas.
   // prefixDefaultLocale: false  ->  el inglés vive en la raíz "/"
@@ -20,19 +28,21 @@ export default defineConfig({
     },
   },
 
+  markdown: {
+    // Tablas con scroll propio + avisos "qué evitar" (ver src/lib/rehype-blog.mjs).
+    // MDX hereda esta configuración.
+    rehypePlugins: [rehypeBlog],
+  },
+
   integrations: [
     mdx(),
     sitemap({
-      // Hace que el sitemap agrupe las versiones por idioma
-      // (<xhtml:link rel="alternate" hreflang>), no como URLs sueltas.
-      i18n: {
-        defaultLocale: 'en',
-        locales: {
-          en: 'en',
-          fr: 'fr',
-          pt: 'pt',
-          es: 'es',
-        },
+      // Cada URL lleva sus <xhtml:link rel="alternate" hreflang> (+ x-default)
+      // calculados desde el frontmatter de las colecciones.
+      serialize(item) {
+        const links = alternates.get(item.url);
+        if (links) item.links = links;
+        return item;
       },
     }),
   ],

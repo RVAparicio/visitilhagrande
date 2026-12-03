@@ -11,11 +11,13 @@ const faqItem = z.object({
   a: z.string(),
 });
 
+const lang = z.enum(['en', 'fr', 'pt', 'es']);
+
 // Campos comunes a todas las colecciones.
 const baseFields = {
   title: z.string(),
   description: z.string(),
-  lang: z.enum(['en', 'fr', 'pt', 'es']),
+  lang,
   // Slug localizado de ESTA versión (sin prefijo de idioma).
   // Ej: 'how-to-get-to-ilha-grande' / 'comment-aller-a-ilha-grande'.
   slug: z.string(),
@@ -30,29 +32,60 @@ const baseFields = {
 };
 
 // Guías: las páginas pilar tipo artículo (cómo llegar, dónde dormir, etc.).
+// Playas y Senderos son además "hubs": muestran tarjetas hacia las entradas.
 const guides = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/guides' }),
   schema: z.object({ ...baseFields }),
 });
 
-// Playas: cada playa como ficha, con coordenadas para TouristAttraction.
-const beaches = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/beaches' }),
-  schema: z.object({
-    ...baseFields,
-    lat: z.number().optional(),
-    lng: z.number().optional(),
+// Entradas del blog: una por lugar/tema (src/content/posts/<translationKey>.<lang>.md).
+// Contrato completo en el PLAN del rediseño. Los archivos que empiezan con "_" se ignoran.
+const hub = z.enum(['beaches', 'trails']);
+const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
+
+const posts = defineCollection({
+  loader: glob({
+    pattern: '**/[^_]*.{md,mdx}',
+    base: './src/content/posts',
+    // id = nombre de archivo (<translationKey>.<lang>): el slug se repite entre
+    // idiomas (ej. lopes-mendes-ilha-grande) y no sirve como id.
+    generateId: ({ entry }) => entry.replace(/\.mdx?$/, ''),
   }),
+  schema: ({ image }) =>
+    z
+      .object({
+        title: z.string().max(60, 'title: máximo 60 caracteres'),
+        description: z.string().min(130, 'description: mínimo 130 caracteres').max(158, 'description: máximo 158 caracteres'),
+        lang,
+        slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'slug: solo minúsculas, números y guiones'),
+        translationKey: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+        kind: z.enum(['beach', 'trail', 'tour']),
+        // Hubs donde aparece la tarjeta; el primero es el principal (migas, "volver a").
+        hubs: z.array(hub).min(1),
+        // id EXACTO del ancla vieja en cada hub (va como id del título de la tarjeta).
+        hubAnchors: z.object({ beaches: z.string().optional(), trails: z.string().optional() }).default({}),
+        // Nombre corto del lugar para "Leer más sobre <lugar>" (opcional: si falta,
+        // se usa el título hasta la primera coma o dos puntos).
+        place: z.string().optional(),
+        excerpt: z.string().max(150, 'excerpt: máximo 150 caracteres'),
+        summary: z.string().refine((s) => words(s) >= 50 && words(s) <= 90, 'summary: entre 50 y 90 palabras'),
+        facts: z.array(z.object({ label: z.string(), value: z.string() })).min(3).max(5),
+        // Foto principal (ruta relativa desde src/content/posts/). Opcional: sin foto,
+        // la entrada no muestra hero y las tarjetas usan la variante tipográfica.
+        hero: image().optional(),
+        heroAlt: z.string().optional(),
+        related: z.array(z.string()).max(3).default([]),
+        author: z.string().default('Ricardo Aparicio'),
+        publishedDate: z.coerce.date(),
+        updatedDate: z.coerce.date(),
+        faq: z.array(faqItem).optional(),
+        draft: z.boolean().default(false),
+      })
+      .refine((d) => d.hubs.every((h) => d.hubAnchors[h]), {
+        message: 'hubAnchors: falta el ancla de algún hub listado en hubs',
+        path: ['hubAnchors'],
+      })
+      .refine((d) => !d.hero || !!d.heroAlt, { message: 'heroAlt: obligatorio si hay hero', path: ['heroAlt'] }),
 });
 
-// Trilhas: cada sendero como ficha (dificultad, distancia, etc.).
-const trails = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/trails' }),
-  schema: z.object({
-    ...baseFields,
-    difficulty: z.enum(['easy', 'moderate', 'hard']).optional(),
-    distanceKm: z.number().optional(),
-  }),
-});
-
-export const collections = { guides, beaches, trails };
+export const collections = { guides, posts };

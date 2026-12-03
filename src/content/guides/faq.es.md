@@ -47,7 +47,7 @@ Ilha Grande es maravillosamente salvaje — sin autos, sin bancos, selva atlánt
 
 ## Dinero: traé tarjeta, no un fajo de billetes
 
-No hay **cajeros ni bancos** en Vila do Abraão, así que no cuentes con sacar plata una vez acá — resolvelo en el continente. La buena noticia: las **tarjetas se aceptan** en restaurantes, tiendas y paseos en barco, y el **PIX** es muy popular. Casi no necesitás efectivo; llevá solo un poco de reserva.
+No hay **cajeros ni bancos** en Vila do Abraão, así que no cuentes con sacar plata una vez acá — resolvelo en el continente. La buena noticia: las **tarjetas se aceptan** en restaurantes, tiendas y [paseos en barco](/es/paseos-en-barco-ilha-grande/), y el **PIX** es muy popular. Casi no necesitás efectivo; llevá solo un poco de reserva.
 
 Algo para presupuestar: la isla es **bastante más cara que el continente**, sobre todo en supermercado y comida, ya que todo llega en barco.
 

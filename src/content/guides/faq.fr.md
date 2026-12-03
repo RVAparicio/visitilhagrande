@@ -47,7 +47,7 @@ Ilha Grande est merveilleusement sauvage — pas de voitures, pas de banques, de
 
 ## L'argent : une carte, pas une liasse de billets
 
-Il n'y a **ni distributeurs ni banques** à Vila do Abraão : ne comptez pas retirer de l'argent une fois ici — réglez ça sur le continent. La bonne nouvelle : les **cartes sont largement acceptées** dans les restaurants, les boutiques et les sorties en bateau, et le **PIX** est très répandu. Vous avez à peine besoin d'espèces ; prévoyez juste un peu de liquide en secours.
+Il n'y a **ni distributeurs ni banques** à Vila do Abraão : ne comptez pas retirer de l'argent une fois ici — réglez ça sur le continent. La bonne nouvelle : les **cartes sont largement acceptées** dans les restaurants, les boutiques et les [sorties en bateau](/fr/excursions-bateau-ilha-grande/), et le **PIX** est très répandu. Vous avez à peine besoin d'espèces ; prévoyez juste un peu de liquide en secours.
 
 Une chose à budgéter : l'île est **nettement plus chère que le continent**, surtout pour l'épicerie et la nourriture, puisque tout arrive par bateau.
 

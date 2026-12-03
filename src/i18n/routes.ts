@@ -1,6 +1,8 @@
 // Mapa central de slugs de cada pilar por idioma.
-// Un solo lugar: lo usan el Header, el Footer y la caja de autor.
+// Un solo lugar: lo usan el Header, el Footer, la home y la caja de autor.
+// OJO: los slugs tienen que coincidir con el frontmatter de src/content/guides.
 import type { Lang } from './config';
+import type { UIKey } from './ui';
 
 export const routes = {
   gettingThere: {
@@ -45,6 +47,24 @@ export const routes = {
     pt: 'onde-comer-ilha-grande',
     es: 'donde-comer-ilha-grande',
   },
+  itineraries: {
+    en: 'ilha-grande-itinerary',
+    fr: 'itineraire-ilha-grande',
+    pt: 'roteiro-ilha-grande',
+    es: 'itinerario-ilha-grande',
+  },
+  money: {
+    en: 'paying-in-ilha-grande',
+    fr: 'payer-a-ilha-grande',
+    pt: 'como-pagar-ilha-grande',
+    es: 'como-pagar-en-ilha-grande',
+  },
+  arrival: {
+    en: 'rio-de-janeiro-to-ilha-grande',
+    fr: 'de-rio-de-janeiro-a-ilha-grande',
+    pt: 'ilha-grande-saindo-do-rio',
+    es: 'ilha-grande-desde-argentina',
+  },
   about: {
     en: 'about',
     fr: 'a-propos',
@@ -52,3 +72,28 @@ export const routes = {
     es: 'acerca-de',
   },
 } satisfies Record<string, Record<Lang, string>>;
+
+export type RouteKey = keyof typeof routes;
+
+// Todas las guías, en el orden en que se muestran (menú, footer, home).
+// translationKey = el del frontmatter de la guía; label = clave de ui.ts.
+export const guideNav: { route: RouteKey; translationKey: string; label: UIKey }[] = [
+  { route: 'gettingThere', translationKey: 'getting-there', label: 'nav_getting_there' },
+  { route: 'arrival', translationKey: 'arrival', label: 'nav_arrival' },
+  { route: 'whereToStay', translationKey: 'where-to-stay', label: 'nav_stay' },
+  { route: 'beaches', translationKey: 'beaches', label: 'nav_beaches' },
+  { route: 'trails', translationKey: 'trails', label: 'nav_trails' },
+  { route: 'itineraries', translationKey: 'itineraries', label: 'nav_itineraries' },
+  { route: 'bestTime', translationKey: 'best-time', label: 'nav_best_time' },
+  { route: 'food', translationKey: 'food', label: 'nav_food' },
+  { route: 'money', translationKey: 'money', label: 'nav_money' },
+  { route: 'faq', translationKey: 'faq', label: 'nav_faq' },
+  { route: 'about', translationKey: 'about', label: 'nav_about' },
+];
+
+// Enlaces principales del header en escritorio (el resto va en "Todas las guías").
+export const headerMain: RouteKey[] = ['gettingThere', 'whereToStay', 'beaches', 'trails', 'itineraries'];
+
+// Etiqueta corta de una guía según su translationKey (migas de pan).
+export const guideLabel = (translationKey: string): UIKey | undefined =>
+  guideNav.find((g) => g.translationKey === translationKey)?.label;

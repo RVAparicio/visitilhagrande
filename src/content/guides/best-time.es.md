@@ -36,7 +36,7 @@ La isla está más llena y más cara en las **vacaciones de verano brasileñas**
 
 ## Verano · diciembre a marzo
 
-Temporada alta. El clima es caluroso y húmedo, el mar está en su punto más cálido y Vila do Abraão está en su momento más animado — pero es también el tramo más **lluvioso**, con tormentas repentinas de tarde, y de lejos el más **lleno y caro**. **Réveillon** y **Carnaval** son los picos absolutos: reservá alojamiento y barcos con mucha anticipación, o evitalos si preferís la calma. La lluvia puede dejar los senderos resbaladizos y a veces interrumpe los paseos en barco.
+Temporada alta. El clima es caluroso y húmedo, el mar está en su punto más cálido y Vila do Abraão está en su momento más animado — pero es también el tramo más **lluvioso**, con tormentas repentinas de tarde, y de lejos el más **lleno y caro**. **Réveillon** y **Carnaval** son los picos absolutos: reservá alojamiento y barcos con mucha anticipación, o evitalos si preferís la calma. La lluvia puede dejar los senderos resbaladizos y a veces interrumpe los [paseos en barco](/es/paseos-en-barco-ilha-grande/).
 
 ## Otoño · abril a junio
 
@@ -44,7 +44,7 @@ Para muchos, el **momento justo**. Las lluvias fuertes del verano aflojan, los d
 
 ## Invierno · junio a agosto
 
-La época más **seca y despejada** del año, con mar más calmo y muchas veces hermosos días de cielo azul — excelente para los senderos largos como el Pico do Papagaio. Es más fresco (sobre todo de noche y en el agua), y **julio** es mes de vacaciones escolares en Brasil, así que se llena en pleno invierno. Fuera de julio, es una de las épocas más tranquilas y apacibles para estar en la isla.
+La época más **seca y despejada** del año, con mar más calmo y muchas veces hermosos días de cielo azul — excelente para los senderos largos como el [Pico do Papagaio](/es/pico-do-papagaio-ilha-grande/). Es más fresco (sobre todo de noche y en el agua), y **julio** es mes de vacaciones escolares en Brasil, así que se llena en pleno invierno. Fuera de julio, es una de las épocas más tranquilas y apacibles para estar en la isla.
 
 ## Primavera · septiembre a noviembre
 

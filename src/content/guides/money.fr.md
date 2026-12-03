@@ -25,7 +25,7 @@ De temps en temps, quelqu'un débarque au quai de Vila do Abraão, le portefeuil
 
 | Dans le portefeuille | À quoi cela sert sur l'île |
 |---|---|
-| **Le Pix configuré** (appli prête depuis chez vous) | Le moyen de paiement principal : restaurants, pousadas, sorties en bateau, la noix de coco sur la plage |
+| **Le Pix configuré** (appli prête depuis chez vous) | Le moyen de paiement principal : restaurants, pousadas, [sorties en bateau](/fr/excursions-bateau-ilha-grande/), la noix de coco sur la plage |
 | **Une carte** (avec un plafond journalier fixé) | Le plan B : la plupart des commerces d'Abraão l'acceptent |
 | **Des réais en espèces** | Une petite réserve pour les kiosques de plage et les coins sans réseau |
 | **Des euros ou des dollars** | À rien : sur l'île, personne ne les change |
@@ -66,7 +66,7 @@ La carte fonctionne bien sur l'île — tant que vous restez là où il y a du r
 
 Une habitude prudente dans tout le Brésil, pas seulement ici : **fixez un plafond journalier à votre carte** depuis l'appli de votre banque. Non que l'île soit dangereuse — c'est l'un des endroits les plus sûrs que vous foulerez — mais c'est la précaution standard du voyageur.
 
-> 🛥️ Conseil d'habitant : le bateau du retour depuis [Lopes Mendes](/fr/plages-ilha-grande/) accepte la carte. Et si sur la plage il n'y a pas de réseau — il n'y en a presque jamais —, on vous embarque quand même et on vous encaisse à l'arrivée à Abraão, où le réseau fonctionne bien. Pas besoin de rationner ses espèces pour le retour.
+> 🛥️ Conseil d'habitant : le bateau du retour depuis [Lopes Mendes](/fr/lopes-mendes-ilha-grande/) accepte la carte. Et si sur la plage il n'y a pas de réseau — il n'y en a presque jamais —, on vous embarque quand même et on vous encaisse à l'arrivée à Abraão, où le réseau fonctionne bien. Pas besoin de rationner ses espèces pour le retour.
 
 ## Combien d'espèces emporter ? Des réais, oui — des euros, non
 

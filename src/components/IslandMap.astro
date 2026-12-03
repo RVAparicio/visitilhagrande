@@ -2,14 +2,19 @@
 // Mapa ilustrado de la isla (creado por Richard).
 // Usa <Picture> de astro:assets: genera AVIF/WebP + tamaños responsivos
 // y comprime el PNG original automáticamente. Carga diferida (lazy).
-import { Picture } from 'astro:assets';
+// variant="head": abre el hub Senderos como imagen de cabecera (carga
+// inmediata, al lado del título) y enlaza a una versión grande para ampliarlo.
+import { Picture, getImage } from 'astro:assets';
 import islandMap from '../assets/ilha-grande-trail-map.png';
 import type { Lang } from '../i18n/config';
 
 interface Props {
   lang: Lang;
+  variant?: 'body' | 'head';
 }
-const { lang } = Astro.props;
+const { lang, variant = 'body' } = Astro.props;
+const head = variant === 'head';
+const big = head ? (await getImage({ src: islandMap, width: 2000, format: 'webp' })).src : undefined;
 
 const alt: Record<Lang, string> = {
   en: 'Illustrated map of Ilha Grande, Brazil, showing the T1 to T16 hiking trails, the main beaches, and the boat routes from Angra dos Reis, Conceição de Jacareí and Mangaratiba to Vila do Abraão.',
@@ -25,14 +30,28 @@ const caption: Record<Lang, string> = {
   es: 'Los senderos señalizados de Ilha Grande (T1–T16), playas y acceso en barco — mapa ilustrado por visitilhagrande.com.',
 };
 ---
-<figure class="island-map">
-  <Picture
-    src={islandMap}
-    formats={['avif', 'webp']}
-    alt={alt[lang]}
-    widths={[480, 800, 1200, 1600]}
-    sizes="(min-width: 1000px) 60rem, 92vw"
-    loading="lazy"
-  />
+<figure class:list={['island-map', { 'island-map--head': head }]}>
+  {head ? (
+    <a href={big}>
+      <Picture
+        src={islandMap}
+        formats={['avif', 'webp']}
+        alt={alt[lang]}
+        widths={[480, 800, 1200, 1600]}
+        sizes="(min-width: 64rem) 40rem, 96vw"
+        loading="eager"
+        fetchpriority="high"
+      />
+    </a>
+  ) : (
+    <Picture
+      src={islandMap}
+      formats={['avif', 'webp']}
+      alt={alt[lang]}
+      widths={[480, 800, 1200, 1600]}
+      sizes="(min-width: 1000px) 60rem, 92vw"
+      loading="lazy"
+    />
+  )}
   <figcaption>{caption[lang]}</figcaption>
 </figure>

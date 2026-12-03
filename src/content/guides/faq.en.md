@@ -47,7 +47,7 @@ Ilha Grande is wonderfully wild — no cars, no banks, real rainforest — and t
 
 ## Money: bring a card, not a wallet of cash
 
-There are **no ATMs or banks** in Vila do Abraão, so don't plan to withdraw cash once you're here — sort that out on the mainland. The good news: **cards are widely accepted** in restaurants, shops and boat tours, and **PIX** is very popular too. You barely need cash; just bring a little as backup.
+There are **no ATMs or banks** in Vila do Abraão, so don't plan to withdraw cash once you're here — sort that out on the mainland. The good news: **cards are widely accepted** in restaurants, shops and [boat tours](/ilha-grande-boat-tours/), and **PIX** is very popular too. You barely need cash; just bring a little as backup.
 
 One thing to budget for: the island is **noticeably more expensive than the mainland**, especially groceries and food, since everything arrives by boat.
 

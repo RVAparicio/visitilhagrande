@@ -27,7 +27,7 @@ faq:
 
 | Noites | O que você leva |
 |---|---|
-| **2–3** | O essencial sem correria: Lopes Mendes, um passeio de barco e a vila |
+| **2–3** | O essencial sem correria: [Lopes Mendes](/pt/lopes-mendes-ilha-grande/), um [passeio de barco](/pt/passeios-de-barco-ilha-grande/) e a vila |
 | **5** | O equilíbrio: dois passeios, duas caminhadas e margem para o tempo |
 | **7+** | A ilha inteira: trilhas longas, praias remotas e dias sem plano |
 
@@ -55,9 +55,9 @@ Estes são os passeios que você vai ver citados nos planos:
 | Passeio | Horário | Preço por pessoa | O diferencial |
 |---|---|---|---|
 | **Volta à Ilha** | 9h30–17h30 | ~R$200 | A volta completa na ilha; o plano ideal do dia nublado |
-| **Super Sul** | 10h30–17h | ~R$300 | Lopes Mendes + snorkel no Jorge Grego + Dois Rios |
-| **Gruta do Acaiá** | 10h30–17h30 (tem versão 9h–16h) | ~R$200 | Caverna marinha + as lagoas Azul e Verde |
-| **Ilhas Paradisíacas** | 10h30–17h30 | ~R$170–180 | Ilhas de Angra estilo cartão-postal; **só com sol** |
+| **Super Sul** | 10h30–17h | ~R$300 | Lopes Mendes + snorkel no Jorge Grego + [Dois Rios](/pt/dois-rios-ilha-grande/) |
+| **[Gruta do Acaiá](/pt/lagoa-azul-lagoa-verde-ilha-grande/#gruta-do-acaiá)** | 10h30–17h30 (tem versão 9h–16h) | ~R$200 | Caverna marinha + as lagoas Azul e Verde |
+| **[Ilhas Paradisíacas](/pt/passeio-ilhas-de-angra/)** | 10h30–17h30 | ~R$170–180 | Ilhas de Angra estilo cartão-postal; **só com sol** |
 | **Meia Volta** | 10h30–16h30 | ~R$150 | Suave, águas calmas; ideal para famílias |
 | **Passeio do Jerônimo** | sai às 9h30 (7–8 h) | ~R$250 | **Comida incluída** + caiaque, snorkel e SUP |
 
@@ -72,7 +72,7 @@ Três noites são: uma tarde de chegada, **dois dias completos** e uma manhã de
 | **Chegada** | Travessia para a ilha (quanto mais cedo, melhor) | Check-in, volta pela vila, Praia Preta; reservar o passeio do Dia 2 |
 | **Dia 1** | Travessia até Lopes Mendes + trilha T11 | Praia; volta 15h30 |
 | **Dia 2** | Passeio de barco (saída 9h30–10h30) | Paradas do passeio; volta 16h30–17h30 |
-| **Saída** | Circuito Histórico (T1, ~1 h) | Barco para o continente |
+| **Saída** | [Circuito Histórico](/pt/circuito-historico-abraao/) (T1, ~1 h) | Barco para o continente |
 
 ### Tarde da chegada: a vila e a primeira praia
 
@@ -100,7 +100,7 @@ Escolha **um** da tabela de passeios. A regra simples: **se amanhecer nublado, V
 
 ### Manhã da saída: o Circuito Histórico
 
-Antes do barco, o **Circuito Histórico (T1)**: ~3 km, em torno de **1 hora**, plano e fácil, para a família inteira. Começa na guarita amarela do parque, ao lado do cais, e emenda o aqueduto do século XIX, o poção, a Praia Preta, a Praia do Galego e as ruínas do Lazareto. **O aqueduto é o ponto de retorno** — se seguir reto, você entra sem querer na caminhada da Feiticeira.
+Antes do barco, o **Circuito Histórico (T1)**: ~3 km, em torno de **1 hora**, plano e fácil, para a família inteira. Começa na guarita amarela do parque, ao lado do cais, e emenda o aqueduto do século XIX, o poção, a Praia Preta, a Praia do Galego e as ruínas do Lazareto. **O aqueduto é o ponto de retorno** — se seguir reto, você entra sem querer na caminhada da [Feiticeira](/pt/cachoeira-da-feiticeira-ilha-grande/).
 Só tem 2 noites? Mesmo esqueleto, um dia completo em vez de dois: fique com **Lopes Mendes** (ou com o passeio de barco, se o único dia completo amanhecer nublado) e mantenha o Circuito Histórico na manhã da saída. Tem 4? Acrescente o segundo passeio de barco do plano seguinte.
 
 ## Roteiro de 5 noites: o equilíbrio
@@ -120,7 +120,7 @@ A chegada, Lopes Mendes e a manhã da saída são iguais às do plano anterior. 
 
 ### Dia 2: a Volta à Ilha
 
-O passeio mais completo: **umas 8 horas (9h30–17h30, ~R$200)** dando a volta inteira na ilha, com paradas em Caxadaço, Parnaioca, Aventureiro e Meros. No Aventureiro a parada é curta (~1h30) porque é reserva biológica com visitação regulada. E Meros é o meu lugar favorito de snorkel na ilha: uma baía protegida onde os barcos de pesca fundeiam, com cardumes grandes e sociáveis. Este passeio exige lancha grande — mais uma razão para reservar em agência e perguntar qual é o barco.
+O passeio mais completo: **umas 8 horas (9h30–17h30, ~R$200)** dando a volta inteira na ilha, com paradas em [Caxadaço](/pt/aventureiro-praias-desertas-ilha-grande/#caxadaço), Parnaioca, Aventureiro e Meros. No Aventureiro a parada é curta (~1h30) porque é reserva biológica com visitação regulada. E Meros é o meu lugar favorito de snorkel na ilha: uma baía protegida onde os barcos de pesca fundeiam, com cardumes grandes e sociáveis. Este passeio exige lancha grande — mais uma razão para reservar em agência e perguntar qual é o barco.
 
 ### Dia 3: dia de terra — a cachoeira da Feiticeira
 
@@ -163,7 +163,7 @@ A caminhada costeira do leste — na maré alta a água cobre alguns trechos, en
 
 ### Dias extras: os grandes prêmios
 
-- **Pico do Papagaio ao amanhecer.** A excursão mais intensa da ilha: saída **~2h da madrugada com guia credenciado pelo Inea — obrigatório das 17h às 7h**, cume a **982 m**, amanhecer lá em cima e volta ao Abraão lá pelas 8–9h (depois, soneca sagrada). Custa **~R$230–380 por pessoa**. São 12 bifurcações que só os guias sabem ler e na montanha o socorro pode levar horas (emergência: 193, Bombeiros): aqui não se improvisa. De dia e sem guia é permitido: sair entre 7h e 9h, umas 6–7 horas no total.
+- **[Pico do Papagaio](/pt/pico-do-papagaio-ilha-grande/) ao amanhecer.** A excursão mais intensa da ilha: saída **~2h da madrugada com guia credenciado pelo Inea — obrigatório das 17h às 7h**, cume a **982 m**, amanhecer lá em cima e volta ao Abraão lá pelas 8–9h (depois, soneca sagrada). Custa **~R$230–380 por pessoa**. São 12 bifurcações que só os guias sabem ler e na montanha o socorro pode levar horas (emergência: 193, Bombeiros): aqui não se improvisa. De dia e sem guia é permitido: sair entre 7h e 9h, umas 6–7 horas no total.
 - **O Passeio do Jerônimo** (~R$250): traineira tradicional, guia trilíngue, caiaque, snorkel e SUP — e um dos pouquíssimos passeios com **comida incluída**, no Saco do Céu.
 - **Um dia sem plano.** Sério: repita a praia que você mais gostou, ou descubra a noite da ilha — pequena, concentrada num único ponto a ~1 km do centro seguindo pela praia: uns cinco bares e uma balada a ~50 m uns dos outros.
 

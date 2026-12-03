@@ -153,7 +153,7 @@ La pregunta de ansiedad número uno del que tiene vuelo de vuelta — y la respu
 
 > ✈️ **El margen que sí importa es el del vuelo de IDA, no el del mar.** Los vuelos low-cost desde Argentina se reprograman seguido, a veces de un día para el otro. Truco de residente: un vuelo que llega a Río de madrugada (1:00–2:00) es mejor que uno de media mañana — si el de las 10:00 aterriza 12:30, perdiste la ventana del transfer y te toca noche en Río.
 
-> 🌧️ **La honestidad completa:** si venís por 3 días y el pronóstico anuncia temporal para todos, pensá dos veces. Sin paseos de barco y con lluvia, la isla se disfruta poco. Mejor mové la fecha si podés — la isla no se va a ningún lado.
+> 🌧️ **La honestidad completa:** si venís por 3 días y el pronóstico anuncia temporal para todos, pensá dos veces. Sin [paseos de barco](/es/paseos-en-barco-ilha-grande/) y con lluvia, la isla se disfruta poco. Mejor mové la fecha si podés — la isla no se va a ningún lado.
 
 ## Algunos consejos de local que ahorran dolores de cabeza
 

@@ -1,0 +1,25 @@
+---
+// Línea de autor bajo el H1: avatar, "Ricardo Aparicio · vive en la isla", fecha.
+import { Image } from 'astro:assets';
+import avatar from '../assets/richard-avatar.jpg';
+import { localizedPath, type Lang } from '../i18n/config';
+import { routes } from '../i18n/routes';
+import { t } from '../i18n/ui';
+import { formatDate } from '../lib/content';
+
+interface Props {
+  lang: Lang;
+  author: string;
+  updated: Date;
+}
+const { lang, author, updated } = Astro.props;
+---
+<div class="byline">
+  <Image class="byline__avatar" src={avatar} alt="" width={80} height={80} loading="eager" />
+  <p>
+    <a class="byline__name" href={localizedPath(lang, routes.about[lang])}>{author}</a>
+    <span class="byline__sep" aria-hidden="true">·</span>
+    <span>{t(lang, 'byline_lives')}</span>
+    <span class="byline__date">{t(lang, 'updated')} <time datetime={updated.toISOString().slice(0, 10)}>{formatDate(updated, lang)}</time></span>
+  </p>
+</div>

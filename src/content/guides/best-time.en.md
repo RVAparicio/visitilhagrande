@@ -36,7 +36,7 @@ The island is busiest and most expensive in the **Brazilian summer holidays** (l
 
 ## Summer · December to March
 
-Peak season. The weather is hot and humid, the sea is at its warmest, and Vila do Abraão is at its liveliest — but this is also the **rainiest** stretch, with sudden afternoon storms, and by far the **most crowded and expensive** time. **New Year (Réveillon)** and **Carnival** are the absolute peaks: book accommodation and boats well in advance, or avoid them if you prefer calm. Rain can make trails slippery and occasionally disrupts boat tours.
+Peak season. The weather is hot and humid, the sea is at its warmest, and Vila do Abraão is at its liveliest — but this is also the **rainiest** stretch, with sudden afternoon storms, and by far the **most crowded and expensive** time. **New Year (Réveillon)** and **Carnival** are the absolute peaks: book accommodation and boats well in advance, or avoid them if you prefer calm. Rain can make trails slippery and occasionally disrupts [boat tours](/ilha-grande-boat-tours/).
 
 ## Autumn · April to June
 
@@ -44,7 +44,7 @@ For many, the **sweet spot**. The heavy summer rains ease off, the days are stil
 
 ## Winter · June to August
 
-The **driest and clearest** time of year, with calmer seas and often beautiful blue-sky days — excellent for the longer trails like Pico do Papagaio. It's cooler (especially in the evenings and the water), and **July** is a Brazilian school-holiday month, so it gets busy mid-winter. Outside July, this is one of the quietest, most peaceful times to be on the island.
+The **driest and clearest** time of year, with calmer seas and often beautiful blue-sky days — excellent for the longer trails like [Pico do Papagaio](/pico-do-papagaio-ilha-grande/). It's cooler (especially in the evenings and the water), and **July** is a Brazilian school-holiday month, so it gets busy mid-winter. Outside July, this is one of the quietest, most peaceful times to be on the island.
 
 ## Spring · September to November
 

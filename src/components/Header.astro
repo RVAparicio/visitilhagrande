@@ -1,18 +1,25 @@
 ---
+// Header fijo y bajo. En escritorio: logo + enlaces principales + "Todas las
+// guías" (desplegable) + idiomas. En el móvil: logo + botón "Menú" que abre
+// TODAS las guías y los idiomas. El desplegable es un <details>: funciona sin JS;
+// el script de abajo solo lo cierra al tocar afuera o con Escape.
 import { Image } from 'astro:assets';
 import LangSwitcher from './LangSwitcher.astro';
 import logo from '../assets/logo-round.png';
 import { localizedPath, type Lang } from '../i18n/config';
-import { routes } from '../i18n/routes';
+import { routes, guideNav, headerMain } from '../i18n/routes';
 import { t } from '../i18n/ui';
 
 interface Props {
   lang: Lang;
   alternates: { lang: Lang; path: string }[];
+  // slug de la página actual (para marcar el enlace activo)
+  current?: string;
 }
 
-const { lang, alternates } = Astro.props;
+const { lang, alternates, current } = Astro.props;
 const home = localizedPath(lang, '');
+const label = (key: (typeof headerMain)[number]) => guideNav.find((g) => g.route === key)!.label;
 ---
 <header class="site-header">
   <div class="site-header__inner">
@@ -20,12 +27,61 @@ const home = localizedPath(lang, '');
       <Image class="logo__mark" src={logo} alt="" width={68} height={68} loading="eager" />
       <span>Visit Ilha Grande</span>
     </a>
-    <nav class="nav" aria-label="Main">
-      <a href={home}>{t(lang, 'nav_home')}</a>
-      <a href={localizedPath(lang, routes.gettingThere[lang])}>{t(lang, 'nav_getting_there')}</a>
-      <a href={localizedPath(lang, routes.beaches[lang])}>{t(lang, 'nav_beaches')}</a>
-      <a href={localizedPath(lang, routes.trails[lang])}>{t(lang, 'nav_trails')}</a>
+
+    <nav class="nav-main" aria-label={t(lang, 'nav_label')}>
+      {headerMain.map((key) => (
+        <a
+          href={localizedPath(lang, routes[key][lang])}
+          aria-current={current === routes[key][lang] ? 'page' : undefined}
+        >{t(lang, label(key))}</a>
+      ))}
     </nav>
-    <LangSwitcher lang={lang} alternates={alternates} />
+
+    <details class="menu">
+      <summary class="menu__toggle">
+        <svg class="menu__icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" />
+        </svg>
+        <span class="menu__label-mobile">{t(lang, 'menu')}</span>
+        <span class="menu__label-desktop">{t(lang, 'menu_all')}</span>
+      </summary>
+      <div class="menu__panel">
+        <p class="menu__title">{t(lang, 'menu_all')}</p>
+        <ul class="menu__list">
+          <li><a href={home}>{t(lang, 'nav_home')}</a></li>
+          {guideNav.map((g) => (
+            <li>
+              <a
+                href={localizedPath(lang, routes[g.route][lang])}
+                aria-current={current === routes[g.route][lang] ? 'page' : undefined}
+              >{t(lang, g.label)}</a>
+            </li>
+          ))}
+        </ul>
+        <div class="menu__langs">
+          <LangSwitcher lang={lang} alternates={alternates} />
+        </div>
+      </div>
+    </details>
+
+    <div class="header-langs">
+      <LangSwitcher lang={lang} alternates={alternates} />
+    </div>
   </div>
 </header>
+
+<script>
+  // Mejora progresiva: cerrar el menú al tocar afuera, con Escape o al navegar a un ancla.
+  const menu = document.querySelector<HTMLDetailsElement>('.site-header .menu');
+  if (menu) {
+    document.addEventListener('click', (e) => {
+      if (menu.open && !menu.contains(e.target as Node)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary')?.focus();
+      }
+    });
+  }
+</script>

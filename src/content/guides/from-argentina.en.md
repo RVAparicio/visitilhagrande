@@ -25,7 +25,7 @@ If you're planning to reach **Ilha Grande from Rio de Janeiro**, this guide is f
 
 One thing worth understanding before you book anything: **Ilha Grande is unlike any other beach spot in Brazil.** It isn't Rio, and it isn't one of those resort towns where you step off the plane and you're already on the sand. It's an **isolated island** — no cars, no bridges, no airport. Everything moves **on foot or by boat**.
 
-What does that mean in practice? Two things. First, you **will** make at least one transfer to get here — there's no way around it. Second, some day the island **will "cost you" one**: you might get a day of bad weather stuck indoors, or a boat tour that can't sail because the sea won't allow it. In Rio you go for seven days and you're in Rio for seven days, full stop; here the rhythm is different — and that's exactly the charm. So the first thing to sort out isn't the flight or the hotel, it's **how many nights you give it** (spoiler: five at minimum — the why is below).
+What does that mean in practice? Two things. First, you **will** make at least one transfer to get here — there's no way around it. Second, some day the island **will "cost you" one**: you might get a day of bad weather stuck indoors, or a [boat tour](/ilha-grande-boat-tours/) that can't sail because the sea won't allow it. In Rio you go for seven days and you're in Rio for seven days, full stop; here the rhythm is different — and that's exactly the charm. So the first thing to sort out isn't the flight or the hotel, it's **how many nights you give it** (spoiler: five at minimum — the why is below).
 
 ## Getting from Rio to Ilha Grande
 

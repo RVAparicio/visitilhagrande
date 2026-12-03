@@ -1,19 +1,28 @@
 ---
-// Home "Ficha de campo": un solo componente para los 4 idiomas.
-// Hero dividido (intro + polaroids con parallax | ficha técnica),
-// botonera-pestañas a los 6 pilares, postales rotativas y prosa SEO.
-import { Image } from 'astro:assets';
+// Home de blog «Costa viva»: un solo componente para los 4 idiomas.
+// 1. Hero inmersivo: foto real a sangre (aérea de Lopes Mendes: el mar calmo a
+//    la izquierda aguanta el texto, la selva y la costa a la derecha), H1 +
+//    bajada + CTA sobre un degradado, y el borde inferior cortado por la costa.
+// 2. Cifras: tres datos enormes (playas, senderos, punto más alto) y el resto en
+//    una línea chica; cada dato conserva su enlace.
+// 3. Guías como recorrido del viaje: antes de viajar / al llegar / en la isla.
+// 4. Entradas en mosaico (una destacada + piezas de dos tamaños) con filtro por
+//    tipo hecho solo con CSS (:has + radios; sin soporte se ve todo).
+// 5. Voz local: retrato, los dos párrafos de presentación y «Acerca de».
+// Los textos de `copy` son los de siempre (h1, bajada, p1, p2 y la ficha).
+import { Picture, getImage } from 'astro:assets';
 import { localizedPath, type Lang } from '../i18n/config';
-import { routes } from '../i18n/routes';
-import { t } from '../i18n/ui';
+import { routes, type RouteKey } from '../i18n/routes';
+import { t, type UIKey } from '../i18n/ui';
+import PostCard from './PostCard.astro';
+import Coast from './Coast.astro';
+import { byPostOrder, getPosts } from '../lib/content';
 
-// Polaroids del hero (2, distintas de las postales de abajo)
-import shotAventureiro from '../assets/praia-do-aventureiro-leaning-palm-ilha-grande.jpg';
-import shotCataguas from '../assets/cataguas-islet-aerial-ilha-grande.jpg';
-// Postales rotativas (3, los lugares citados)
-import cardLopes from '../assets/lopes-mendes-aerial-ilha-grande.jpg';
-import cardPico from '../assets/pico-do-papagaio-summit-sunrise-ilha-grande.jpg';
-import cardLagoa from '../assets/lagoa-azul-fish-ilha-grande.jpg';
+import heroImg from '../assets/lopes-mendes-aerial-surf-ilha-grande.jpg';
+// En el celular la aérea queda recortada a pura selva: allí va Aventureiro (cielo,
+// palmera y agua turquesa), que en vertical se ve luminosa.
+import heroMobileImg from '../assets/praia-do-aventureiro-leaning-palm-ilha-grande.jpg';
+import portrait from '../assets/richard-portrait.jpg';
 
 interface Props {
   lang: Lang;
@@ -145,132 +154,600 @@ const copy: Record<Lang, HomeCopy> = {
   },
 };
 const c = copy[lang];
+const go = (slug: string) => localizedPath(lang, slug);
 
-const tabs = [
-  { n: '①', label: t(lang, 'nav_getting_there'), slug: routes.gettingThere[lang], bg: '#0E3A4A', fg: '#EFE6D6' },
-  { n: '②', label: t(lang, 'nav_stay'), slug: routes.whereToStay[lang], bg: '#1B9C8F', fg: '#04241f' },
-  { n: '③', label: t(lang, 'nav_beaches'), slug: routes.beaches[lang], bg: '#245F46', fg: '#EFE6D6' },
-  { n: '④', label: t(lang, 'nav_trails'), slug: routes.trails[lang], bg: '#E8A14C', fg: '#3A2306' },
-  { n: '⑤', label: t(lang, 'nav_best_time'), slug: routes.bestTime[lang], bg: '#145062', fg: '#EFE6D6' },
-  { n: '⑥', label: t(lang, 'nav_faq'), slug: routes.faq[lang], bg: '#4F6168', fg: '#EFE6D6' },
-  { n: '⑦', label: t(lang, 'nav_food'), slug: routes.food[lang], bg: '#B5532E', fg: '#EFE6D6' },
+// "ACCESO" -> "Acceso": las etiquetas de la vieja ficha venían en mayúsculas.
+const sentence = (s: string) => s.charAt(0) + s.slice(1).toLocaleLowerCase(lang);
+const [accessHow, accessTime] = c.fAccessV.split(' · ');
+// "16 señalizados · T1–T16" -> cifra "16" + detalle "señalizados · T1–T16"
+const [trailsNum, ...trailsRest] = c.fTrailsV.split(' ');
+
+// Tres cifras grandes (con el color de su tipo) y el resto en línea chica.
+const bigStats = [
+  { kind: 'beach', label: sentence(c.fBeaches), value: '113', href: go(routes.beaches[lang]) },
+  { kind: 'trail', label: sentence(c.fTrails), value: trailsNum, detail: trailsRest.join(' '), href: go(routes.trails[lang]) },
+  { kind: 'tour', label: sentence(c.fPeak), value: '982', unit: 'm', detail: 'Pico do Papagaio', href: go(routes.trails[lang]) },
+];
+const smallStats: { label: string; value: string; href?: string }[] = [
+  { label: sentence(c.fAccess), value: `${accessHow} · ${accessTime}`, href: go(routes.gettingThere[lang]) },
+  { label: sentence(c.fMonth), value: c.fMonthV, href: go(routes.bestTime[lang]) },
+  { label: sentence(c.fLangs), value: 'EN · FR · PT · ES' },
 ];
 
-const ficha: { label: string; value: string; slug?: string; accent?: boolean }[] = [
-  { label: c.fAccess, value: c.fAccessV, slug: routes.gettingThere[lang] },
-  { label: c.fBeaches, value: '113', slug: routes.beaches[lang] },
-  { label: c.fTrails, value: c.fTrailsV, slug: routes.trails[lang] },
-  { label: c.fPeak, value: 'Pico do Papagaio · 982 m', slug: routes.trails[lang] },
-  { label: c.fMonth, value: c.fMonthV, slug: routes.bestTime[lang], accent: true },
-  { label: c.fLangs, value: 'EN · FR · PT · ES' },
+// Iconos de línea propios (24×24, trazo 1,6): uno por guía.
+const ICONS: Record<string, string> = {
+  bestTime: '<rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.6"/>',
+  gettingThere: '<path d="M3 15.5h18l-2.6 4H6.2z"/><path d="M6 15.5V9.5h9l3 6"/><path d="M9 9.5V6h3"/><path d="M2 21.5c1.5 0 1.5-.8 3-.8s1.5.8 3 .8 1.5-.8 3-.8 1.5.8 3 .8 1.5-.8 3-.8 1.5.8 3 .8"/>',
+  arrival: '<circle cx="6" cy="18" r="2"/><path d="M18 9.5c0 3-3.5 6-3.5 6S11 12.5 11 9.5a3.5 3.5 0 0 1 7 0z"/><circle cx="14.5" cy="9.5" r="1.1"/><path d="M8 18h4.5a2.5 2.5 0 0 0 0-5H11" stroke-dasharray="2 2"/>',
+  money: '<path d="M4 7.5h14.5A1.5 1.5 0 0 1 20 9v9.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5z"/><path d="M4 7.5 15.5 4l1 3.5"/><path d="M20 12h-3.5a1.5 1.5 0 0 0 0 3H20"/>',
+  whereToStay: '<path d="M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11.5" r="2"/>',
+  food: '<path d="M7 3v8M4.5 3v5a2.5 2.5 0 0 0 5 0V3M7 11v10"/><path d="M17 21V3c-2.2 1.2-3.5 3.8-3.5 7.5V13H17"/>',
+  faq: '<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r=".9" fill="currentColor" stroke="none"/>',
+  beaches: '<path d="M2 12c1.7 0 1.7-1.5 3.3-1.5S7 12 8.7 12s1.7-1.5 3.3-1.5S13.7 12 15.3 12 17 10.5 18.7 10.5 20.3 12 22 12"/><path d="M2 17c1.7 0 1.7-1.5 3.3-1.5S7 17 8.7 17s1.7-1.5 3.3-1.5S13.7 17 15.3 17 17 15.5 18.7 15.5 20.3 17 22 17"/><circle cx="17" cy="5.5" r="2"/>',
+  trails: '<path d="M7 3.5h5l.5 7.5 5.5 2.5c1.5.7 2.5 2 2.5 3.6V18H5.5L5 11z"/><path d="M5.5 18v2.5h15V18M12.6 13.5l-1.6 1.6M15 14.6l-1.5 1.5"/>',
+  itineraries: '<path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/>',
+};
+const moments: { title: UIKey; items: RouteKey[] }[] = [
+  { title: 'journey_before', items: ['bestTime', 'gettingThere', 'arrival', 'money'] },
+  { title: 'journey_arrive', items: ['whereToStay', 'food', 'faq'] },
+  { title: 'journey_island', items: ['beaches', 'trails', 'itineraries'] },
 ];
+const NAV_LABEL: Record<string, UIKey> = {
+  bestTime: 'nav_best_time', gettingThere: 'nav_getting_there', arrival: 'nav_arrival', money: 'nav_money',
+  whereToStay: 'nav_stay', food: 'nav_food', faq: 'nav_faq', beaches: 'nav_beaches', trails: 'nav_trails',
+  itineraries: 'nav_itineraries',
+};
 
-const cardHrefs = [
-  localizedPath(lang, routes.beaches[lang]),
-  localizedPath(lang, routes.trails[lang]),
-  localizedPath(lang, routes.beaches[lang]),
+// Todas las entradas del idioma, en el orden editorial de lib/content.ts.
+const posts = (await getPosts()).filter((p) => p.data.lang === lang).sort(byPostOrder);
+const [lead, ...rest] = posts;
+const filters: { id: string; label: UIKey; kind?: string }[] = [
+  { id: 'all', label: 'filter_all' },
+  { id: 'beach', label: 'filter_beaches', kind: 'beach' },
+  { id: 'trail', label: 'filter_trails', kind: 'trail' },
+  { id: 'tour', label: 'filter_tours', kind: 'tour' },
 ];
-const cardImgs = [cardLopes, cardPico, cardLagoa];
+const kindsPresent = new Set(posts.map((p) => p.data.kind));
+
+const portraitAlt: Record<Lang, string> = {
+  en: 'Ricardo Aparicio, author of the Visit Ilha Grande guide and a resident of the island.',
+  fr: "Ricardo Aparicio, auteur du guide Visit Ilha Grande et résident de l'île.",
+  pt: 'Ricardo Aparicio, autor do guia Visit Ilha Grande e morador da ilha.',
+  es: 'Ricardo Aparicio, autor de la guía Visit Ilha Grande y residente de la isla.',
+};
+const aboutHref = go(routes.about[lang]);
+
+// Hero con dirección de arte: <picture> descarga UNA sola de las dos fotos.
+const srcset = async (src: ImageMetadata, widths: number[]) =>
+  (await Promise.all(widths.map(async (w) => `${(await getImage({ src, width: w, format: 'webp' })).src} ${w}w`))).join(', ');
+const heroDesk = await srcset(heroImg, [960, 1280, 1600, 1920, 2560]);
+const heroMob = await srcset(heroMobileImg, [480, 720, 960, 1280]);
+const heroFallback = await getImage({ src: heroImg, width: 1600, format: 'webp' });
 ---
-<section class="hero2">
-  <div class="hero2__grid">
-    <div class="hero2__intro">
-      <span class="hero2__stamp">23°09′S · 44°14′W</span>
-      <h1>{c.h1a}<br />{c.h1b}</h1>
-      <p class="hero2__sub">{c.sub}</p>
-      <a class="hero2__start" href={localizedPath(lang, routes.gettingThere[lang])}>{c.start}</a>
+<section class="hh" aria-labelledby="hh-title">
+  <div class="hh__media">
+    <picture>
+      <source media="(max-width: 47.99rem)" srcset={heroMob} sizes="100vw" type="image/webp" />
+      <source srcset={heroDesk} sizes="100vw" type="image/webp" />
+      <img src={heroFallback.src} alt="Ilha Grande" width={heroImg.width} height={heroImg.height} loading="eager" fetchpriority="high" decoding="async" />
+    </picture>
+  </div>
+  <div class="hh__scrim" aria-hidden="true"></div>
+  <div class="hh__inner">
+    <h1 id="hh-title" class="hh__title"><span class="hh__line">{c.h1a}</span><br /><em class="hh__line">{c.h1b}</em></h1>
+    <p class="hh__sub">{c.sub}</p>
+    <a class="btn btn--sun hh__cta" href={go(routes.gettingThere[lang])}>{c.start.replace(/\s*→\s*$/, '')} <span class="btn__arrow" aria-hidden="true">→</span></a>
+  </div>
+  <Coast class="hh__coast" line />
+</section>
 
-      <div class="hero2__shots">
-        <div class="shot-wrap shot-wrap--a" data-parallax="-0.07">
-          <div class="shot shot--a">
-            <Image src={shotAventureiro} alt="Praia do Aventureiro, Ilha Grande" widths={[200, 400]} sizes="11.5rem" loading="eager" />
-          </div>
-        </div>
-        <div class="shot-wrap shot-wrap--b" data-parallax="-0.04">
-          <div class="shot shot--b">
-            <Image src={shotCataguas} alt="Cataguás, Ilha Grande" widths={[200, 400]} sizes="11.5rem" loading="eager" />
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <aside class="hero2__ficha">
-      <p class="ficha__title">{c.fichaTitle}</p>
-      <table class="ficha__table">
-        <tbody>
-          {ficha.map((row) => (
-            <tr>
-              <td class="lab">{row.label}</td>
-              <td class={`val${row.accent ? ' val--accent' : ''}`}>
-                {row.slug ? <a href={localizedPath(lang, row.slug)}>{row.value}</a> : row.value}
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </aside>
+<section class="hstats" aria-labelledby="home-stats-title">
+  <div class="container">
+    <h2 id="home-stats-title" class="visually-hidden">{t(lang, 'home_facts')}</h2>
+    <ul class="hstats__big">
+      {bigStats.map((s) => (
+        <li data-kind={s.kind}>
+          <a href={s.href}>
+            <span class="hstats__value"><span class="hstats__num"><span class="hstats__ghost" aria-hidden="true">{s.value}</span><span class="hstats__live" data-count={s.value}>{s.value}</span></span>{s.unit && <small>{s.unit}</small>}</span>
+            <span class="hstats__label">{s.label}</span>
+            {s.detail && <span class="hstats__detail">{s.detail}</span>}
+          </a>
+        </li>
+      ))}
+    </ul>
+    <ul class="hstats__small">
+      {smallStats.map((s) => (
+        <li>
+          {s.href ? (
+            <a href={s.href}><span>{s.label}</span> {s.value}</a>
+          ) : (
+            <p><span>{s.label}</span> {s.value}</p>
+          )}
+        </li>
+      ))}
+    </ul>
   </div>
 </section>
 
-<nav class="tabs2" aria-label={t(lang, 'footer_explore')}>
-  {tabs.map((tab) => (
-    <a class="tab2" href={localizedPath(lang, tab.slug)} style={`background:${tab.bg};color:${tab.fg}`}>
-      {tab.n} {tab.label}
-    </a>
-  ))}
-</nav>
-
-<div class="postcards">
-  {c.cards.map((card, i) => (
-    <a class={`postcard${i === 0 ? ' is-active' : ''}`} href={cardHrefs[i]}>
-      <Image src={cardImgs[i]} alt={`${card.title}, Ilha Grande`} widths={[300, 600]} sizes="(min-width: 1000px) 22rem, 92vw" loading="lazy" />
-      <span class="postcard__body">
-        <span class="postcard__title">{card.title}</span>
-        <span class="postcard__cap">{card.cap}</span>
-      </span>
-    </a>
-  ))}
-</div>
-
-<div class="prose home-prose">
-  <p set:html={c.p1} />
-  <p set:html={c.p2} />
-</div>
-
-<div class="field-footer">
-  <div class="field-footer__inner">
-    <span>{c.footerLine}</span>
-    <a href={localizedPath(lang, routes.about[lang])}>{c.footerCta}</a>
+<section class="journey" aria-labelledby="home-guides-title">
+  <div class="container">
+    <div class="sec-head">
+      <h2 id="home-guides-title">{t(lang, 'menu_all')}</h2>
+      <Coast variant="stroke" class="sec-head__stroke" />
+    </div>
+    <ol class="journey__steps">
+      {moments.map((m, i) => (
+        <li class="journey__step reveal" style={`--i:${i}`}>
+          <p class="journey__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</p>
+          <h3 class="journey__title">{t(lang, m.title)}</h3>
+          <ul class="journey__list">
+            {m.items.map((key) => (
+              <li>
+                <a class="journey__link" href={go(routes[key][lang])}>
+                  <svg class="journey__icon" data-icon={key} viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" set:html={ICONS[key]} />
+                  <span>{t(lang, NAV_LABEL[key])}</span>
+                  <span class="journey__arrow" aria-hidden="true">→</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </li>
+      ))}
+    </ol>
   </div>
-</div>
+</section>
+
+{lead && (
+  <section class="posts" aria-labelledby="home-posts-title">
+    <div class="container">
+      <div class="posts__head">
+        <div class="sec-head">
+          <h2 id="home-posts-title">{t(lang, 'home_featured')}</h2>
+          <Coast variant="stroke" class="sec-head__stroke" />
+        </div>
+        <fieldset class="chips">
+          <legend class="visually-hidden">{t(lang, 'filter_label')}</legend>
+          {filters.filter((f) => !f.kind || kindsPresent.has(f.kind as never)).map((f) => (
+            <label class="chip" data-kind={f.kind}>
+              <input type="radio" name="home-kind" value={f.id} checked={f.id === 'all'} />
+              <span>{t(lang, f.label)}</span>
+            </label>
+          ))}
+        </fieldset>
+      </div>
+      <ul class="mosaic">
+        <li class="mosaic__lead" data-kind={lead.data.kind}>
+          <PostCard post={lead} variant="feature" vt />
+        </li>
+        {rest.map((p, i) => (
+          <li class:list={['mosaic__item', i % 3 === (Math.floor(i / 3) % 2 === 0 ? 0 : 2) ? 'mosaic__item--lg' : 'mosaic__item--sm']} data-kind={p.data.kind}>
+            <PostCard post={p} vt class="reveal" style={`--i:${i % 3}`} sizes="(min-width: 64rem) 34rem, (min-width: 40rem) 45vw, 92vw" />
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}
+
+<section class="voice" aria-labelledby="voice-title">
+  <div class="container voice__inner">
+    <figure class="voice__portrait">
+      <Picture src={portrait} formats={['avif', 'webp']} alt={portraitAlt[lang]} widths={[320, 480, 720]} sizes="(min-width: 56rem) 22rem, 70vw" loading="lazy" />
+    </figure>
+    <div class="voice__text">
+      <p class="voice__kicker">{t(lang, 'author_prefix')}</p>
+      <h2 id="voice-title">Ricardo Aparicio</h2>
+      <p class="voice__lead" set:html={c.p1} />
+      <p set:html={c.p2} />
+      <p class="voice__bio">{t(lang, 'author_bio')}</p>
+      <a class="voice__link" href={aboutHref}>{t(lang, 'nav_about')} <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
 
 <script>
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!reduce) {
-    const cards = Array.from(document.querySelectorAll('.postcard'));
-    if (cards.length) {
-      let i = 0;
-      let paused = false;
-      const strip = document.querySelector('.postcards');
-      strip?.addEventListener('mouseenter', () => (paused = true));
-      strip?.addEventListener('mouseleave', () => (paused = false));
-      setInterval(() => {
-        if (paused) return;
-        cards[i]?.classList.remove('is-active');
-        i = (i + 1) % cards.length;
-        cards[i]?.classList.add('is-active');
-      }, 3500);
-    }
-    const shots = Array.from(document.querySelectorAll<HTMLElement>('[data-parallax]'));
-    if (shots.length) {
-      const onScroll = () => {
-        const y = window.scrollY;
-        for (const el of shots) {
-          const f = parseFloat(el.dataset.parallax || '0');
-          el.style.transform = `translateY(${y * f}px)`;
-        }
+  // Conteo ascendente de las cifras al entrar en pantalla. El número final ya
+  // está en el HTML (SEO / sin JS); con movimiento reducido no se anima.
+  const nums = document.querySelectorAll<HTMLElement>('.hstats__live[data-count]');
+  if (nums.length && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const run = (el: HTMLElement) => {
+      const end = Number(el.dataset.count);
+      if (!Number.isFinite(end)) return;
+      const t0 = performance.now();
+      const dur = 900;
+      const tick = (now: number) => {
+        const p = Math.min(1, (now - t0) / dur);
+        el.textContent = String(Math.round(end * (1 - Math.pow(1 - p, 3))));
+        if (p < 1) requestAnimationFrame(tick);
       };
-      window.addEventListener('scroll', onScroll, { passive: true });
-    }
+      requestAnimationFrame(tick);
+    };
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); run(e.target as HTMLElement); } });
+    }, { threshold: 0.6 });
+    nums.forEach((n) => io.observe(n));
   }
 </script>
+
+<style>
+  /* ---------- 1. Hero inmersivo ---------- */
+  .hh {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    align-items: end;
+    min-height: min(86svh, 44rem);
+    margin-top: calc(-1 * var(--hdr-offset));
+    background: var(--c-deep);
+    color: #fff;
+    overflow: hidden;
+  }
+  .hh__media, .hh__scrim { position: absolute; inset: 0; z-index: -1; }
+  .hh__media :global(img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 44% 30%;
+    /* la aérea es de luz de mañana: un poco más de luz y color para que el mar se vea turquesa */
+    filter: saturate(1.18) brightness(1.08) contrast(1.04);
+  }
+  .hh__scrim {
+    background:
+      linear-gradient(180deg, rgba(4, 30, 40, 0.42) 0%, rgba(4, 30, 40, 0) 16%),
+      linear-gradient(0deg, rgba(4, 30, 40, 0.88) 0%, rgba(4, 30, 40, 0.72) 45%, rgba(4, 30, 40, 0.48) 66%, rgba(4, 30, 40, 0.12) 84%, rgba(4, 30, 40, 0) 100%);
+  }
+  .hh__inner {
+    width: 100%;
+    max-width: var(--wide);
+    margin: 0 auto;
+    padding: calc(var(--header-h) + 2rem) var(--gutter) clamp(4.5rem, 3rem + 6vw, 8.5rem);
+  }
+  .hh__title {
+    margin: 0 0 var(--sp-4);
+    color: #fff;
+    font-size: clamp(2.9rem, 1.4rem + 4.6vw, 5.4rem);
+    font-weight: 520;
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+    /* halo oscuro: da el contraste sobre la espuma sin apagar toda la foto */
+    text-shadow: 0 0 2px rgba(4, 30, 40, 0.5), 0 0 22px rgba(4, 30, 40, 0.75), 0 0 48px rgba(4, 30, 40, 0.45);
+  }
+  .hh__title em {
+    font-style: italic;
+    font-weight: 380;
+    color: #bff1e9;
+  }
+  .hh__sub {
+    max-width: 29rem;
+    margin: 0 0 var(--sp-5);
+    text-shadow: 0 0 2px rgba(4, 30, 40, 0.7), 0 0 14px rgba(4, 30, 40, 0.85), 0 0 30px rgba(4, 30, 40, 0.5);
+    font-size: clamp(1.05rem, 0.98rem + 0.35vw, 1.25rem);
+    line-height: 1.55;
+    color: #eef7f8;
+  }
+  .hh :global(.hh__coast) { position: absolute; left: 0; right: 0; bottom: -1px; height: clamp(26px, 4.5vw, 76px); z-index: 1; }
+
+  /* pantallas muy chicas: título un poco menor y hero más alto, para que el texto caiga en la zona oscura */
+  @media (max-width: 22.5rem) {
+    .hh { min-height: 94svh; }
+    .hh__title { font-size: 2.45rem; }
+  }
+  @media (min-width: 48rem) {
+    .hh { min-height: min(80svh, 52rem); }
+    .hh__media :global(img) { object-position: 70% 50%; }
+  }
+  /* desde 1024: texto a la izquierda sobre el mar calmo, degradado lateral */
+  @media (min-width: 64rem) {
+    .hh { min-height: min(88svh, 60rem); align-items: center; }
+    .hh__media :global(img) { object-position: 50% 50%; }
+    .hh__scrim {
+      background:
+        linear-gradient(180deg, rgba(4, 30, 40, 0.38) 0%, rgba(4, 30, 40, 0) 14%),
+        radial-gradient(36% 46% at 30% 50%, rgba(4, 30, 40, 0.72), rgba(4, 30, 40, 0.45) 55%, rgba(4, 30, 40, 0) 100%),
+        linear-gradient(90deg, rgba(4, 30, 40, 0.6) 0%, rgba(4, 30, 40, 0.45) 34%, rgba(4, 30, 40, 0) 56%);
+    }
+    .hh__inner { padding-top: calc(var(--header-h) + 3rem); }
+    .hh__title { max-width: 44rem; }
+  }
+
+  /* ---------- 2. Cifras: franja abierta ---------- */
+  .hstats { padding: clamp(2rem, 1rem + 3vw, 3.5rem) 0 0; }
+  .hstats__big {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--sp-5);
+  }
+  .hstats__big a {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+    column-gap: var(--sp-4);
+    align-items: baseline;
+    text-decoration: none;
+    color: var(--c-ink);
+  }
+  .hstats__value {
+    grid-row: span 2;
+    font-family: var(--font-head);
+    font-weight: 420;
+    font-size: clamp(3.6rem, 2rem + 6vw, 7.5rem);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    color: var(--kind);
+    font-variant-numeric: lining-nums;
+    transition: color 0.2s ease;
+  }
+  .hstats__value small { font-size: 0.4em; letter-spacing: 0; margin-left: 0.08em; font-weight: 500; }
+  .hstats__label {
+    align-self: end;
+    font-weight: 650;
+    font-size: 1.02rem;
+    color: var(--c-ocean);
+  }
+  .hstats__label::after {
+    content: ' →';
+    color: var(--kind);
+    display: inline-block;
+    transition: transform 0.25s var(--ease-out);
+  }
+  .hstats__big a:hover .hstats__label::after, .hstats__big a:focus-visible .hstats__label::after { transform: translateX(4px); }
+  .hstats__detail { align-self: start; font-size: var(--fs-small); color: var(--c-muted); line-height: 1.35; }
+  .hstats__small {
+    list-style: none;
+    margin: var(--sp-6) 0 0;
+    padding: var(--sp-4) 0 0;
+    border-top: 1px solid var(--c-line);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-2) var(--sp-6);
+    font-size: 0.95rem;
+  }
+  .hstats__small a, .hstats__small p { margin: 0; color: var(--c-ocean); font-weight: 600; text-decoration: none; }
+  .hstats__small a:hover { text-decoration: underline; text-decoration-color: var(--c-accent-bright); }
+  .hstats__small span {
+    font-weight: 650;
+    font-size: var(--fs-xs);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--c-muted);
+    margin-right: 0.35rem;
+  }
+  @media (min-width: 48rem) {
+    .hstats__big { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-6); }
+    .hstats__big a { grid-template-columns: 1fr; }
+    .hstats__value { grid-row: auto; margin-bottom: var(--sp-3); }
+  }
+
+  /* ---------- Cabeceras de sección con trazo de costa ---------- */
+  .sec-head { display: flex; flex-direction: column; gap: 0.4rem; }
+  .sec-head h2 { margin: 0; font-size: clamp(1.9rem, 1.3rem + 2.2vw, 3rem); line-height: 1.05; }
+  .sec-head :global(.sec-head__stroke) { width: 5rem; height: auto; color: var(--c-accent-bright); }
+
+  /* ---------- 3. Guías como recorrido ---------- */
+  .journey { padding: clamp(3.5rem, 2rem + 5vw, 6rem) 0 0; }
+  .journey__steps {
+    list-style: none;
+    margin: var(--sp-6) 0 0;
+    padding: 0;
+    display: grid;
+    gap: var(--sp-6);
+  }
+  .journey__step { position: relative; }
+  .journey__num {
+    margin: 0 0 var(--sp-2);
+    font-family: var(--font-head);
+    font-style: italic;
+    font-weight: 380;
+    font-size: 2.6rem;
+    line-height: 1;
+    color: var(--c-accent-bright);
+  }
+  .journey__title { margin: 0 0 var(--sp-3); font-size: 1.35rem; }
+  .journey__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--c-line); }
+  .journey__link {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    padding: 0.85rem 0.25rem;
+    border-bottom: 1px solid var(--c-line);
+    color: var(--c-ocean);
+    font-weight: 600;
+    line-height: 1.3;
+    text-decoration: none;
+    transition: background-color 0.2s ease, padding 0.3s var(--ease-out);
+  }
+  .journey__icon { flex: 0 0 auto; width: 1.5rem; height: 1.5rem; color: var(--c-accent); }
+  .journey__arrow { margin-left: auto; color: var(--c-accent); transition: transform 0.25s var(--ease-out); }
+  .journey__link:hover { background: var(--c-water); padding-left: 0.75rem; color: var(--c-ocean); }
+  .journey__link:hover .journey__arrow, .journey__link:focus-visible .journey__arrow { transform: translateX(4px); }
+  @media (min-width: 56rem) {
+    .journey__steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-7); }
+    /* la línea de costa une los tres momentos */
+    .journey__steps::before {
+      content: '';
+      position: absolute;
+      inset: 1.3rem 0 auto 4.5rem;
+      height: 1rem;
+      background: var(--c-line-strong);
+      -webkit-mask: var(--coast-mask) 0 50% / 9rem 100% repeat-x;
+      mask: var(--coast-mask) 0 50% / 9rem 100% repeat-x;
+      opacity: 0.7;
+      pointer-events: none;
+    }
+    .journey__steps { position: relative; }
+    .journey__num { display: inline-block; background: var(--c-bg); padding-right: var(--sp-3); position: relative; }
+  }
+
+  /* ---------- 4. Entradas en mosaico ---------- */
+  .posts { padding: clamp(3.5rem, 2rem + 5vw, 6rem) 0 0; }
+  .posts__head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--sp-4) var(--sp-6); margin-bottom: var(--sp-6); }
+  .chips { display: none; border: 0; margin: 0; padding: 0; min-width: 0; }
+  @supports selector(:has(*)) { .chips { display: flex; flex-wrap: wrap; gap: var(--sp-2); } }
+  @media (max-width: 39.99rem) {
+    .posts__head { display: block; }
+    .posts__head .sec-head { margin-bottom: var(--sp-4); }
+    .chips { min-inline-size: 0; flex-wrap: nowrap !important; overflow-x: auto; margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter); scrollbar-width: none; }
+    .chip { flex: 0 0 auto; }
+  }
+  .chip { position: relative; cursor: pointer; }
+  .chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .chip span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--c-line-strong);
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--c-ocean);
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+  .chip[data-kind] span::before { content: ''; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--kind-bright); }
+  .chip:hover span { border-color: var(--kind, var(--c-ocean)); }
+  .chip input:checked + span { background: var(--c-ocean); border-color: var(--c-ocean); color: #fff; }
+  .chip[data-kind] input:checked + span { background: var(--kind); border-color: var(--kind); }
+  .chip[data-kind] input:checked + span::before { background: #fff; }
+  .chip input:focus-visible + span { outline: 3px solid var(--c-accent-bright); outline-offset: 2px; }
+
+  .mosaic { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: var(--sp-6) var(--sp-5); }
+  .mosaic > li { min-width: 0; display: flex; }
+  .mosaic > li > :global(.card) { flex: 1; }
+
+  /* filtro por tipo (solo CSS) */
+  .posts:has(input[value='beach']:checked) .mosaic > li:not([data-kind='beach']),
+  .posts:has(input[value='trail']:checked) .mosaic > li:not([data-kind='trail']),
+  .posts:has(input[value='tour']:checked) .mosaic > li:not([data-kind='tour']) { display: none; }
+
+  /* destacada: foto grande con el título encima */
+  .mosaic__lead :global(.card--feature) { position: relative; border-radius: 28px; overflow: hidden; background: var(--c-deep); min-height: 30rem; display: flex; flex-direction: column; justify-content: flex-end; }
+  .mosaic__lead :global(.card--feature .card__media) { position: absolute; inset: 0; aspect-ratio: auto; border-radius: 0; }
+  .mosaic__lead :global(.card--feature .card__media img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .mosaic__lead :global(.card--feature .card__media::after) {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgba(4, 30, 40, 0.95) 0%, rgba(4, 30, 40, 0.86) 45%, rgba(4, 30, 40, 0.35) 78%, rgba(4, 30, 40, 0) 100%);
+  }
+  .mosaic__lead :global(.card--feature .card__body) { flex: none; position: relative; z-index: 1; padding: var(--sp-6) var(--sp-5) var(--sp-5); max-width: 44rem; }
+  .mosaic__lead :global(.card--feature .tag) { color: #bff1e9; }
+  .mosaic__lead :global(.card--feature .tag::before) { background: #bff1e9; }
+  .mosaic__lead :global(.card--feature .card__title) { font-size: clamp(1.8rem, 1.2rem + 2.4vw, 3rem); line-height: 1.05; letter-spacing: -0.02em; }
+  .mosaic__lead :global(.card--feature .card__title a) { color: #fff; }
+  .mosaic__lead :global(.card--feature .card__excerpt) { color: #e6f2f4; font-size: 1.05rem; }
+  .mosaic__lead :global(.card--feature .card__more) { color: var(--c-sun-bright); }
+
+  /* móvil: el resto en filas compactas (miniatura + texto) */
+  @media (max-width: 39.99rem) {
+    .mosaic { gap: 0; }
+    .mosaic__lead { margin-bottom: var(--sp-5); }
+    .mosaic__lead :global(.card--feature) { min-height: 30rem; }
+    .mosaic__item :global(.card) {
+      display: grid;
+      grid-template-columns: 6.5rem minmax(0, 1fr);
+      gap: var(--sp-4);
+      align-items: start;
+      padding: var(--sp-4) 0;
+      border-top: 1px solid var(--c-line);
+      border-radius: 0;
+    }
+    .mosaic__item :global(.card__media) { aspect-ratio: 1; border-radius: 14px; }
+    .mosaic__item :global(.card__media--text) { padding: var(--sp-2); }
+    .mosaic__item :global(.card__media--text span) { font-size: 0.95rem; }
+    .mosaic__item :global(.card__media--text .coast-stroke) { width: 2.2rem; }
+    .mosaic__item :global(.card__body) { padding: 0; }
+    .mosaic__item :global(.card__title) { font-size: 1.08rem; margin-bottom: var(--sp-1); }
+    .mosaic__item :global(.card__excerpt) { font-size: 0.9rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .mosaic__item :global(.card__more) { display: none; }
+    .mosaic__item :global(.card__title a:focus-visible::after) { border-radius: 8px; }
+  }
+  @media (min-width: 40rem) {
+    .mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .mosaic__lead { grid-column: 1 / -1; }
+  }
+  /* escritorio: filas de 12 columnas con piezas grandes (6) y chicas (3) alternadas */
+  @media (min-width: 64rem) {
+    .mosaic { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--sp-7) var(--sp-5); }
+    .mosaic__lead :global(.card--feature) { min-height: 36rem; }
+    .mosaic__lead :global(.card--feature .card__body) { padding: var(--sp-7) var(--sp-7) var(--sp-6); }
+    .mosaic__item--lg { grid-column: span 6; }
+    .mosaic__item--sm { grid-column: span 3; }
+    .mosaic__item :global(.card) { display: flex; flex-direction: column; }
+    .mosaic__item :global(.card__media) { aspect-ratio: auto; flex: 1 1 auto; min-height: 14rem; }
+    .mosaic__item--lg :global(.card__media) { min-height: 20rem; }
+    .mosaic__item :global(.card__media img) { position: absolute; inset: 0; }
+    .mosaic__item--lg :global(.card__title) { font-size: 1.6rem; }
+    /* con un filtro activo la grilla se empareja en tercios */
+    .posts:has(input:not([value='all']):checked) .mosaic__item { grid-column: span 4; }
+    .posts:has(input:not([value='all']):checked) .mosaic__item :global(.card__media) { flex: none; aspect-ratio: 3 / 2; min-height: 0; }
+  }
+
+  /* ---------- 5. Voz local ---------- */
+  .voice {
+    margin-top: clamp(4rem, 2rem + 6vw, 7rem);
+    padding: clamp(3rem, 2rem + 4vw, 5.5rem) 0;
+    background: var(--c-voice);
+  }
+  .voice__inner { display: grid; gap: var(--sp-6); align-items: center; }
+  .voice__portrait { margin: 0; max-width: 17rem; }
+  .voice__portrait :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 200px 200px 28px 28px;
+  }
+  .voice__kicker { margin: 0 0 0.2rem; font-size: var(--fs-xs); font-weight: 650; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c-accent); }
+  .voice h2 { margin: 0 0 var(--sp-5); font-size: clamp(2rem, 1.4rem + 2.4vw, 3.2rem); }
+  .voice__lead { font-family: var(--font-head); font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.55rem); line-height: 1.45; font-weight: 400; color: var(--c-ocean); }
+  .voice__lead :global(strong) { font-weight: 600; color: var(--c-ocean); }
+  .voice__text { max-width: 40rem; }
+  .voice__bio { font-size: var(--fs-small); color: var(--c-muted); margin-top: var(--sp-5); padding-top: var(--sp-4); border-top: 1px solid color-mix(in srgb, var(--c-accent-bright) 30%, transparent); }
+  .voice__link { font-weight: 650; text-decoration: none; }
+  .voice__link span { display: inline-block; transition: transform 0.25s var(--ease-out); }
+  .voice__link:hover { text-decoration: underline; }
+  .voice__link:hover span { transform: translateX(4px); }
+  @media (min-width: 56rem) {
+    .voice__inner { grid-template-columns: 20rem minmax(0, 1fr); gap: var(--sp-8); }
+    .voice__portrait { max-width: none; }
+  }
+  /* la home cierra en la banda verde-agua: el footer arranca pegado a ella */
+  :global(body:has(.voice) .site-footer) { margin-top: clamp(28px, 4vw, 64px); }
+  :global(body:has(.voice) .site-footer__coast) { background: var(--c-voice); }
+
+  /* cifras: el número final reserva el ancho (fantasma) y el conteo va encima: sin CLS */
+  .hstats__num { display: inline-grid; font-variant-numeric: tabular-nums lining-nums; }
+  .hstats__ghost, .hstats__live { grid-area: 1 / 1; }
+  .hstats__ghost { visibility: hidden; }
+
+  /* microanimaciones de los iconos de las guías (una vez por hover/focus) */
+  .journey__icon { transform-origin: 50% 70%; }
+  @media (prefers-reduced-motion: no-preference) {
+    .journey__link:hover .journey__icon, .journey__link:focus-visible .journey__icon { animation: ico-nudge var(--dur-3) var(--ease-out); }
+    .journey__link:hover .journey__icon[data-icon='gettingThere'], .journey__link:focus-visible .journey__icon[data-icon='gettingThere'],
+    .journey__link:hover .journey__icon[data-icon='whereToStay'] { animation-name: ico-rock; }
+    .journey__link:hover .journey__icon[data-icon='beaches'], .journey__link:focus-visible .journey__icon[data-icon='beaches'] { animation-name: ico-drift; }
+    .journey__link:hover .journey__icon[data-icon='trails'], .journey__link:focus-visible .journey__icon[data-icon='trails'] { animation-name: ico-step; }
+    @keyframes ico-nudge { 40% { transform: translateY(-3px) scale(1.08); } }
+    @keyframes ico-rock { 25% { transform: rotate(-8deg); } 60% { transform: rotate(6deg); } }
+    @keyframes ico-drift { 50% { transform: translateX(3px); } }
+    @keyframes ico-step { 30% { transform: rotate(-12deg) translateY(-2px); } 70% { transform: rotate(4deg); } }
+
+    /* entrada del hero: líneas del título escalonadas, luego bajada y CTA; la foto se asienta */
+    .hh__line { display: inline-block; animation: hh-rise var(--dur-3) var(--ease-out) both; }
+    em.hh__line { animation-delay: 120ms; }
+    .hh__sub { animation: hh-rise var(--dur-3) var(--ease-out) 240ms both; }
+    .hh__cta { animation: hh-rise var(--dur-3) var(--ease-out) 360ms both; }
+    .hh__media :global(img) { animation: hh-settle 1.8s var(--ease-out) both; }
+    @keyframes hh-rise { from { opacity: 0; transform: translateY(var(--move-2)); } }
+    @keyframes hh-settle { from { transform: scale(1.06); } }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .journey__link, .journey__link:hover { transition: none; padding-left: 0.25rem; }
+  }
+</style>

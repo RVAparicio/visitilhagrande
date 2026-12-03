@@ -36,7 +36,7 @@ L'île est la plus fréquentée et la plus chère pendant les **vacances d'été
 
 ## Été · décembre à mars
 
-Haute saison. Le temps est chaud et humide, la mer est à son plus chaud et Vila do Abraão est au maximum de son animation — mais c'est aussi la période la plus **pluvieuse**, avec des orages soudains l'après-midi, et de loin la plus **fréquentée et la plus chère**. Le **Nouvel An (Réveillon)** et le **Carnaval** sont les pics absolus : réservez hébergement et bateaux longtemps à l'avance, ou évitez-les si vous préférez le calme. La pluie peut rendre les sentiers glissants et perturber parfois les sorties en bateau.
+Haute saison. Le temps est chaud et humide, la mer est à son plus chaud et Vila do Abraão est au maximum de son animation — mais c'est aussi la période la plus **pluvieuse**, avec des orages soudains l'après-midi, et de loin la plus **fréquentée et la plus chère**. Le **Nouvel An (Réveillon)** et le **Carnaval** sont les pics absolus : réservez hébergement et bateaux longtemps à l'avance, ou évitez-les si vous préférez le calme. La pluie peut rendre les sentiers glissants et perturber parfois les [sorties en bateau](/fr/excursions-bateau-ilha-grande/).
 
 ## Automne · avril à juin
 
@@ -44,7 +44,7 @@ Pour beaucoup, le **moment idéal**. Les grosses pluies d'été s'estompent, les
 
 ## Hiver · juin à août
 
-La période la plus **sèche et la plus dégagée** de l'année, avec une mer plus calme et souvent de superbes journées de ciel bleu — idéale pour les longs sentiers comme le Pico do Papagaio. Il fait plus frais (surtout le soir et dans l'eau), et **juillet** est un mois de vacances scolaires brésiliennes, donc très fréquenté en plein hiver. Hors juillet, c'est l'une des périodes les plus calmes et paisibles sur l'île.
+La période la plus **sèche et la plus dégagée** de l'année, avec une mer plus calme et souvent de superbes journées de ciel bleu — idéale pour les longs sentiers comme le [Pico do Papagaio](/fr/pico-do-papagaio-ilha-grande/). Il fait plus frais (surtout le soir et dans l'eau), et **juillet** est un mois de vacances scolaires brésiliennes, donc très fréquenté en plein hiver. Hors juillet, c'est l'une des périodes les plus calmes et paisibles sur l'île.
 
 ## Printemps · septembre à novembre
 

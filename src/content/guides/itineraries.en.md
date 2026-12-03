@@ -27,7 +27,7 @@ faq:
 
 | Nights | What you get |
 |---|---|
-| **2–3** | The essentials without rushing: Lopes Mendes, a boat tour and the village |
+| **2–3** | The essentials without rushing: [Lopes Mendes](/lopes-mendes-ilha-grande/), a [boat tour](/ilha-grande-boat-tours/) and the village |
 | **5** | The sweet spot: two boat tours, two walks and margin for the weather |
 | **7+** | The whole island: long trails, remote beaches and days with no plan |
 
@@ -55,9 +55,9 @@ These are the tours you'll see named in the plans:
 | Tour | Times | Price per person | What makes it special |
 |---|---|---|---|
 | **Volta à Ilha** | 09:30–17:30 | ~R$200 | The full loop around the island; the ideal grey-day plan |
-| **Super Sul** | 10:30–17:00 | ~R$300 | Lopes Mendes + snorkelling at Jorge Grego + Dois Rios |
-| **Gruta do Acaiá** | 10:30–17:30 (there's a 09:00–16:00 version) | ~R$200 | Sea cave + the Blue and Green lagoons |
-| **Ilhas Paradisíacas** | 10:30–17:30 | ~R$170–180 | Postcard-perfect Angra islands; **sunshine only** |
+| **Super Sul** | 10:30–17:00 | ~R$300 | Lopes Mendes + snorkelling at Jorge Grego + [Dois Rios](/dois-rios-ilha-grande/) |
+| **[Gruta do Acaiá](/lagoa-azul-lagoa-verde-ilha-grande/#gruta-do-acaiá)** | 10:30–17:30 (there's a 09:00–16:00 version) | ~R$200 | Sea cave + the Blue and Green lagoons |
+| **[Ilhas Paradisíacas](/angra-dos-reis-islands-tour/)** | 10:30–17:30 | ~R$170–180 | Postcard-perfect Angra islands; **sunshine only** |
 | **Meia Volta** | 10:30–16:30 | ~R$150 | Gentle, calm waters; ideal for families |
 | **Jerônimo's tour** | departs 09:30 (7–8 h) | ~R$250 | **Lunch included** + kayak, snorkelling and SUP |
 
@@ -72,7 +72,7 @@ Three nights means: an arrival afternoon, **two full days** and a departure morn
 | **Arrival** | Crossing to the island (the earlier, the better) | Check-in, a wander round the village, Praia Preta; book the Day 2 tour |
 | **Day 1** | Crossing to Lopes Mendes + trail T11 | Beach; return 15:30 |
 | **Day 2** | Boat tour (departs 09:30–10:30) | The tour's stops; return 16:30–17:30 |
-| **Departure** | Historic Circuit (T1, ~1 h) | Boat to the mainland |
+| **Departure** | [Historic Circuit](/abraao-historic-circuit/) (T1, ~1 h) | Boat to the mainland |
 
 ### Arrival afternoon: the village and your first beach
 
@@ -100,7 +100,7 @@ Pick **one** from the tours table. The simple rule: **if the day dawns grey, Vol
 
 ### Departure morning: the Historic Circuit
 
-Before your boat, the **Historic Circuit (T1)**: ~3 km, about **1 hour**, flat and easy, suitable for the whole family. It starts at the park's yellow hut next to the pier and strings together the 19th-century aqueduct, the poção (a natural swimming hole), Praia Preta, Praia do Galego and the ruins of the Lazareto. **The aqueduct is your turning point** — carry straight on and you'll wander into the Feiticeira hike without meaning to.
+Before your boat, the **Historic Circuit (T1)**: ~3 km, about **1 hour**, flat and easy, suitable for the whole family. It starts at the park's yellow hut next to the pier and strings together the 19th-century aqueduct, the poção (a natural swimming hole), Praia Preta, Praia do Galego and the ruins of the Lazareto. **The aqueduct is your turning point** — carry straight on and you'll wander into the [Feiticeira](/feiticeira-waterfall-ilha-grande/) hike without meaning to.
 Only have 2 nights? Same skeleton, one full day instead of two: keep **Lopes Mendes** (or the boat tour, if your only full day dawns grey) and hold onto the Historic Circuit for the departure morning. Have 4? Add the second boat tour from the next plan.
 
 ## The 5-night itinerary: the sweet spot
@@ -120,7 +120,7 @@ The arrival, Lopes Mendes and the departure morning are the same as the previous
 
 ### Day 2: the Volta à Ilha
 
-The most complete tour: **about 8 hours (09:30–17:30, ~R$200)** looping the entire island, with stops at Caxadaço, Parnaioca, Aventureiro and Meros. The Aventureiro stop is short (~1h30) because it's a biological reserve with regulated visits. And Meros is my favourite snorkelling spot on the island: a sheltered bay where fishing boats moor, with big, sociable shoals of fish. This tour needs a big speedboat — another reason to book at an agency and ask about the boat.
+The most complete tour: **about 8 hours (09:30–17:30, ~R$200)** looping the entire island, with stops at [Caxadaço](/aventureiro-remote-beaches-ilha-grande/#caxadaço), Parnaioca, Aventureiro and Meros. The Aventureiro stop is short (~1h30) because it's a biological reserve with regulated visits. And Meros is my favourite snorkelling spot on the island: a sheltered bay where fishing boats moor, with big, sociable shoals of fish. This tour needs a big speedboat — another reason to book at an agency and ask about the boat.
 
 ### Day 3: a land day — the Feiticeira waterfall
 
@@ -163,7 +163,7 @@ The eastern coastal walk — at high tide the water covers some stretches, so ch
 
 ### Extra days: the big prizes
 
-- **Pico do Papagaio at dawn.** The island's most intense excursion: departure **~2:00 AM with an INEA-accredited guide — mandatory between 5 PM and 7 AM**, summit at **982 m**, sunrise at the top and back in Abraão around 8–9 AM (then, a sacred nap). It costs **~R$230–380 per person**. There are 12 forks in the trail only the guides know how to read and on the mountain help can take hours to reach you (emergencies: 193, fire brigade): nobody improvises here. By day, without a guide, it's legal: leave between 7 and 9, about 6–7 hours in total.
+- **[Pico do Papagaio](/pico-do-papagaio-ilha-grande/) at dawn.** The island's most intense excursion: departure **~2:00 AM with an INEA-accredited guide — mandatory between 5 PM and 7 AM**, summit at **982 m**, sunrise at the top and back in Abraão around 8–9 AM (then, a sacred nap). It costs **~R$230–380 per person**. There are 12 forks in the trail only the guides know how to read and on the mountain help can take hours to reach you (emergencies: 193, fire brigade): nobody improvises here. By day, without a guide, it's legal: leave between 7 and 9, about 6–7 hours in total.
 - **Jerônimo's tour** (~R$250): a traditional traineira fishing boat, trilingual guide, kayak, snorkelling and SUP — and one of the very few tours with **lunch included**, in Saco do Céu.
 - **A day with no plan.** Seriously: go back to the beach you loved most, or discover the nightlife — small, concentrated in a single spot ~1 km from the centre along the beach: about five bars and a club within 50 m of each other.
 

@@ -1,0 +1,22 @@
+---
+// Migas de pan visibles (el JSON-LD BreadcrumbList lo arma la plantilla).
+import type { Lang } from '../i18n/config';
+import { t } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  items: { label: string; href?: string }[];
+}
+const { lang, items } = Astro.props;
+---
+<nav class="crumbs" aria-label={t(lang, 'breadcrumb')}>
+  <ol>
+    {items.map((it, i) => (
+      <li>
+        {it.href && i < items.length - 1
+          ? <a href={it.href}>{it.label}</a>
+          : <span aria-current="page">{it.label}</span>}
+      </li>
+    ))}
+  </ol>
+</nav>

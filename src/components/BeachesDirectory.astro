@@ -2,6 +2,8 @@
 // Directorio de las playas/comunidades + islas, agrupado y numerado
 // (los números coinciden con los marcadores del mapa de arriba).
 // HTML semántico server-rendered = indexable (gran valor SEO/GEO).
+// Las fichas que tienen entrada propia en el blog enlazan a ella (si ya existe
+// en este idioma).
 import type { Lang } from '../i18n/config';
 import {
   beaches28,
@@ -12,11 +14,34 @@ import {
   islandsIntro,
   type BeachGroup,
 } from '../i18n/beaches28';
+import { entryPath, findPost, getPosts } from '../lib/content';
 
 interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
+
+// Número de ficha -> translationKey de la entrada que la desarrolla.
+const POST_BY_NUM: Record<number, string> = {
+  13: 'remote-beaches',
+  16: 'lopes-mendes',
+  18: 'remote-beaches',
+  19: 'dois-rios',
+  20: 'remote-beaches',
+  21: 'remote-beaches',
+  22: 'remote-beaches',
+  24: 'angra-islands',
+  25: 'angra-islands',
+  26: 'angra-islands',
+  27: 'angra-islands',
+  28: 'angra-islands',
+};
+const posts = await getPosts();
+const linkFor = (num: number) => {
+  const key = POST_BY_NUM[num];
+  const p = key ? findPost(posts, key, lang) : undefined;
+  return p ? entryPath(p) : undefined;
+};
 
 // Las 23 de Ilha Grande (vilas + praias) van en el directorio principal.
 const order: BeachGroup[] = ['vilas', 'praias'];
@@ -32,15 +57,18 @@ const islands = beaches28.filter((b) => b.group === 'islas');
       <ul class="beaches28__list">
         {beaches28
           .filter((b) => b.group === g)
-          .map((b) => (
-            <li class="beach28" id={`praia-${b.num}`}>
-              <span class="beach28__num">{b.num}</span>
-              <div class="beach28__body">
-                <h4 class="beach28__name">{b.name}</h4>
-                <p class="beach28__desc">{b.desc[lang]}</p>
-              </div>
-            </li>
-          ))}
+          .map((b) => {
+            const href = linkFor(b.num);
+            return (
+              <li class="beach28" id={`praia-${b.num}`}>
+                <span class="beach28__num">{b.num}</span>
+                <div class="beach28__body">
+                  <h4 class="beach28__name">{href ? <a href={href}>{b.name}</a> : b.name}</h4>
+                  <p class="beach28__desc">{b.desc[lang]}</p>
+                </div>
+              </li>
+            );
+          })}
       </ul>
     </div>
   ))}
@@ -50,14 +78,17 @@ const islands = beaches28.filter((b) => b.group === 'islas');
   <h2 id="islas-title">{islandsHeading[lang]}</h2>
   <p class="beaches28__intro">{islandsIntro[lang]}</p>
   <ul class="beaches28__list">
-    {islands.map((b, i) => (
-      <li class="beach28 beach28--isla" id={`isla-${b.num}`}>
-        <span class="beach28__num">{String.fromCharCode(65 + i)}</span>
-        <div class="beach28__body">
-          <h4 class="beach28__name">{b.name}</h4>
-          <p class="beach28__desc">{b.desc[lang]}</p>
-        </div>
-      </li>
-    ))}
+    {islands.map((b, i) => {
+      const href = linkFor(b.num);
+      return (
+        <li class="beach28 beach28--isla" id={`isla-${b.num}`}>
+          <span class="beach28__num">{String.fromCharCode(65 + i)}</span>
+          <div class="beach28__body">
+            <h4 class="beach28__name">{href ? <a href={href}>{b.name}</a> : b.name}</h4>
+            <p class="beach28__desc">{b.desc[lang]}</p>
+          </div>
+        </li>
+      );
+    })}
   </ul>
 </section>

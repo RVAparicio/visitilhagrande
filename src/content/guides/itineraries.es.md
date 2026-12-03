@@ -27,7 +27,7 @@ faq:
 
 | Noches | Qué te llevás |
 |---|---|
-| **2–3** | Lo esencial sin correr: Lopes Mendes, un paseo en barco y la villa |
+| **2–3** | Lo esencial sin correr: [Lopes Mendes](/es/lopes-mendes-ilha-grande/), un [paseo en barco](/es/paseos-en-barco-ilha-grande/) y la villa |
 | **5** | El equilibrio: dos paseos, dos caminatas y margen para el clima |
 | **7+** | La isla entera: senderos largos, playas remotas y días sin plan |
 
@@ -55,9 +55,9 @@ Estos son los paseos que vas a ver nombrados en los planes:
 | Paseo | Horario | Precio por persona | Lo distintivo |
 |---|---|---|---|
 | **Volta à Ilha** | 09:30–17:30 | ~R$200 | La vuelta completa a la isla; el plan ideal del día gris |
-| **Super Sul** | 10:30–17:00 | ~R$300 | Lopes Mendes + snorkel en Jorge Grego + Dois Rios |
-| **Gruta do Acaiá** | 10:30–17:30 (hay versión 09:00–16:00) | ~R$200 | Cueva marina + las lagunas Azul y Verde |
-| **Ilhas Paradisíacas** | 10:30–17:30 | ~R$170–180 | Islas de Angra estilo postal; **solo con sol** |
+| **Super Sul** | 10:30–17:00 | ~R$300 | Lopes Mendes + snorkel en Jorge Grego + [Dois Rios](/es/dois-rios-ilha-grande/) |
+| **[Gruta do Acaiá](/es/lagoa-azul-lagoa-verde-ilha-grande/#gruta-do-acaiá)** | 10:30–17:30 (hay versión 09:00–16:00) | ~R$200 | Cueva marina + las lagunas Azul y Verde |
+| **[Ilhas Paradisíacas](/es/paseo-islas-de-angra/)** | 10:30–17:30 | ~R$170–180 | Islas de Angra estilo postal; **solo con sol** |
 | **Meia Volta** | 10:30–16:30 | ~R$150 | Suave, aguas calmas; ideal familias |
 | **Paseo de Jerónimo** | sale 09:30 (7–8 h) | ~R$250 | **Comida incluida** + kayak, snorkel y SUP |
 
@@ -72,7 +72,7 @@ Tres noches son: una tarde de llegada, **dos días completos** y una mañana de 
 | **Llegada** | Cruce a la isla (cuanto antes, mejor) | Check-in, vuelta por la villa, Praia Preta; reservar el paseo del Día 2 |
 | **Día 1** | Cruce a Lopes Mendes + sendero T11 | Playa; regreso 15:30 |
 | **Día 2** | Paseo en barco (salida 09:30–10:30) | Paradas del paseo; regreso 16:30–17:30 |
-| **Salida** | Circuito Histórico (T1, ~1 h) | Barco al continente |
+| **Salida** | [Circuito Histórico](/es/circuito-historico-abraao/) (T1, ~1 h) | Barco al continente |
 
 ### Tarde de llegada: la villa y la primera playa
 
@@ -100,7 +100,7 @@ Elegí **uno** de la tabla de paseos. La regla simple: **si amanece gris, Volta 
 
 ### Mañana de salida: el Circuito Histórico
 
-Antes del barco, el **Circuito Histórico (T1)**: ~3 km, alrededor de **1 hora**, llano y fácil, apto para toda la familia. Arranca en la caseta amarilla del parque, junto al muelle, y encadena el acueducto del siglo XIX, el poção, Praia Preta, Praia do Galego y las ruinas del Lazareto. **El acueducto es el punto de vuelta** — si seguís de largo, te metés sin querer en la caminata de Feiticeira.
+Antes del barco, el **Circuito Histórico (T1)**: ~3 km, alrededor de **1 hora**, llano y fácil, apto para toda la familia. Arranca en la caseta amarilla del parque, junto al muelle, y encadena el acueducto del siglo XIX, el poção, Praia Preta, Praia do Galego y las ruinas del Lazareto. **El acueducto es el punto de vuelta** — si seguís de largo, te metés sin querer en la caminata de [Feiticeira](/es/cascada-feiticeira-ilha-grande/).
 ¿Tenés solo 2 noches? Mismo esqueleto, un día completo en vez de dos: quedate con **Lopes Mendes** (o con el paseo en barco, si el único día completo amanece gris) y mantené el Circuito Histórico en la mañana de salida. ¿Tenés 4? Sumá el segundo paseo en barco del plan siguiente.
 
 ## Itinerario de 5 noches: el equilibrio
@@ -120,7 +120,7 @@ La llegada, Lopes Mendes y la mañana de salida son iguales al plan anterior. Lo
 
 ### Día 2: la Volta à Ilha
 
-El paseo más completo: **unas 8 horas (09:30–17:30, ~R$200)** dando la vuelta entera a la isla, con paradas en Caxadaço, Parnaioca, Aventureiro y Meros. En Aventureiro la parada es corta (~1h30) porque es reserva biológica con visita regulada. Y Meros es mi lugar favorito de snorkel de la isla: una bahía resguardada donde amarran barcos de pesca, con cardúmenes grandes y sociables. Este paseo exige lancha grande — otra razón para reservar en agencia y preguntar el barco.
+El paseo más completo: **unas 8 horas (09:30–17:30, ~R$200)** dando la vuelta entera a la isla, con paradas en [Caxadaço](/es/aventureiro-playas-remotas-ilha-grande/#caxadaço), Parnaioca, Aventureiro y Meros. En Aventureiro la parada es corta (~1h30) porque es reserva biológica con visita regulada. Y Meros es mi lugar favorito de snorkel de la isla: una bahía resguardada donde amarran barcos de pesca, con cardúmenes grandes y sociables. Este paseo exige lancha grande — otra razón para reservar en agencia y preguntar el barco.
 
 ### Día 3: día de tierra — la cascada de Feiticeira
 
@@ -163,7 +163,7 @@ La caminata costera del este — con marea alta el agua cubre algunos tramos, as
 
 ### Días extra: los premios grandes
 
-- **Pico do Papagaio al amanecer.** La excursión más intensa de la isla: salida **~2:00 AM con guía acreditado por el INEA — obligatorio de 17:00 a 07:00**, cima a **982 m**, amanecer arriba y vuelta en Abraão hacia las 8–9 AM (después, siesta sagrada). Cuesta **~R$230–380 por persona**. Hay 12 bifurcaciones que solo los guías saben leer y en la montaña la ayuda puede tardar horas (emergencias: 193, Bomberos): acá no se improvisa. De día y sin guía es legal: salir entre las 7 y las 9, unas 6–7 horas en total.
+- **[Pico do Papagaio](/es/pico-do-papagaio-ilha-grande/) al amanecer.** La excursión más intensa de la isla: salida **~2:00 AM con guía acreditado por el INEA — obligatorio de 17:00 a 07:00**, cima a **982 m**, amanecer arriba y vuelta en Abraão hacia las 8–9 AM (después, siesta sagrada). Cuesta **~R$230–380 por persona**. Hay 12 bifurcaciones que solo los guías saben leer y en la montaña la ayuda puede tardar horas (emergencias: 193, Bomberos): acá no se improvisa. De día y sin guía es legal: salir entre las 7 y las 9, unas 6–7 horas en total.
 - **El paseo de Jerónimo** (~R$250): traineira tradicional, guía trilingüe, kayak, snorkel y SUP — y uno de los poquísimos paseos con **comida incluida**, en Saco do Céu.
 - **Un día sin plan.** En serio: repetí la playa que más te gustó, o descubrí la movida nocturna — pequeña, concentrada en un solo punto a ~1 km del centro siguiendo la playa: unos cinco bares y un boliche a ~50 m entre sí.
 

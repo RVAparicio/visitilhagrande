@@ -1,0 +1,53 @@
+---
+// Tarjeta chica de una entrada (home, relacionados, grupos en guías):
+// foto 3:2 con zoom suave, etiqueta de tipo con su color FUERA de la foto,
+// título Fraunces, bajada y «Leer más →». Toda la tarjeta es clicable con UN
+// solo enlace (el del título, que se estira con ::after).
+// Sin foto: placa tipográfica con el nombre del lugar y el trazo de costa.
+// variant="feature": foto grande con el título encima sobre un degradado.
+// vt: pone view-transition-name a la foto (la foto «viaja» al hero de la
+// entrada). Solo una tarjeta por entrada y por página debe llevarlo.
+import { Image } from 'astro:assets';
+import Coast from './Coast.astro';
+import { entryPath, kindLabel, placeName, type Post } from '../lib/content';
+import { t } from '../i18n/ui';
+
+interface Props {
+  post: Post;
+  // nivel del título según dónde se use la tarjeta
+  as?: 'h2' | 'h3';
+  variant?: 'default' | 'feature';
+  vt?: boolean;
+  sizes?: string;
+  class?: string;
+  style?: string;
+}
+const { post, as: Heading = 'h3', variant = 'default', vt = false, class: cls, style } = Astro.props;
+const { data } = post;
+const href = entryPath(post);
+const sizes =
+  Astro.props.sizes ??
+  (variant === 'feature'
+    ? '(min-width: 72rem) 70rem, 100vw'
+    : '(min-width: 64rem) 22rem, (min-width: 40rem) 45vw, 92vw');
+const widths = variant === 'feature' ? [640, 960, 1280, 1600] : [400, 640, 800];
+const vtStyle = vt ? `view-transition-name: vt-${data.translationKey}` : undefined;
+---
+<article class:list={['card', `card--${variant}`, { 'card--text': !data.hero }, cls]} data-kind={data.kind} style={style}>
+  <div class:list={['card__media', { 'card__media--text': !data.hero }]} aria-hidden={data.hero ? undefined : 'true'}>
+    {data.hero ? (
+      <Image src={data.hero} alt={data.heroAlt ?? ''} widths={widths} sizes={sizes} loading="lazy" style={vtStyle} />
+    ) : (
+      <>
+        <Coast variant="stroke" />
+        <span>{placeName(post)}</span>
+      </>
+    )}
+  </div>
+  <div class="card__body">
+    <p class="tag">{kindLabel(post)}</p>
+    <Heading class="card__title"><a href={href}>{data.title}</a></Heading>
+    <p class="card__excerpt">{data.excerpt}</p>
+    <p class="card__more" aria-hidden="true">{t(data.lang, 'read_more')} <span class="card__arrow">→</span></p>
+  </div>
+</article>

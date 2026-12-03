@@ -27,7 +27,7 @@ faq:
 
 | Nuits | Ce que vous en retirez |
 |---|---|
-| **2–3** | L'essentiel sans courir : Lopes Mendes, une excursion en bateau et le village |
+| **2–3** | L'essentiel sans courir : [Lopes Mendes](/fr/lopes-mendes-ilha-grande/), une [excursion en bateau](/fr/excursions-bateau-ilha-grande/) et le village |
 | **5** | L'équilibre : deux excursions, deux randonnées et de la marge pour la météo |
 | **7+** | L'île entière : longs sentiers, plages isolées et journées sans programme |
 
@@ -55,9 +55,9 @@ Voici les excursions que vous verrez citées dans les programmes :
 | Excursion | Horaires | Prix par personne | Ce qui la distingue |
 |---|---|---|---|
 | **Volta à Ilha** | 9h30–17h30 | ~200 R$ | Le tour complet de l'île ; le programme idéal des jours gris |
-| **Super Sul** | 10h30–17h00 | ~300 R$ | Lopes Mendes + snorkeling à Jorge Grego + Dois Rios |
-| **Gruta do Acaiá** | 10h30–17h30 (il existe une version 9h00–16h00) | ~200 R$ | Une grotte marine + les lagons Bleu et Vert |
-| **Ilhas Paradisíacas** | 10h30–17h30 | ~170–180 R$ | Les îles d'Angra façon carte postale ; **seulement par grand soleil** |
+| **Super Sul** | 10h30–17h00 | ~300 R$ | Lopes Mendes + snorkeling à Jorge Grego + [Dois Rios](/fr/dois-rios-ilha-grande/) |
+| **[Gruta do Acaiá](/fr/lagoa-azul-lagoa-verde-ilha-grande/#gruta-do-acaiá)** | 10h30–17h30 (il existe une version 9h00–16h00) | ~200 R$ | Une grotte marine + les lagons Bleu et Vert |
+| **[Ilhas Paradisíacas](/fr/excursion-iles-angra-dos-reis/)** | 10h30–17h30 | ~170–180 R$ | Les îles d'Angra façon carte postale ; **seulement par grand soleil** |
 | **Meia Volta** | 10h30–16h30 | ~150 R$ | Douce, eaux calmes ; idéale en famille |
 | **Excursion de Jerônimo** | départ 9h30 (7–8 h) | ~250 R$ | **Repas inclus** + kayak, snorkeling et paddle |
 
@@ -72,7 +72,7 @@ Trois nuits, c'est : une après-midi d'arrivée, **deux journées complètes** e
 | **Arrivée** | Traversée vers l'île (le plus tôt sera le mieux) | Check-in, tour du village, Praia Preta ; réserver l'excursion du Jour 2 |
 | **Jour 1** | Traversée vers Lopes Mendes + sentier T11 | Plage ; retour 15h30 |
 | **Jour 2** | Excursion en bateau (départ 9h30–10h30) | Arrêts de l'excursion ; retour 16h30–17h30 |
-| **Départ** | Circuit Historique (T1, ~1 h) | Bateau vers le continent |
+| **Départ** | [Circuit Historique](/fr/circuit-historique-abraao/) (T1, ~1 h) | Bateau vers le continent |
 
 ### L'après-midi d'arrivée : le village et la première plage
 
@@ -100,7 +100,7 @@ Choisissez-en **une** dans le tableau des excursions. La règle simple : **si le
 
 ### La matinée de départ : le Circuit Historique
 
-Avant le bateau, le **Circuit Historique (T1)** : ~3 km, environ **1 heure**, plat et facile, pour toute la famille. Il démarre à la guérite jaune du parc, à côté du quai, et enchaîne l'aqueduc du XIXe siècle, le poção, Praia Preta, Praia do Galego et les ruines du Lazareto. **L'aqueduc est votre point de demi-tour** — si vous continuez au-delà, vous vous engagez sans le vouloir sur la randonnée de la Feiticeira.
+Avant le bateau, le **Circuit Historique (T1)** : ~3 km, environ **1 heure**, plat et facile, pour toute la famille. Il démarre à la guérite jaune du parc, à côté du quai, et enchaîne l'aqueduc du XIXe siècle, le poção, Praia Preta, Praia do Galego et les ruines du Lazareto. **L'aqueduc est votre point de demi-tour** — si vous continuez au-delà, vous vous engagez sans le vouloir sur la randonnée de la [Feiticeira](/fr/cascade-feiticeira-ilha-grande/).
 Vous n'avez que 2 nuits ? Même squelette, une journée complète au lieu de deux : gardez **Lopes Mendes** (ou l'excursion en bateau, si votre seule journée complète se lève grise) et conservez le Circuit Historique pour la matinée de départ. Vous en avez 4 ? Ajoutez la deuxième excursion en bateau du programme suivant.
 
 ## Itinéraire de 5 nuits : l'équilibre
@@ -120,7 +120,7 @@ L'arrivée, Lopes Mendes et la matinée de départ sont identiques au programme 
 
 ### Jour 2 : la Volta à Ilha
 
-L'excursion la plus complète : **environ 8 heures (9h30–17h30, ~200 R$)** à faire le tour entier de l'île, avec des arrêts à Caxadaço, Parnaioca, Aventureiro et Meros. À Aventureiro, l'arrêt est court (~1h30) : c'est une réserve biologique à visite réglementée. Et Meros est mon spot de snorkeling préféré de l'île : une baie abritée où mouillent des bateaux de pêche, avec de grands bancs de poissons sociables. Cette excursion exige une grande lancha — une raison de plus de réserver en agence et de demander quel bateau.
+L'excursion la plus complète : **environ 8 heures (9h30–17h30, ~200 R$)** à faire le tour entier de l'île, avec des arrêts à [Caxadaço](/fr/aventureiro-plages-isolees-ilha-grande/#caxadaço), Parnaioca, Aventureiro et Meros. À Aventureiro, l'arrêt est court (~1h30) : c'est une réserve biologique à visite réglementée. Et Meros est mon spot de snorkeling préféré de l'île : une baie abritée où mouillent des bateaux de pêche, avec de grands bancs de poissons sociables. Cette excursion exige une grande lancha — une raison de plus de réserver en agence et de demander quel bateau.
 
 ### Jour 3 : journée terrestre — la cascade de la Feiticeira
 
@@ -163,7 +163,7 @@ La marche côtière de l'est — à marée haute l'eau recouvre certains passage
 
 ### Les jours en plus : les grandes récompenses
 
-- **Le Pico do Papagaio au lever du soleil.** L'excursion la plus intense de l'île : départ **vers 2h00 du matin avec un guide accrédité par l'INEA — obligatoire entre 17 h et 7 h**, sommet à **982 m**, l'aube là-haut et le retour à Abraão vers 8–9 h du matin (ensuite, sieste sacrée). Comptez **~230–380 R$ par personne**. Il y a 12 embranchements que seuls les guides savent lire et en montagne les secours peuvent mettre des heures (urgences : 193, pompiers) : ici, on n'improvise pas. De jour et sans guide, c'est légal : partir entre 7 h et 9 h, environ 6–7 heures au total.
+- **Le [Pico do Papagaio](/fr/pico-do-papagaio-ilha-grande/) au lever du soleil.** L'excursion la plus intense de l'île : départ **vers 2h00 du matin avec un guide accrédité par l'INEA — obligatoire entre 17 h et 7 h**, sommet à **982 m**, l'aube là-haut et le retour à Abraão vers 8–9 h du matin (ensuite, sieste sacrée). Comptez **~230–380 R$ par personne**. Il y a 12 embranchements que seuls les guides savent lire et en montagne les secours peuvent mettre des heures (urgences : 193, pompiers) : ici, on n'improvise pas. De jour et sans guide, c'est légal : partir entre 7 h et 9 h, environ 6–7 heures au total.
 - **L'excursion de Jerônimo** (~250 R$) : une traineira traditionnelle, un guide trilingue, kayak, snorkeling et paddle — et l'une des très rares excursions avec **repas inclus**, à Saco do Céu.
 - **Une journée sans programme.** Sérieusement : refaites la plage qui vous a le plus plu, ou découvrez la vie nocturne — petite, concentrée en un seul point à ~1 km du centre en longeant la plage : cinq bars environ et une boîte, à 50 m les uns des autres.
 

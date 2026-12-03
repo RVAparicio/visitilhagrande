@@ -153,7 +153,7 @@ Pourquoi si peu ? Parce qu'on ne traverse pas l'océan ouvert : l'île est à **
 
 > ✈️ **La marge qui compte, c'est celle du vol ALLER, pas celle de la mer.** Si votre vol pour Rio arrive en retard — correspondance manquée, retards en cascade — c'est la fenêtre du transfert qui saute, pas la traversée. Astuce de résident : un vol qui atterrit à Rio au petit matin (1h00–2h00) vaut mieux qu'un vol de milieu de matinée — si celui de 10h00 se pose à 12h30, vous avez perdu le créneau du transfert et c'est une nuit à Rio. Sinon, gardez de la marge.
 
-> 🌧️ **L'honnêteté complète :** si vous venez pour 3 jours et que la météo annonce du gros temps sur toute la durée, réfléchissez-y à deux fois. Sans sorties en bateau et sous la pluie, l'île se savoure peu. Déplacez vos dates si vous le pouvez — l'île n'ira nulle part.
+> 🌧️ **L'honnêteté complète :** si vous venez pour 3 jours et que la météo annonce du gros temps sur toute la durée, réfléchissez-y à deux fois. Sans [sorties en bateau](/fr/excursions-bateau-ilha-grande/) et sous la pluie, l'île se savoure peu. Déplacez vos dates si vous le pouvez — l'île n'ira nulle part.
 
 ## Quelques conseils de local qui évitent les ennuis
 

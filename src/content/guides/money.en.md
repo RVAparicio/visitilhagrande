@@ -25,7 +25,7 @@ Every so often, someone steps onto the pier at Vila do Abraão with a wallet ful
 
 | In your wallet | What it does for you on the island |
 |---|---|
-| **Pix, set up and tested** (app ready before you leave home) | Your main way to pay: restaurants, pousadas, boat tours, the coconut water on the beach |
+| **Pix, set up and tested** (app ready before you leave home) | Your main way to pay: restaurants, pousadas, [boat tours](/ilha-grande-boat-tours/), the coconut water on the beach |
 | **A card** (with a daily limit set) | Your backup: most businesses in Abraão take it |
 | **Brazilian reais in cash** | A small reserve for beach kiosks and corners with no signal |
 | **Dollars or euros** | Nothing: there is nowhere on the island to exchange them |
@@ -66,7 +66,7 @@ Cards work well on the island — as long as you stay where there's signal.
 
 One prudent habit for all of Brazil, not just here: **set a daily limit on your card** from your banking app. Not because the island is unsafe — it's one of the safest places you'll set foot in — but because it's the standard traveler's precaution.
 
-> 🛥️ Local tip: the boat back from [Lopes Mendes](/ilha-grande-beaches/) takes cards. And if there's no signal on the beach — there almost never is — they'll board you anyway and charge you on arrival in Abraão, where the signal works fine. No need to ration cash for the ride back.
+> 🛥️ Local tip: the boat back from [Lopes Mendes](/lopes-mendes-ilha-grande/) takes cards. And if there's no signal on the beach — there almost never is — they'll board you anyway and charge you on arrival in Abraão, where the signal works fine. No need to ration cash for the ride back.
 
 ## How much cash should you bring? Reais yes, dollars no
 

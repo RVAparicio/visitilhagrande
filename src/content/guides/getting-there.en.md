@@ -153,7 +153,7 @@ Why so rarely? Because this isn't an open-ocean crossing: the island sits **~21 
 
 > ✈️ **The margin that matters is your inbound flight, not the sea.** If your connecting flight into Rio arrives late, you can miss the day's transfer window entirely. Resident's trick: a flight that lands in Rio in the small hours (1:00–2:00) beats a mid-morning one — if the 10:00 arrival touches down at 12:30, you've lost the transfer window and you're looking at a night in Rio.
 
-> 🌧️ **The full honesty:** if you're coming for 3 days and the forecast calls for storms throughout, think twice. With no boat tours and rain, the island isn't much fun. Move your dates if you can — the island isn't going anywhere.
+> 🌧️ **The full honesty:** if you're coming for 3 days and the forecast calls for storms throughout, think twice. With no [boat tours](/ilha-grande-boat-tours/) and rain, the island isn't much fun. Move your dates if you can — the island isn't going anywhere.
 
 ## A few local tips that save trouble
 

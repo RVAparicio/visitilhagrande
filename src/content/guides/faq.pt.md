@@ -47,7 +47,7 @@ A Ilha Grande é maravilhosamente selvagem — sem carros, sem bancos, mata atl�
 
 ## Dinheiro: leve cartão, não maço de notas
 
-Não há **caixas eletrônicos nem bancos** na Vila do Abraão, então não conte com sacar dinheiro aqui — resolva isso no continente. A boa notícia: **cartões são amplamente aceitos** em restaurantes, lojas e passeios de barco, e o **PIX** é muito popular. Você quase não precisa de dinheiro vivo; leve só um pouco de reserva.
+Não há **caixas eletrônicos nem bancos** na Vila do Abraão, então não conte com sacar dinheiro aqui — resolva isso no continente. A boa notícia: **cartões são amplamente aceitos** em restaurantes, lojas e [passeios de barco](/pt/passeios-de-barco-ilha-grande/), e o **PIX** é muito popular. Você quase não precisa de dinheiro vivo; leve só um pouco de reserva.
 
 Uma coisa para colocar no orçamento: a ilha é **bem mais cara que o continente**, sobretudo em mercado e comida, já que tudo chega de barco.
 

@@ -1,0 +1,52 @@
+---
+// Tarjeta de hub (Playas / Senderos): horizontal en escritorio (foto + texto),
+// apilada en el móvil. El título es un H3 con el id del ANCLA VIEJA de ese hub
+// (hubAnchors[hub]) para que los enlaces /playas-ilha-grande/#lopes-mendes sigan
+// funcionando.
+// extraAnchors: anclas viejas de secciones que se mudaron a ESTA entrada pero
+// no son su hubAnchors (ej. #lagoa-verde, #qué-evitar-2). Se emiten como marcas
+// invisibles al comienzo de la tarjeta, así esos enlaces viejos caen acá.
+// «Costa viva»: color del tipo por data-kind; en cada grupo la PRIMERA tarjeta
+// va destacada (foto grande arriba) y el resto en filas (costa.css).
+// Un solo enlace accesible por tarjeta (el del título); el H3 conserva el id histórico.
+import { Image } from 'astro:assets';
+import { entryPath, kindLabel, placeName, type Hub, type Post } from '../lib/content';
+import { tf } from '../i18n/ui';
+import Coast from './Coast.astro';
+
+interface Props {
+  post: Post;
+  hub: Hub;
+  extraAnchors?: string[];
+}
+const { post, hub, extraAnchors = [] } = Astro.props;
+const { data } = post;
+const href = entryPath(post);
+const place = placeName(post);
+---
+<article class:list={['hub-card', { 'hub-card--text': !data.hero }]} data-kind={data.kind}>
+  {extraAnchors.map((id) => <span class="anchor-alias" id={id} aria-hidden="true"></span>)}
+  {data.hero ? (
+    <div class="hub-card__media" aria-hidden="true">
+      <Image src={data.hero} alt={data.heroAlt ?? ''} widths={[400, 640, 960]} sizes="(min-width: 64rem) 52rem, (min-width: 48rem) 90vw, 92vw" loading="lazy" />
+    </div>
+  ) : (
+    <div class="hub-card__media hub-card__media--text" aria-hidden="true">
+      <Coast variant="stroke" />
+      <span>{place}</span>
+    </div>
+  )}
+  <div class="hub-card__body">
+    <p class="tag">{kindLabel(post)}</p>
+    <h3 class="hub-card__title" id={data.hubAnchors[hub]}><a href={href}>{data.title}</a></h3>
+    <p class="hub-card__summary">{data.summary}</p>
+    <dl class="hub-card__facts">
+      {data.facts.slice(0, 3).map((f) => (
+        <div><dt>{f.label}</dt><dd>{f.value}</dd></div>
+      ))}
+    </dl>
+    {/* un solo enlace por tarjeta: el del título, estirado a toda la tarjeta (costa.css);
+        «Leer más sobre X →» es solo una pista visual */}
+    <p class="hub-card__more" aria-hidden="true">{tf(data.lang, 'read_more_about', place)} <span class="hub-card__arrow">→</span></p>
+  </div>
+</article>

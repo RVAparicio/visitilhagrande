@@ -1,0 +1,42 @@
+---
+// Grupo de tarjetas de entradas, para insertar DENTRO de un hub (.mdx):
+//
+//   <PostCards hub="beaches" keys={["lopes-mendes", "dois-rios"]} />
+//
+// No hace falta importarlo en el .mdx: la plantilla lo pasa como componente.
+// - hub: 'beaches' | 'trails' (decide qué ancla vieja va como id del título).
+// - keys: translationKeys en el orden en que se muestran. Las entradas que
+//   todavía no existen en ese idioma (o son borrador) se omiten sin romper.
+// - variant: 'hub' (horizontal, con resumen y datos; por defecto) o 'small'.
+// - lang: opcional; si falta se toma del idioma de la URL.
+// - anchors: opcional, { <translationKey>: [ids] } con las anclas viejas extra
+//   que caen en la tarjeta de esa entrada (ver HubCard).
+// El ItemList (JSON-LD) de las tarjetas del hub lo emite la plantilla de guías.
+import PostCard from './PostCard.astro';
+import HubCard from './HubCard.astro';
+import { findPost, getPosts, type Hub } from '../lib/content';
+import type { Lang } from '../i18n/config';
+
+interface Props {
+  hub: Hub;
+  keys: string[];
+  variant?: 'hub' | 'small';
+  lang?: Lang;
+  anchors?: Record<string, string[]>;
+}
+const { hub, keys, variant = 'hub', anchors = {} } = Astro.props;
+const lang = (Astro.props.lang ?? Astro.currentLocale ?? 'en') as Lang;
+const posts = await getPosts();
+const list = keys.map((k) => findPost(posts, k, lang)).filter((p) => p !== undefined);
+---
+{list.length > 0 && (
+  variant === 'small' ? (
+    <div class="card-grid card-grid--in-prose">
+      {list.map((p) => <PostCard post={p} />)}
+    </div>
+  ) : (
+    <div class="hub-cards">
+      {list.map((p) => <HubCard post={p} hub={hub} extraAnchors={anchors[p.data.translationKey]} />)}
+    </div>
+  )
+)}

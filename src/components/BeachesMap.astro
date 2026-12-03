@@ -4,7 +4,9 @@
 // (a diferencia de IslandMap, que rompe más ancho en senderos).
 // <Picture> de astro:assets: genera AVIF/WebP + tamaños responsivos.
 import { Picture } from 'astro:assets';
-import beachesMap from '../assets/mapa-praias-numeradas-ilha-grande.png';
+// Variante recoloreada (mar azul, isla clara) del PNG de Ricardo: misma geografía
+// y mismos números. El original sepia se conserva (lo usa print/).
+import beachesMap from '../assets/mapa-praias-numeradas-ilha-grande-mar.png';
 import type { Lang } from '../i18n/config';
 
 interface Props {

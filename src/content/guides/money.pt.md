@@ -25,7 +25,7 @@ De vez em quando desce alguém da lancha no cais da Vila do Abraão com uma perg
 
 | Na carteira | Pra que serve na ilha |
 |---|---|
-| **Pix** | O meio de pagamento principal: pousada, restaurante, passeio de barco, a água de coco na praia |
+| **Pix** | O meio de pagamento principal: pousada, restaurante, [passeio de barco](/pt/passeios-de-barco-ilha-grande/), a água de coco na praia |
 | **Cartão** (com limite diário definido) | O plano B: a maioria dos comércios do Abraão aceita |
 | **Dinheiro vivo** | Reserva pequena pra quiosques de praia e cantos sem sinal |
 
@@ -63,7 +63,7 @@ O cartão funciona bem na ilha — enquanto você estiver onde tem sinal.
 
 Um hábito prudente em qualquer viagem, não só aqui: **defina um limite diário no cartão** pelo app do banco. Não porque a ilha seja insegura — é dos lugares mais seguros que você vai pisar — e sim porque é a precaução padrão de quem viaja.
 
-> 🛥️ Dica de morador: o barco de volta de [Lopes Mendes](/pt/praias-ilha-grande/) aceita cartão. E se na praia não tiver sinal — quase nunca tem —, eles embarcam você do mesmo jeito e cobram na chegada ao Abraão, onde o sinal funciona bem. Não precisa racionar dinheiro pra volta.
+> 🛥️ Dica de morador: o barco de volta de [Lopes Mendes](/pt/lopes-mendes-ilha-grande/) aceita cartão. E se na praia não tiver sinal — quase nunca tem —, eles embarcam você do mesmo jeito e cobram na chegada ao Abraão, onde o sinal funciona bem. Não precisa racionar dinheiro pra volta.
 
 ## Quanto dinheiro vivo levar?
 

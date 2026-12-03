@@ -36,7 +36,7 @@ A ilha fica mais movimentada e cara nas **férias de verão brasileiras** (do fi
 
 ## Verão · dezembro a março
 
-Alta temporada. O clima é quente e úmido, o mar está no auge do calor e a Vila do Abraão está no seu ponto mais animado — mas é também o trecho mais **chuvoso**, com temporais repentinos à tarde, e de longe o mais **movimentado e caro**. **Réveillon** e **Carnaval** são os picos absolutos: reserve hospedagem e barcos com bastante antecedência, ou evite-os se prefere calma. A chuva pode deixar as trilhas escorregadias e às vezes atrapalha os passeios de barco.
+Alta temporada. O clima é quente e úmido, o mar está no auge do calor e a Vila do Abraão está no seu ponto mais animado — mas é também o trecho mais **chuvoso**, com temporais repentinos à tarde, e de longe o mais **movimentado e caro**. **Réveillon** e **Carnaval** são os picos absolutos: reserve hospedagem e barcos com bastante antecedência, ou evite-os se prefere calma. A chuva pode deixar as trilhas escorregadias e às vezes atrapalha os [passeios de barco](/pt/passeios-de-barco-ilha-grande/).
 
 ## Outono · abril a junho
 
@@ -44,7 +44,7 @@ Para muitos, o **momento ideal**. As chuvas fortes do verão diminuem, os dias s
 
 ## Inverno · junho a agosto
 
-A época mais **seca e limpa** do ano, com mar mais calmo e muitas vezes lindos dias de céu azul — excelente para as trilhas longas como o Pico do Papagaio. É mais fresco (especialmente à noite e na água), e **julho** é mês de férias escolares no Brasil, então enche em pleno inverno. Fora julho, é uma das épocas mais tranquilas e pacatas para estar na ilha.
+A época mais **seca e limpa** do ano, com mar mais calmo e muitas vezes lindos dias de céu azul — excelente para as trilhas longas como o [Pico do Papagaio](/pt/pico-do-papagaio-ilha-grande/). É mais fresco (especialmente à noite e na água), e **julho** é mês de férias escolares no Brasil, então enche em pleno inverno. Fora julho, é uma das épocas mais tranquilas e pacatas para estar na ilha.
 
 ## Primavera · setembro a novembro
 

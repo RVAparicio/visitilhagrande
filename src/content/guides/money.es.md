@@ -34,7 +34,7 @@ Con eso resuelto, el resto del artículo son los detalles — que es donde se pi
 
 ## ¿Cómo funciona el Pix para un visitante?
 
-El **Pix** es el sistema de pagos instantáneos de Brasil, y acá no es "una opción más": es el medio de pago por defecto. Funciona así: el comercio te muestra un QR, lo escaneás desde tu app, confirmás y listo — el pago se acredita al instante. En la isla lo usa todo el mundo para todo: la pousada, el restaurante, el paseo en barco. **Hasta el agua de coco se paga con Pix.**
+El **Pix** es el sistema de pagos instantáneos de Brasil, y acá no es "una opción más": es el medio de pago por defecto. Funciona así: el comercio te muestra un QR, lo escaneás desde tu app, confirmás y listo — el pago se acredita al instante. En la isla lo usa todo el mundo para todo: la pousada, el restaurante, el [paseo en barco](/es/paseos-en-barco-ilha-grande/). **Hasta el agua de coco se paga con Pix.**
 
 ¿Y el visitante sin cuenta bancaria brasileña? Existen apps pensadas exactamente para eso: cargás tu moneda y, cuando pagás un Pix, la conversión se hace al momento. Para los argentinos, la referencia son las apps tipo **Belo** (el detalle, en la sección siguiente). El punto clave, vengas de donde vengas, es el mismo: **traelo instalado, verificado y probado desde casa** — no lo dejes para configurarlo con el Wi-Fi de la villa.
 
@@ -66,7 +66,7 @@ La tarjeta funciona bien en la isla — mientras te quedes donde hay señal.
 
 Un hábito prudente en todo Brasil, no solo acá: **ponele un límite diario a la tarjeta** desde la app de tu banco. No porque la isla sea insegura — es de lo más seguro que vas a pisar — sino porque es la precaución estándar del viajero.
 
-> 🛥️ Dato de local: el barco de vuelta desde [Lopes Mendes](/es/playas-ilha-grande/) acepta tarjeta. Y si en la playa no hay señal — casi nunca la hay —, igual te embarcan y te cobran al llegar a Abraão, donde la señal anda bien. No hace falta racionar efectivo para la vuelta.
+> 🛥️ Dato de local: el barco de vuelta desde [Lopes Mendes](/es/lopes-mendes-ilha-grande/) acepta tarjeta. Y si en la playa no hay señal — casi nunca la hay —, igual te embarcan y te cobran al llegar a Abraão, donde la señal anda bien. No hace falta racionar efectivo para la vuelta.
 
 ## ¿Cuánto efectivo llevar? Reales sí, dólares no
 
