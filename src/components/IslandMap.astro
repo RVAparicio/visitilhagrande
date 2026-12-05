@@ -1,20 +1,24 @@
 ---
-// Mapa ilustrado de la isla (creado por Richard).
-// Usa <Picture> de astro:assets: genera AVIF/WebP + tamaños responsivos
-// y comprime el PNG original automáticamente. Carga diferida (lazy).
-// variant="head": abre el hub Senderos como imagen de cabecera (carga
-// inmediata, al lado del título) y enlaza a una versión grande para ampliarlo.
+// Mapa ilustrado de la isla (creado por Richard). No se redibuja ni se filtra.
+// <Picture> de astro:assets: AVIF/WebP + tamaños responsivos.
+// variant="tool" (hub Senderos): herramienta aparte, ANTES del cuerpo, máx. 560
+//   desde 768 (a la izquierda del eje; ronda 4 D8), ancho completo en celular.
+//   Un solo enlace (la imagen + «Ampliar mapa» DEBAJO de ella, sin tapar la rosa
+//   de los vientos) a la versión grande: el mapa chico no se vende como legible;
+//   la invitación a ampliarlo se ve siempre. Sin movimiento (es un mapa).
+// variant="body": mapa dentro del texto (sin enlace).
 import { Picture, getImage } from 'astro:assets';
 import islandMap from '../assets/ilha-grande-trail-map.png';
 import type { Lang } from '../i18n/config';
+import { t } from '../i18n/ui';
 
 interface Props {
   lang: Lang;
-  variant?: 'body' | 'head';
+  variant?: 'body' | 'tool';
 }
 const { lang, variant = 'body' } = Astro.props;
-const head = variant === 'head';
-const big = head ? (await getImage({ src: islandMap, width: 2000, format: 'webp' })).src : undefined;
+const tool = variant === 'tool';
+const big = tool ? (await getImage({ src: islandMap, width: 2000, format: 'webp' })).src : undefined;
 
 const alt: Record<Lang, string> = {
   en: 'Illustrated map of Ilha Grande, Brazil, showing the T1 to T16 hiking trails, the main beaches, and the boat routes from Angra dos Reis, Conceição de Jacareí and Mangaratiba to Vila do Abraão.',
@@ -30,18 +34,18 @@ const caption: Record<Lang, string> = {
   es: 'Los senderos señalizados de Ilha Grande (T1–T16), playas y acceso en barco — mapa ilustrado por visitilhagrande.com.',
 };
 ---
-<figure class:list={['island-map', { 'island-map--head': head }]}>
-  {head ? (
-    <a href={big}>
+<figure class:list={['island-map', { 'island-map--tool': tool }]}>
+  {tool ? (
+    <a class="island-map__link" href={big}>
       <Picture
         src={islandMap}
         formats={['avif', 'webp']}
         alt={alt[lang]}
         widths={[480, 800, 1200, 1600]}
-        sizes="(min-width: 64rem) 40rem, 96vw"
-        loading="eager"
-        fetchpriority="high"
+        sizes="(min-width: 768px) 560px, calc(100vw - 2.5rem)"
+        loading="lazy"
       />
+      <span class="island-map__zoom"><svg class="island-map__zoom-icon" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 3h5v5M17 3l-6 6M8 17H3v-5M3 17l6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>{t(lang, 'map_enlarge')}</span>
     </a>
   ) : (
     <Picture

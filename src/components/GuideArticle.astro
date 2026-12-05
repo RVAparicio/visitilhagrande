@@ -1,10 +1,17 @@
 ---
-// Plantilla de las GUÍAS (las 11 páginas pilar). Misma maqueta visual que las
-// entradas: migas → H1 → autor → índice → texto. Playas y Senderos son además
-// hubs: dentro de su .mdx pueden usar <PostCards …/> y acá se emite su ItemList.
+// Plantilla de las GUÍAS (las páginas pilar), v2 «Guía de campo», RONDA 3.
+// migas → H1 → autor → (herramienta) → índice en flujo → texto → autor → FAQ.
+// v5: el marco de lectura comparte el borde izquierdo del logo (marco 1216):
+// columna principal 832 pegada a la izquierda + margen de 320 desde 1200.
+// Migas, cabecera, herramienta, índice, cuerpo (672) y piezas anchas (832)
+// arrancan en ese borde. Pilares: foto de apertura y fotos POR SECCIÓN en el
+// margen (src/lib/section-photos.ts, SectionBody.astro) y «Lugares de la isla»
+// al final (Postales.astro). Hubs: tarjetas y consulta en 1216.
+// Playas y Senderos son además hubs: dentro de su .mdx usan <PostCards …/> y
+// acá se emite su ItemList. About es una variante (article--about).
 // title, description, H1 y URL salen del frontmatter, igual que antes.
+// Estilos de la plantilla: src/styles/tpl-guide.css.
 import { render } from 'astro:content';
-import { Image } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AuthorBox from './AuthorBox.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
@@ -18,13 +25,22 @@ import BeachesMap from './BeachesMap.astro';
 import BeachesDirectory from './BeachesDirectory.astro';
 import ContactForm from './ContactForm.astro';
 import Portrait from './Portrait.astro';
+import Postales from './Postales.astro';
+import Postal from './Postal.astro';
+import PlacePhoto from './PlacePhoto.astro';
 import { entryPath, findPost, getAlternates, type Guide, type Hub, type Post } from '../lib/content';
+import { openerFor, placeOfPhoto, placesFor } from '../lib/postales';
+import { openerPhotoFor, sectionPhotosFor } from '../lib/section-photos';
+import SectionBody from './SectionBody.astro';
 import { breadcrumbSchema, itemListSchema } from '../lib/schema';
 import { localizedPath } from '../i18n/config';
 import { guideLabel } from '../i18n/routes';
 import { t } from '../i18n/ui';
+import { frNbsp } from '../lib/typo';
 import type { Lang } from '../i18n/config';
 import hubBeachesImg from '../assets/lopes-mendes-beach-ilha-grande.jpg';
+import hubTrailsImg from '../assets/circuito-historico-t1-trilha-ilha-grande.jpg';
+import '../styles/tpl-guide.css';
 
 interface Props {
   entry: Guide;
@@ -134,20 +150,62 @@ const OG_BY_KEY: Record<string, string> = {
 const ogImage = OG_BY_KEY[data.translationKey] ?? '/og/default.jpg';
 const key = data.translationKey;
 
-// Cabecera editorial de los hubs: título + imagen ancha, con el color de su tipo
-// (Playas = turquesa, Senderos = verde selva). El índice arranca cerrado en los
-// hubs para que las tarjetas con foto se vean casi de entrada.
+// --- Variantes de la plantilla (v2 «Guía de campo», estilos en tpl-guide.css) ---
+// · hub (Playas/Senderos): título en la columna principal; foto 4:5 en la de
+//   margen desde 1200 (3:2 debajo del título por debajo).
+// · about: igual, con el retrato (7/5 entre 768 y 1199).
+// · pilar (el resto): columna principal + columna de margen en flujo.
+// Todas comparten el marco de lectura: índice en flujo (abierto ≥768, <details>
+// cerrado debajo), cuerpo 672 (.read-scope = alcance de la barra de progreso).
+const isAbout = key === 'about';
 const HUB_KIND = { beaches: 'beach', trails: 'trail' } as const;
 const hubKind = isHub ? HUB_KIND[key as Hub] : undefined;
-// Alt: el mismo que esta foto ya tiene en la entrada de Lopes Mendes de cada idioma.
+// Alt: el mismo que cada foto ya tiene en el contenido de cada idioma
+// (Playas: entrada de Lopes Mendes; Senderos: historic-circuit.*.md, foto del T1).
 const BEACHES_HERO_ALT: Record<Lang, string> = {
   en: 'Lopes Mendes beach, Ilha Grande, with white sand and turquoise water',
   fr: 'Plage de Lopes Mendes, Ilha Grande, sable blanc et eau turquoise',
   pt: 'Praia de Lopes Mendes, Ilha Grande, areia branca e água turquesa',
   es: 'Playa de Lopes Mendes, Ilha Grande, arena blanca y agua turquesa',
 };
-// Playas abre con una foto; Senderos, con su mapa ilustrado (la herramienta del hub).
-const hubHero = key === 'beaches' ? { src: hubBeachesImg, alt: BEACHES_HERO_ALT[data.lang] } : undefined;
+const TRAILS_HERO_ALT: Record<Lang, string> = {
+  en: 'The Historic Circuit (T1) trail, Ilha Grande',
+  fr: 'Le sentier du Circuit Historique (T1), Ilha Grande',
+  pt: 'A trilha do Circuito Histórico (T1), Ilha Grande',
+  es: 'El sendero del Circuito Histórico (T1), Ilha Grande',
+};
+// Las dos aperturas son fotos reales; el mapa de Senderos pasa a ser una
+// herramienta aparte, antes del cuerpo (IslandMap variant="tool").
+const hubHero =
+  key === 'beaches'
+    ? { src: hubBeachesImg, alt: BEACHES_HERO_ALT[data.lang] }
+    : key === 'trails'
+      ? { src: hubTrailsImg, alt: TRAILS_HERO_ALT[data.lang] }
+      : undefined;
+
+// Herramienta antes del cuerpo, en el marco de lectura (832; fuera de la barra
+// de progreso): RouteMap en «Cómo llegar» (intacto), mapa de senderos en Senderos.
+const tool = key === 'getting-there' ? 'route' : key === 'trails' ? 'island' : undefined;
+
+// Guías pilar (v5):
+// · foto de apertura: la propia de la guía si sus datos la marcan (opener,
+//   con pie y atribución; src/data/secciones) o, si no, la elegida en
+//   GUIDE_OPENER (una foto de una entrada del blog, enlazada a ella);
+// · fotos POR SECCIÓN, cada una junto a su H2 (src/data/secciones);
+// · al final, «Lugares de la isla»: hasta 4 entradas por afinidad, sin los
+//   lugares que ya aparecen en la apertura o en una foto de sección.
+const isPillar = !isHub && !isAbout;
+const ownOpener = isPillar ? openerPhotoFor(key) : undefined;
+const opener = isPillar && !ownOpener ? openerFor(key, posts, data.lang) : undefined;
+const secPhotos = isPillar ? sectionPhotosFor(key) : [];
+const shown = [opener?.post.data.translationKey, ...secPhotos.flatMap((p) => [p.post, placeOfPhoto(p.src)]), ownOpener && placeOfPhoto(ownOpener.src)].filter((k): k is string => !!k);
+const postales = isPillar ? placesFor(key, posts, data.lang, shown).slice(0, 4) : [];
+
+// Zona de consulta de Senderos: el cuadro T1–T16 es la ÚLTIMA sección del .mdx
+// en los 4 idiomas. Se marca por CSS (último H2 del cuerpo y lo que le sigue),
+// sin mover párrafos ni tocar el .mdx; solo si el último H2 es de verdad esa red.
+const h2s = headings.filter((h) => h.depth === 2);
+const trailsNetTail = key === 'trails' && /T1\s*[–-]\s*T16/.test(h2s.at(-1)?.text ?? '');
 ---
 <BaseLayout
   lang={data.lang}
@@ -158,36 +216,145 @@ const hubHero = key === 'beaches' ? { src: hubBeachesImg, alt: BEACHES_HERO_ALT[
   extraSchemas={schemas}
   ogImage={ogImage}
 >
-  <article class:list={['article', { 'article--hub': isHub }]} data-kind={hubKind}>
-    <div class:list={[{ 'hub-head': isHub }]}>
-      <header class="article__head">
+  <article
+    class:list={['guide', isHub ? `guide--hub guide--${key}` : isAbout ? 'article--about' : 'guide--pillar']}
+    data-kind={hubKind}
+  >
+    <div class="read-progress" aria-hidden="true"></div>
+
+    {isHub && hubHero ? (
+      /* Hub: título en la columna principal; desde 1200 la foto (4:5) va en la
+         columna de margen, arriba a la par del H1 y fuera del flujo (no empuja
+         al cuerpo); por debajo, título → foto 3:2 */
+      <header class="reading-shell reading-shell--split guide-open">
         <Breadcrumbs lang={data.lang} items={[{ label: t(data.lang, 'nav_home'), href: localizedPath(data.lang, '') }, { label: crumbLabel }]} />
-        <h1>{data.title}</h1>
-        <Byline lang={data.lang} author={data.author} updated={data.updatedDate} />
+        <div class="guide-open__grid">
+          <div class="guide-open__text" data-in="rise">
+            <span class="rule guide-open__rule" data-in="rule" aria-hidden="true"></span>
+            <h1 class="title-post">{frNbsp(data.title, data.lang)}</h1>
+            <Byline lang={data.lang} author={data.author} updated={data.updatedDate} />
+          </div>
+          <figure class="guide-open__media shell-side">
+            <PlacePhoto
+              src={hubHero.src}
+              alt={hubHero.alt}
+              pos="centre"
+              loading="eager"
+              fetchpriority="high"
+              tramos={[
+                { media: '(min-width: 1200px)', ratio: 4 / 5, widths: [320, 640], sizes: '20rem' },
+                { media: '(min-width: 768px)', ratio: 3 / 2, widths: [704, 832, 1408, 1664], sizes: 'min(832px, 100vw - 64px)' },
+                { ratio: 3 / 2, widths: [360, 540, 727, 1080, 1454], sizes: 'calc(100vw - 40px)' },
+              ]}
+            />
+          </figure>
+        </div>
       </header>
+    ) : isAbout ? (
+      /* About: H1/byline + retrato 4:5 (7/5 entre 768 y 1199; desde 1200 en la
+         columna de margen, fuera del flujo, como la foto de los hubs) */
+      <header class="reading-shell reading-shell--split guide-open guide-open--about">
+        <Breadcrumbs lang={data.lang} items={[{ label: t(data.lang, 'nav_home'), href: localizedPath(data.lang, '') }, { label: crumbLabel }]} />
+        <div class="guide-open__grid">
+          <div class="guide-open__text" data-in="rise">
+            <span class="rule guide-open__rule" data-in="rule" aria-hidden="true"></span>
+            <h1 class="title-guide">{frNbsp(data.title, data.lang)}</h1>
+            <Byline lang={data.lang} author={data.author} updated={data.updatedDate} />
+          </div>
+          <Portrait lang={data.lang} />
+        </div>
+      </header>
+    ) : null}
 
-      {key === 'trails' && <IslandMap lang={data.lang} variant="head" />}
-      {hubHero && (
-        <figure class="hub-hero">
-          <Image src={hubHero.src} alt={hubHero.alt} widths={[640, 960, 1280, 1600]} sizes="(min-width: 64rem) 44rem, 100vw" loading="eager" fetchpriority="high" />
-        </figure>
+    {isPillar ? (
+      /* Guía pilar (v5). Una columna principal de corrido (filete → H1 →
+         firma → mapa → índice → texto) y, desde 1200, la columna de margen a
+         su derecha con fotos que acompañan la lectura, todas en FLUJO (floats
+         sacados al margen, se apilan solas y nunca se pisan):
+         · la foto de apertura, arriba, a la par del H1;
+         · cada foto de sección, a la altura de su H2 (SectionBody la pone
+           justo después de ese H2).
+         Por debajo de 1200 la apertura va bajo la firma (order) y las fotos
+         de sección en línea, después de su H2. «Lugares de la isla», al final
+         en todos los anchos. */
+      <>
+      <div class:list={['reading-shell guide-flow', { 'guide-flow--tool': !!tool }]}>
+        <Breadcrumbs lang={data.lang} items={[{ label: t(data.lang, 'nav_home'), href: localizedPath(data.lang, '') }, { label: crumbLabel }]} />
+        <div class="guide-flow__main">
+          {opener && (
+            <Postal post={opener.post} photo={opener.photo} variant="open" as="figure" low={tool === 'route'} loading="eager" />
+          )}
+          {ownOpener && (
+            <Postal
+              photo={{ src: ownOpener.src, alt: ownOpener.alt[data.lang], frame: { pos: ownOpener.position ?? 'centre', wide: ownOpener.format === '3:2' || ownOpener.format === '16:9' } }}
+              variant="open"
+              as="figure"
+              low={tool === 'route'}
+              loading="eager"
+              caption={frNbsp(ownOpener.caption[data.lang], data.lang)}
+              credit={ownOpener.credit}
+              source={ownOpener.source}
+              lang={data.lang}
+            />
+          )}
+          <header class="guide-head">
+            <div class="guide-head__inner" data-in="rise">
+              <span class="rule guide-open__rule" data-in="rule" aria-hidden="true"></span>
+              <h1 class="title-guide">{frNbsp(data.title, data.lang)}</h1>
+              <Byline lang={data.lang} author={data.author} updated={data.updatedDate} />
+            </div>
+          </header>
+          {tool === 'route' && (
+            /* RouteMap va INTACTO: solo se alinea este contenedor externo */
+            <div class="guide-tool"><RouteMap lang={data.lang} /></div>
+          )}
+          <Toc lang={data.lang} headings={headings} />
+          <div class="reading-main prose read-scope">
+            <SectionBody photos={secPhotos} lang={data.lang} posts={posts} guide={key}>
+              <Content components={{ PostCards }} />
+            </SectionBody>
+          </div>
+        </div>
+      </div>
+      {postales.length > 0 && (
+        <div class="reading-shell guide-places">
+          <Postales posts={postales} title={t(data.lang, 'postcards_title')} id="postales-title" grid />
+        </div>
       )}
-    </div>
+      </>
+    ) : (
+      /* Hubs y About: cabecera arriba (foto/retrato fuera del flujo ≥1200),
+         herramienta y cuerpo en sus marcos */
+      <>
+      {tool === 'island' && (
+        <div class="reading-shell guide-tool">
+          <IslandMap lang={data.lang} variant="tool" />
+        </div>
+      )}
 
-    <div class="prose">
-      {key === 'about' && <Portrait lang={data.lang} />}
-      <Toc lang={data.lang} headings={headings} open={!isHub} />
-      {key === 'getting-there' && <RouteMap lang={data.lang} />}
-      <Content components={{ PostCards }} />
-      {/* En Playas el mapa va justo antes del directorio de 28: ahí sirve de localizador. */}
-      {key === 'beaches' && <BeachesMap lang={data.lang} />}
-      {key === 'beaches' && <BeachesDirectory lang={data.lang} />}
-      {key === 'about' && <ContactForm lang={data.lang} />}
-    </div>
+      <div class="reading-shell guide-body">
+        <Toc lang={data.lang} headings={headings} />
+        <div class:list={['reading-main prose read-scope', { 'reading-main--net': trailsNetTail }]}>
+          <Content components={{ PostCards }} />
+          {key === 'beaches' && (
+            /* Zona de consulta (sobre --wash): el mapa justo antes del directorio
+               de 28, donde sirve de localizador. Mismo orden DOM que antes. */
+            <div class="consult prose-wide">
+              <BeachesMap lang={data.lang} />
+              <BeachesDirectory lang={data.lang} />
+            </div>
+          )}
+          {isAbout && <ContactForm lang={data.lang} />}
+        </div>
+      </div>
+      </>
+    )}
   </article>
 
-  <div class="prose prose--after">
-    <AuthorBox lang={data.lang} author={data.author} />
-    <Faq lang={data.lang} items={data.faq} />
+  <div class="reading-shell guide-after" data-kind={hubKind}>
+    <div class="reading-main prose">
+      <AuthorBox lang={data.lang} author={data.author} compact={isAbout} />
+      <Faq lang={data.lang} items={data.faq} />
+    </div>
   </div>
 </BaseLayout>

@@ -28,7 +28,7 @@ export type UIKey =
   | 'nav_arrival'
   | 'nav_label'
   | 'menu'
-  | 'menu_all'
+  | 'menu_close'
   | 'lang_label'
   | 'breadcrumb'
   | 'toc_title'
@@ -42,24 +42,37 @@ export type UIKey =
   | 'back_to_hub'
   | 'byline_lives'
   | 'updated'
-  | 'home_featured'
-  | 'home_facts'
+  | 'home_island'
+  | 'home_chapter'
+  | 'home_chapters'
+  | 'home_ch_plan'
+  | 'home_ch_author'
+  | 'home_all_beaches'
+  | 'home_all_trails'
+  | 'home_all_tours'
+  | 'home_obs_beach'
   | 'journey_before'
   | 'journey_arrive'
   | 'journey_island'
-  | 'filter_label'
-  | 'filter_all'
   | 'filter_beaches'
   | 'filter_trails'
-  | 'filter_tours';
+  | 'filter_tours'
+  | 'ficha_directory'
+  | 'map_enlarge'
+  | 'postcards_title'
+  | 'photo_credit'
+  | 'photo_cropped';
 
 export const ui: Record<Lang, Record<UIKey, string>> = {
   en: {
+    ficha_directory: "View in the directory",
+    map_enlarge: "Enlarge map",
+    postcards_title: "Places on the island",
+    photo_credit: "Photo",
+    photo_cropped: "cropped",
     journey_before: "Before you go",
     journey_arrive: "When you arrive",
     journey_island: "On the island",
-    filter_label: "Filter by type",
-    filter_all: "All",
     filter_beaches: "Beaches",
     filter_trails: "Trails",
     filter_tours: "Boat trips",
@@ -68,7 +81,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     nav_arrival: "From Rio de Janeiro",
     nav_label: "Main",
     menu: "Menu",
-    menu_all: "All guides",
+    menu_close: "Close",
     lang_label: "Language",
     breadcrumb: "Breadcrumb",
     toc_title: "On this page",
@@ -82,8 +95,15 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     back_to_hub: "Back to {x}",
     byline_lives: "lives on the island",
     updated: "Updated",
-    home_featured: "Places and boat trips",
-    home_facts: "Ilha Grande in numbers",
+    home_island: "The island",
+    home_chapter: "Chapter",
+    home_chapters: "Chapters",
+    home_ch_plan: "Plan your trip",
+    home_ch_author: "Who’s behind this guide",
+    home_all_beaches: "See all beaches",
+    home_all_trails: "See all trails",
+    home_all_tours: "All about boat trips",
+    home_obs_beach: "From the beach",
     nav_home: 'Home',
     nav_getting_there: 'Getting there',
     nav_trails: 'Trails',
@@ -107,11 +127,14 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
       'This guide is written and kept up to date by Ricardo Aparicio, who lives on Ilha Grande and runs Pousada CostaVerde. Recommendations come from local, first-hand experience.',
   },
   fr: {
+    ficha_directory: "Voir dans le répertoire",
+    map_enlarge: "Agrandir la carte",
+    postcards_title: "Lieux de l’île",
+    photo_credit: "Photo",
+    photo_cropped: "recadrée",
     journey_before: "Avant de partir",
     journey_arrive: "À l’arrivée",
     journey_island: "Sur l’île",
-    filter_label: "Filtrer par type",
-    filter_all: "Tout",
     filter_beaches: "Plages",
     filter_trails: "Sentiers",
     filter_tours: "Sorties en bateau",
@@ -120,7 +143,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     nav_arrival: "Depuis Rio de Janeiro",
     nav_label: "Principal",
     menu: "Menu",
-    menu_all: "Tous les guides",
+    menu_close: "Fermer",
     lang_label: "Langue",
     breadcrumb: "Fil d’Ariane",
     toc_title: "Sur cette page",
@@ -134,8 +157,15 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     back_to_hub: "Retour : {x}",
     byline_lives: "vit sur l’île",
     updated: "Mis à jour",
-    home_featured: "Lieux et sorties en bateau",
-    home_facts: "Ilha Grande en chiffres",
+    home_island: "L’île",
+    home_chapter: "Chapitre",
+    home_chapters: "Chapitres",
+    home_ch_plan: "Préparer le voyage",
+    home_ch_author: "Qui écrit ce guide",
+    home_all_beaches: "Voir toutes les plages",
+    home_all_trails: "Voir tous les sentiers",
+    home_all_tours: "Tout sur les sorties en bateau",
+    home_obs_beach: "Depuis la plage",
     nav_home: 'Accueil',
     nav_getting_there: 'Comment venir',
     nav_trails: 'Sentiers',
@@ -159,11 +189,14 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
       "Ce guide est rédigé et tenu à jour par Ricardo Aparicio, qui vit à Ilha Grande et gère la Pousada CostaVerde. Les recommandations reposent sur une expérience locale et de première main.",
   },
   pt: {
+    ficha_directory: "Ver no diretório",
+    map_enlarge: "Ampliar mapa",
+    postcards_title: "Lugares da ilha",
+    photo_credit: "Foto",
+    photo_cropped: "recortada",
     journey_before: "Antes de viajar",
     journey_arrive: "Ao chegar",
     journey_island: "Na ilha",
-    filter_label: "Filtrar por tipo",
-    filter_all: "Todos",
     filter_beaches: "Praias",
     filter_trails: "Trilhas",
     filter_tours: "Passeios de barco",
@@ -172,7 +205,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     nav_arrival: "Saindo do Rio",
     nav_label: "Principal",
     menu: "Menu",
-    menu_all: "Todos os guias",
+    menu_close: "Fechar",
     lang_label: "Idioma",
     breadcrumb: "Navegação estrutural",
     toc_title: "Nesta página",
@@ -186,8 +219,15 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     back_to_hub: "Voltar para {x}",
     byline_lives: "mora na ilha",
     updated: "Atualizado",
-    home_featured: "Lugares e passeios",
-    home_facts: "Ilha Grande em números",
+    home_island: "A ilha",
+    home_chapter: "Capítulo",
+    home_chapters: "Capítulos",
+    home_ch_plan: "Planeje a viagem",
+    home_ch_author: "Quem escreve este guia",
+    home_all_beaches: "Ver todas as praias",
+    home_all_trails: "Ver todas as trilhas",
+    home_all_tours: "Tudo sobre os passeios de barco",
+    home_obs_beach: "Da praia",
     nav_home: 'Início',
     nav_getting_there: 'Como chegar',
     nav_trails: 'Trilhas',
@@ -211,11 +251,14 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
       'Este guia é escrito e mantido por Ricardo Aparicio, que mora na Ilha Grande e administra a Pousada CostaVerde. As recomendações vêm da experiência local, em primeira mão.',
   },
   es: {
+    ficha_directory: "Ver en el directorio",
+    map_enlarge: "Ampliar mapa",
+    postcards_title: "Lugares de la isla",
+    photo_credit: "Foto",
+    photo_cropped: "recortada",
     journey_before: "Antes de viajar",
     journey_arrive: "Al llegar",
     journey_island: "En la isla",
-    filter_label: "Filtrar por tipo",
-    filter_all: "Todo",
     filter_beaches: "Playas",
     filter_trails: "Senderos",
     filter_tours: "Paseos en barco",
@@ -224,7 +267,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     nav_arrival: "Desde Argentina",
     nav_label: "Principal",
     menu: "Menú",
-    menu_all: "Todas las guías",
+    menu_close: "Cerrar",
     lang_label: "Idioma",
     breadcrumb: "Migas de pan",
     toc_title: "En esta página",
@@ -238,8 +281,15 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     back_to_hub: "Volver a {x}",
     byline_lives: "vive en la isla",
     updated: "Actualizado",
-    home_featured: "Lugares y paseos",
-    home_facts: "Ilha Grande en números",
+    home_island: "La isla",
+    home_chapter: "Capítulo",
+    home_chapters: "Capítulos",
+    home_ch_plan: "Planeá el viaje",
+    home_ch_author: "Quién te lo cuenta",
+    home_all_beaches: "Ver todas las playas",
+    home_all_trails: "Ver todos los senderos",
+    home_all_tours: "Todo sobre los paseos en barco",
+    home_obs_beach: "Desde la playa",
     nav_home: 'Inicio',
     nav_getting_there: 'Cómo llegar',
     nav_trails: 'Senderos',

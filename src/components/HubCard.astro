@@ -1,18 +1,22 @@
 ---
-// Tarjeta de hub (Playas / Senderos): horizontal en escritorio (foto + texto),
-// apilada en el móvil. El título es un H3 con el id del ANCLA VIEJA de ese hub
-// (hubAnchors[hub]) para que los enlaces /playas-ilha-grande/#lopes-mendes sigan
-// funcionando.
-// extraAnchors: anclas viejas de secciones que se mudaron a ESTA entrada pero
-// no son su hubAnchors (ej. #lagoa-verde, #qué-evitar-2). Se emiten como marcas
-// invisibles al comienzo de la tarjeta, así esos enlaces viejos caen acá.
-// «Costa viva»: color del tipo por data-kind; en cada grupo la PRIMERA tarjeta
-// va destacada (foto grande arriba) y el resto en filas (costa.css).
-// Un solo enlace accesible por tarjeta (el del título); el H3 conserva el id histórico.
+// Tarjeta de hub (Playas / Senderos) — «Guía de campo» v2.
+// TODAS iguales, a lo ancho del marco de lectura (832): desde 768 foto 4:3
+// (38 %) + texto; por debajo, foto 3:2 arriba y texto debajo. Sin «primera gigante» por grupo, sin caja ni sombra:
+// la lista se separa con filetes (tpl-guide.css §Tarjetas).
+// - El H3 lleva el id del ANCLA VIEJA de ese hub (hubAnchors[hub]) para que
+//   /playas-ilha-grande/#lopes-mendes siga cayendo acá.
+// - extraAnchors: anclas viejas de secciones que se mudaron a ESTA entrada
+//   (ej. #lagoa-verde, #qué-evitar-2): marcas invisibles al comienzo de la tarjeta.
+// - Un solo enlace accesible (el del título), estirado a toda la tarjeta;
+//   «Leer más sobre X →» es la acción visible (aria-hidden, no es otro enlace).
+// - Título y summary COMPLETOS; los 3 datos con <Ficha variant="hub">.
+// - Sin foto: solo el cuerpo (nada de placa que repita el nombre).
+// - Movimiento: solo la foto (data-in="photo"); el texto y la ficha, quietos.
 import { Image } from 'astro:assets';
+import Ficha from './Ficha.astro';
 import { entryPath, kindLabel, placeName, type Hub, type Post } from '../lib/content';
-import { tf } from '../i18n/ui';
-import Coast from './Coast.astro';
+import { t, tf } from '../i18n/ui';
+import { frNbsp } from '../lib/typo';
 
 interface Props {
   post: Post;
@@ -26,27 +30,23 @@ const place = placeName(post);
 ---
 <article class:list={['hub-card', { 'hub-card--text': !data.hero }]} data-kind={data.kind}>
   {extraAnchors.map((id) => <span class="anchor-alias" id={id} aria-hidden="true"></span>)}
-  {data.hero ? (
-    <div class="hub-card__media" aria-hidden="true">
-      <Image src={data.hero} alt={data.heroAlt ?? ''} widths={[400, 640, 960]} sizes="(min-width: 64rem) 52rem, (min-width: 48rem) 90vw, 92vw" loading="lazy" />
-    </div>
-  ) : (
-    <div class="hub-card__media hub-card__media--text" aria-hidden="true">
-      <Coast variant="stroke" />
-      <span>{place}</span>
+  {data.hero && (
+    <div class="hub-card__media" data-in="photo" aria-hidden="true">
+      <Image
+        src={data.hero}
+        alt={data.heroAlt ?? ''}
+        widths={[400, 640, 960]}
+        sizes="(min-width: 856px) 275px, (min-width: 768px) calc((100vw - 88px) * 0.34), calc(100vw - 2.5rem)"
+        loading="lazy"
+      />
+      <span class="card__visor"></span>
     </div>
   )}
   <div class="hub-card__body">
     <p class="tag">{kindLabel(post)}</p>
-    <h3 class="hub-card__title" id={data.hubAnchors[hub]}><a href={href}>{data.title}</a></h3>
+    <h3 class="hub-card__title" id={data.hubAnchors[hub]}><a class="hub-card__link" href={href}>{frNbsp(data.title, data.lang)}</a></h3>
     <p class="hub-card__summary">{data.summary}</p>
-    <dl class="hub-card__facts">
-      {data.facts.slice(0, 3).map((f) => (
-        <div><dt>{f.label}</dt><dd>{f.value}</dd></div>
-      ))}
-    </dl>
-    {/* un solo enlace por tarjeta: el del título, estirado a toda la tarjeta (costa.css);
-        «Leer más sobre X →» es solo una pista visual */}
+    <Ficha facts={data.facts.slice(0, 3)} kind={data.kind} lang={data.lang} variant="hub" label={t(data.lang, 'facts_title')} />
     <p class="hub-card__more" aria-hidden="true">{tf(data.lang, 'read_more_about', place)} <span class="hub-card__arrow">→</span></p>
   </div>
 </article>

@@ -1,0 +1,65 @@
+---
+// Foto de un lugar RECORTADA DE VERDAD al formato de su caja, por tramo de
+// ancho (<picture> con <source media>). Cada recurso sale de astro:assets con
+// width + height + fit:'cover' y la gravedad del encuadre de esa foto
+// (src/lib/postales.ts → FRAME), así el navegador nunca amplía un 16:9 para
+// llenar una caja 4:5 (antes: 320×180 estirado a 320×400).
+// Por tramo: relación de aspecto, anchos candidatos (1× y 2×), sizes y,
+// si hace falta, una gravedad propia (el motivo de un vertical recortado a
+// 16:9 no está donde está en 4:5). Los
+// anchos que el original no da en ese formato se recortan al máximo posible
+// (sin ampliar).
+// Lo usan la foto de apertura de las guías, las postales y la apertura de los hubs.
+import { getImage } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+export interface Tramo {
+  media?: string;     // sin media = el último (fallback del <img>)
+  ratio: number;      // ancho / alto de la caja
+  widths: number[];   // anchos de recurso (incluí los de 2×)
+  sizes: string;
+  pos?: string;       // gravedad propia de este tramo (si no, la general)
+}
+interface Props {
+  src: ImageMetadata;
+  alt: string;
+  pos: string;        // gravedad de sharp: 'centre', 'left', 'right top'…
+  tramos: Tramo[];
+  loading?: 'lazy' | 'eager';
+  fetchpriority?: 'high' | 'auto';
+  'data-vt'?: string;
+  class?: string;
+}
+const { src, alt, pos, tramos, loading = 'lazy', fetchpriority, class: cls } = Astro.props;
+const vt = Astro.props['data-vt'];
+
+async function build(t: Tramo) {
+  // ancho máximo que da el original en este formato, sin ampliar
+  const maxW = Math.floor(Math.min(src.width, src.height * t.ratio));
+  const ws = [...new Set(t.widths.map((w) => Math.min(w, maxW)))].sort((a, b) => a - b);
+  const imgs = await Promise.all(
+    ws.map((w) =>
+      getImage({ src, width: w, height: Math.round(w / t.ratio), fit: 'cover', position: t.pos ?? pos, format: 'webp' })
+    )
+  );
+  return { ...t, srcset: imgs.map((im, i) => `${im.src} ${ws[i]}w`).join(', '), first: imgs[0], ws };
+}
+const built = await Promise.all(tramos.map(build));
+const fallback = built[built.length - 1];
+const fbImg = fallback.first;
+---
+<picture class={cls}>
+  {built.slice(0, -1).map((b) => <source media={b.media} srcset={b.srcset} sizes={b.sizes} type="image/webp" />)}
+  <img
+    src={fbImg.src}
+    srcset={fallback.srcset}
+    sizes={fallback.sizes}
+    width={fallback.ws[0]}
+    height={Math.round(fallback.ws[0] / fallback.ratio)}
+    alt={alt}
+    loading={loading}
+    decoding="async"
+    fetchpriority={fetchpriority}
+    data-vt={vt}
+  />
+</picture>

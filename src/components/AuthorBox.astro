@@ -10,9 +10,12 @@ import { routes } from '../i18n/routes';
 interface Props {
   lang: Lang;
   author?: string;
+  // About: la página ya presenta a Ricardo; al final va una versión compacta
+  // (misma información, sin panel). Estilos: tpl-guide.css §About.
+  compact?: boolean;
 }
 
-const { lang, author = 'Ricardo Aparicio' } = Astro.props;
+const { lang, author = 'Ricardo Aparicio', compact = false } = Astro.props;
 const aboutPath = localizedPath(lang, routes.about[lang]);
 
 const avatarAlt: Record<Lang, string> = {
@@ -22,7 +25,7 @@ const avatarAlt: Record<Lang, string> = {
   es: 'Ricardo Aparicio, autor de la guía Visit Ilha Grande y residente de la isla.',
 };
 ---
-<aside class="author-box">
+<aside class:list={['author-box', { 'author-box--compact': compact }]}>
   <Image
     class="author-box__avatar"
     src={avatar}

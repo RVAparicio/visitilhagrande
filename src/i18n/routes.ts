@@ -91,8 +91,13 @@ export const guideNav: { route: RouteKey; translationKey: string; label: UIKey }
   { route: 'about', translationKey: 'about', label: 'nav_about' },
 ];
 
-// Enlaces principales del header en escritorio (el resto va en "Todas las guías").
-export const headerMain: RouteKey[] = ['gettingThere', 'whereToStay', 'beaches', 'trails', 'itineraries'];
+// Las guías agrupadas por los tres momentos del viaje (portada, menú y footer).
+// title = clave de ui.ts; items = rutas en el orden en que se muestran.
+export const journeyMoments: { title: UIKey; items: RouteKey[] }[] = [
+  { title: 'journey_before', items: ['bestTime', 'gettingThere', 'arrival', 'money'] },
+  { title: 'journey_arrive', items: ['whereToStay', 'food', 'faq'] },
+  { title: 'journey_island', items: ['beaches', 'trails', 'itineraries'] },
+];
 
 // Etiqueta corta de una guía según su translationKey (migas de pan).
 export const guideLabel = (translationKey: string): UIKey | undefined =>

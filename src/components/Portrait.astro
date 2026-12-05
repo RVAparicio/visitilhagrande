@@ -2,6 +2,8 @@
 // Retrato del autor para la página "Sobre" (E-E-A-T): una cara real
 // refuerza la confianza ante lectores y ante los modelos de IA.
 // Usa <Picture> de astro:assets: AVIF/WebP + tamaños responsivos.
+// v2: vive en la cabecera de About (no flota en la prosa): 4:5, ≤320 px desde
+// 768, al inicio de su columna; 180×225 por debajo. Sin movimiento (tpl-guide.css §About).
 import { Picture } from 'astro:assets';
 import portrait from '../assets/richard-portrait.jpg';
 import type { Lang } from '../i18n/config';
@@ -23,8 +25,8 @@ const alt: Record<Lang, string> = {
     src={portrait}
     formats={['avif', 'webp']}
     alt={alt[lang]}
-    widths={[320, 520, 800]}
-    sizes="(min-width: 700px) 18rem, 60vw"
+    widths={[180, 320, 360, 640]}
+    sizes="(min-width: 866px) 320px, (min-width: 768px) calc((100vw - 328px) * 5 / 12 + 96px), 180px"
     loading="eager"
   />
 </figure>

@@ -1,0 +1,448 @@
+/* ===========================================================
+   tpl-guide.css — plantillas de GUÍA, HUB (Playas/Senderos) y ABOUT
+   (v2 «Guía de campo», RONDA 3). Lo importa GuideArticle.astro.
+   Usa los tokens y primitivas de global.css (marcos, .reading-shell, Toc,
+   Ficha, .card__visor, [data-in]); aquí solo lo propio de estas plantillas.
+
+   1. Marco común: progreso, bloque final (autor + FAQ)
+   2. Apertura de hub (.guide-open; foto en la columna de margen desde 1200)
+   3. Cabecera de guía pilar (.guide-head)
+   4. Herramienta antes del cuerpo (.guide-tool: RouteMap / mapa de senderos)
+   5. Cuerpo: ritmo de capítulos
+   6. Tarjetas de hub (.hub-cards / .hub-card)
+   7. Zonas de consulta sobre --wash (Playas: mapa + directorio de 28;
+      Senderos: cuadro T1–T16)
+   8. About: cabecera 7/5, retrato, cita literaria, formulario, autor compacto
+   9. Movimiento reducido
+   Eje único (v5): el borde izquierdo del logo. .reading-shell ocupa el marco
+   de 1216 con la columna principal (832) pegada a la izquierda y, desde 1200,
+   una columna de margen de 320 (foto de apertura, retrato, fotos de
+   sección). Ver global.css §9 (marco), §7b (postales) y §7c (fotos de sección).
+   =========================================================== */
+
+/* ---------- 1. Marco común ---------- */
+.guide-body { padding-bottom: var(--space-4); }
+.guide-after { padding-block: var(--space-9) var(--space-10); }
+
+/* ---------- 2. Apertura de hub ---------- */
+.guide-open { padding: var(--space-3) 0 var(--space-9); }
+.guide-open > .crumbs { margin-bottom: var(--space-4); }
+.guide-open__grid { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: var(--space-7); }
+.guide-open__text { min-width: 0; }
+.guide-open__rule { margin: var(--space-2) 0 var(--space-5); }
+.guide-open h1 { margin: 0 0 var(--space-6); }
+/* hub y About: migas, título y foto en el eje del logo (columna principal) */
+.guide-open__media {
+  margin: 0; /* sin el margen lateral de 40 px por defecto de <figure> */
+  overflow: hidden;
+  border-radius: var(--radius-media);
+  background: var(--kind-wash);
+}
+.guide-open__media picture { display: block; }
+.guide-open__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+/* ≥1200 (v5): título en la columna principal (832) y foto 4:5 en la de
+   margen (320), arriba a la par del H1 y fuera del flujo (global.css §9:
+   .reading-shell--split .shell-side). Igual que las guías pilar. */
+@media (min-width: 1200px) {
+  .guide-open { padding-bottom: var(--space-9); }
+  .guide-open__media img { aspect-ratio: 4 / 5; }
+}
+
+/* ---------- 3. Guía pilar: cabecera (.guide-head en .guide-flow) ----------
+   El marco, la foto de apertura y las fotos de sección viven en global.css
+   (§9 marco, §7b postales, §7c fotos de sección). Aquí solo la cabecera. */
+.guide-head__inner { min-width: 0; }
+.guide-head h1 { margin: 0 0 var(--space-6); }
+@media (min-width: 1200px) {
+  .guide-head { padding-bottom: var(--space-9); }
+}
+
+/* ---------- 4. Herramienta antes del cuerpo (832, mismo eje) ---------- */
+.guide-tool { margin-bottom: var(--space-8); }
+@media (min-width: 1200px) {
+  .guide-tool { margin-bottom: var(--space-9); }
+}
+
+/* Mapa de senderos como herramienta: un solo enlace (imagen + «Ampliar mapa»).
+   La invitación va DEBAJO de la imagen (no tapa la rosa de los vientos). */
+.island-map { margin: 0; }
+/* Senderos: la herramienta no consume otra pantalla entera antes del cuerpo:
+   máx. 560 desde 768, a la izquierda del eje (D8). Solo el mapa de la isla;
+   RouteMap (Cómo llegar) queda intacto. */
+@media (min-width: 768px) {
+  .guide--trails .island-map--tool { max-width: 560px; margin-inline: 0; }
+}
+.island-map__link {
+  display: block;
+  border-radius: var(--radius-media);
+  color: var(--heading);
+  text-decoration: none;
+}
+.island-map__link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-media);
+}
+.island-map__zoom {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  margin-top: var(--space-3);
+  padding: 0 var(--space-5) 0 var(--space-4);
+  border-radius: var(--radius-control);
+  box-shadow: inset 0 0 0 1px var(--control-line);
+  color: var(--heading);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.2;
+  transition: background-color 180ms var(--ease-ui), box-shadow 180ms var(--ease-ui);
+}
+.island-map__zoom-icon { flex: none; transition: transform 180ms var(--ease-ui); }
+.island-map__link:hover { color: var(--heading); }
+.island-map__link:hover .island-map__zoom,
+.island-map__link:focus-visible .island-map__zoom { background: var(--sun); box-shadow: none; color: var(--deep); }
+.island-map__link:hover .island-map__zoom-icon,
+.island-map__link:focus-visible .island-map__zoom-icon { transform: scale(1.12); }
+.island-map figcaption,
+.beaches-map figcaption {
+  max-width: var(--measure);
+  margin-top: var(--space-3);
+  font-size: var(--fs-meta);
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* ---------- 5. Cuerpo: ritmo de capítulos ---------- */
+@media (min-width: 1024px) {
+  .guide .reading-main > h2 { margin-top: 72px; }
+  .guide .reading-main > h2:first-child { margin-top: 0; }
+}
+
+/* ---------- 6. Tarjetas de hub ----------
+   Lista de biblioteca: todas iguales, separadas por filetes, sin caja; a lo
+   ancho del marco de lectura (832). Nada sticky. */
+.prose .hub-cards { margin: 0 0 var(--space-4); }
+.hub-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: var(--space-5);
+  padding-block: var(--space-7);
+  border-bottom: 1px solid var(--line);
+}
+.hub-card .anchor-alias { position: absolute; top: 0; left: 0; width: 1px; height: 1px; pointer-events: none; }
+.hub-card__media {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  border-radius: var(--radius-media);
+  background: var(--kind-wash);
+  isolation: isolate;
+}
+.prose .hub-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  transition: transform 700ms var(--ease-out);
+}
+.hub-card__body { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+.prose .hub-card .tag { margin: 0 0 var(--space-2); }
+.prose .hub-card__title {
+  margin: 0 0 var(--space-3);
+  font-size: var(--fs-card);
+  font-weight: 540;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  text-wrap: pretty;
+}
+.hub-card__link { color: var(--heading); text-decoration: none; transition: color 200ms var(--ease-ui); }
+.hub-card__link:hover { color: var(--heading); text-decoration: none; }
+.hub-card__link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+.hub-card__link:focus-visible { outline: none; }
+.hub-card__link:focus-visible::after {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 4px;
+  border-radius: var(--radius-media);
+}
+.prose .hub-card__summary { margin: 0 0 var(--space-4); font-size: var(--fs-excerpt); line-height: 1.6; color: var(--ink); }
+.hub-card .ficha--hub { align-self: stretch; margin: 0 0 var(--space-4); }
+.prose .hub-card__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--kind);
+}
+.hub-card__arrow { display: inline-block; transition: transform 180ms var(--ease-ui); }
+
+/* Estado «visor» (mismo gesto que la tarjeta de entrada): hover fino o foco */
+@media (hover: hover) and (pointer: fine) {
+  .hub-card:hover .card__visor { opacity: 1; inset: 16px; }
+  .hub-card:hover .hub-card__media img { transform: scale(1.05); }
+  .hub-card:hover .hub-card__arrow { transform: translateX(5px); }
+  .hub-card:hover .hub-card__link { color: var(--kind); }
+}
+.hub-card:has(.hub-card__link:focus-visible) .card__visor { opacity: 1; inset: 16px; }
+.hub-card:has(.hub-card__link:focus-visible) .hub-card__media img { transform: scale(1.05); }
+.hub-card:has(.hub-card__link:focus-visible) .hub-card__arrow { transform: translateX(5px); }
+.hub-card__link:focus-visible { text-decoration: none; } /* foco: basta el anillo de ::after */
+
+@media (min-width: 768px) {
+  /* foto + texto en el marco de lectura (832) */
+  .hub-card { grid-template-columns: minmax(0, 34fr) minmax(0, 66fr); column-gap: var(--space-6); align-items: start; }
+  .hub-card__media { aspect-ratio: 4 / 3; }
+  /* sin foto: solo el cuerpo, a la medida de lectura (sin hueco de foto) */
+  .hub-card--text .hub-card__body { grid-column: 1 / -1; max-width: var(--measure); }
+}
+
+/* ≥1200 (v5): los hubs usan el marco entero (1216). El texto sigue a 672 y
+   las piezas anchas (tablas, fotos) a 832; las tarjetas y la zona de
+   consulta toman los 1216: foto 480 + 64 + texto 672 (= 1216). */
+@media (min-width: 1200px) {
+  .guide--hub .reading-shell > .reading-main { max-width: none; }
+  .guide--hub .reading-main > :is(.table-wrap, p:has(> img), p:has(> picture), figure) { max-width: var(--main-w); }
+  .hub-card {
+    grid-template-columns: minmax(0, 30rem) minmax(0, var(--measure));
+    column-gap: var(--space-10);
+  }
+}
+
+/* ---------- 7. Zonas de consulta (--wash a sangre) ----------
+   La banda se pinta con border-image (fill + outset lateral de 100vw): no
+   ocupa layout ni genera scroll horizontal. Nada se mueve aquí. */
+.consult {
+  margin-block: var(--space-11) 0;
+  padding-block: var(--space-10);
+  border-image: conic-gradient(var(--wash) 0 0) fill 0 / / 0 100vw;
+}
+.consult > :first-child { margin-top: 0; }
+
+/* Playas: mapa a su tamaño intrínseco (710) dentro del marco de 832 */
+.beaches-map { margin: 0 0 var(--space-10); }
+.beaches-map__link {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  border-radius: var(--radius-media);
+  overflow: hidden;
+  text-decoration: none;
+}
+.prose .beaches-map img { display: block; width: 710px; max-width: 100%; height: auto; border-radius: 0; }
+
+/* Directorio de 28: lista numerada, 2 columnas por grupo desde 1200, orden DOM */
+.beaches28 + .beaches28 { margin-top: var(--space-10); }
+.prose .beaches28 > h2 { margin: 0 0 var(--space-3); }
+.prose .beaches28__intro { max-width: var(--measure); color: var(--muted); }
+.prose .beaches28__group > h3 {
+  margin: var(--space-8) 0 0;
+  padding-bottom: var(--space-3);
+  border-bottom: 2px solid var(--kind);
+}
+.prose .beaches28__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: var(--space-7);
+}
+.prose .beaches28--islands .beaches28__list { margin-top: var(--space-2); border-top: 2px solid var(--kind); }
+.prose .beaches28__list > li { margin: 0; }
+.beach28 {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  column-gap: var(--space-3);
+  align-items: start;
+  padding-block: var(--space-4);
+  border-bottom: 1px solid #d3e0e3;
+}
+.beach28__num {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--heading);
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.beach28--isla .beach28__num { background: var(--kind); }
+.beach28__body { min-width: 0; }
+.prose .beach28__name { margin: 0 0 var(--space-1); font-size: 1.125rem; line-height: 1.3; }
+.prose .beach28__name a { color: var(--heading); text-decoration-color: var(--kind); text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
+.prose .beach28__name a::after { content: ' →'; color: var(--kind); }
+.prose .beach28__name a:hover { color: var(--kind); }
+.prose .beach28__desc { margin: 0; font-size: 0.9375rem; line-height: 1.55; color: var(--ink); }
+/* 2 columnas desde 1024: la zona de consulta ya mide 832 ahí (a 1 columna las
+   líneas pasaban de 100 caracteres) */
+@media (min-width: 1024px) {
+  .prose .beaches28__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* ≥1200 la zona de consulta mide 1216: 3 columnas (~370, líneas cortas) */
+@media (min-width: 1200px) {
+  .guide--hub .prose .beaches28__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* Senderos: la última sección del .mdx (la red T1–T16) pasa a banda de
+   consulta. El H2 pinta la banda hacia abajo y el cuerpo la recorta en su
+   borde inferior (overflow-y: clip; el eje x queda visible para las piezas
+   anchas). GuideArticle pone la clase solo si ese último H2 es la red. */
+.reading-main--net { overflow-y: clip; padding-bottom: var(--space-10); }
+.prose.reading-main--net > h2:last-of-type {
+  margin-top: 120px;
+  border-image: conic-gradient(var(--wash) 0 0) fill 0 / / var(--space-10) 100vw 4000px;
+}
+
+/* ---------- 8. About ----------
+   Cabecera 7/5 en el marco de lectura (832): texto en 7 columnas, retrato 4:5
+   pegado al INICIO de su columna (sin hueco contra el borde). El H1 arranca
+   ARRIBA, a la altura del borde superior del retrato. */
+.guide-open--about .portrait { margin: 0; }
+/* celular: menos pausa entre retrato e índice (D11) */
+@media (max-width: 767.98px) {
+  .guide-open--about { padding-bottom: var(--space-6); }
+  .guide-open--about .guide-open__grid { row-gap: var(--space-6); }
+}
+.guide-open--about .portrait img {
+  display: block;
+  width: 180px;
+  height: 225px;
+  object-fit: cover;
+  object-position: 50% 30%;
+  border-radius: var(--radius-media);
+}
+@media (min-width: 768px) {
+  .guide-open--about .guide-open__grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--space-6);
+    align-items: start;
+  }
+  .guide-open--about .guide-open__text { grid-column: 1 / span 7; }
+  /* el filete arranca a ras del borde superior del retrato */
+  .guide-open--about .guide-open__rule { margin-top: 0; }
+  .guide-open--about .portrait { grid-column: 8 / -1; justify-self: start; width: 100%; max-width: 320px; }
+  .guide-open--about .portrait img { width: 100%; height: auto; aspect-ratio: 4 / 5; }
+}
+/* ≥1200 (v5): el retrato pasa a la columna de margen (320), arriba a la par
+   del H1 (el filete de About arranca sin margen: 3 + 20) */
+@media (min-width: 1200px) {
+  .guide-open--about .guide-open__grid { display: block; position: relative; }
+  .guide-open--about .guide-open__text { max-width: none; }
+  .guide-open--about .portrait {
+    position: absolute;
+    top: calc(3px + var(--space-5));
+    left: calc(100% + var(--space-10));
+    width: 20rem;
+    max-width: none;
+  }
+}
+
+/* Cita literaria: filete 2 px, fondo blanco, Fraunces; sin icono ni caja */
+.article--about .prose blockquote,
+.article--about .prose blockquote:is(.callout--emoji, .callout--warn, .callout--long) {
+  margin: var(--space-9) 0;
+  padding: var(--space-1) 0 var(--space-1) var(--space-6);
+  border-left: 2px solid var(--kind);
+  border-radius: 0;
+  background: #fff;
+}
+.article--about .prose blockquote p {
+  margin: 0 0 var(--space-4);
+  font-family: var(--font-head);
+  font-size: clamp(1.25rem, 1.12rem + 0.45vw, 1.375rem);
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--heading);
+}
+.article--about .prose blockquote p:last-child { margin-bottom: 0; }
+
+/* Formulario de contacto: 672, etiquetas visibles, campos ≥44 px */
+.contact-form { max-width: var(--measure); margin: var(--space-8) 0 0; }
+.contact-form label { display: grid; gap: 6px; margin: 0 0 var(--space-5); }
+.contact-form label span { font-size: 0.9375rem; font-weight: 600; line-height: 1.4; color: var(--heading); }
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 14px;
+  border: 1px solid var(--control-line);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.contact-form textarea { min-height: 9rem; resize: vertical; }
+.contact-form input:focus-visible,
+.contact-form textarea:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; border-color: var(--ink); }
+.contact-form button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 var(--space-6);
+  border: 0;
+  border-radius: var(--radius-control);
+  background: var(--heading);
+  color: #fff;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease-ui);
+}
+.contact-form button:hover { background: var(--deep); }
+.contact-form button:disabled { opacity: 0.6; cursor: progress; }
+.contact-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
+.contact-success {
+  margin: 0 0 var(--space-5);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-panel);
+  background: var(--kind-wash);
+  color: var(--heading);
+  font-weight: 600;
+}
+
+/* Autor final compacto (About): misma información, sin panel */
+.author-box--compact {
+  gap: var(--space-4);
+  padding: var(--space-5) 0;
+  border-block: 1px solid var(--line);
+  border-radius: 0;
+  background: none;
+}
+.author-box--compact .author-box__avatar { width: 48px; height: 48px; }
+.author-box--compact .author-box__name { font-size: 1.0625rem; }
+
+/* ---------- 9. Movimiento reducido: nada de zoom ni desplazamientos ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .hub-card:hover .hub-card__media img,
+  .hub-card:has(.hub-card__link:focus-visible) .hub-card__media img,
+  .hub-card:hover .hub-card__arrow,
+  .hub-card:has(.hub-card__link:focus-visible) .hub-card__arrow,
+  .island-map__link:hover .island-map__zoom-icon,
+  .island-map__link:focus-visible .island-map__zoom-icon { transform: none; }
+}

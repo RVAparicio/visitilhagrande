@@ -14,8 +14,20 @@
 //     y su nombre. El texto del contenido no cambia.
 //  5. Los callouts que ya arrancan con un emoji se marcan (.callout--emoji)
 //     para no sumarles un segundo icono.
+//  6. Los callouts largos (más de LONG_CALLOUT caracteres o más de dos bloques)
+//     llevan además .callout--long (filete + tinte mínimo en vez de caja).
+//  7. Fotos del cuerpo de las ENTRADAS (colección posts, .md) responsivas: a
+//     cada <img> local se le suman `widths` y `sizes`. Este plugin corre ANTES
+//     del rehypeImages de Astro, que pasa todas las propiedades del nodo a
+//     getImage() → sale un srcset real (nunca más ancho que el original) y el
+//     `sizes` de la columna. alt, width/height (proporción) y enlaces no cambian.
+//     Guías y hubs (.mdx) no se tocan: su maquetación es de otra plantilla.
+//  ⚠ Si cambiás este archivo, borrá node_modules/.astro/data-store.json antes de
+//    compilar: el loader de contenido guarda el HTML ya renderizado.
 
-const AVOID_TITLE = /^(qu[ée] evitar|what to avoid|[àa] [ée]viter|o que evitar)$/i;
+// Más de esto (caracteres de texto) = aviso largo → .callout--long.
+const LONG_CALLOUT = 420;
+const AVOID_TITLE =/^(qu[ée] evitar|what to avoid|[àa] [ée]viter|o que evitar)$/i;
 const AVOID_WORDS = /(evitar|avoid|[ée]viter)/i;
 const WARN_START = /^\s*(⚠|🚫|⛔)/u;
 const EMOJI_START = /^\s*\p{Extended_Pictographic}/u;
@@ -46,6 +58,17 @@ const whoLine = (lang) => ({
     },
   ],
 });
+
+// 7: fotos del cuerpo. Columna: 832 desde 896 px de viewport (pieza ancha de la
+// prosa, global.css «piezas anchas»), y el ancho del viewport menos el gutter
+// (32 ≥768, 20 debajo) por debajo. 1664 = 832 a DPR 2.
+const BODY_IMG_WIDTHS = [400, 640, 832, 1248, 1664];
+const BODY_IMG_SIZES = '(min-width: 896px) 832px, (min-width: 768px) calc(100vw - 64px), calc(100vw - 40px)';
+const isPostFile = (file) => {
+  const p = String((file && (file.path || (file.history && file.history[0]))) || '').replace(/\\/g, '/');
+  return /\/content\/posts\/[^/]+\.md$/.test(p);
+};
+const isLocalSrc = (src) => typeof src === 'string' && !/^(https?:)?\/\//.test(src) && !src.startsWith('data:');
 
 const isEl = (n, tag) => n && n.type === 'element' && (!tag || n.tagName === tag);
 const headingLevel = (n) => (isEl(n) && /^h[1-6]$/.test(n.tagName) ? Number(n.tagName[1]) : 0);
@@ -105,8 +128,14 @@ function wrapAvoidSections(children) {
 export default function rehypeBlog() {
   return (tree, file) => {
     const lang = langOf(file);
+    const responsiveImages = isPostFile(file);
     // 1 + 2: tablas y callouts, a cualquier profundidad.
     walk(tree, (node, parent) => {
+      // 7: fotos del cuerpo responsivas (solo entradas)
+      if (responsiveImages && isEl(node, 'img') && isLocalSrc(node.properties?.src) && !node.properties.widths) {
+        node.properties.widths = BODY_IMG_WIDTHS;
+        node.properties.sizes = BODY_IMG_SIZES;
+      }
       if (isEl(node, 'table') && parent && !(isEl(parent, 'div') && (parent.properties?.className || []).includes('table-wrap'))) {
         const head = [];
         walk(node, (c) => { if (isEl(c, 'th')) head.push(textOf(c).trim()); });
@@ -123,6 +152,10 @@ export default function rehypeBlog() {
         const txt = textOf(node);
         const title = firstStrongText(node).trim();
         if (EMOJI_START.test(txt)) addClass(node, 'callout--emoji');
+        // 6: aviso LARGO (texto extenso o más de dos bloques): se presenta con
+        //    filete y tinte mínimo en vez de una caja de color (solo cambia la clase).
+        const blocks = (node.children || []).filter((c) => isEl(c)).length;
+        if (txt.replace(/\s+/g, ' ').trim().length > LONG_CALLOUT || blocks > 2) addClass(node, 'callout--long');
         if (LOCAL_TIP.test(title)) {
           addClass(node, 'callout--local');
           node.children.unshift(whoLine(lang));

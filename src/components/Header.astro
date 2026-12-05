@@ -1,14 +1,28 @@
 ---
-// Header fijo y bajo. En escritorio: logo + enlaces principales + "Todas las
-// guías" (desplegable) + idiomas. En el móvil: logo + botón "Menú" que abre
-// TODAS las guías y los idiomas. El desplegable es un <details>: funciona sin JS;
-// el script de abajo solo lo cierra al tocar afuera o con Escape.
+// Navbar «C · Mínima con Menú» (RONDA 4, maqueta aprobada C:\Seba\auditvig\navmock).
+// Barra de lado a lado, fija arriba, contenido en el marco de 1216: logo a la
+// izquierda; a la derecha el idioma en «Cápsula que se estira» (<details>,
+// ≥560; LangSwitcher) y el botón «Menú» en pastilla. Sobre papel: blanca opaca, botón tinta. Sobre el hero de
+// la portada (BaseLayout navOnPhoto → <html data-nav="photo">, solo con JS):
+// transparente, texto blanco, degradado propio, botón blanco. El observer del
+// sentinel (BaseLayout) pone .is-paper al salir.
+//
+// «Menú» abre un <dialog> modal a pantalla completa (capa --deep): capítulos en
+// grande, guías por momento del viaje, Inicio/Acerca de e idiomas. Sin JS el
+// botón es un enlace normal al índice del footer (#footer-nav), que tiene los
+// mismos destinos; role=button, aria-haspopup y aria-controls los pone el JS
+// al instalar el menú (BaseLayout 1b), junto con showModal y el «Telón de ola».
+// La lista de idiomas del menú va ANTES de la navegación en el DOM (orden de
+// teclado = orden visual en celular, donde se ve arriba); en ≥560 la grilla la
+// pinta al pie, junto al ©.
+// Estilos: global.css §5.
 import { Image } from 'astro:assets';
 import LangSwitcher from './LangSwitcher.astro';
 import logo from '../assets/logo-round.png';
 import { localizedPath, type Lang } from '../i18n/config';
-import { routes, guideNav, headerMain } from '../i18n/routes';
-import { t } from '../i18n/ui';
+import { routes, guideNav, journeyMoments, type RouteKey } from '../i18n/routes';
+import { t, type UIKey } from '../i18n/ui';
+import { boatToursPath } from '../lib/content';
 
 interface Props {
   lang: Lang;
@@ -19,69 +33,98 @@ interface Props {
 
 const { lang, alternates, current } = Astro.props;
 const home = localizedPath(lang, '');
-const label = (key: (typeof headerMain)[number]) => guideNav.find((g) => g.route === key)!.label;
+const labelOf = (key: RouteKey) => t(lang, guideNav.find((g) => g.route === key)!.label);
+const hrefOf = (key: RouteKey) => localizedPath(lang, routes[key][lang]);
+const isCurrent = (key: RouteKey) => current === routes[key][lang];
+const here = (href: string | undefined) => (href && href === localizedPath(lang, current ?? '') ? 'page' : undefined);
+
+// Capítulos de la portada (mismas claves de UI que sus rótulos)
+const tours = await boatToursPath(lang);
+const chapters: { name: UIKey; href?: string }[] = [
+  { name: 'filter_beaches', href: hrefOf('beaches') },
+  { name: 'filter_trails', href: hrefOf('trails') },
+  { name: 'filter_tours', href: tours },
+];
+// Guías por momento del viaje; Playas y Senderos ya son capítulos
+const chapterRoutes: RouteKey[] = ['beaches', 'trails'];
+const groups = journeyMoments
+  .map((m) => ({ title: m.title, items: m.items.filter((k) => !chapterRoutes.includes(k)) }))
+  .filter((m) => m.items.length);
+const pad = (n: number) => String(n).padStart(2, '0');
 ---
 <header class="site-header">
-  <div class="site-header__inner">
+  <div class="frame site-header__inner">
     <a class="logo" href={home}>
       <Image class="logo__mark" src={logo} alt="" width={68} height={68} loading="eager" />
       <span>Visit Ilha Grande</span>
     </a>
-
-    <nav class="nav-main" aria-label={t(lang, 'nav_label')}>
-      {headerMain.map((key) => (
-        <a
-          href={localizedPath(lang, routes[key][lang])}
-          aria-current={current === routes[key][lang] ? 'page' : undefined}
-        >{t(lang, label(key))}</a>
-      ))}
-    </nav>
-
-    <details class="menu">
-      <summary class="menu__toggle">
-        <svg class="menu__icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
-          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" />
-        </svg>
-        <span class="menu__label-mobile">{t(lang, 'menu')}</span>
-        <span class="menu__label-desktop">{t(lang, 'menu_all')}</span>
-      </summary>
-      <div class="menu__panel">
-        <p class="menu__title">{t(lang, 'menu_all')}</p>
-        <ul class="menu__list">
-          <li><a href={home}>{t(lang, 'nav_home')}</a></li>
-          {guideNav.map((g) => (
-            <li>
-              <a
-                href={localizedPath(lang, routes[g.route][lang])}
-                aria-current={current === routes[g.route][lang] ? 'page' : undefined}
-              >{t(lang, g.label)}</a>
-            </li>
-          ))}
-        </ul>
-        <div class="menu__langs">
-          <LangSwitcher lang={lang} alternates={alternates} />
-        </div>
-      </div>
-    </details>
-
-    <div class="header-langs">
-      <LangSwitcher lang={lang} alternates={alternates} />
+    <div class="nav-tools">
+      <LangSwitcher lang={lang} alternates={alternates} variant="drop" />
+      <a class="menu-btn" href="#footer-nav" data-menu-open>
+        <span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span>
+        <span>{t(lang, 'menu')}</span>
+      </a>
     </div>
   </div>
 </header>
 
-<script>
-  // Mejora progresiva: cerrar el menú al tocar afuera, con Escape o al navegar a un ancla.
-  const menu = document.querySelector<HTMLDetailsElement>('.site-header .menu');
-  if (menu) {
-    document.addEventListener('click', (e) => {
-      if (menu.open && !menu.contains(e.target as Node)) menu.open = false;
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && menu.open) {
-        menu.open = false;
-        menu.querySelector('summary')?.focus();
-      }
-    });
-  }
-</script>
+<dialog id="site-menu" class="site-menu on-deep" aria-label={t(lang, 'menu')}>
+  {/* «Telón de ola»: el paño azul baja desde arriba con la ola colgando de su
+      borde y la ola se aplana al llegar (global.css §5, BaseLayout 1b). */}
+  <div class="site-menu__curtain" aria-hidden="true">
+    <div class="site-menu__cloth">
+      <div class="site-menu__wave">
+        <svg viewBox="0 0 1200 70" preserveAspectRatio="none" focusable="false"><path fill="#0d4254" d="M0 0H1200V40C1125 66 1050 66 975 44S825 14 750 34 600 66 525 44 375 14 300 34 150 66 75 44 0 26 0 26Z"/><path fill="#072b38" d="M0 0H1200V24C1110 50 1020 52 930 30S750 4 660 26 480 52 390 30 210 4 120 24 0 40 0 40Z"/></svg>
+      </div>
+    </div>
+  </div>
+  <div class="site-menu__bar">
+    <div class="frame site-header__inner">
+      <a class="logo" href={home}>
+        <Image class="logo__mark" src={logo} alt="" width={68} height={68} loading="lazy" />
+        <span>Visit Ilha Grande</span>
+      </a>
+      <div class="nav-tools">
+        <LangSwitcher lang={lang} alternates={alternates} variant="drop" />
+        <button type="button" class="menu-btn menu-btn--close" data-menu-close autofocus>
+          <span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span>
+          <span>{t(lang, 'menu_close')}</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="frame site-menu__body">
+    <div class="site-menu__langs" style="--d:5">
+      <LangSwitcher lang={lang} alternates={alternates} variant="list" />
+    </div>
+    <nav class="site-menu__nav" aria-label={t(lang, 'nav_label')}>
+      <ol class="site-menu__chapters">
+        {chapters.filter((c) => c.href).map((c, i) => (
+          <li style={`--d:${i}`}>
+            <a class="site-menu__link" href={c.href} aria-current={here(c.href)}>
+              <span class="site-menu__num">{pad(i + 1)}</span>
+              <span class="site-menu__name">{t(lang, c.name)}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+      <div class="site-menu__groups">
+        {groups.map((m, i) => (
+          <div class="site-menu__group" style={`--d:${i + 1}`}>
+            <p class="site-menu__title">{t(lang, m.title)}</p>
+            <ul>
+              {m.items.map((key) => (
+                <li><a class="site-menu__link" href={hrefOf(key)} aria-current={isCurrent(key) ? 'page' : undefined}>{labelOf(key)}</a></li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <ul class="site-menu__extra" style="--d:4">
+        <li><a class="site-menu__link" href={home} aria-current={current === '' ? 'page' : undefined}>{t(lang, 'nav_home')}</a></li>
+        <li><a class="site-menu__link" href={hrefOf('about')} aria-current={isCurrent('about') ? 'page' : undefined}>{labelOf('about')}</a></li>
+      </ul>
+    </nav>
+    <p class="site-menu__copy" style="--d:5">© Visit Ilha Grande</p>
+  </div>
+</dialog>

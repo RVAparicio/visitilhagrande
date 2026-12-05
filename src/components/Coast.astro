@@ -1,24 +1,41 @@
 ---
 // Motivo de marca «Costa viva»: una línea de costa abstracta (curva orgánica
-// asimétrica, como una marea suave). Se usa con medida:
-//  - variant="edge": borde que corta el pie de una foto o el arranque de una
-//    banda (relleno sólido con el color de lo que viene después, vía `fill`).
-//  - variant="stroke": trazo corto de acento (títulos de sección, tarjetas).
-// Siempre decorativo: aria-hidden y sin foco.
+// asimétrica, como una marea suave). Siempre decorativo: aria-hidden y sin foco.
+//  - variant="drift": LA ola del sitio (DISENO-V2 §6): solo en el borde inferior
+//    del hero de portada. Dos capas que derivan en horizontal (16 s y 24 s,
+//    linear, en loop); la de adelante es del color del papel y funde con la
+//    franja de datos. Quieta con prefers-reduced-motion.
+//  - variant="edge" / "stroke": variantes viejas (bordes y trazos de acento) que
+//    las plantillas de fase 2 van retirando; no usarlas en código nuevo.
 interface Props {
-  variant?: 'edge' | 'stroke';
+  variant?: 'edge' | 'stroke' | 'drift';
   class?: string;
   // color de relleno del borde (por defecto, el fondo de la página)
   fill?: string;
   // invierte la curva horizontalmente (para que dos bordes no se repitan)
   flip?: boolean;
-  // traza además la línea de la orilla (se «dibuja» al cargar, ver costa.css)
+  // traza además la línea de la orilla
   line?: boolean;
 }
-const { variant = 'edge', class: cls, fill = 'var(--c-bg)', flip = false, line = false } = Astro.props;
+const { variant = 'edge', class: cls, fill = 'var(--paper)', flip = false, line = false } = Astro.props;
 const CURVE = 'M0 52 C 120 30 210 22 330 40 C 470 62 560 78 720 58 C 860 40 930 12 1080 20 C 1210 27 1290 60 1440 44';
+
+// Ola periódica (período 1440, pendiente 0 en las uniones): dos períodos
+// seguidos en un SVG de 200% de ancho que se desplaza -50% en loop, sin salto.
+const wave = (y0: number, up: number, down: number) => {
+  const seg = (o: number) =>
+    `C ${o + 240} ${y0} ${o + 300} ${up} ${o + 480} ${up} C ${o + 660} ${up} ${o + 780} ${down} ${o + 960} ${down} C ${o + 1140} ${down} ${o + 1200} ${y0} ${o + 1440} ${y0}`;
+  return `M0 ${y0} ${seg(0)} ${seg(1440)} L 2880 90 L 0 90 Z`;
+};
+const FRONT = wave(42, 18, 58);
+const BACK = wave(30, 6, 44);
 ---
-{variant === 'edge' ? (
+{variant === 'drift' ? (
+  <div class:list={['coast-drift', cls]} aria-hidden="true">
+    <svg class="coast-drift__layer coast-drift__layer--back" viewBox="0 0 2880 90" preserveAspectRatio="none" focusable="false"><path d={BACK} /></svg>
+    <svg class="coast-drift__layer coast-drift__layer--front" viewBox="0 0 2880 90" preserveAspectRatio="none" focusable="false"><path d={FRONT} /></svg>
+  </div>
+) : variant === 'edge' ? (
   <svg
     class:list={['coast-edge', cls]}
     viewBox="0 0 1440 90"
@@ -35,3 +52,25 @@ const CURVE = 'M0 52 C 120 30 210 22 330 40 C 470 62 560 78 720 58 C 860 40 930 
     <path d="M2 9 C 16 3 26 3 38 7 C 52 12 62 12 76 6 C 90 1 104 3 118 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
   </svg>
 )}
+
+<style>
+  /* variante vieja: base mínima mientras alguna plantilla la use (ex costa.css A) */
+  .coast-edge { display: block; width: 100%; height: 100%; }
+
+  .coast-drift { position: relative; overflow: clip; pointer-events: none; }
+  .coast-drift__layer {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 200%;
+    max-width: none;
+    height: 100%;
+  }
+  .coast-drift__layer--back path { fill: rgba(255, 255, 255, 0.3); }
+  .coast-drift__layer--front path { fill: var(--paper); }
+  @media (prefers-reduced-motion: no-preference) {
+    .coast-drift__layer--front { animation: coast-drift 16s linear infinite; }
+    .coast-drift__layer--back { animation: coast-drift 24s linear infinite reverse; }
+    @keyframes coast-drift { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  }
+</style>

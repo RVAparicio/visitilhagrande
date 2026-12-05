@@ -1,0 +1,48 @@
+---
+// Ficha de datos compartida (cabecera de entrada y tarjeta de hub).
+// Gramática única: <dl> abierto, dt Inter 13/600 con tracking, dd Inter
+// tabular (16 en cabecera, 14 en hub), filetes finos, sin sombra ni caja.
+// «Baliza de sendero» (astra-debate-2 §4.2): si el valor COMPLETO es un código
+// T o una combinación de códigos T (T1, T10 + T11, T1/T2…), el dd crece con un
+// filete del color del tipo. Con valor mixto («T13 · ~12 km») no hay variante.
+// directoryHref: SOLO para entradas de lugar único con relación explícita en
+// POST_BY_NUM de BeachesDirectory.astro (lopes-mendes → #praia-16, dois-rios →
+// #praia-19). Nunca calcularlo por parecido de nombre.
+// Nada de movimiento aquí: la ficha siempre visible y quieta.
+// Estilos: global.css §8.
+import type { Lang } from '../i18n/config';
+import { t } from '../i18n/ui';
+
+interface Props {
+  facts: { label: string; value: string }[];
+  // tipo de entrada: colorea filete de baliza y enlace (beach | trail | tour)
+  kind?: string;
+  variant?: 'head' | 'hub';
+  // idioma del texto de interfaz («Ver en el directorio»)
+  lang: Lang;
+  // nombre accesible del <dl> (p. ej. t(lang, 'facts_title'))
+  label?: string;
+  directoryHref?: string;
+  class?: string;
+}
+const { facts, kind, variant = 'head', lang, label, directoryHref, class: cls } = Astro.props;
+const T_CODE = /^T\d+(\s*[+\/,–-]\s*T\d+)*$/;
+const isBaliza = (v: string) => T_CODE.test(v.trim());
+---
+{facts.length > 0 && (
+  <div class:list={['ficha', `ficha--${variant}`, cls]} data-kind={kind}>
+    <dl class="ficha__list" aria-label={label}>
+      {facts.map((f) => (
+        <div class:list={['ficha__item', { 'ficha__item--baliza': isBaliza(f.value) }]}>
+          <dt>{f.label}</dt>
+          <dd>{f.value}</dd>
+        </div>
+      ))}
+    </dl>
+    {directoryHref && (
+      <p class="ficha__dir">
+        <a class="arrow-link" href={directoryHref}>{t(lang, 'ficha_directory')} <span class="arrow-link__arrow" aria-hidden="true">→</span></a>
+      </p>
+    )}
+  </div>
+)}

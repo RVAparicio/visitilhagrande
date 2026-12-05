@@ -1,0 +1,188 @@
+/* ===========================================================
+   Plantilla ENTRADA (PostArticle.astro) — diseño v2, RONDA 3
+   Usa el sistema de global.css (tokens, .frame, .reading-shell, .ficha,
+   .card, .prose…). Aquí solo la composición propia de la entrada.
+
+   Un solo eje (v5): el borde izquierdo del logo (.reading-shell = marco de
+   1216, columna principal de 832 pegada a la izquierda). Migas, cabecera,
+   ficha, índice en flujo, cuerpo (672) y piezas anchas (832) arrancan ahí;
+   desde 1200 las relacionadas van en el margen (320). Solo la foto de
+   cabecera va en 1216.
+   Sin movimiento en cabecera, foto (LCP), ficha y cuerpo.
+   =========================================================== */
+
+/* --- Migas: debajo de la navbar, en el eje --- */
+.post-crumbs { padding-top: var(--space-3); }
+.post-crumbs .crumbs { margin: 0; }
+
+/* --- Cabecera con foto --- */
+.post-head { padding-top: var(--space-4); }
+.post-head .tag { margin: 0 0 var(--space-3); }
+.post-head h1 { margin: 0 0 var(--space-5); }
+@media (min-width: 1024px) {
+  .post-head { padding-top: var(--space-6); }
+  .post-head h1 { margin-bottom: var(--space-6); }
+}
+
+/* --- Foto: 1216 centrada; 4:3 móvil, 2:1 desde 768; encuadre por asset --- */
+.post-hero { margin-block: var(--space-6) 0; }
+@media (min-width: 1024px) { .post-hero { margin-top: var(--space-7); } }
+.post-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: var(--pos-m, 50% 50%);
+  border-radius: var(--radius-media);
+  background: var(--kind-wash);
+}
+@media (min-width: 768px) {
+  .post-hero--wide img { aspect-ratio: 2 / 1; object-position: var(--pos, 50% 50%); }
+  /* panorámica real (Caxadaço 1600:588): se muestra entera, sin recorte */
+  .post-hero--pano img { aspect-ratio: 1600 / 588; object-position: 50% 50%; }
+}
+/* foto chica (800×600): en el marco de lectura a su ancho intrínseco */
+.post-hero--narrow img { width: auto; max-width: min(100%, 800px); aspect-ratio: auto; }
+@media (max-width: 767.98px) {
+  .post-hero--narrow img { width: 100%; aspect-ratio: 4 / 3; }
+  /* panorámica en celular: 16:9 centrada, se sigue leyendo la forma de la cala
+     (4:3 mostraba solo un detalle de arena y agua; D10) */
+  .post-hero--pano img { aspect-ratio: 16 / 9; object-position: 50% 50%; }
+}
+
+/* --- Ficha: debajo de la foto, en el marco de lectura (832).
+       Desde 768, 3 columnas; el último dato completa la fila (5 = 3 + 2,
+       4 = 3 + 1 a lo ancho): nunca una celda huérfana. --- */
+.post-ficha { margin-top: var(--space-6); }
+/* celular: el índice plegado va pegado a la ficha y su filete superior es el
+   único cierre de la ficha (antes: filete de ficha + hueco + filete de índice) */
+@media (max-width: 767.98px) {
+  .post-flow:has(.toc--fold) .post-ficha { margin-bottom: 0; border-bottom: 0; }
+}
+@media (min-width: 768px) {
+  .post-ficha.ficha--head .ficha__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .post-ficha .ficha__item:last-child:nth-child(3n + 2) { grid-column: span 2; }
+  .post-ficha .ficha__item:last-child:nth-child(3n + 1) { grid-column: 1 / -1; }
+}
+
+/* --- Sin foto: panel tipográfico sobre wash, en el marco de lectura --- */
+.post-intro {
+  margin-top: var(--space-4);
+  padding: var(--space-6) var(--space-5);
+  border-radius: var(--radius-panel);
+  background: var(--wash);
+}
+.post-intro .tag { margin: 0 0 var(--space-3); }
+.post-intro h1 { margin: 0 0 var(--space-5); }
+.post-intro__ficha { margin-top: var(--space-6); border-color: #d5e2e5; }
+.post-intro .ficha__item { border-color: #d5e2e5; }
+/* la ficha en filas (dt/dd): es una columna de datos */
+.post-intro .ficha--head .ficha__list { grid-template-columns: minmax(0, 1fr); margin: 0; }
+.post-intro .ficha--head .ficha__item,
+.post-intro .ficha--head .ficha__item:first-child {
+  display: grid;
+  grid-template-columns: minmax(0, 32fr) minmax(0, 68fr);
+  column-gap: var(--space-5);
+  padding: 12px 0;
+  border-left: 0;
+}
+.post-intro .ficha--head .ficha__item:first-child { border-top: 0; }
+.post-intro .ficha--head dt { margin: 0; }
+.post-intro .ficha--head .ficha__dir { padding-inline: 0; }
+/* el TEXTO del panel queda en el eje (migas, título y cuerpo alineados): el
+   fondo sale hacia afuera. <1200 banda a sangre (el marco va pegado al
+   gutter: un panel que desborde 40 px se saldría de la pantalla); desde 1200
+   panel redondeado que desborda 40 px la columna principal a cada lado. */
+.post-intro > * { max-width: var(--reading-wide); }
+@media (max-width: 1199.98px) {
+  .post-flow .post-intro {
+    max-width: none;
+    margin-inline: calc(-1 * var(--gutter));
+    padding: var(--space-6) var(--gutter);
+    border-radius: 0;
+  }
+}
+@media (min-width: 768px) and (max-width: 1199.98px) {
+  .post-flow .post-intro { padding-block: var(--space-8); }
+}
+@media (min-width: 1200px) {
+  .post-flow .post-intro {
+    max-width: none;
+    margin-inline: calc(-1 * var(--space-8));
+    padding: var(--space-8);
+  }
+}
+
+/* --- Marco de la entrada (.post-flow): dos columnas EN FLUJO desde 1200
+       (principal: ficha o panel → índice → texto; margen: «Seguí leyendo» +
+       postales desde el borde superior de la ficha hasta el final del texto).
+       Por debajo, una columna (display: contents) con las postales después
+       del texto. Cuerpo a 32/48 de la ficha / panel. --- */
+.post-flow { display: flex; flex-direction: column; }
+.post-flow__main,
+.post-flow__side { display: contents; }
+.post-flow :is(.post-flow__main, .post-flow__side) > * { max-width: var(--main-w); }
+.post-flow :is(.post-ficha, .post-intro) { margin-bottom: var(--space-7); }
+@media (min-width: 1024px) { .post-flow :is(.post-ficha, .post-intro) { margin-bottom: var(--space-9); } }
+@media (min-width: 1200px) {
+  .post-flow {
+    display: grid;
+    grid-template-columns: minmax(0, var(--reading-wide)) minmax(0, 20rem);
+    column-gap: var(--space-10);
+    align-items: start;
+  }
+  .post-flow__main { display: block; grid-column: 1; max-width: none; }
+  .post-flow__side {
+    display: flex;
+    flex-direction: column;
+    grid-column: 2;
+    align-self: stretch;
+    max-width: none;
+    /* arranca a ras del borde superior de la ficha / del panel */
+  }
+  .post-flow :is(.post-flow__main, .post-flow__side) > * { max-width: none; }
+  .post-flow__side { padding-top: var(--space-6); }
+  .post-flow--plain .post-flow__side { padding-top: var(--space-4); }
+  .post-flow__side > .postales { flex: 1; }
+}
+/* fotos del cuerpo: nunca más anchas que el archivo (la escuna de 710 px no se
+   estira a 832); las grandes siguen llenando la pieza ancha */
+.post-body p > img,
+.post-body p > picture img { width: auto; max-width: 100%; }
+
+/* autor + FAQ: misma columna que el cuerpo */
+.post-after { padding-bottom: var(--space-4); }
+
+/* --- Cierre: «Seguí leyendo» + regreso al hub en la misma cabecera --- */
+.post-more { padding-block: var(--space-9) var(--section-y); }
+.post-more__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-6);
+  margin-bottom: var(--title-gap);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--line);
+}
+.post-more__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  min-height: 44px;
+  color: var(--kind);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.post-more__back:hover { color: var(--heading); text-decoration: none; }
+.post-more__arrow { display: inline-block; transition: transform 180ms var(--ease-ui); }
+.post-more__back:hover .post-more__arrow,
+.post-more__back:focus-visible .post-more__arrow { transform: translateX(-4px); }
+.post-more--compact { padding-top: var(--space-7); }
+.post-more--compact .post-more__head { margin-bottom: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .post-more__back:hover .post-more__arrow,
+  .post-more__back:focus-visible .post-more__arrow { transform: none; }
+}

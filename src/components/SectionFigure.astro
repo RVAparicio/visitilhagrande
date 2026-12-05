@@ -1,0 +1,67 @@
+---
+// Foto de SECCIÓN de una guía pilar (src/lib/section-photos.ts): acompaña al
+// H2 n.º photo.h2. SectionBody la inserta justo después de ese H2.
+//  - ≥1200: en la columna de margen, con el borde superior a la altura del H2
+//    (float + margen negativo; ver global.css §7c).
+//  - <1200: en línea, después del H2: 16:9 hasta 640 de ancho; las verticales
+//    marcadas inline.format '4:5' van compactas (280 en celular, 320 en
+//    tablet) para no perder el motivo.
+// Formato y encuadre por tramo: format/position (margen), inline (en línea).
+// Cada tramo recibe un recurso recortado de verdad a su formato (PlacePhoto).
+// Pie: el texto del idioma; si hay `post`, enlazado a esa entrada con su rótulo
+// de tipo (un solo enlace estirado, hover «visor» + flecha, como las postales);
+// debajo, la atribución con enlaces a la ficha y a la licencia (PhotoCredit).
+// Marcada con data-sec-photo (la comparación del texto del cuerpo la ignora:
+// es pieza nueva, no texto de Ricardo).
+import PlacePhoto from './PlacePhoto.astro';
+import PhotoCredit from './PhotoCredit.astro';
+import { entryPath, findPost, kindLabel, type Post } from '../lib/content';
+import type { SectionPhoto } from '../lib/section-photos';
+import type { Lang } from '../i18n/config';
+import { frNbsp } from '../lib/typo';
+
+interface Props {
+  photo: SectionPhoto;
+  lang: Lang;
+  posts: Post[];
+}
+const { photo, lang, posts } = Astro.props;
+const post = photo.post ? findPost(posts, photo.post, lang) : undefined;
+const RATIO = { '4:5': 4 / 5, '3:2': 3 / 2, '16:9': 16 / 9 } as const;
+const fmt = photo.format ?? '3:2';
+const tall = fmt === '4:5';
+const inlineTall = photo.inline?.format === '4:5';
+const caption = frNbsp(photo.caption[lang] ?? photo.caption.en, lang);
+---
+<figure
+  class:list={['postal sec-photo', `sec-photo--${tall ? 'tall' : fmt === '16:9' ? 'video' : 'wide'}`, { 'sec-photo--link': post, 'sec-photo--inline-tall': inlineTall }]}
+  data-sec-photo
+  data-h2={photo.h2}
+  data-kind={post?.data.kind}
+>
+  <div class="postal__media" data-in="photo">
+    <PlacePhoto
+      src={photo.src}
+      alt={photo.alt[lang] ?? photo.alt.en}
+      pos={photo.position ?? 'centre'}
+      tramos={[
+        { media: '(min-width: 1200px)', ratio: RATIO[fmt], widths: [320, 640], sizes: '20rem' },
+        inlineTall
+          ? { ratio: 4 / 5, widths: [280, 320, 560, 640], sizes: '(min-width: 768px) 320px, min(280px, 100vw - 40px)', pos: photo.inline?.position }
+          : { ratio: 16 / 9, widths: [440, 640, 880, 1280], sizes: 'min(640px, 100vw - 40px)', pos: photo.inline?.position },
+      ]}
+    />
+    {post && <span class="card__visor" aria-hidden="true"></span>}
+  </div>
+  <figcaption class="postal__cap sec-photo__cap">
+    {post ? (
+      <a class="postal__link" href={entryPath(post)}>
+        <span class="tag postal__tag">{kindLabel(post)}</span>
+        <span class="postal__name sec-photo__text">{caption}<span class="postal__arrow" aria-hidden="true">→</span></span>
+      </a>
+    ) : (
+      <span class="sec-photo__text">{caption}</span>
+    )}
+    <PhotoCredit credit={photo.credit} source={photo.source} lang={lang} />
+  </figcaption>
+</figure>

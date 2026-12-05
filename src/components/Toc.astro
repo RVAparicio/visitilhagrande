@@ -1,10 +1,12 @@
 ---
-// Índice de la página (los H2). Es un <details>: cerrado en el móvil para no
-// empujar el texto; en pantallas anchas el script lo abre. Sin JS queda cerrado
-// pero usable. En las entradas, desde 1180 px, vive en una columna lateral fija
-// (costa.css) y resalta la sección que se está leyendo.
-// open: abrirlo también en escritorio (por defecto sí; los hubs lo dejan cerrado
-// para que las tarjetas con foto se vean de entrada).
+// Índice de la página (los H2), EN FLUJO al inicio del cuerpo (RONDA 3: sin
+// índice lateral ni sticky). Misma fuente de encabezados en dos formas:
+//  - .toc--flow: <nav> abierto desde 768, lista numerada en 2 columnas con filetes.
+//  - .toc--fold: <details> cerrado por debajo de 768.
+// En cada breakpoint uno de los dos está en display:none, así solo uno queda en
+// el árbol accesible. No emite ids (no hay duplicados). Sin JS: todo navegable.
+// open: se conserva por compatibilidad; no se usa.
+// Estilos: global.css §9 (TOC).
 import type { MarkdownHeading } from 'astro';
 import type { Lang } from '../i18n/config';
 import { t } from '../i18n/ui';
@@ -14,55 +16,28 @@ interface Props {
   headings: MarkdownHeading[];
   open?: boolean;
 }
-const { lang, headings, open = true } = Astro.props;
+const { lang, headings } = Astro.props;
 const items = headings.filter((h) => h.depth === 2);
+const title = t(lang, 'toc_title');
+// filas de la grilla de 2 columnas (se lee de arriba abajo, columna por columna)
+const rows = Math.ceil(items.length / 2);
 ---
 {items.length >= 2 && (
-  <details class="toc" data-toc={open ? 'open' : 'closed'}>
-    <summary>
-      <span>{t(lang, 'toc_title')}</span>
-      <span class="toc__count">{items.length}</span>
-    </summary>
-    <ol style={`--toc-rows:${Math.ceil(items.length / 2)}`}>
-      {items.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
-    </ol>
-  </details>
+  <>
+    <nav class="toc toc--flow" aria-label={title}>
+      <p class="toc__title" aria-hidden="true">{title}</p>
+      <ol style={`--toc-rows: ${rows}`}>
+        {items.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+      </ol>
+    </nav>
+    <details class="toc toc--fold">
+      <summary>
+        <span>{title}</span>
+        <span class="toc__count">{items.length}</span>
+      </summary>
+      <ol>
+        {items.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+      </ol>
+    </details>
+  </>
 )}
-
-<script>
-  const wide = window.matchMedia('(min-width: 60rem)').matches;
-  const side = window.matchMedia('(min-width: 73.75rem)').matches;
-  document.querySelectorAll<HTMLDetailsElement>('[data-toc]').forEach((d) => {
-    const lateral = !!d.closest('.post-layout__toc') && side;
-    if ((wide && d.dataset.toc === 'open') || lateral) d.open = true;
-    if (!lateral) return;
-    // Sección activa: el último H2 que pasó por arriba del primer tercio de pantalla.
-    const links = [...d.querySelectorAll<HTMLAnchorElement>('a[href^="#"]')];
-    const targets = links
-      .map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1))))
-      .filter((h): h is HTMLElement => !!h);
-    const mark = () => {
-      let current = -1;
-      targets.forEach((h, i) => { if (h.getBoundingClientRect().top < window.innerHeight * 0.33) current = i; });
-      const ol = d.querySelector<HTMLElement>('ol');
-      const act = links[current];
-      if (ol) {
-        // indicador que se desliza hasta el enlace activo (costa.css)
-        ol.style.setProperty('--ind-y', act ? act.offsetTop + 'px' : '0px');
-        ol.style.setProperty('--ind-h', act ? act.offsetHeight + 'px' : '0px');
-      }
-      links.forEach((a, i) => {
-        a.classList.toggle('is-active', i === current);
-        if (i === current) a.setAttribute('aria-current', 'location');
-        else a.removeAttribute('aria-current');
-      });
-    };
-    let queued = false;
-    window.addEventListener('scroll', () => {
-      if (queued) return;
-      queued = true;
-      requestAnimationFrame(() => { queued = false; mark(); });
-    }, { passive: true });
-    mark();
-  });
-</script>

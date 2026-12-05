@@ -2,31 +2,68 @@
 // Selector de idioma. Usa los "alternates" (las versiones equivalentes de
 // ESTA página) para que al cambiar de idioma te quedes en la misma página,
 // no te mande a la home. Resuelve el requisito de mantener translationKey.
+// variant="drop" (barra y barra del menú, ≥560): «Cápsula que se estira»
+//   (maqueta aprobada, navmock/menu-idiomas.html · B). Una pastilla con el
+//   código actual («ES»); al tocarla se alarga hacia la IZQUIERDA en la misma
+//   línea y deja ver EN · FR · PT · ES, el actual en un círculo sol. Base sin
+//   JS: <details> común, la pastilla siempre visible abre y cierra y los
+//   cuatro enlaces salen en un panel debajo. BaseLayout 1c instala la mejora
+//   y marca [data-caps-ready]: recién ahí se estira en la línea, cierra
+//   animada, al tocar afuera, con Escape y al perder el foco. La caja en el
+//   flujo mide lo mismo cerrada que abierta: el botón «Menú» no se mueve.
+// variant="list" (pie del menú y footer): los cuatro nombres en una fila,
+//   el actual marcado.
+// Estilos: global.css §5.
 import { localizedPath, languages, type Lang } from '../i18n/config';
 import { t } from '../i18n/ui';
 
 interface Props {
   lang: Lang;
   alternates: { lang: Lang; path: string }[];
+  variant?: 'drop' | 'list';
 }
 
-const { lang, alternates } = Astro.props;
+const { lang, alternates, variant = 'list' } = Astro.props;
 const order: Lang[] = ['en', 'fr', 'pt', 'es'];
 const items = order
   .map((l) => alternates.find((a) => a.lang === l))
   .filter((a): a is { lang: Lang; path: string } => Boolean(a));
+const label = t(lang, 'lang_label');
 ---
-<nav class="lang-switcher" aria-label={t(lang, 'lang_label')}>
-  {items.map((a) => (
-    <a
-      href={localizedPath(a.lang, a.path)}
-      hreflang={a.lang}
-      lang={a.lang}
-      title={languages[a.lang]}
-      class={a.lang === lang ? 'is-active' : ''}
-      aria-current={a.lang === lang ? 'true' : undefined}
-    >
-      {a.lang.toUpperCase()}
-    </a>
-  ))}
-</nav>
+{variant === 'drop' ? (
+  <details class="lang-caps" data-lang-caps>
+    <summary class="lang-caps__toggle">
+      <span class="visually-hidden">{label}: {languages[lang]}</span>
+      <span aria-hidden="true">{lang.toUpperCase()}</span>
+    </summary>
+    <nav class="lang-caps__row" aria-label={label}>
+      <ul>
+        {items.map((a, i) => (
+          <li style={`--k:${items.length - 1 - i}`}>
+            <a
+              href={localizedPath(a.lang, a.path)}
+              hreflang={a.lang}
+              lang={a.lang}
+              aria-current={a.lang === lang ? 'true' : undefined}
+            ><span class="lang-caps__code" aria-hidden="true">{a.lang.toUpperCase()}</span><span class="visually-hidden">{languages[a.lang]}</span></a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </details>
+) : (
+  <nav class="lang-switcher lang-switcher--list" aria-label={label}>
+    <ul>
+      {items.map((a) => (
+        <li>
+          <a
+            href={localizedPath(a.lang, a.path)}
+            hreflang={a.lang}
+            lang={a.lang}
+            aria-current={a.lang === lang ? 'true' : undefined}
+          >{languages[a.lang]}</a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+)}

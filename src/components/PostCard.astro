@@ -1,16 +1,21 @@
 ---
-// Tarjeta chica de una entrada (home, relacionados, grupos en guías):
-// foto 3:2 con zoom suave, etiqueta de tipo con su color FUERA de la foto,
-// título Fraunces, bajada y «Leer más →». Toda la tarjeta es clicable con UN
-// solo enlace (el del título, que se estira con ::after).
-// Sin foto: placa tipográfica con el nombre del lugar y el trazo de costa.
-// variant="feature": foto grande con el título encima sobre un degradado.
-// vt: pone view-transition-name a la foto (la foto «viaja» al hero de la
-// entrada). Solo una tarjeta por entrada y por página debe llevarlo.
+// Tarjeta de una entrada (portada, relacionadas, grupos dentro de guías).
+// Foto 3:2 con radio → cuerpo abierto, sin caja: categoría escrita con punto
+// del color del tipo → título completo → extracto completo → «Leer más →».
+// UN solo enlace por tarjeta (el del título, estirado con ::after).
+// Sin foto: bloque tipográfico (filete del tipo + título), el nombre una sola vez.
+// Hover «visor» (fino) o foco: zoom 1→1.05 + cuatro esquinas que se cierran.
+// Entradas por scroll: foto data-in="photo", cuerpo data-in="rise" (--i escalona).
+// vt: la foto puede viajar al hero de la entrada (View Transition). La tarjeta
+//   NO lleva view-transition-name fijo: el script de BaseLayout se lo pone solo
+//   a la tarjeta clickeada (data-vt), así nunca hay nombres duplicados.
+// variant="feature": API conservada para la destacada de portada (su visual la
+//   define HomePage); no lleva data-in (la destacada no hace wipe ni zoom).
+// Estilos: global.css §7.
 import { Image } from 'astro:assets';
-import Coast from './Coast.astro';
-import { entryPath, kindLabel, placeName, type Post } from '../lib/content';
+import { entryPath, kindLabel, type Post } from '../lib/content';
 import { t } from '../i18n/ui';
+import { frNbsp } from '../lib/typo';
 
 interface Props {
   post: Post;
@@ -25,28 +30,37 @@ interface Props {
 const { post, as: Heading = 'h3', variant = 'default', vt = false, class: cls, style } = Astro.props;
 const { data } = post;
 const href = entryPath(post);
+const feature = variant === 'feature';
+// Columnas: 3 desde 1200 (marco 1216, gap 24 → ~390), 2 desde 768, 1 debajo.
 const sizes =
   Astro.props.sizes ??
-  (variant === 'feature'
-    ? '(min-width: 72rem) 70rem, 100vw'
-    : '(min-width: 64rem) 22rem, (min-width: 40rem) 45vw, 92vw');
-const widths = variant === 'feature' ? [640, 960, 1280, 1600] : [400, 640, 800];
-const vtStyle = vt ? `view-transition-name: vt-${data.translationKey}` : undefined;
+  (feature
+    ? '(min-width: 1200px) 1216px, 100vw'
+    : '(min-width: 1200px) 390px, (min-width: 768px) calc(50vw - 42px), calc(100vw - 40px)');
+const widths = feature ? [640, 960, 1280, 1600] : [400, 600, 800, 1200];
+const motion = !feature;
 ---
-<article class:list={['card', `card--${variant}`, { 'card--text': !data.hero }, cls]} data-kind={data.kind} style={style}>
-  <div class:list={['card__media', { 'card__media--text': !data.hero }]} aria-hidden={data.hero ? undefined : 'true'}>
-    {data.hero ? (
-      <Image src={data.hero} alt={data.heroAlt ?? ''} widths={widths} sizes={sizes} loading="lazy" style={vtStyle} />
-    ) : (
-      <>
-        <Coast variant="stroke" />
-        <span>{placeName(post)}</span>
-      </>
-    )}
-  </div>
-  <div class="card__body">
+<article
+  class:list={['card', `card--${variant}`, { 'card--text': !data.hero }, cls]}
+  data-kind={data.kind}
+  style={style}
+>
+  {data.hero && (
+    <div class="card__media" data-in={motion ? 'photo' : undefined}>
+      <Image
+        src={data.hero}
+        alt={data.heroAlt ?? ''}
+        widths={widths}
+        sizes={sizes}
+        loading="lazy"
+        data-vt={vt ? `vt-${data.translationKey}` : undefined}
+      />
+      <span class="card__visor" aria-hidden="true"></span>
+    </div>
+  )}
+  <div class="card__body" data-in={motion ? 'rise' : undefined}>
     <p class="tag">{kindLabel(post)}</p>
-    <Heading class="card__title"><a href={href}>{data.title}</a></Heading>
+    <Heading class="card__title"><a class="card__link" href={href}>{frNbsp(data.title, data.lang)}</a></Heading>
     <p class="card__excerpt">{data.excerpt}</p>
     <p class="card__more" aria-hidden="true">{t(data.lang, 'read_more')} <span class="card__arrow">→</span></p>
   </div>

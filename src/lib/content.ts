@@ -36,6 +36,13 @@ export const getGuides = () => getCollection('guides', ({ data }) => !data.draft
 export const findPost = (posts: Post[], key: string, lang: Lang) =>
   posts.find((p) => p.data.translationKey === key && p.data.lang === lang);
 
+/** URL de la entrada «Paseos en barco» (capítulo 03) en un idioma: la usan
+ *  la portada, el menú y el footer. */
+export const boatToursPath = async (lang: Lang) => {
+  const p = findPost(await getPosts(), 'boat-tours', lang);
+  return p ? entryPath(p) : undefined;
+};
+
 /** Nombre corto del lugar: `place` o el título hasta la primera coma / dos puntos. */
 export const placeName = (p: Post) =>
   p.data.place ?? p.data.title.split(/\s*[:,—–]\s/)[0].replace(/[,:]$/, '').trim();

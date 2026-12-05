@@ -1,35 +1,64 @@
 ---
-// Footer con TODAS las guías + el DISCLOSURE de autoría (principio innegociable
-// del brief: transparencia total de quién escribe y mantiene la guía).
-import { t } from '../i18n/ui';
+// Footer: banda profunda con borde recto. Marca + DISCLOSURE de autoría
+// (principio innegociable del brief: transparencia total de quién escribe y
+// mantiene la guía) + las guías agrupadas por los tres momentos del viaje
+// (routes.ts journeyMoments; encabezados en versalitas, sin números: la
+// numeración es de los capítulos de la portada) + idiomas + firma decorativa.
+// #footer-nav es el destino del botón «Menú» sin JS: contiene todo lo que
+// lista el menú (capítulos, guías, Acerca de, Inicio en el logo, idiomas).
+// Estilos: global.css §6.
+import { Image } from 'astro:assets';
+import logo from '../assets/logo-round.png';
+import LangSwitcher from './LangSwitcher.astro';
+import { t, type UIKey } from '../i18n/ui';
 import { localizedPath, type Lang } from '../i18n/config';
-import { routes, guideNav } from '../i18n/routes';
-import Coast from './Coast.astro';
+import { routes, guideNav, journeyMoments } from '../i18n/routes';
+import { boatToursPath } from '../lib/content';
 
 interface Props {
   lang: Lang;
+  alternates: { lang: Lang; path: string }[];
 }
 
-const { lang } = Astro.props;
+const { lang, alternates } = Astro.props;
 const year = new Date().getFullYear();
+const tours = await boatToursPath(lang);
+const groups = journeyMoments.map((m) => ({
+  title: m.title,
+  links: m.items.flatMap((key) => {
+    const label = guideNav.find((g) => g.route === key)!.label;
+    const link = { href: localizedPath(lang, routes[key][lang]), label };
+    // «Paseos en barco» (capítulo 03 de la portada) va junto a Senderos
+    return key === 'trails' && tours ? [link, { href: tours, label: 'filter_tours' as UIKey }] : [link];
+  }),
+}));
 ---
 <footer class="site-footer">
-  <Coast class="site-footer__coast" fill="var(--c-ocean)" flip />
-  <div class="container site-footer__inner">
+  <div class="frame site-footer__top">
     <div class="site-footer__brand">
-      <a class="site-footer__logo" href={localizedPath(lang, '')}>Visit Ilha Grande</a>
+      <a class="site-footer__logo" href={localizedPath(lang, '')}>
+        <Image src={logo} alt="" width={80} height={80} loading="lazy" />
+        <span>Visit Ilha Grande</span>
+      </a>
       <p class="disclosure">{t(lang, 'footer_disclosure')}</p>
+      <a class="arrow-link" href={localizedPath(lang, routes.about[lang])}>{t(lang, 'nav_about')} <span class="arrow-link__arrow" aria-hidden="true">→</span></a>
     </div>
-    <nav class="footer-nav" aria-label={t(lang, 'footer_explore')}>
-      <p class="footer-nav__title">{t(lang, 'footer_explore')}</p>
-      <ul>
-        {guideNav.map((g) => (
-          <li><a href={localizedPath(lang, routes[g.route][lang])}>{t(lang, g.label)}</a></li>
-        ))}
-      </ul>
+    <nav class="footer-nav" id="footer-nav" aria-label={t(lang, 'footer_explore')}>
+      {groups.map((m) => (
+        <div class="footer-nav__group">
+          <p class="footer-nav__moment">{t(lang, m.title)}</p>
+          <ul>
+            {m.links.map((l) => (
+              <li><a href={l.href}>{t(lang, l.label)}</a></li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </nav>
   </div>
-  <div class="container">
-    <p class="footer-meta">© {year} Visit Ilha Grande</p>
+  <div class="frame footer-meta">
+    <p>© {year} Visit Ilha Grande</p>
+    <LangSwitcher lang={lang} alternates={alternates} variant="list" />
   </div>
+  <p class="site-footer__sign" aria-hidden="true">Ilha Grande</p>
 </footer>

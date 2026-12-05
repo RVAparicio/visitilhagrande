@@ -1,28 +1,45 @@
 ---
-// Home de blog «Costa viva»: un solo componente para los 4 idiomas.
-// 1. Hero inmersivo: foto real a sangre (aérea de Lopes Mendes: el mar calmo a
-//    la izquierda aguanta el texto, la selva y la costa a la derecha), H1 +
-//    bajada + CTA sobre un degradado, y el borde inferior cortado por la costa.
-// 2. Cifras: tres datos enormes (playas, senderos, punto más alto) y el resto en
-//    una línea chica; cada dato conserva su enlace.
-// 3. Guías como recorrido del viaje: antes de viajar / al llegar / en la isla.
-// 4. Entradas en mosaico (una destacada + piezas de dos tamaños) con filtro por
-//    tipo hecho solo con CSS (:has + radios; sin soporte se ve todo).
-// 5. Voz local: retrato, los dos párrafos de presentación y «Acerca de».
-// Los textos de `copy` son los de siempre (h1, bajada, p1, p2 y la ficha).
+// Portada «Guía de campo» — RONDA 3: un relato por capítulos (DISENO-V2 R3.3).
+// Un solo componente para los 4 idiomas. Orden DOM = orden de lectura:
+//  · Hero: foto a sangre, H1 que sube desde su máscara, bajada + CTA, la única
+//    ola del sitio. La foto (LCP) no se anima al cargar; parallax solo ≥1024.
+//  · «La isla»: el párrafo p1 de siempre como manifiesto en Fraunces, con los
+//    datos de campo (las seis cifras con sus enlaces) al margen; debajo, el
+//    índice de capítulos en flujo (anclas, nada sticky).
+//  · Capítulos 01 Playas · 02 Senderos · 03 Paseos en barco: apertura con foto
+//    a sangre (número enorme + nombre sobre un scrim medido; parallax suave
+//    ligado al scroll), folio de avance + enlace al hub, destacada 7/5 que
+//    alterna el lado de la foto y grilla de PostCard que compone según cuántas
+//    tarjetas quedan (nunca un hueco en la fila).
+//  · Capítulo 04 Planeá el viaje: la banda profunda con las guías por momentos.
+//  · Capítulo 05 Quién te lo cuenta: retrato a columna llena, p2, bio, enlace.
+// Textos de contenido (h1, bajada, p1, p2, ficha) idénticos a los de antes;
+// lo nuevo (Capítulo, nombres, enlaces) es interfaz y vive en ui.ts.
 import { Picture, getImage } from 'astro:assets';
 import { localizedPath, type Lang } from '../i18n/config';
-import { routes, type RouteKey } from '../i18n/routes';
+import { routes, guideNav, journeyMoments, type RouteKey } from '../i18n/routes';
 import { t, type UIKey } from '../i18n/ui';
 import PostCard from './PostCard.astro';
 import Coast from './Coast.astro';
-import { byPostOrder, getPosts } from '../lib/content';
+import { byPostOrder, entryPath, getPosts, kindLabel, type Post } from '../lib/content';
+import { frNbsp } from '../lib/typo';
 
 import heroImg from '../assets/lopes-mendes-aerial-surf-ilha-grande.jpg';
 // En el celular la aérea queda recortada a pura selva: allí va Aventureiro (cielo,
-// palmera y agua turquesa), que en vertical se ve luminosa.
+// palmera y agua turquesa), recortada de verdad a 5:8 (ver heroMob).
 import heroMobileImg from '../assets/praia-do-aventureiro-leaning-palm-ilha-grande.jpg';
+// Segunda mirada de la destacada: Lopes Mendes desde la playa (piedras y costa).
+import obsImg from '../assets/lopes-mendes-beach-ilha-grande.jpg';
 import portrait from '../assets/richard-portrait.jpg';
+// Aperturas de capítulo: fotos que NO repiten ninguna tarjeta del capítulo.
+//  01 Aventureiro al atardecer (1600×721): mar, piedras y palmera; luz de fin de día.
+//  02 Cumbre del Papagaio con dos caminantes (1920×865): la recompensa del sendero,
+//     selva oscura abajo a la izquierda donde va el título.
+//  03 Gruta do Acaiá (1920×1080): una parada de los paseos en barco; azul profundo
+//     que sostiene el texto blanco sin velarla.
+import capBeachImg from '../assets/praia-do-aventureiro-sunset-ilha-grande.jpg';
+import capTrailImg from '../assets/pico-do-papagaio-summit-sunrise-hikers-ilha-grande.jpg';
+import capTourImg from '../assets/gruta-do-acaia-freedive-ilha-grande.jpg';
 
 interface Props {
   lang: Lang;
@@ -44,11 +61,8 @@ interface HomeCopy {
   fMonth: string;
   fMonthV: string;
   fLangs: string;
-  cards: { title: string; cap: string }[];
   p1: string;
   p2: string;
-  footerLine: string;
-  footerCta: string;
 }
 
 const copy: Record<Lang, HomeCopy> = {
@@ -67,15 +81,8 @@ const copy: Record<Lang, HomeCopy> = {
     fMonth: 'BEST MONTH',
     fMonthV: 'March',
     fLangs: 'LANGUAGES',
-    cards: [
-      { title: 'Lopes Mendes', cap: '3 km of sand that squeaks underfoot' },
-      { title: 'Pico do Papagaio', cap: '982 m — sunrise above the clouds' },
-      { title: 'Lagoa Azul', cap: 'snorkelling in a natural aquarium' },
-    ],
     p1: 'Ilha Grande is a large, mountainous island in the bay of Angra dos Reis, a couple of hours from Rio. It has <strong>no cars and no roads</strong> — just Atlantic rainforest, a network of marked trails, and around <strong>113 beaches</strong> scattered along its coast and across a bay famous for its 365 islands.',
     p2: 'This guide is written and kept up to date by someone who actually lives here. No fluff, no brochure-speak — just what you need to plan a great trip, in your language.',
-    footerLine: 'A field guide kept on the island, updated all year.',
-    footerCta: 'About the author →',
   },
   fr: {
     h1a: 'Ilha Grande,',
@@ -92,15 +99,8 @@ const copy: Record<Lang, HomeCopy> = {
     fMonth: 'MEILLEUR MOIS',
     fMonthV: 'mars',
     fLangs: 'LANGUES',
-    cards: [
-      { title: 'Lopes Mendes', cap: '3 km de sable qui crisse sous les pieds' },
-      { title: 'Pico do Papagaio', cap: '982 m — lever de soleil au-dessus des nuages' },
-      { title: 'Lagoa Azul', cap: 'du snorkeling dans un aquarium naturel' },
-    ],
     p1: 'Ilha Grande est une grande île montagneuse dans la baie d’Angra dos Reis, à quelques heures de Rio. Elle n’a <strong>ni voitures ni routes</strong> — seulement de la forêt atlantique, un réseau de sentiers balisés et environ <strong>113 plages</strong> réparties le long de sa côte et dans une baie célèbre pour ses 365 îles.',
     p2: 'Ce guide est rédigé et tenu à jour par quelqu’un qui vit ici. Pas de blabla, pas de langage de brochure — juste ce qu’il faut pour préparer un beau voyage, dans votre langue.',
-    footerLine: 'Un guide de terrain tenu sur l’île, mis à jour toute l’année.',
-    footerCta: 'Qui écrit ce guide →',
   },
   pt: {
     h1a: 'Ilha Grande,',
@@ -117,15 +117,8 @@ const copy: Record<Lang, HomeCopy> = {
     fMonth: 'MELHOR MÊS',
     fMonthV: 'março',
     fLangs: 'IDIOMAS',
-    cards: [
-      { title: 'Lopes Mendes', cap: '3 km de areia que canta sob os pés' },
-      { title: 'Pico do Papagaio', cap: '982 m — amanhecer acima das nuvens' },
-      { title: 'Lagoa Azul', cap: 'snorkel num aquário natural' },
-    ],
     p1: 'A Ilha Grande é uma ilha grande e montanhosa na baía de Angra dos Reis, a poucas horas do Rio. Não tem <strong>carros nem estradas</strong> — só mata atlântica, uma rede de trilhas sinalizadas e cerca de <strong>113 praias</strong> espalhadas pela costa e por uma baía famosa por suas 365 ilhas.',
     p2: 'Este guia é escrito e mantido por quem realmente mora aqui. Sem enrolação, sem papo de folheto — só o que você precisa para planejar uma ótima viagem, no seu idioma.',
-    footerLine: 'Um guia de campo mantido na ilha, atualizado o ano todo.',
-    footerCta: 'Quem escreve este guia →',
   },
   es: {
     h1a: 'Ilha Grande,',
@@ -142,15 +135,8 @@ const copy: Record<Lang, HomeCopy> = {
     fMonth: 'MEJOR MES',
     fMonthV: 'marzo',
     fLangs: 'IDIOMAS',
-    cards: [
-      { title: 'Lopes Mendes', cap: '3 km de arena que canta bajo los pies' },
-      { title: 'Pico do Papagaio', cap: '982 m — amanecer sobre las nubes' },
-      { title: 'Lagoa Azul', cap: 'snorkel en un acuario natural' },
-    ],
     p1: 'Ilha Grande es una isla grande y montañosa en la bahía de Angra dos Reis, a un par de horas de Río. No tiene <strong>autos ni rutas</strong> — solo selva atlántica, una red de senderos señalizados y unas <strong>113 playas</strong> repartidas por su costa y por una bahía famosa por sus 365 islas.',
     p2: 'Esta guía la escribe y mantiene alguien que vive acá de verdad. Sin relleno, sin lenguaje de folleto — solo lo que necesitás para planear un gran viaje, en tu idioma.',
-    footerLine: 'Una guía de campo mantenida en la isla, actualizada todo el año.',
-    footerCta: 'Quién escribe esto →',
   },
 };
 const c = copy[lang];
@@ -162,11 +148,11 @@ const [accessHow, accessTime] = c.fAccessV.split(' · ');
 // "16 señalizados · T1–T16" -> cifra "16" + detalle "señalizados · T1–T16"
 const [trailsNum, ...trailsRest] = c.fTrailsV.split(' ');
 
-// Tres cifras grandes (con el color de su tipo) y el resto en línea chica.
+// Datos de campo: tres cifras (un solo color, sin contador) + tres renglones.
 const bigStats = [
-  { kind: 'beach', label: sentence(c.fBeaches), value: '113', href: go(routes.beaches[lang]) },
-  { kind: 'trail', label: sentence(c.fTrails), value: trailsNum, detail: trailsRest.join(' '), href: go(routes.trails[lang]) },
-  { kind: 'tour', label: sentence(c.fPeak), value: '982', unit: 'm', detail: 'Pico do Papagaio', href: go(routes.trails[lang]) },
+  { label: sentence(c.fBeaches), value: '113', href: go(routes.beaches[lang]) },
+  { label: sentence(c.fTrails), value: trailsNum, detail: trailsRest.join(' '), href: go(routes.trails[lang]) },
+  { label: sentence(c.fPeak), value: '982', unit: 'm', detail: 'Pico do Papagaio', href: go(routes.trails[lang]) },
 ];
 const smallStats: { label: string; value: string; href?: string }[] = [
   { label: sentence(c.fAccess), value: `${accessHow} · ${accessTime}`, href: go(routes.gettingThere[lang]) },
@@ -174,7 +160,7 @@ const smallStats: { label: string; value: string; href?: string }[] = [
   { label: sentence(c.fLangs), value: 'EN · FR · PT · ES' },
 ];
 
-// Iconos de línea propios (24×24, trazo 1,6): uno por guía.
+// Iconos de línea propios (24×24, trazo 1,6): uno por guía. Quietos.
 const ICONS: Record<string, string> = {
   bestTime: '<rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.6"/>',
   gettingThere: '<path d="M3 15.5h18l-2.6 4H6.2z"/><path d="M6 15.5V9.5h9l3 6"/><path d="M9 9.5V6h3"/><path d="M2 21.5c1.5 0 1.5-.8 3-.8s1.5.8 3 .8 1.5-.8 3-.8 1.5.8 3 .8 1.5-.8 3-.8 1.5.8 3 .8"/>',
@@ -187,27 +173,7 @@ const ICONS: Record<string, string> = {
   trails: '<path d="M7 3.5h5l.5 7.5 5.5 2.5c1.5.7 2.5 2 2.5 3.6V18H5.5L5 11z"/><path d="M5.5 18v2.5h15V18M12.6 13.5l-1.6 1.6M15 14.6l-1.5 1.5"/>',
   itineraries: '<path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/>',
 };
-const moments: { title: UIKey; items: RouteKey[] }[] = [
-  { title: 'journey_before', items: ['bestTime', 'gettingThere', 'arrival', 'money'] },
-  { title: 'journey_arrive', items: ['whereToStay', 'food', 'faq'] },
-  { title: 'journey_island', items: ['beaches', 'trails', 'itineraries'] },
-];
-const NAV_LABEL: Record<string, UIKey> = {
-  bestTime: 'nav_best_time', gettingThere: 'nav_getting_there', arrival: 'nav_arrival', money: 'nav_money',
-  whereToStay: 'nav_stay', food: 'nav_food', faq: 'nav_faq', beaches: 'nav_beaches', trails: 'nav_trails',
-  itineraries: 'nav_itineraries',
-};
-
-// Todas las entradas del idioma, en el orden editorial de lib/content.ts.
-const posts = (await getPosts()).filter((p) => p.data.lang === lang).sort(byPostOrder);
-const [lead, ...rest] = posts;
-const filters: { id: string; label: UIKey; kind?: string }[] = [
-  { id: 'all', label: 'filter_all' },
-  { id: 'beach', label: 'filter_beaches', kind: 'beach' },
-  { id: 'trail', label: 'filter_trails', kind: 'trail' },
-  { id: 'tour', label: 'filter_tours', kind: 'tour' },
-];
-const kindsPresent = new Set(posts.map((p) => p.data.kind));
+const labelOf = (route: RouteKey) => guideNav.find((g) => g.route === route)!.label;
 
 const portraitAlt: Record<Lang, string> = {
   en: 'Ricardo Aparicio, author of the Visit Ilha Grande guide and a resident of the island.',
@@ -217,75 +183,285 @@ const portraitAlt: Record<Lang, string> = {
 };
 const aboutHref = go(routes.about[lang]);
 
-// Hero con dirección de arte: <picture> descarga UNA sola de las dos fotos.
-const srcset = async (src: ImageMetadata, widths: number[]) =>
+// ---------- Imágenes: recortes reales sin ampliar ----------
+type Crop = [number, number];
+const cropSet = async (src: ImageMetadata, crops: Crop[]) =>
+  (await Promise.all(crops.map(async ([w, h]) =>
+    `${(await getImage({ src, width: w, height: h, fit: 'cover', position: 'center', format: 'webp' })).src} ${w}w`,
+  ))).join(', ');
+const widthSet = async (src: ImageMetadata, widths: number[]) =>
   (await Promise.all(widths.map(async (w) => `${(await getImage({ src, width: w, format: 'webp' })).src} ${w}w`))).join(', ');
-const heroDesk = await srcset(heroImg, [960, 1280, 1600, 1920, 2560]);
-const heroMob = await srcset(heroMobileImg, [480, 720, 960, 1280]);
+// Anchos pedidos recortados al máximo real del archivo (nunca se amplía).
+const upTo = (max: number, widths: number[]) => [...new Set(widths.map((w) => Math.min(w, max)))];
+// Recorte a una proporción (ratio = ancho/alto) en varios anchos, sin ampliar.
+const ratioCrops = (src: ImageMetadata, ratio: number, widths: number[]): Crop[] =>
+  upTo(Math.min(src.width, Math.floor(src.height * ratio)), widths).map((w) => [w, Math.round(w / ratio)]);
+
+// Hero con dirección de arte: <picture> descarga UNA sola de las dos fotos.
+const heroDesk = await widthSet(heroImg, [960, 1280, 1600, 1920, 2560]);
+// Celular: 5:8 recortado del original 1920×1080 (675×1080 es el máximo sin ampliar).
+const heroMob = await cropSet(heroMobileImg, [[360, 576], [540, 864], [675, 1080]]);
 const heroFallback = await getImage({ src: heroImg, width: 1600, format: 'webp' });
+
+// ---------- Capítulos ----------
+type Kind = 'beach' | 'trail' | 'tour';
+const posts = (await getPosts()).filter((p) => p.data.lang === lang).sort(byPostOrder);
+const boatTours = posts.find((p) => p.data.translationKey === 'boat-tours');
+const TOTAL = 5;
+const pad = (n: number) => String(n).padStart(2, '0');
+
+interface ChapterDef {
+  kind: Kind;
+  id: string;
+  name: UIKey;
+  photo: ImageMetadata;
+  // encuadre: escritorio (banda apaisada) y celular (banda casi cuadrada)
+  pos: string;
+  posMob: string;
+  more?: { href: string; label: UIKey };
+  // la foto no llena la banda: se funde con el fondo profundo donde va el rótulo
+  // (03: la nadadora ocupa el centro de la toma y el rótulo la pisaba)
+  inset?: boolean;
+}
+const chapterDefs: ChapterDef[] = [
+  { kind: 'beach', id: 'cap-playas', name: 'filter_beaches', photo: capBeachImg, pos: '50% 58%', posMob: '64% 50%', more: { href: go(routes.beaches[lang]), label: 'home_all_beaches' } },
+  { kind: 'trail', id: 'cap-senderos', name: 'filter_trails', photo: capTrailImg, pos: '50% 40%', posMob: '74% 50%', more: { href: go(routes.trails[lang]), label: 'home_all_trails' } },
+  { kind: 'tour', id: 'cap-paseos', name: 'filter_tours', photo: capTourImg, pos: '50% 92%', posMob: '58% 50%', more: boatTours ? { href: entryPath(boatTours), label: 'home_all_tours' } : undefined, inset: true },
+];
+
+// sizes de la grilla según la columna real de cada tarjeta
+const SIZES_THIRD = '(min-width: 1200px) 390px, (min-width: 768px) calc(50vw - 42px), calc(100vw - 40px)';
+const SIZES_HALF = '(min-width: 1200px) 596px, (min-width: 768px) calc(50vw - 42px), calc(100vw - 40px)';
+
+const chapters = await Promise.all(chapterDefs.map(async (d, idx) => {
+  const list = posts.filter((p) => p.data.kind === d.kind);
+  const [lead, ...rest] = list;
+  const photoCards = rest.filter((p) => p.data.hero);
+  const n = photoCards.length;
+  // Composición de la fila: grilla de 6 pistas ≥1200 (tarjeta = 2), de 2 en 768–1199.
+  //  · sobra 1 en la última fila ≥1200 → tarjeta horizontal a todo el ancho
+  //  · sobran 2 → dos tarjetas anchas (3 + 3)
+  //  · impar en 768–1199 → la última horizontal a todo el ancho
+  const cards = rest.map((p) => {
+    if (!p.data.hero) return { post: p, cls: 'is-note', sizes: SIZES_THIRD };
+    const i = photoCards.indexOf(p);
+    const wideLg = n % 3 === 1 && i === n - 1;
+    const halfLg = n % 3 === 2 && i >= n - 2;
+    const wideMd = n % 2 === 1 && i === n - 1;
+    return {
+      post: p,
+      cls: [wideLg && 'is-wide-lg', halfLg && 'is-half-lg', wideMd && 'is-wide-md'].filter(Boolean).join(' '),
+      sizes: wideLg || halfLg ? SIZES_HALF : SIZES_THIRD,
+    };
+  });
+  const leadHero = lead?.data.hero;
+  const photo = d.photo;
+  return {
+    ...d,
+    num: idx + 1,
+    flip: idx % 2 === 1, // 01 foto izq. · 02 der. · 03 izq.
+    lead,
+    cards,
+    // destacada: recortes 4:3 del MISMO asset del hero de la entrada (View Transition)
+    leadSet: leadHero ? await cropSet(leadHero, ratioCrops(leadHero, 4 / 3, [480, 720, 960, 1400])) : '',
+    leadSrc: leadHero ? (await getImage({ src: leadHero, width: Math.min(960, leadHero.width), format: 'webp' })).src : '',
+    // apertura: anchos hasta el del archivo; la banda puede ser más alta que la foto
+    // en celular/tableta (cover por alto): sizes lo dice con el alto de la banda.
+    openSet: await widthSet(photo, upTo(photo.width, [640, 960, 1280, 1600, 1920])),
+    openSrc: (await getImage({ src: photo, width: Math.min(1280, photo.width), format: 'webp' })).src,
+    openSizes: `(min-width: 1024px) 100vw, max(100vw, ${Math.ceil(44 * (photo.width / photo.height) * 1.0)}vh)`,
+  };
+}));
+
+// Toma chica de la «doble mirada» (Lopes Mendes desde la playa), 4:5.
+const obsSet = await cropSet(obsImg, [[96, 120], [168, 210], [192, 240], [336, 420]]);
+const obsSrc = (await getImage({ src: obsImg, width: 168, height: 210, fit: 'cover', position: 'center', format: 'webp' })).src;
+
+// Índice de capítulos (anclas en flujo).
+const index: { id: string; num: number; name: string; kind?: Kind }[] = [
+  ...chapters.map((ch) => ({ id: ch.id, num: ch.num, name: t(lang, ch.name), kind: ch.kind })),
+  { id: 'cap-viaje', num: 4, name: t(lang, 'home_ch_plan') },
+  { id: 'cap-autor', num: 5, name: t(lang, 'home_ch_author') },
+];
+const chapterWord = t(lang, 'home_chapter');
 ---
 <section class="hh" aria-labelledby="hh-title">
   <div class="hh__media">
     <picture>
-      <source media="(max-width: 47.99rem)" srcset={heroMob} sizes="100vw" type="image/webp" />
-      <source srcset={heroDesk} sizes="100vw" type="image/webp" />
+      <source media="(max-width: 767.98px)" srcset={heroMob} sizes="100vw" type="image/webp" />
+      <source srcset={heroDesk} sizes="max(100vw, 1400px)" type="image/webp" />
       <img src={heroFallback.src} alt="Ilha Grande" width={heroImg.width} height={heroImg.height} loading="eager" fetchpriority="high" decoding="async" />
     </picture>
   </div>
-  <div class="hh__scrim" aria-hidden="true"></div>
-  <div class="hh__inner">
-    <h1 id="hh-title" class="hh__title"><span class="hh__line">{c.h1a}</span><br /><em class="hh__line">{c.h1b}</em></h1>
+  <div class="frame hh__inner">
+    <div class="hh__scrim" aria-hidden="true"></div>
+    <h1 id="hh-title" class="hh__title"><span class="hh__mask"><span class="hh__line">{c.h1a}</span></span><br /><span class="hh__mask"><em class="hh__line">{c.h1b}</em></span></h1>
     <p class="hh__sub">{c.sub}</p>
     <a class="btn btn--sun hh__cta" href={go(routes.gettingThere[lang])}>{c.start.replace(/\s*→\s*$/, '')} <span class="btn__arrow" aria-hidden="true">→</span></a>
   </div>
-  <Coast class="hh__coast" line />
+  <Coast variant="drift" class="hh__coast" />
+  {/* la barra transparente pasa a blanca ANTES de que la ola (papel) llegue bajo ella */}
+  <span class="hh__sentinel" data-nav-sentinel aria-hidden="true"></span>
 </section>
 
-<section class="hstats" aria-labelledby="home-stats-title">
-  <div class="container">
-    <h2 id="home-stats-title" class="visually-hidden">{t(lang, 'home_facts')}</h2>
-    <ul class="hstats__big">
-      {bigStats.map((s) => (
-        <li data-kind={s.kind}>
-          <a href={s.href}>
-            <span class="hstats__value"><span class="hstats__num"><span class="hstats__ghost" aria-hidden="true">{s.value}</span><span class="hstats__live" data-count={s.value}>{s.value}</span></span>{s.unit && <small>{s.unit}</small>}</span>
-            <span class="hstats__label">{s.label}</span>
-            {s.detail && <span class="hstats__detail">{s.detail}</span>}
+<!-- «La isla»: manifiesto + datos de campo + índice de capítulos -->
+<section class="isla" aria-labelledby="isla-title">
+  <div class="frame isla__grid">
+    <div class="isla__head">
+      <h2 id="isla-title" class="isla__kicker" data-in="rise">{t(lang, 'home_island')}</h2>
+      <span class="rule isla__rule" data-in="rule" style="--i:1" aria-hidden="true"></span>
+    </div>
+    <p class="isla__manifesto" data-in="rise" style="--i:1" set:html={c.p1} />
+    <aside class="campo" aria-labelledby="campo-title" data-in="rise" style="--i:2">
+      <h3 id="campo-title" class="campo__title">{c.fichaTitle}</h3>
+      <ul class="campo__big">
+        {bigStats.map((s) => (
+          <li>
+            <a href={s.href}>
+              <span class="campo__value">{s.value}{s.unit && <small>{s.unit}</small>}</span>
+              <span class="campo__text">
+                <span class="campo__label">{s.label} <span class="campo__arrow" aria-hidden="true">→</span></span>
+                {s.detail && <span class="campo__detail">{s.detail}</span>}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <ul class="campo__small">
+        {smallStats.map((s) => (
+          <li>
+            {s.href ? (
+              <a class="campo__row" href={s.href}><span class="campo__k">{s.label}</span> <span class="campo__v">{s.value}</span></a>
+            ) : (
+              <p class="campo__row"><span class="campo__k">{s.label}</span> <span class="campo__v">{s.value}</span></p>
+            )}
+          </li>
+        ))}
+      </ul>
+    </aside>
+  </div>
+
+  <nav class="frame capidx" aria-label={t(lang, 'home_chapters')}>
+    <ol class="capidx__list">
+      {index.map((it, i) => (
+        <li data-kind={it.kind} data-in="rise" style={`--i:${i}`}>
+          <a href={`#${it.id}`}>
+            <span class="capidx__num">{pad(it.num)}</span>
+            <span class="capidx__name">{it.name}</span>
+            <span class="capidx__arrow" aria-hidden="true">↓</span>
           </a>
         </li>
       ))}
-    </ul>
-    <ul class="hstats__small">
-      {smallStats.map((s) => (
-        <li>
-          {s.href ? (
-            <a href={s.href}><span>{s.label}</span> {s.value}</a>
-          ) : (
-            <p><span>{s.label}</span> {s.value}</p>
-          )}
-        </li>
-      ))}
-    </ul>
-  </div>
+    </ol>
+  </nav>
 </section>
 
-<section class="journey" aria-labelledby="home-guides-title">
-  <div class="container">
-    <div class="sec-head">
-      <h2 id="home-guides-title">{t(lang, 'menu_all')}</h2>
-      <Coast variant="stroke" class="sec-head__stroke" />
+{chapters.map((ch) => ch.lead && (
+  <section class:list={['cap', { 'cap--inset': ch.inset }]} id={ch.id} data-kind={ch.kind} aria-labelledby={`${ch.id}-title`}>
+    <header class="cap__open">
+      <div class="cap__media" data-in="photo">
+        <img
+          src={ch.openSrc}
+          srcset={ch.openSet}
+          sizes={ch.openSizes}
+          alt=""
+          width={ch.photo.width}
+          height={ch.photo.height}
+          loading="lazy"
+          decoding="async"
+          style={`--pos:${ch.pos};--pos-m:${ch.posMob}`}
+        />
+      </div>
+      <div class="cap__scrim" aria-hidden="true"></div>
+      <div class="frame cap__lockup">
+        <h2 id={`${ch.id}-title`} class="cap__title">
+          <span class="cap__kicker" data-in="rise" style="--i:1">{chapterWord}</span>
+          <span class="cap__num" data-in="rise" style="--i:2">{pad(ch.num)}</span>
+          <span class="cap__name" data-in="rise" style="--i:3">{t(lang, ch.name)}</span>
+        </h2>
+      </div>
+    </header>
+
+    <div class="frame cap__body">
+      <div class="cap__folio">
+        <p class="folio" aria-hidden="true">
+          <span class="folio__n">{pad(ch.num)}</span>
+          <span class="folio__ticks">{Array.from({ length: TOTAL }, (_, k) => <i class:list={{ on: k < ch.num }} />)}</span>
+          <span class="folio__n folio__n--total">{pad(TOTAL)}</span>
+        </p>
+        {ch.more && (
+          <a class="arrow-link cap__more" href={ch.more.href}>{t(lang, ch.more.label)} <span class="arrow-link__arrow" aria-hidden="true">→</span></a>
+        )}
+      </div>
+
+      {/* Destacada 7/5: foto alternando lado; en 01, la «doble mirada». Un solo
+          enlace (el título, estirado). La foto es el mismo asset del hero de la
+          entrada → View Transition (data-vt). */}
+      <article class:list={['card feat', { 'feat--flip': ch.flip, 'feat--obs': ch.num === 1 }]} data-kind={ch.lead.data.kind}>
+        {ch.lead.data.hero && (
+          <div class="feat__visual">
+            <div class="card__media feat__media" data-in="photo">
+              <img
+                src={ch.leadSrc}
+                srcset={ch.leadSet}
+                sizes="(min-width: 1200px) 700px, (min-width: 1024px) calc((100vw - 64px) * 0.57), (min-width: 768px) calc(100vw - 64px), calc(100vw - 40px)"
+                alt={ch.lead.data.heroAlt ?? ''}
+                width={ch.lead.data.hero.width}
+                height={ch.lead.data.hero.height}
+                loading="lazy"
+                decoding="async"
+                data-vt={`vt-${ch.lead.data.translationKey}`}
+              />
+              <span class="card__visor" aria-hidden="true"></span>
+            </div>
+            {ch.num === 1 && (
+              <div class="feat__obs" aria-hidden="true">
+                <img src={obsSrc} srcset={obsSet} sizes="(min-width: 1200px) 168px, (min-width: 1024px) 128px, 96px" alt="" width="168" height="210" loading="lazy" decoding="async" />
+                <span class="feat__obs-label">{t(lang, 'home_obs_beach')}</span>
+              </div>
+            )}
+          </div>
+        )}
+        <div class="card__body feat__body" data-in="rise" style="--i:1">
+          <p class="tag">{kindLabel(ch.lead)}</p>
+          <h3 class="card__title feat__title"><a class="card__link" href={entryPath(ch.lead)}>{frNbsp(ch.lead.data.title, lang)}</a></h3>
+          <p class="card__excerpt feat__excerpt">{ch.lead.data.excerpt}</p>
+          <p class="card__more" aria-hidden="true">{t(lang, 'read_more')} <span class="card__arrow">→</span></p>
+        </div>
+      </article>
+
+      {ch.cards.length > 0 && (
+        <ul class="cgrid">
+          {ch.cards.map((cd, i) => (
+            <li class={cd.cls || undefined} style={`--i:${i % 3}`}>
+              <PostCard post={cd.post as Post} vt sizes={cd.sizes} />
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
+  </section>
+))}
+
+<!-- Capítulo 04: la banda profunda con las guías por momentos del viaje -->
+<section class="cap cap--plan journey on-deep" id="cap-viaje" aria-labelledby="cap-viaje-title">
+  <div class="frame">
+    <h2 id="cap-viaje-title" class="cap__title cap__title--deep">
+      <span class="cap__kicker" data-in="rise">{chapterWord}</span>
+      <span class="cap__num" data-in="rise" style="--i:1">{pad(4)}</span>
+      <span class="cap__name" data-in="rise" style="--i:2">{t(lang, 'home_ch_plan')}</span>
+    </h2>
     <ol class="journey__steps">
-      {moments.map((m, i) => (
-        <li class="journey__step reveal" style={`--i:${i}`}>
-          <p class="journey__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</p>
+      {journeyMoments.map((m, i) => (
+        <li class="journey__step" data-in="rise" style={`--i:${i}`}>
+          <span class="rule journey__rule" data-in="rule" style={`--i:${i + 1}`} aria-hidden="true"></span>
           <h3 class="journey__title">{t(lang, m.title)}</h3>
           <ul class="journey__list">
             {m.items.map((key) => (
               <li>
                 <a class="journey__link" href={go(routes[key][lang])}>
-                  <svg class="journey__icon" data-icon={key} viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" set:html={ICONS[key]} />
-                  <span>{t(lang, NAV_LABEL[key])}</span>
+                  <svg class="journey__icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" set:html={ICONS[key]} />
+                  <span class="journey__label">{t(lang, labelOf(key))}</span>
                   <span class="journey__arrow" aria-hidden="true">→</span>
                 </a>
               </li>
@@ -297,457 +473,808 @@ const heroFallback = await getImage({ src: heroImg, width: 1600, format: 'webp' 
   </div>
 </section>
 
-{lead && (
-  <section class="posts" aria-labelledby="home-posts-title">
-    <div class="container">
-      <div class="posts__head">
-        <div class="sec-head">
-          <h2 id="home-posts-title">{t(lang, 'home_featured')}</h2>
-          <Coast variant="stroke" class="sec-head__stroke" />
-        </div>
-        <fieldset class="chips">
-          <legend class="visually-hidden">{t(lang, 'filter_label')}</legend>
-          {filters.filter((f) => !f.kind || kindsPresent.has(f.kind as never)).map((f) => (
-            <label class="chip" data-kind={f.kind}>
-              <input type="radio" name="home-kind" value={f.id} checked={f.id === 'all'} />
-              <span>{t(lang, f.label)}</span>
-            </label>
-          ))}
-        </fieldset>
-      </div>
-      <ul class="mosaic">
-        <li class="mosaic__lead" data-kind={lead.data.kind}>
-          <PostCard post={lead} variant="feature" vt />
-        </li>
-        {rest.map((p, i) => (
-          <li class:list={['mosaic__item', i % 3 === (Math.floor(i / 3) % 2 === 0 ? 0 : 2) ? 'mosaic__item--lg' : 'mosaic__item--sm']} data-kind={p.data.kind}>
-            <PostCard post={p} vt class="reveal" style={`--i:${i % 3}`} sizes="(min-width: 64rem) 34rem, (min-width: 40rem) 45vw, 92vw" />
-          </li>
-        ))}
-      </ul>
-    </div>
-  </section>
-)}
-
-<section class="voice" aria-labelledby="voice-title">
-  <div class="container voice__inner">
-    <figure class="voice__portrait">
-      <Picture src={portrait} formats={['avif', 'webp']} alt={portraitAlt[lang]} widths={[320, 480, 720]} sizes="(min-width: 56rem) 22rem, 70vw" loading="lazy" />
+<!-- Capítulo 05: quién te lo cuenta -->
+<section class="cap cap--voice" id="cap-autor" aria-labelledby="cap-autor-title">
+  <div class="frame voice">
+    <h2 id="cap-autor-title" class="cap__title cap__title--paper">
+      <span class="cap__kicker" data-in="rise">{chapterWord}</span>
+      <span class="cap__num" data-in="rise" style="--i:1">{pad(5)}</span>
+      <span class="cap__name" data-in="rise" style="--i:2">{t(lang, 'home_ch_author')}</span>
+    </h2>
+    <figure class="voice__portrait" data-in="photo">
+      <Picture src={portrait} formats={['avif', 'webp']} alt={portraitAlt[lang]} widths={[320, 480, 640, 960]} sizes="(min-width: 1200px) 493px, (min-width: 768px) calc((100vw - 64px) * 0.42), min(260px, 100vw - 40px)" loading="lazy" />
     </figure>
     <div class="voice__text">
-      <p class="voice__kicker">{t(lang, 'author_prefix')}</p>
-      <h2 id="voice-title">Ricardo Aparicio</h2>
-      <p class="voice__lead" set:html={c.p1} />
-      <p set:html={c.p2} />
-      <p class="voice__bio">{t(lang, 'author_bio')}</p>
-      <a class="voice__link" href={aboutHref}>{t(lang, 'nav_about')} <span aria-hidden="true">→</span></a>
+      <div class="voice__who" data-in="rise" style="--i:3">
+        <p class="voice__kicker">{t(lang, 'author_prefix')}</p>
+        <p class="voice__name">Ricardo Aparicio</p>
+        <p class="voice__lead" set:html={c.p2} />
+        <p class="voice__bio">{t(lang, 'author_bio')}</p>
+        <a class="arrow-link voice__link" href={aboutHref}>{t(lang, 'nav_about')} <span class="arrow-link__arrow" aria-hidden="true">→</span></a>
+      </div>
     </div>
   </div>
 </section>
 
-<script>
-  // Conteo ascendente de las cifras al entrar en pantalla. El número final ya
-  // está en el HTML (SEO / sin JS); con movimiento reducido no se anima.
-  const nums = document.querySelectorAll<HTMLElement>('.hstats__live[data-count]');
-  if (nums.length && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const run = (el: HTMLElement) => {
-      const end = Number(el.dataset.count);
-      if (!Number.isFinite(end)) return;
-      const t0 = performance.now();
-      const dur = 900;
-      const tick = (now: number) => {
-        const p = Math.min(1, (now - t0) / dur);
-        el.textContent = String(Math.round(end * (1 - Math.pow(1 - p, 3))));
-        if (p < 1) requestAnimationFrame(tick);
-      };
-      requestAnimationFrame(tick);
-    };
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); run(e.target as HTMLElement); } });
-    }, { threshold: 0.6 });
-    nums.forEach((n) => io.observe(n));
-  }
-</script>
-
 <style>
-  /* ---------- 1. Hero inmersivo ---------- */
+  /* =========================================================
+     1. Hero
+     ========================================================= */
   .hh {
     position: relative;
     isolation: isolate;
     display: grid;
     align-items: end;
-    min-height: min(86svh, 44rem);
-    margin-top: calc(-1 * var(--hdr-offset));
-    background: var(--c-deep);
+    /* celular: la caja sigue a la foto 5:8 (máx. 624 de alto) y crece con el texto */
+    min-height: max(560px, min(160vw, 624px));
+    margin-top: calc(-1 * (var(--nav-top) + var(--nav-h)));
+    background: var(--deep);
     color: #fff;
-    overflow: hidden;
+    overflow: clip;
+    view-timeline: --hh block;
   }
-  .hh__media, .hh__scrim { position: absolute; inset: 0; z-index: -1; }
+  .hh__media { position: absolute; inset: 0 0 auto; height: 100%; z-index: -1; }
+  /* si el texto (zoom, FR) estira la caja más allá de la foto, sigue el fondo profundo */
+  .hh__media { max-height: max(560px, min(160vw, 640px)); }
   .hh__media :global(img) {
+    display: block;
     width: 100%;
     height: 100%;
+    max-width: none;
     object-fit: cover;
-    object-position: 44% 30%;
-    /* la aérea es de luz de mañana: un poco más de luz y color para que el mar se vea turquesa */
-    filter: saturate(1.18) brightness(1.08) contrast(1.04);
+    object-position: 50% 50%;
+  }
+  /* Un solo scrim, atado a la caja del TEXTO. Celular: sube desde el pie y llega
+     a su tinte pleno donde empieza el título. padding-top deja sitio a la barra
+     de 64 px (la navbar pone su propio degradado superior: aquí no se agrega). */
+  .hh__inner {
+    position: relative;
+    padding-block: 104px calc(32px + clamp(28px, 4.5vw, 72px));
   }
   .hh__scrim {
-    background:
-      linear-gradient(180deg, rgba(4, 30, 40, 0.42) 0%, rgba(4, 30, 40, 0) 16%),
-      linear-gradient(0deg, rgba(4, 30, 40, 0.88) 0%, rgba(4, 30, 40, 0.72) 45%, rgba(4, 30, 40, 0.48) 66%, rgba(4, 30, 40, 0.12) 84%, rgba(4, 30, 40, 0) 100%);
-  }
-  .hh__inner {
-    width: 100%;
-    max-width: var(--wide);
-    margin: 0 auto;
-    padding: calc(var(--header-h) + 2rem) var(--gutter) clamp(4.5rem, 3rem + 6vw, 8.5rem);
+    position: absolute;
+    inset: 0 calc(50% - 50vw);
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(180deg,
+      rgba(4, 30, 40, 0) 0,
+      rgba(4, 30, 40, 0.42) 48px,
+      rgba(4, 30, 40, 0.7) 104px,
+      rgba(4, 30, 40, 0.78) 60%,
+      var(--deep) 100%);
   }
   .hh__title {
-    margin: 0 0 var(--sp-4);
+    margin: 0 0 var(--space-5);
+    max-width: 44rem;
     color: #fff;
-    font-size: clamp(2.9rem, 1.4rem + 4.6vw, 5.4rem);
+    font-size: var(--fs-display);
     font-weight: 520;
-    line-height: 0.98;
-    letter-spacing: -0.03em;
-    text-wrap: balance;
-    /* halo oscuro: da el contraste sobre la espuma sin apagar toda la foto */
-    text-shadow: 0 0 2px rgba(4, 30, 40, 0.5), 0 0 22px rgba(4, 30, 40, 0.75), 0 0 48px rgba(4, 30, 40, 0.45);
+    line-height: 1.02;
+    letter-spacing: -0.035em;
   }
+  .hh__mask {
+    display: inline-block;
+    overflow: clip;
+    padding: 0 0.12em 0.16em 0;
+    margin: 0 -0.12em -0.16em 0;
+    vertical-align: top;
+  }
+  .hh__line { display: inline-block; }
   .hh__title em {
     font-style: italic;
-    font-weight: 380;
-    color: #bff1e9;
+    font-weight: 420;
+    letter-spacing: -0.025em;
+    color: #c9f3ec;
   }
   .hh__sub {
-    max-width: 29rem;
-    margin: 0 0 var(--sp-5);
-    text-shadow: 0 0 2px rgba(4, 30, 40, 0.7), 0 0 14px rgba(4, 30, 40, 0.85), 0 0 30px rgba(4, 30, 40, 0.5);
-    font-size: clamp(1.05rem, 0.98rem + 0.35vw, 1.25rem);
+    max-width: 30rem;
+    margin: 0 0 var(--space-7);
+    font-size: var(--fs-lead);
     line-height: 1.55;
-    color: #eef7f8;
+    color: #fff;
   }
-  .hh :global(.hh__coast) { position: absolute; left: 0; right: 0; bottom: -1px; height: clamp(26px, 4.5vw, 76px); z-index: 1; }
+  .hh__sentinel {
+    position: absolute;
+    inset: 0 0 calc(clamp(28px, 4.5vw, 72px) + 24px);
+    pointer-events: none;
+    visibility: hidden;
+  }
+  .hh :global(.hh__coast) {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: clamp(28px, 4.5vw, 72px);
+    z-index: 1;
+  }
 
-  /* pantallas muy chicas: título un poco menor y hero más alto, para que el texto caiga en la zona oscura */
-  @media (max-width: 22.5rem) {
-    .hh { min-height: 94svh; }
-    .hh__title { font-size: 2.45rem; }
-  }
-  @media (min-width: 48rem) {
-    .hh { min-height: min(80svh, 52rem); }
-    .hh__media :global(img) { object-position: 70% 50%; }
-  }
-  /* desde 1024: texto a la izquierda sobre el mar calmo, degradado lateral */
-  @media (min-width: 64rem) {
-    .hh { min-height: min(88svh, 60rem); align-items: center; }
-    .hh__media :global(img) { object-position: 50% 50%; }
-    .hh__scrim {
-      background:
-        linear-gradient(180deg, rgba(4, 30, 40, 0.38) 0%, rgba(4, 30, 40, 0) 14%),
-        radial-gradient(36% 46% at 30% 50%, rgba(4, 30, 40, 0.72), rgba(4, 30, 40, 0.45) 55%, rgba(4, 30, 40, 0) 100%),
-        linear-gradient(90deg, rgba(4, 30, 40, 0.6) 0%, rgba(4, 30, 40, 0.45) 34%, rgba(4, 30, 40, 0) 56%);
+  @media (min-width: 768px) {
+    .hh {
+      align-items: center;
+      min-height: min(max(620px, 84svh), 760px);
     }
-    .hh__inner { padding-top: calc(var(--header-h) + 3rem); }
-    .hh__title { max-width: 44rem; }
+    .hh__media { max-height: none; }
+    /* escritorio: texto sobre el mar calmo (izquierda), un único scrim lateral
+       cuyo tramo pleno llega hasta el borde derecho del bloque de texto. R3.4:
+       aclarado al mínimo que sostiene AA medido sobre la foto real (4 idiomas). */
+    .hh__inner { position: static; padding-block: 128px calc(80px + clamp(28px, 4.5vw, 72px)); }
+    .hh__scrim {
+      --hh-text: calc(max((100% - var(--wide)) / 2, var(--gutter)) + 40rem);
+      inset: 0;
+      background: linear-gradient(90deg,
+        rgba(4, 30, 40, var(--hh-a, 0.74)) 0,
+        rgba(4, 30, 40, var(--hh-b, 0.6)) var(--hh-text),
+        rgba(4, 30, 40, 0) calc(var(--hh-text) + 22rem));
+    }
+  }
+  /* ≥1200 el texto queda sobre el mar oscuro: el velo puede ser más leve */
+  @media (min-width: 1200px) {
+    .hh__scrim { --hh-a: 0.64; --hh-b: 0.5; }
   }
 
-  /* ---------- 2. Cifras: franja abierta ---------- */
-  .hstats { padding: clamp(2rem, 1rem + 3vw, 3.5rem) 0 0; }
-  .hstats__big {
+  @supports (animation-timeline: view()) and (animation-range: exit 0% exit 100%) {
+    @media (min-width: 1024px) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+      .hh__media :global(img) {
+        position: absolute;
+        top: -10.62%;
+        height: 118%;
+        animation: hh-parallax linear both;
+        animation-duration: auto;
+        animation-timeline: --hh;
+        animation-range: exit 0% exit 100%;
+      }
+      @keyframes hh-parallax { from { transform: translateY(0); } to { transform: translateY(9%); } }
+    }
+  }
+
+  /* Entrada del título, la bajada y el CTA: solo con JS (html.js se pone en el
+     <head> antes del primer pintado). Sin JS o con reduced motion no hay
+     animación: el estado base es el final, visible. */
+  @media (prefers-reduced-motion: no-preference) {
+    :global(html.js) .hh__line { animation: hh-mask 720ms var(--ease-out) both; }
+    :global(html.js) em.hh__line { animation-delay: 90ms; }
+    :global(html.js) .hh__sub { animation: hh-rise 520ms var(--ease-out) 260ms both; }
+    :global(html.js) .hh__cta { animation: hh-rise 520ms var(--ease-out) 340ms both; }
+    @keyframes hh-mask { from { transform: translateY(115%); } }
+    @keyframes hh-rise { from { opacity: 0; transform: translateY(14px); } }
+  }
+
+  /* =========================================================
+     2. La isla: manifiesto + datos de campo + índice
+     ========================================================= */
+  .isla { padding-block: var(--space-9) 0; }
+  .isla__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-6); /* 40 → 24 (D4) */
+  }
+  .isla__head { display: flex; align-items: center; gap: var(--space-4); }
+  .isla__kicker {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: var(--fs-label);
+    font-weight: 650;
+    line-height: 1.4;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--link);
+  }
+  .isla__rule { --kind: var(--link); margin: 0; width: 40px; height: 2px; }
+  .isla__manifesto {
+    margin: 0;
+    max-width: 30em;
+    font-family: var(--font-head);
+    font-optical-sizing: auto;
+    font-size: clamp(1.5rem, 1rem + 2vw, 2.5rem);
+    font-weight: 400;
+    line-height: 1.28;
+    letter-spacing: -0.012em;
+    text-wrap: pretty;
+    color: var(--heading);
+  }
+  .isla__manifesto :global(strong) { font-weight: 600; color: var(--link); }
+
+  /* Datos de campo: como la libreta al margen del texto */
+  .campo { min-width: 0; }
+  .campo__title {
+    margin: 0 0 var(--space-2);
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid var(--line);
+    font-family: var(--font-body);
+    font-size: var(--fs-label);
+    font-weight: 650;
+    line-height: 1.4;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+  }
+  .campo__big {
     list-style: none;
     margin: 0;
     padding: 0;
     display: grid;
-    grid-template-columns: 1fr;
-    gap: var(--sp-5);
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: var(--space-5);
   }
-  .hstats__big a {
+  .campo__big li { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; border-bottom: 1px solid var(--line); }
+  .campo__big a {
+    grid-column: 1 / -1;
     display: grid;
-    grid-template-columns: auto 1fr;
-    grid-template-rows: auto auto;
-    column-gap: var(--sp-4);
-    align-items: baseline;
+    grid-template-columns: subgrid;
+    align-items: center;
+    min-height: 64px;
+    padding-block: var(--space-2);
+    color: var(--ink);
     text-decoration: none;
-    color: var(--c-ink);
   }
-  .hstats__value {
-    grid-row: span 2;
+  .campo__value {
     font-family: var(--font-head);
-    font-weight: 420;
-    font-size: clamp(3.6rem, 2rem + 6vw, 7.5rem);
-    line-height: 0.9;
-    letter-spacing: -0.04em;
-    color: var(--kind);
+    font-optical-sizing: auto;
+    font-size: clamp(2rem, 1.4rem + 2vw, 3rem);
+    font-weight: 520;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
     font-variant-numeric: lining-nums;
-    transition: color 0.2s ease;
+    color: var(--heading);
   }
-  .hstats__value small { font-size: 0.4em; letter-spacing: 0; margin-left: 0.08em; font-weight: 500; }
-  .hstats__label {
-    align-self: end;
-    font-weight: 650;
-    font-size: 1.02rem;
-    color: var(--c-ocean);
+  .campo__value small { font-size: 0.5em; font-weight: 500; letter-spacing: 0; margin-left: 0.06em; }
+  .campo__text { display: flex; flex-direction: column; min-width: 0; }
+  .campo__label { font-size: 0.9375rem; font-weight: 650; line-height: 1.35; color: var(--heading); transition: color 180ms var(--ease-ui); }
+  .campo__arrow { display: inline-block; color: var(--link); transition: transform 180ms var(--ease-ui); }
+  .campo__detail { font-size: var(--fs-label); line-height: 1.4; color: var(--muted); }
+  .campo__big a:hover .campo__label { color: var(--link); }
+  .campo__big a:hover .campo__arrow,
+  .campo__big a:focus-visible .campo__arrow { transform: translateX(4px); }
+
+  /* renglones: los tres con la MISMA caja (enlace o no), etiqueta y valor
+     sobre la misma línea base → «Idiomas» ya no se corre (R3.4) */
+  .campo__small { list-style: none; margin: 0; padding: var(--space-2) 0 0; }
+  .campo__row {
+    display: grid;
+    grid-template-columns: minmax(7.5rem, auto) minmax(0, 1fr);
+    align-items: baseline;
+    column-gap: var(--space-4);
+    min-height: 44px;
+    margin: 0;
+    padding-block: 11px;
+    font-size: var(--fs-meta);
+    font-weight: 600;
+    line-height: 1.45;
+    color: var(--ink);
+    text-decoration: none;
   }
-  .hstats__label::after {
-    content: ' →';
-    color: var(--kind);
-    display: inline-block;
-    transition: transform 0.25s var(--ease-out);
-  }
-  .hstats__big a:hover .hstats__label::after, .hstats__big a:focus-visible .hstats__label::after { transform: translateX(4px); }
-  .hstats__detail { align-self: start; font-size: var(--fs-small); color: var(--c-muted); line-height: 1.35; }
-  .hstats__small {
-    list-style: none;
-    margin: var(--sp-6) 0 0;
-    padding: var(--sp-4) 0 0;
-    border-top: 1px solid var(--c-line);
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--sp-2) var(--sp-6);
-    font-size: 0.95rem;
-  }
-  .hstats__small a, .hstats__small p { margin: 0; color: var(--c-ocean); font-weight: 600; text-decoration: none; }
-  .hstats__small a:hover { text-decoration: underline; text-decoration-color: var(--c-accent-bright); }
-  .hstats__small span {
-    font-weight: 650;
-    font-size: var(--fs-xs);
-    letter-spacing: 0.06em;
+  a.campo__row { transition: color 180ms var(--ease-ui); }
+  a.campo__row:hover { color: var(--link); }
+  .campo__k {
+    font-size: var(--fs-label);
+    font-weight: 600;
+    letter-spacing: 0.04em;
     text-transform: uppercase;
-    color: var(--c-muted);
-    margin-right: 0.35rem;
-  }
-  @media (min-width: 48rem) {
-    .hstats__big { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-6); }
-    .hstats__big a { grid-template-columns: 1fr; }
-    .hstats__value { grid-row: auto; margin-bottom: var(--sp-3); }
+    color: var(--muted);
   }
 
-  /* ---------- Cabeceras de sección con trazo de costa ---------- */
-  .sec-head { display: flex; flex-direction: column; gap: 0.4rem; }
-  .sec-head h2 { margin: 0; font-size: clamp(1.9rem, 1.3rem + 2.2vw, 3rem); line-height: 1.05; }
-  .sec-head :global(.sec-head__stroke) { width: 5rem; height: auto; color: var(--c-accent-bright); }
-
-  /* ---------- 3. Guías como recorrido ---------- */
-  .journey { padding: clamp(3.5rem, 2rem + 5vw, 6rem) 0 0; }
-  .journey__steps {
+  /* Índice de capítulos: en flujo, nunca sticky. Una columna en <360; desde
+     360 rótulos apilados (número + flecha arriba, nombre abajo, filete del
+     color del capítulo) en 2 columnas (el quinto a lo ancho), 3 desde 600 y 5
+     desde 1024 (D4: antes cinco filas a 768) */
+  .capidx { margin-top: var(--space-8); }
+  .capidx__list {
     list-style: none;
-    margin: var(--sp-6) 0 0;
+    margin: 0;
     padding: 0;
     display: grid;
-    gap: var(--sp-6);
+    grid-template-columns: minmax(0, 1fr);
+    border-top: 1px solid var(--line);
   }
-  .journey__step { position: relative; }
-  .journey__num {
-    margin: 0 0 var(--sp-2);
+  .capidx__list li { min-width: 0; border-bottom: 1px solid var(--line); }
+  .capidx__list a {
+    position: relative;
+    display: grid;
+    grid-template-columns: 2.75rem minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: var(--space-3);
+    min-height: 56px;
+    padding-block: var(--space-4);
+    color: var(--heading);
+    text-decoration: none;
+    transition: color 200ms var(--ease-ui);
+  }
+  .capidx__num {
     font-family: var(--font-head);
     font-style: italic;
-    font-weight: 380;
-    font-size: 2.6rem;
+    font-weight: 420;
+    font-size: 1.25rem;
     line-height: 1;
-    color: var(--c-accent-bright);
+    font-variant-numeric: lining-nums;
+    color: var(--kind);
   }
-  .journey__title { margin: 0 0 var(--sp-3); font-size: 1.35rem; }
-  .journey__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--c-line); }
+  .capidx__name {
+    font-family: var(--font-head);
+    font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.625rem);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+  .capidx__arrow { color: var(--kind); transition: transform 220ms var(--ease-ui); }
+  .capidx__list a:hover { color: var(--kind); }
+  .capidx__list a:hover .capidx__arrow,
+  .capidx__list a:focus-visible .capidx__arrow { transform: translateY(4px); }
+  @media (min-width: 360px) {
+    .capidx__list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px; border-top: 0; }
+    .capidx__list li { border-bottom: 0; border-top: 2px solid var(--kind); }
+    .capidx__list li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+    .capidx__list a {
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas: 'num arrow' 'name name';
+      align-content: start;
+      row-gap: var(--space-2);
+      min-height: 64px;
+      padding-block: var(--space-3) var(--space-2);
+    }
+    .capidx__num { grid-area: num; }
+    .capidx__name { grid-area: name; }
+    .capidx__arrow { grid-area: arrow; }
+  }
+  @media (min-width: 600px) {
+    .capidx__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .capidx__list li:last-child:nth-child(odd) { grid-column: auto; }
+  }
+  @media (min-width: 1024px) {
+    .capidx__list { grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 24px; }
+    .capidx__list a { row-gap: var(--space-3); padding-block: var(--space-4) var(--space-2); }
+  }
+
+  @media (min-width: 768px) {
+    .isla { padding-top: var(--space-10); }
+  }
+  @media (min-width: 1200px) {
+    .isla__grid {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: 24px;
+      row-gap: var(--space-6);
+    }
+    .isla__head { grid-column: 1 / -1; }
+    .isla__manifesto { grid-column: 1 / span 8; margin-top: 0; max-width: none; padding-right: var(--space-6); }
+    .campo { grid-column: 9 / span 4; padding-top: var(--space-2); }
+  }
+  /* 768–1199: el manifiesto a lo ancho y los datos en dos columnas debajo */
+  @media (min-width: 768px) and (max-width: 1199.98px) {
+    .campo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-8); align-items: start; }
+    .campo__title { grid-column: 1 / -1; }
+    .campo__small { padding-top: 0; }
+    .campo__small li { border-bottom: 1px solid var(--line); }
+    .campo__row { min-height: 64px; align-content: center; }
+  }
+
+  /* =========================================================
+     3. Capítulos 01–03: apertura a sangre + entradas
+     ========================================================= */
+  .cap { margin-top: clamp(56px, 5vw, 88px); } /* antes 72–128 (D5) */
+  .cap__open {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    align-items: end;
+    height: clamp(320px, 44vh, 440px); /* antes 52vh / 560 (D5) */
+    background: var(--deep);
+    color: #fff;
+    overflow: clip;
+    view-timeline: --cap block;
+  }
+  .cap__media {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    --radius-media: 0px; /* el wipe de data-in="photo" sin esquinas: banda a sangre */
+    overflow: hidden;
+  }
+  .cap__media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: var(--pos-m, 50% 50%);
+  }
+  @media (min-width: 768px) {
+    .cap__media img { object-position: var(--pos, 50% 50%); }
+  }
+  /* scrim: desde el pie y desde la izquierda, donde vive el rótulo */
+  .cap__scrim {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      linear-gradient(0deg, rgba(4, 30, 40, 0.8) 0, rgba(4, 30, 40, 0.56) 36%, rgba(4, 30, 40, 0) 74%),
+      linear-gradient(90deg, rgba(4, 30, 40, 0.42) 0, rgba(4, 30, 40, 0) 62%);
+  }
+  .cap__lockup { padding-block: var(--space-9) clamp(28px, 2rem + 1.5vw, 56px); }
+  /* 03: la toma (nadadora en el centro) se funde con --deep: <1024 queda arriba
+     y el rótulo cae sobre el fondo profundo; ≥1024 queda a la derecha y el
+     rótulo va sobre el fundido de la izquierda */
+  .cap--inset .cap__media {
+    bottom: 24%;
+    -webkit-mask-image: linear-gradient(to bottom, #000 68%, transparent);
+    mask-image: linear-gradient(to bottom, #000 68%, transparent);
+  }
+  @media (min-width: 1024px) {
+    .cap--inset .cap__media {
+      inset: 0 0 0 36%;
+      -webkit-mask-image: linear-gradient(to right, transparent, #000 38%);
+      mask-image: linear-gradient(to right, transparent, #000 38%);
+    }
+  }
+
+  /* rótulo de capítulo (apertura, banda profunda y voz) */
+  .cap__title {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: 'kick kick' 'num name';
+    align-items: last baseline;
+    column-gap: clamp(12px, 0.5rem + 1.4vw, 32px);
+    row-gap: var(--space-2);
+    margin: 0;
+    font-family: var(--font-head);
+    color: #fff;
+  }
+  .cap__kicker {
+    grid-area: kick;
+    display: block;
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 650;
+    line-height: 1.4;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+  .cap__num {
+    grid-area: num;
+    display: block;
+    font-style: italic;
+    font-weight: 360;
+    font-size: clamp(5rem, 2.5rem + 10vw, 12rem);
+    line-height: 0.8;
+    letter-spacing: -0.04em;
+    font-variant-numeric: lining-nums;
+    color: var(--sun);
+  }
+  .cap__name {
+    grid-area: name;
+    display: block;
+    font-size: var(--fs-section);
+    font-weight: 500;
+    line-height: 1.02;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+
+  @supports (animation-timeline: view()) and (animation-range: cover 0% cover 100%) {
+    @media (min-width: 1024px) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+      .cap__media img {
+        position: absolute;
+        top: -10%;
+        height: 120%;
+        animation: cap-parallax linear both;
+        animation-duration: auto;
+        animation-timeline: --cap;
+        animation-range: cover 0% cover 100%;
+      }
+      @keyframes cap-parallax { from { transform: translateY(-8%); } to { transform: translateY(8%); } }
+    }
+  }
+
+  .cap__body { padding-top: var(--space-6); }
+  .cap__folio {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2) var(--space-6);
+    padding-bottom: var(--space-3);
+    margin-bottom: var(--space-8);
+    border-bottom: 1px solid var(--line);
+  }
+  .folio {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin: 0;
+    font-size: var(--fs-label);
+    font-weight: 650;
+    letter-spacing: 0.06em;
+    font-variant-numeric: tabular-nums;
+    color: var(--muted);
+  }
+  .folio__n:first-child { color: var(--kind); }
+  .folio__ticks { display: inline-flex; gap: 4px; }
+  .folio__ticks i { width: 18px; height: 3px; border-radius: 2px; background: var(--line); }
+  .folio__ticks i.on { background: var(--kind); }
+  .cap__more { color: var(--kind); }
+  .cap__more:hover { color: var(--heading); }
+  @media (min-width: 1024px) {
+    .cap__body { padding-top: var(--space-7); }
+    .cap__folio { margin-bottom: var(--space-9); }
+  }
+
+  /* --- Destacada 7/5 --- */
+  .feat {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
+  }
+  .feat__visual { position: relative; min-width: 0; }
+  /* 4:3 en celular; 3:2 desde 768 (D5: la foto ya no ocupa 704×528 antes del texto) */
+  .feat__media { aspect-ratio: 4 / 3; }
+  @media (min-width: 768px) { .feat__media { aspect-ratio: 3 / 2; } }
+  .feat--obs .feat__visual { padding-bottom: 20px; }
+  .feat__obs {
+    position: absolute;
+    right: 16px;
+    bottom: 0;
+    z-index: 3;
+    width: 96px;
+    overflow: hidden;
+    border: 4px solid #fff;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 10px 28px rgba(7, 43, 56, 0.22);
+    pointer-events: none;
+    transition: transform 360ms var(--ease-out);
+  }
+  .feat__obs img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 9px; }
+  /* rótulo de UI bajo la toma chica: explica la segunda mirada (idea 2) */
+  .feat__obs-label {
+    display: block;
+    padding: 5px 2px 1px;
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: 0.01em;
+    text-align: center;
+    color: var(--heading);
+    background: #fff;
+  }
+  .feat__title { font-size: var(--fs-feature); font-weight: 520; line-height: 1.1; letter-spacing: -0.02em; }
+  .feat__excerpt { font-size: 1.0625rem; max-width: 34rem; }
+  @media (min-width: 1024px) {
+    .feat {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: 24px;
+      align-items: center;
+    }
+    .feat__visual { grid-column: 1 / span 7; }
+    .feat__body { grid-column: 8 / span 5; padding-left: var(--space-6); }
+    .feat--flip .feat__visual { grid-column: 6 / span 7; grid-row: 1; }
+    .feat--flip .feat__body { grid-column: 1 / span 5; grid-row: 1; padding-left: 0; padding-right: var(--space-6); }
+    .feat--obs .feat__visual { padding-bottom: 28px; }
+    .feat__obs { right: 24px; width: 128px; border-width: 5px; border-radius: 16px; }
+    .feat__obs img { border-radius: 11px; }
+    .feat__excerpt { font-size: var(--fs-lead); line-height: 1.55; }
+  }
+  @media (min-width: 1200px) {
+    .feat__obs { right: 28px; width: 168px; border-width: 6px; border-radius: 18px; }
+    .feat__obs img { border-radius: 12px; }
+    .feat__obs-label { padding-top: 6px; }
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .feat:hover .feat__obs { transform: translateY(-6px); }
+  }
+  .feat:has(.card__link:focus-visible) .feat__obs { transform: translateY(-6px); }
+
+  /* --- Grilla del capítulo: 1 · 2 (≥768) · 3 (≥1200, sobre 6 pistas) --- */
+  .cgrid {
+    list-style: none;
+    margin: var(--row-gap) 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--row-gap) 24px;
+  }
+  .cgrid > li { display: flex; min-width: 0; }
+  .cgrid > li > :global(.card) { flex: 1; }
+
+  /* tarjeta horizontal: foto a la derecha (zigzag con la destacada) */
+  .cgrid :global(.card) { --h-gap: 32px; }
+  @media (min-width: 768px) {
+    .cgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; }
+    .cgrid > li.is-note { grid-column: 1 / -1; }
+  }
+  @media (min-width: 768px) and (max-width: 1199.98px) {
+    .cgrid > li.is-wide-md { grid-column: 1 / -1; }
+    .cgrid > li.is-wide-md > :global(.card) {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: var(--h-gap);
+      align-items: center;
+    }
+    .cgrid > li.is-wide-md :global(.card__media) { order: 2; }
+  }
+  @media (min-width: 1200px) {
+    .cgrid { grid-template-columns: repeat(6, minmax(0, 1fr)); column-gap: 24px; }
+    .cgrid > li { grid-column: span 2; }
+    .cgrid > li.is-half-lg { grid-column: span 3; }
+    .cgrid > li.is-wide-lg,
+    .cgrid > li.is-note { grid-column: 1 / -1; }
+    .cgrid > li.is-wide-lg > :global(.card) {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: 24px;
+      align-items: center;
+    }
+    .cgrid > li.is-wide-lg :global(.card__media) { grid-column: 7 / span 6; grid-row: 1; }
+    .cgrid > li.is-wide-lg :global(.card__body) { grid-column: 1 / span 5; grid-row: 1; }
+  }
+
+  /* entrada sin foto: nota de campo tipográfica, panel del tinte del tipo */
+  .cgrid > li.is-note :global(.card__body) {
+    padding: var(--space-7) var(--space-6);
+    border-top: 0;
+    border-radius: var(--radius-panel);
+    background: var(--kind-wash);
+  }
+  .cgrid > li.is-note :global(.card__title) {
+    font-size: var(--fs-feature);
+    font-weight: 520;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  .cgrid > li.is-note :global(.card__link::after) { border-radius: var(--radius-panel); }
+  .cgrid > li.is-note :global(.card__excerpt) { color: var(--ink); }
+  @media (min-width: 768px) {
+    .cgrid > li.is-note :global(.card__body) {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      grid-template-areas:
+        'tag tag tag tag tag tag tag tag tag tag tag tag'
+        'ttl ttl ttl ttl ttl ttl ttl exc exc exc exc exc'
+        'ttl ttl ttl ttl ttl ttl ttl mor mor mor mor mor';
+      column-gap: 24px;
+      align-items: start;
+      padding: var(--space-9) var(--space-8);
+    }
+    .cgrid > li.is-note :global(.tag) { grid-area: tag; }
+    .cgrid > li.is-note :global(.card__title) { grid-area: ttl; margin: 0; padding-right: var(--space-6); }
+    .cgrid > li.is-note :global(.card__excerpt) { grid-area: exc; padding-top: 0.35em; }
+    .cgrid > li.is-note :global(.card__more) { grid-area: mor; }
+  }
+
+  /* =========================================================
+     4. Capítulo 04: banda profunda a sangre
+     ========================================================= */
+  .journey {
+    padding-block: var(--space-10) var(--space-9);
+    background: var(--deep);
+    color: var(--on-deep);
+  }
+  @media (min-width: 1024px) { .journey { padding-block: 96px 88px; } }
+  .cap__title--deep { margin-bottom: var(--space-9); }
+  @media (min-width: 1024px) { .cap__title--deep { margin-bottom: 72px; } }
+  .journey__steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-9);
+  }
+  @media (min-width: 1024px) {
+    .journey__steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-9); }
+  }
+  .journey__step { min-width: 0; }
+  .journey__rule { --kind: var(--sun); margin: 0 0 var(--space-4); }
+  .journey__title {
+    margin: 0 0 var(--space-4);
+    font-size: var(--fs-h3);
+    color: #fff;
+  }
+  .journey__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(255, 255, 255, 0.14); }
   .journey__link {
     display: flex;
     align-items: center;
-    gap: var(--sp-3);
-    padding: 0.85rem 0.25rem;
-    border-bottom: 1px solid var(--c-line);
-    color: var(--c-ocean);
+    gap: var(--space-3);
+    min-height: 56px;
+    padding: var(--space-2) var(--space-2) var(--space-2) var(--space-1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    color: #fff;
     font-weight: 600;
     line-height: 1.3;
     text-decoration: none;
-    transition: background-color 0.2s ease, padding 0.3s var(--ease-out);
+    background: linear-gradient(rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.08)) no-repeat 0 0 / 0% 100%;
+    transition: background-size 380ms var(--ease-out);
   }
-  .journey__icon { flex: 0 0 auto; width: 1.5rem; height: 1.5rem; color: var(--c-accent); }
-  .journey__arrow { margin-left: auto; color: var(--c-accent); transition: transform 0.25s var(--ease-out); }
-  .journey__link:hover { background: var(--c-water); padding-left: 0.75rem; color: var(--c-ocean); }
-  .journey__link:hover .journey__arrow, .journey__link:focus-visible .journey__arrow { transform: translateX(4px); }
-  @media (min-width: 56rem) {
-    .journey__steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-7); }
-    /* la línea de costa une los tres momentos */
-    .journey__steps::before {
-      content: '';
-      position: absolute;
-      inset: 1.3rem 0 auto 4.5rem;
-      height: 1rem;
-      background: var(--c-line-strong);
-      -webkit-mask: var(--coast-mask) 0 50% / 9rem 100% repeat-x;
-      mask: var(--coast-mask) 0 50% / 9rem 100% repeat-x;
-      opacity: 0.7;
-      pointer-events: none;
-    }
-    .journey__steps { position: relative; }
-    .journey__num { display: inline-block; background: var(--c-bg); padding-right: var(--sp-3); position: relative; }
-  }
+  .journey__link:hover,
+  .journey__link:focus-visible { color: #fff; background-size: 100% 100%; text-decoration: none; }
+  .journey__link:focus-visible { outline-offset: -3px; }
+  .journey__icon { flex: none; width: 24px; height: 24px; color: var(--on-deep-muted); }
+  .journey__label { min-width: 0; }
+  .journey__arrow { margin-left: auto; color: var(--sun); transition: transform 180ms var(--ease-ui); }
+  .journey__link:hover .journey__arrow,
+  .journey__link:focus-visible .journey__arrow { transform: translateX(6px); }
 
-  /* ---------- 4. Entradas en mosaico ---------- */
-  .posts { padding: clamp(3.5rem, 2rem + 5vw, 6rem) 0 0; }
-  .posts__head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--sp-4) var(--sp-6); margin-bottom: var(--sp-6); }
-  .chips { display: none; border: 0; margin: 0; padding: 0; min-width: 0; }
-  @supports selector(:has(*)) { .chips { display: flex; flex-wrap: wrap; gap: var(--sp-2); } }
-  @media (max-width: 39.99rem) {
-    .posts__head { display: block; }
-    .posts__head .sec-head { margin-bottom: var(--sp-4); }
-    .chips { min-inline-size: 0; flex-wrap: nowrap !important; overflow-x: auto; margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter); scrollbar-width: none; }
-    .chip { flex: 0 0 auto; }
-  }
-  .chip { position: relative; cursor: pointer; }
-  .chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
-  .chip span {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    padding: 0.5rem 1rem;
-    border-radius: 999px;
-    border: 1px solid var(--c-line-strong);
-    font-size: 0.92rem;
-    font-weight: 600;
-    color: var(--c-ocean);
-    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-  }
-  .chip[data-kind] span::before { content: ''; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--kind-bright); }
-  .chip:hover span { border-color: var(--kind, var(--c-ocean)); }
-  .chip input:checked + span { background: var(--c-ocean); border-color: var(--c-ocean); color: #fff; }
-  .chip[data-kind] input:checked + span { background: var(--kind); border-color: var(--kind); }
-  .chip[data-kind] input:checked + span::before { background: #fff; }
-  .chip input:focus-visible + span { outline: 3px solid var(--c-accent-bright); outline-offset: 2px; }
-
-  .mosaic { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: var(--sp-6) var(--sp-5); }
-  .mosaic > li { min-width: 0; display: flex; }
-  .mosaic > li > :global(.card) { flex: 1; }
-
-  /* filtro por tipo (solo CSS) */
-  .posts:has(input[value='beach']:checked) .mosaic > li:not([data-kind='beach']),
-  .posts:has(input[value='trail']:checked) .mosaic > li:not([data-kind='trail']),
-  .posts:has(input[value='tour']:checked) .mosaic > li:not([data-kind='tour']) { display: none; }
-
-  /* destacada: foto grande con el título encima */
-  .mosaic__lead :global(.card--feature) { position: relative; border-radius: 28px; overflow: hidden; background: var(--c-deep); min-height: 30rem; display: flex; flex-direction: column; justify-content: flex-end; }
-  .mosaic__lead :global(.card--feature .card__media) { position: absolute; inset: 0; aspect-ratio: auto; border-radius: 0; }
-  .mosaic__lead :global(.card--feature .card__media img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .mosaic__lead :global(.card--feature .card__media::after) {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(0deg, rgba(4, 30, 40, 0.95) 0%, rgba(4, 30, 40, 0.86) 45%, rgba(4, 30, 40, 0.35) 78%, rgba(4, 30, 40, 0) 100%);
-  }
-  .mosaic__lead :global(.card--feature .card__body) { flex: none; position: relative; z-index: 1; padding: var(--sp-6) var(--sp-5) var(--sp-5); max-width: 44rem; }
-  .mosaic__lead :global(.card--feature .tag) { color: #bff1e9; }
-  .mosaic__lead :global(.card--feature .tag::before) { background: #bff1e9; }
-  .mosaic__lead :global(.card--feature .card__title) { font-size: clamp(1.8rem, 1.2rem + 2.4vw, 3rem); line-height: 1.05; letter-spacing: -0.02em; }
-  .mosaic__lead :global(.card--feature .card__title a) { color: #fff; }
-  .mosaic__lead :global(.card--feature .card__excerpt) { color: #e6f2f4; font-size: 1.05rem; }
-  .mosaic__lead :global(.card--feature .card__more) { color: var(--c-sun-bright); }
-
-  /* móvil: el resto en filas compactas (miniatura + texto) */
-  @media (max-width: 39.99rem) {
-    .mosaic { gap: 0; }
-    .mosaic__lead { margin-bottom: var(--sp-5); }
-    .mosaic__lead :global(.card--feature) { min-height: 30rem; }
-    .mosaic__item :global(.card) {
-      display: grid;
-      grid-template-columns: 6.5rem minmax(0, 1fr);
-      gap: var(--sp-4);
-      align-items: start;
-      padding: var(--sp-4) 0;
-      border-top: 1px solid var(--c-line);
-      border-radius: 0;
-    }
-    .mosaic__item :global(.card__media) { aspect-ratio: 1; border-radius: 14px; }
-    .mosaic__item :global(.card__media--text) { padding: var(--sp-2); }
-    .mosaic__item :global(.card__media--text span) { font-size: 0.95rem; }
-    .mosaic__item :global(.card__media--text .coast-stroke) { width: 2.2rem; }
-    .mosaic__item :global(.card__body) { padding: 0; }
-    .mosaic__item :global(.card__title) { font-size: 1.08rem; margin-bottom: var(--sp-1); }
-    .mosaic__item :global(.card__excerpt) { font-size: 0.9rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .mosaic__item :global(.card__more) { display: none; }
-    .mosaic__item :global(.card__title a:focus-visible::after) { border-radius: 8px; }
-  }
-  @media (min-width: 40rem) {
-    .mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .mosaic__lead { grid-column: 1 / -1; }
-  }
-  /* escritorio: filas de 12 columnas con piezas grandes (6) y chicas (3) alternadas */
-  @media (min-width: 64rem) {
-    .mosaic { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--sp-7) var(--sp-5); }
-    .mosaic__lead :global(.card--feature) { min-height: 36rem; }
-    .mosaic__lead :global(.card--feature .card__body) { padding: var(--sp-7) var(--sp-7) var(--sp-6); }
-    .mosaic__item--lg { grid-column: span 6; }
-    .mosaic__item--sm { grid-column: span 3; }
-    .mosaic__item :global(.card) { display: flex; flex-direction: column; }
-    .mosaic__item :global(.card__media) { aspect-ratio: auto; flex: 1 1 auto; min-height: 14rem; }
-    .mosaic__item--lg :global(.card__media) { min-height: 20rem; }
-    .mosaic__item :global(.card__media img) { position: absolute; inset: 0; }
-    .mosaic__item--lg :global(.card__title) { font-size: 1.6rem; }
-    /* con un filtro activo la grilla se empareja en tercios */
-    .posts:has(input:not([value='all']):checked) .mosaic__item { grid-column: span 4; }
-    .posts:has(input:not([value='all']):checked) .mosaic__item :global(.card__media) { flex: none; aspect-ratio: 3 / 2; min-height: 0; }
-  }
-
-  /* ---------- 5. Voz local ---------- */
+  /* =========================================================
+     5. Capítulo 05: quién te lo cuenta (papel; el aire de abajo
+     lo da el margin-top del footer)
+     ========================================================= */
+  .cap--voice { margin-top: 0; padding-top: var(--section-y); }
   .voice {
-    margin-top: clamp(4rem, 2rem + 6vw, 7rem);
-    padding: clamp(3rem, 2rem + 4vw, 5.5rem) 0;
-    background: var(--c-voice);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-8);
   }
-  .voice__inner { display: grid; gap: var(--sp-6); align-items: center; }
-  .voice__portrait { margin: 0; max-width: 17rem; }
+  .voice__portrait {
+    margin: 0;
+    width: min(100%, 260px); /* celular: el retrato acompaña, no domina (D6) */
+    justify-self: start;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: var(--radius-media);
+    background: var(--wash);
+  }
   .voice__portrait :global(img) {
     display: block;
     width: 100%;
-    height: auto;
-    aspect-ratio: 4 / 5;
+    height: 100%;
     object-fit: cover;
-    border-radius: 200px 200px 28px 28px;
   }
-  .voice__kicker { margin: 0 0 0.2rem; font-size: var(--fs-xs); font-weight: 650; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c-accent); }
-  .voice h2 { margin: 0 0 var(--sp-5); font-size: clamp(2rem, 1.4rem + 2.4vw, 3.2rem); }
-  .voice__lead { font-family: var(--font-head); font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.55rem); line-height: 1.45; font-weight: 400; color: var(--c-ocean); }
-  .voice__lead :global(strong) { font-weight: 600; color: var(--c-ocean); }
-  .voice__text { max-width: 40rem; }
-  .voice__bio { font-size: var(--fs-small); color: var(--c-muted); margin-top: var(--sp-5); padding-top: var(--sp-4); border-top: 1px solid color-mix(in srgb, var(--c-accent-bright) 30%, transparent); }
-  .voice__link { font-weight: 650; text-decoration: none; }
-  .voice__link span { display: inline-block; transition: transform 0.25s var(--ease-out); }
-  .voice__link:hover { text-decoration: underline; }
-  .voice__link:hover span { transform: translateX(4px); }
-  @media (min-width: 56rem) {
-    .voice__inner { grid-template-columns: 20rem minmax(0, 1fr); gap: var(--sp-8); }
-    .voice__portrait { max-width: none; }
+  .cap__title--paper { color: var(--heading); }
+  .cap__title--paper .cap__kicker { color: var(--muted); }
+  /* el «05» acompaña al retrato sin competir: ~60% del tamaño y tinta atenuada */
+  .cap__title--paper .cap__num {
+    font-size: clamp(3rem, 1.5rem + 6vw, 7.25rem);
+    font-weight: 340;
+    color: color-mix(in srgb, var(--heading) 55%, #fff); /* 3,2:1, texto grande */
   }
-  /* la home cierra en la banda verde-agua: el footer arranca pegado a ella */
-  :global(body:has(.voice) .site-footer) { margin-top: clamp(28px, 4vw, 64px); }
-  :global(body:has(.voice) .site-footer__coast) { background: var(--c-voice); }
-
-  /* cifras: el número final reserva el ancho (fantasma) y el conteo va encima: sin CLS */
-  .hstats__num { display: inline-grid; font-variant-numeric: tabular-nums lining-nums; }
-  .hstats__ghost, .hstats__live { grid-area: 1 / 1; }
-  .hstats__ghost { visibility: hidden; }
-
-  /* microanimaciones de los iconos de las guías (una vez por hover/focus) */
-  .journey__icon { transform-origin: 50% 70%; }
-  @media (prefers-reduced-motion: no-preference) {
-    .journey__link:hover .journey__icon, .journey__link:focus-visible .journey__icon { animation: ico-nudge var(--dur-3) var(--ease-out); }
-    .journey__link:hover .journey__icon[data-icon='gettingThere'], .journey__link:focus-visible .journey__icon[data-icon='gettingThere'],
-    .journey__link:hover .journey__icon[data-icon='whereToStay'] { animation-name: ico-rock; }
-    .journey__link:hover .journey__icon[data-icon='beaches'], .journey__link:focus-visible .journey__icon[data-icon='beaches'] { animation-name: ico-drift; }
-    .journey__link:hover .journey__icon[data-icon='trails'], .journey__link:focus-visible .journey__icon[data-icon='trails'] { animation-name: ico-step; }
-    @keyframes ico-nudge { 40% { transform: translateY(-3px) scale(1.08); } }
-    @keyframes ico-rock { 25% { transform: rotate(-8deg); } 60% { transform: rotate(6deg); } }
-    @keyframes ico-drift { 50% { transform: translateX(3px); } }
-    @keyframes ico-step { 30% { transform: rotate(-12deg) translateY(-2px); } 70% { transform: rotate(4deg); } }
-
-    /* entrada del hero: líneas del título escalonadas, luego bajada y CTA; la foto se asienta */
-    .hh__line { display: inline-block; animation: hh-rise var(--dur-3) var(--ease-out) both; }
-    em.hh__line { animation-delay: 120ms; }
-    .hh__sub { animation: hh-rise var(--dur-3) var(--ease-out) 240ms both; }
-    .hh__cta { animation: hh-rise var(--dur-3) var(--ease-out) 360ms both; }
-    .hh__media :global(img) { animation: hh-settle 1.8s var(--ease-out) both; }
-    @keyframes hh-rise { from { opacity: 0; transform: translateY(var(--move-2)); } }
-    @keyframes hh-settle { from { transform: scale(1.06); } }
+  .voice__who { max-width: var(--measure); }
+  .voice__kicker {
+    margin: 0 0 var(--space-1);
+    font-size: var(--fs-label);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--link);
   }
+  .voice__name {
+    margin: 0 0 var(--space-4);
+    font-family: var(--font-head);
+    font-size: var(--fs-h2);
+    font-weight: 540;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    color: var(--heading);
+  }
+  .voice__lead {
+    margin: 0;
+    font-family: var(--font-head);
+    font-optical-sizing: auto;
+    font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+    line-height: 1.45;
+    color: var(--heading);
+  }
+  .voice__bio {
+    margin: var(--space-6) 0 var(--space-2);
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--line);
+    font-size: var(--fs-meta);
+    color: var(--muted);
+  }
+  /* celular: rótulo → retrato → texto. ≥768: retrato a la izquierda en dos
+     filas; rótulo arriba y texto abajo en la columna derecha */
+  @media (min-width: 768px) {
+    .voice {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      grid-template-rows: 1fr auto auto 1fr;
+      column-gap: 24px;
+      row-gap: 0;
+    }
+    .voice__portrait { grid-column: 1 / span 5; grid-row: 1 / -1; width: 100%; align-self: center; }
+    .cap__title--paper { grid-column: 7 / span 6; grid-row: 2; margin-bottom: var(--space-8); }
+    .voice__text { grid-column: 7 / span 6; grid-row: 3; min-width: 0; }
+  }
+
   @media (prefers-reduced-motion: reduce) {
-    .journey__link, .journey__link:hover { transition: none; padding-left: 0.25rem; }
+    .feat__obs { transition: none; transform: none !important; }
+    .journey__link { transition: none; }
+    .capidx__list a:hover .capidx__arrow,
+    .capidx__list a:focus-visible .capidx__arrow { transform: none; }
   }
 </style>

@@ -1,7 +1,8 @@
 ---
 // Mapa de las playas y comunidades de Ilha Grande, numeradas 1–23.
-// Va SOLO en la página de playas, al ancho de la columna de texto
-// (a diferencia de IslandMap, que rompe más ancho en senderos).
+// Va SOLO en la página de playas, dentro de la zona de consulta (sobre --wash),
+// a su resolución intrínseca (710) dentro del marco de 832: no se amplía.
+// El enlace lleva al listado numerado de abajo, como siempre.
 // <Picture> de astro:assets: genera AVIF/WebP + tamaños responsivos.
 import { Picture } from 'astro:assets';
 // Variante recoloreada (mar azul, isla clara) del PNG de Ricardo: misma geografía
@@ -36,13 +37,13 @@ const jumpLabel: Record<Lang, string> = {
 };
 ---
 <figure class="beaches-map">
-  <a href="#beaches28-title" aria-label={jumpLabel[lang]}>
+  <a class="beaches-map__link" href="#beaches28-title" aria-label={jumpLabel[lang]}>
     <Picture
       src={beachesMap}
       formats={['avif', 'webp']}
       alt={alt[lang]}
       widths={[400, 632, 710]}
-      sizes="(min-width: 42rem) 632px, 92vw"
+      sizes="(min-width: 768px) 710px, calc(100vw - 2.5rem)"
       loading="lazy"
     />
   </a>

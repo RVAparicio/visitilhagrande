@@ -5,8 +5,13 @@
 import '@fontsource-variable/fraunces/opsz.css';
 import '@fontsource-variable/fraunces/opsz-italic.css';
 import '@fontsource-variable/inter';
+// Los mismos WOFF2 latinos que usan las hojas de arriba (Vite les da el mismo
+// nombre con hash): se precargan para que el texto de arriba del pliegue no
+// cambie de caja al llegar la fuente (CLS de la portada, ronda 4).
+import frauncesRomanUrl from '@fontsource-variable/fraunces/files/fraunces-latin-opsz-normal.woff2?url';
+import frauncesItalicUrl from '@fontsource-variable/fraunces/files/fraunces-latin-opsz-italic.woff2?url';
+import interUrl from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 import '../styles/global.css';
-import '../styles/costa.css';
 import Hreflang from '../components/Hreflang.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -32,6 +37,12 @@ interface Props {
   ogType?: 'website' | 'article';
   // Página que no se indexa (404): emite noindex y NO emite canonical ni hreflang.
   noindex?: boolean;
+  // La página abre con una foto a sangre bajo la navbar (portada): con JS la
+  // navbar arranca transparente con texto blanco y su propio degradado oscuro,
+  // y pasa a blanca opaca cuando el sentinel ([data-nav-sentinel] o el primer
+  // hijo de <main>) sale de debajo de ella. Sin JS: blanca desde el inicio.
+  // La foto sube bajo la barra con margin-top: calc(-1 * (var(--nav-top) + var(--nav-h))).
+  navOnPhoto?: boolean;
 }
 
 const {
@@ -44,6 +55,7 @@ const {
   ogImage = '/og/default.jpg',
   ogType = 'website',
   noindex = false,
+  navOnPhoto = false,
 } = Astro.props;
 const site = Astro.site!;
 
@@ -79,10 +91,16 @@ const jsonLd = {
 };
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={lang} data-nav={navOnPhoto ? "photo" : undefined}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- .js antes del primer pintado: solo la entrada animada del H1 de portada.
+         La navbar transparente depende de .nav-ready (la pone el módulo de abajo). -->
+    <script is:inline>document.documentElement.classList.add('js')</script>
+    <link rel="preload" href={interUrl} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={frauncesRomanUrl} as="font" type="font/woff2" crossorigin />
+    {navOnPhoto && <link rel="preload" href={frauncesItalicUrl} as="font" type="font/woff2" crossorigin />}
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
@@ -129,6 +147,289 @@ const jsonLd = {
     <main id="main">
       <slot />
     </main>
-    <Footer lang={lang} />
+    <Footer lang={lang} alternates={alts} />
+
+    <script>
+      // Movimiento y navbar: el ÚNICO script de efectos del sitio (global.css §11).
+      // Progresivo: sin JS todo se ve; con reduced-motion no se oculta nada.
+      const root = document.documentElement;
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const hasIO = 'IntersectionObserver' in window;
+
+      // 1. Navbar sobre foto: transparente mientras el sentinel siga debajo de
+      //    ella; .is-paper (blanca opaca) al salir. La transparencia existe SOLO
+      //    bajo html.nav-ready, que se pone recién cuando el observer quedó
+      //    instalado: si este bloque no corre o falla, la barra queda de papel
+      //    (legible) en vez de transparente sobre el texto (B2, ronda 4).
+      const header = document.querySelector<HTMLElement>('.site-header');
+      if (header && root.dataset.nav === 'photo') {
+        try {
+          const sentinel = document.querySelector('[data-nav-sentinel]') || document.querySelector('main > :first-child');
+          if (!sentinel || !hasIO) throw new Error('nav: sin sentinel o sin IntersectionObserver');
+          const bottom = Math.round(header.getBoundingClientRect().bottom);
+          // estado inicial síncrono (p. ej. al volver con Atrás a mitad de página)
+          header.classList.toggle('is-paper', sentinel.getBoundingClientRect().bottom <= bottom);
+          new IntersectionObserver(([e]) => header.classList.toggle('is-paper', !e.isIntersecting), {
+            rootMargin: `-${bottom}px 0px 0px 0px`,
+          }).observe(sentinel);
+          // el paso papel → transparente al instalarse no se anima (sin destello)
+          header.classList.add('no-trans');
+          root.classList.add('nav-ready');
+          requestAnimationFrame(() => requestAnimationFrame(() => header.classList.remove('no-trans')));
+        } catch {
+          root.classList.remove('nav-ready');
+          header.classList.add('is-paper');
+        }
+      }
+
+      // 1b. Menú a pantalla completa: <dialog> modal (foco atrapado, Escape y
+      //     fondo inerte nativos). Sin JS «Menú» es un enlace normal a
+      //     #footer-nav; role=button, aria-haspopup y aria-controls se ponen
+      //     recién acá, cuando el diálogo de verdad se va a abrir.
+      //     «Telón de ola» (global.css §5): el reposo del <dialog> abierto es
+      //     el menú cubierto; .is-raised (paño arriba) se pone ANTES de
+      //     showModal y se quita en el cuadro siguiente → baja; para cerrar se
+      //     vuelve a poner → se recoge, y recién al terminar se llama close().
+      //     Son transiciones: Escape a mitad de la apertura invierte desde
+      //     donde está, sin saltos ni estados colgados. Los tiempos viven SOLO
+      //     en el CSS: acá se espera a que terminen las transiciones que están
+      //     corriendo (getAnimations), con un tope de seguridad.
+      const dlg = document.getElementById('site-menu') as HTMLDialogElement | null;
+      const opener = document.querySelector<HTMLElement>('[data-menu-open]');
+      if (dlg && opener && dlg.showModal) {
+        const SAFETY_MS = 1200; // tope si el navegador no informa las transiciones
+        const cloth = dlg.querySelector<HTMLElement>('.site-menu__cloth');
+        let timer = 0;
+        let run = 0;
+        const afterMotion = (done?: () => void) => {
+          const id = ++run;
+          window.clearTimeout(timer);
+          dlg.classList.add('is-moving');
+          const finish = () => {
+            if (id !== run) return; // la reemplazó otra (p. ej. Escape a mitad)
+            run++;
+            window.clearTimeout(timer);
+            dlg.classList.remove('is-moving');
+            done?.();
+          };
+          let anims: Animation[] = [];
+          try {
+            anims = dlg.getAnimations({ subtree: true }).filter((a) => typeof CSSTransition !== 'undefined' && a instanceof CSSTransition);
+          } catch { /* sin getAnimations: queda el tope */ }
+          const left = anims.reduce((m, a) => {
+            const t = a.effect?.getComputedTiming();
+            return Math.max(m, Number(t?.endTime ?? 0) - Number(a.currentTime ?? 0));
+          }, 0);
+          if (anims.length) Promise.allSettled(anims.map((a) => a.finished)).then(finish);
+          timer = window.setTimeout(finish, (anims.length ? Math.min(left, SAFETY_MS) : SAFETY_MS) + 80);
+        };
+        opener.setAttribute('role', 'button');
+        opener.setAttribute('aria-haspopup', 'dialog');
+        opener.setAttribute('aria-controls', 'site-menu');
+        opener.setAttribute('aria-expanded', 'false');
+        const openMenu = (e: Event) => {
+          e.preventDefault();
+          if (dlg.open && !dlg.classList.contains('is-raised')) return;
+          const animate = !reduce.matches;
+          if (!dlg.open) {
+            if (animate) dlg.classList.add('is-raised');
+            dlg.showModal();
+            dlg.scrollTop = 0;
+            opener.setAttribute('aria-expanded', 'true');
+            root.classList.add('menu-open');
+          }
+          dlg.querySelector<HTMLElement>('[data-menu-close]')?.focus({ preventScroll: true });
+          if (!animate) { run++; window.clearTimeout(timer); dlg.classList.remove('is-raised', 'is-moving'); return; }
+          if (cloth) getComputedStyle(cloth).transform; // fija el punto de partida (paño arriba)
+          dlg.classList.remove('is-raised');
+          afterMotion();
+        };
+        const shut = (animate = true) => {
+          if (!dlg.open) return;
+          if (!animate || reduce.matches) {
+            run++;
+            window.clearTimeout(timer);
+            dlg.classList.remove('is-moving');
+            dlg.close();
+            return;
+          }
+          if (dlg.classList.contains('is-raised')) return;
+          dlg.classList.add('is-raised');
+          afterMotion(() => dlg.close());
+        };
+        opener.addEventListener('click', openMenu);
+        opener.addEventListener('keydown', (e) => { if (e.key === ' ') openMenu(e); });
+        dlg.addEventListener('cancel', (e) => { e.preventDefault(); shut(); });
+        dlg.addEventListener('click', (e) => {
+          const el = e.target as Element;
+          // un doble clic en «Menú» no cierra lo que acaba de abrir: el segundo
+          // clic cae sobre «Cerrar», que está en el mismo lugar exacto
+          if (el.closest('[data-menu-close]')) { if (e.detail < 2) shut(); }
+          else if (el.closest('a[href]')) shut(false);
+        });
+        dlg.addEventListener('close', () => {
+          run++;
+          window.clearTimeout(timer);
+          dlg.classList.remove('is-raised', 'is-moving');
+          opener.setAttribute('aria-expanded', 'false');
+          root.classList.remove('menu-open');
+          opener.focus({ preventScroll: true });
+        });
+        window.addEventListener('pageshow', (e) => { if (e.persisted && dlg.open) shut(false); });
+      }
+
+      // 1c. Idioma («Cápsula que se estira», <details>, global.css §5). Sin JS
+      //     (o hasta que esto se instala) es un <details> común: la pastilla
+      //     abre y cierra y los idiomas salen en un panel debajo. Al terminar
+      //     de instalar cada cápsula se le pone [data-caps-ready] y recién ahí
+      //     se estira en la línea. Con JS: al abrir, el foco va al primer
+      //     idioma ALTERNATIVO (Tab recorre los demás); se recoge animada al
+      //     tocar afuera, al perder el foco y con Escape (el foco vuelve a la
+      //     pastilla; ese Escape no cierra el menú).
+      const caps = [...document.querySelectorAll<HTMLDetailsElement>('[data-lang-caps]')];
+      const CAPS_MS = 240; // = el cierre de la pastilla en global.css §5
+      const capsTimers = new WeakMap<HTMLDetailsElement, number>();
+      const fold = (d: HTMLDetailsElement, refocus = false) => {
+        const sum = d.querySelector<HTMLElement>('summary');
+        if (refocus) sum?.focus({ preventScroll: true });
+        if (!d.open || d.classList.contains('is-closing')) return;
+        if (reduce.matches) { d.open = false; return; }
+        d.classList.add('is-closing');
+        capsTimers.set(d, window.setTimeout(() => { d.classList.remove('is-closing'); d.open = false; }, CAPS_MS));
+      };
+      document.addEventListener('pointerdown', (e) => {
+        caps.forEach((d) => { if (d.open && !d.contains(e.target as Node)) fold(d); });
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape') return;
+        const d = caps.find((o) => o.open && !o.classList.contains('is-closing'));
+        if (!d) return;
+        e.preventDefault();
+        fold(d, true);
+      });
+      caps.forEach((d) => {
+        const sum = d.querySelector<HTMLElement>('summary');
+        if (!sum) return;
+        try {
+          sum.addEventListener('click', (e) => {
+            if (!d.open) return; // abre el comportamiento nativo
+            e.preventDefault();
+            if (d.classList.contains('is-closing')) {
+              // tocada mientras se recoge: vuelve a estirarse
+              window.clearTimeout(capsTimers.get(d));
+              d.classList.remove('is-closing');
+            } else fold(d);
+          });
+          d.addEventListener('toggle', () => {
+            if (!d.hasAttribute('data-caps-ready')) return;
+            // abierta, la pastilla queda debajo de los códigos: fuera del Tab
+            if (d.open) {
+              sum.tabIndex = -1;
+              const links = [...d.querySelectorAll<HTMLElement>('.lang-caps__row a')];
+              (links.find((a) => !a.hasAttribute('aria-current')) ?? links[0])?.focus({ preventScroll: true });
+            } else sum.removeAttribute('tabindex');
+          });
+          d.addEventListener('focusout', (e) => {
+            const to = (e as FocusEvent).relatedTarget as Node | null;
+            if (d.open && to && !d.contains(to)) fold(d);
+          });
+          d.setAttribute('data-caps-ready', '');
+        } catch {
+          d.removeAttribute('data-caps-ready');
+        }
+      });
+
+      // 2. Entradas por scroll, una sola vez: [data-in] recibe .is-in.
+      //    Instalación transaccional (B1, ronda 4): observer, objetivos y
+      //    oyentes se preparan dentro de try y .js-motion (lo único que oculta)
+      //    se pone AL FINAL. Si algo falla, nada queda oculto.
+      const items = [...document.querySelectorAll<HTMLElement>('[data-in]')];
+      if (items.length && hasIO && !reduce.matches) {
+        const show = (el: Element) => el.classList.add('is-in');
+        // sin animación: .is-instant apaga la transición solo mientras se
+        // asienta (dos cuadros); después vuelven las de hover (zoom del visor)
+        const instant = (el: Element) => {
+          el.classList.add('is-in', 'is-instant');
+          requestAnimationFrame(() => requestAnimationFrame(() => el.classList.remove('is-instant')));
+        };
+        const all = () => items.forEach(instant);
+        let io: IntersectionObserver | undefined;
+        let dog = 0;
+        try {
+          io = new IntersectionObserver((entries) => {
+            entries.forEach((e) => {
+              if (!e.isIntersecting) return;
+              show(e.target);
+              io!.unobserve(e.target);
+            });
+          }, { rootMargin: '0px 0px -12% 0px' });
+          // lo que ya está en pantalla al cargar se marca sin animación
+          const vh = window.innerHeight;
+          items.forEach((el) => {
+            const r = el.getBoundingClientRect();
+            if (r.top < vh && r.bottom > 0) instant(el);
+            else io!.observe(el);
+          });
+          // red de seguridad SIN IntersectionObserver (no depende del subsistema
+          // que podría fallar): lo que lleva 2,5 s en pantalla sin .is-in se
+          // muestra igual; se apaga cuando ya no queda nada oculto.
+          const seen = new Map<Element, number>();
+          dog = window.setInterval(() => {
+            const now = performance.now();
+            let left = 0;
+            items.forEach((el) => {
+              if (el.classList.contains('is-in')) return;
+              left++;
+              const r = el.getBoundingClientRect();
+              if (r.top < window.innerHeight && r.bottom > 0) {
+                const t0 = seen.get(el) ?? now;
+                seen.set(el, t0);
+                if (now - t0 >= 2500) show(el);
+              } else seen.delete(el);
+            });
+            if (!left) window.clearInterval(dog);
+          }, 500);
+          // foco por teclado y saltos a anclas: visible al instante
+          document.addEventListener('focusin', (e) => {
+            const el = (e.target as Element).closest?.('[data-in]');
+            if (el) instant(el);
+          });
+          const jump = () => {
+            if (!location.hash) return;
+            requestAnimationFrame(() => items.forEach((el) => {
+              if (el.getBoundingClientRect().top < window.innerHeight) instant(el);
+            }));
+          };
+          window.addEventListener('hashchange', jump);
+          window.addEventListener('load', jump);
+          // si la preferencia cambia en medio: todo quieto y visible
+          reduce.addEventListener('change', () => {
+            if (!reduce.matches) return;
+            root.classList.remove('js-motion');
+            all();
+          });
+          root.classList.add('js-motion');
+        } catch {
+          root.classList.remove('js-motion');
+          all();
+          io?.disconnect();
+          window.clearInterval(dog);
+        }
+      }
+
+      // 3. View Transition foto tarjeta → hero: el nombre lo lleva SOLO la foto
+      // de la tarjeta clickeada (el hero de destino lo tiene fijo).
+      const clearNames = () =>
+        document.querySelectorAll<HTMLElement>('[data-vt]').forEach((img) => { img.style.viewTransitionName = ''; });
+      document.addEventListener('click', (e) => {
+        if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        const link = (e.target as Element).closest?.('a[href]');
+        if (!link) return;
+        clearNames();
+        const img = link.closest('.card, .postal')?.querySelector<HTMLElement>('[data-vt]');
+        if (img && !reduce.matches) img.style.viewTransitionName = img.dataset.vt || '';
+      });
+      window.addEventListener('pageshow', (e) => { if (e.persisted) clearNames(); });
+    </script>
   </body>
 </html>

@@ -1,0 +1,54 @@
+---
+// «Postales»: fotos de lugares de la isla. Dos usos, UNA sola lista en el DOM:
+//  - entradas: las relacionadas, en la columna de margen ≥1200 (desde la
+//    ficha hasta el final del cuerpo, repartidas con flex + space-between,
+//    debajo de un rótulo chico con el título de la colección);
+//  - guías pilar (grid): «Lugares de la isla», sección al final del
+//    artículo en todos los anchos (4 columnas ≥1200, 2 en tablet, 1 <480).
+//  - <1200: sección al final del artículo (antes de autor/FAQ), título
+//    visible, grilla 2 columnas (1 debajo de 480, fotos 16:9), máximo 4: las
+//    demás llevan .postal--extra (solo margen).
+// Formato por FOTO (src/lib/postales.ts → FRAME): 4:5 o 3:2 alternados cuando
+// la foto lo admite; las que no entran con aire en 4:5 van siempre en 3:2.
+// Cada postal es un <Postal> (foto recortada + pie + un solo enlace).
+// Datos: los de cada entrada en el idioma de la página (foto, alt, tipo, nombre).
+// Estilos: global.css §7b (Postales).
+import Postal from './Postal.astro';
+import type { Post } from '../lib/content';
+import { frameOf } from '../lib/postales';
+
+interface Props {
+  posts: Post[];
+  title: string;
+  id: string;
+  // desde este índice, las postales son relleno del margen: solo ≥1200
+  // (entradas: por debajo se ven solo las relacionadas)
+  extraFrom?: number;
+  // sección al final (guías pilar): todas en 3:2, sin margen
+  grid?: boolean;
+}
+const { posts, title, id, extraFrom = Infinity, grid = false } = Astro.props;
+const MAX_BELOW = 4; // máximo visible por debajo de 1200
+
+// formato: alternado (empieza vertical) salvo las fotos que solo van en 3:2
+let prev: 'tall' | 'wide' = 'wide';
+const items = posts.map((p, i) => {
+  const frame = p.data.hero ? frameOf(p.data.hero) : undefined;
+  const variant: 'tall' | 'wide' = grid || frame?.wide ? 'wide' : prev === 'tall' ? 'wide' : 'tall';
+  if (frame) prev = variant;
+  return {
+    post: p,
+    variant,
+    photo: p.data.hero && frame ? { src: p.data.hero, alt: p.data.heroAlt ?? '', frame } : undefined,
+    extra: i >= extraFrom || i >= MAX_BELOW,
+  };
+});
+---
+{items.length > 0 && (
+  <aside class:list={['postales', { 'postales--grid': grid }]} aria-labelledby={id}>
+    <h2 class="postales__title" id={id}>{title}</h2>
+    <ul class="postales__list" role="list">
+      {items.map((it) => <Postal post={it.post} photo={it.photo} variant={it.variant} extra={it.extra} />)}
+    </ul>
+  </aside>
+)}

@@ -1,27 +1,45 @@
 ---
-// Plantilla de las ENTRADAS del blog (colección posts):
-// migas → etiqueta → H1 → autor → hero ancho → ficha rápida (montada sobre el
-// borde de la foto) → índice (columna lateral en escritorio ancho) → texto →
-// caja de autor → relacionados (3) → volver al hub principal.
-// El color del tipo (playa / sendero / paseo) llega por data-kind (costa.css).
-// Sin foto: cabecera tipográfica sobre el tinte del tipo, cortada por la costa.
+// Plantilla de las ENTRADAS del blog (colección posts) — diseño v2 «Guía de campo»,
+// marco de lectura de UNA columna (RONDA 3 · R3.2, sin índice lateral).
+// Orden DOM (= orden de lectura):
+//   migas → cabecera (categoría → H1 → byline) → foto (marco 1216 centrado) →
+//   ficha (<Ficha variant="head">) → índice en flujo → cuerpo 672 →
+//   relacionadas («Seguí leyendo», <Postales>) → autor → FAQ → «Volver a <hub>».
+// Un solo eje (v5): migas, cabecera, ficha, índice, cuerpo y piezas anchas
+//   (832) comparten el borde izquierdo del logo (marco 1216). Desde 1200 las
+//   relacionadas van en la columna de margen (320) a lo largo del cuerpo; por
+//   debajo, como sección al final del texto. Una sola lista en el DOM. Solo la
+//   foto de cabecera sale a 1216.
+// Sin foto: panel tipográfico sobre --wash en el marco de lectura (mismo eje),
+//   ficha en filas debajo del título. Sin ola, sin placeholder, sin hero vacío.
+// Foto (astra-debate-2 §2 y §6): 2:1 escritorio / 4:3 móvil con encuadre por
+//   asset (HERO_FRAME); panorámicas (Caxadaço 1600:588) conservan su proporción
+//   en escritorio; fotos de menos de 1200 px de ancho (Dois Rios 800×600) van
+//   en el marco de lectura a su ancho intrínseco, nunca ampliadas.
+// La foto es el LCP: eager + fetchpriority=high, sin reveal, y lleva fijo el
+//   view-transition-name del hero (destino de la tarjeta clickeada).
+// Estilos: src/styles/tpl-post.css (el sistema vive en global.css).
 import { render } from 'astro:content';
 import { Image, getImage } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AuthorBox from './AuthorBox.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
 import Byline from './Byline.astro';
+import Ficha from './Ficha.astro';
 import Toc from './Toc.astro';
 import Faq from './Faq.astro';
-import PostCard from './PostCard.astro';
+import Postales from './Postales.astro';
 import PostCards from './PostCards.astro';
-import Coast from './Coast.astro';
 import avatar from '../assets/richard-avatar.jpg';
 import { findPost, getAlternates, hubLink, kindLabel, type Post } from '../lib/content';
+import { directoryHref } from '../lib/post-directory';
+import { bodyPhotos, bodyWords, postalCount, postalesForPost } from '../lib/postales';
+import { frNbsp } from '../lib/typo';
 import { breadcrumbSchema } from '../lib/schema';
 import { localizedPath } from '../i18n/config';
 import { routes } from '../i18n/routes';
 import { t, tf } from '../i18n/ui';
+import '../styles/tpl-post.css';
 
 interface Props {
   entry: Post;
@@ -54,6 +72,55 @@ const related = data.related
   .map((k) => findPost(posts, k, lang))
   .filter((p) => p !== undefined && p.id !== entry.id)
   .slice(0, 3) as Post[];
+// Postales del margen (≥1200): las relacionadas primero y, si el texto es
+// largo, más entradas hasta la cantidad por largo (src/lib/postales.ts).
+// Por debajo de 1200 solo se ven las relacionadas (el relleno se oculta).
+const marginPosts = related.length
+  ? postalesForPost(entry, related, posts, lang, postalCount(bodyWords(entry.body), bodyPhotos(entry.body)))
+  : [];
+
+// --- Foto de cabecera: marco y encuadre por asset -------------------------
+// pos = object-position en 2:1 (≥768); posM = en 4:3 (móvil). Revisado foto
+// por foto sobre el original: que el recorte no corte el motivo.
+const HERO_FRAME: Record<string, { pos?: string; posM?: string }> = {
+  'lopes-mendes': { pos: '50% 30%', posM: '12% 50%' },        // la curva de arena a la izquierda
+  'boat-tours': { posM: '46% 50%' },                          // Caxadaço: panorámica en escritorio
+  'pico-do-papagaio': { pos: '50% 40%', posM: '84% 50%' },    // los tres caminantes a la derecha
+  feiticeira: { pos: '50% 45%', posM: '36% 50%' },            // la caída de agua entera
+  'historic-circuit': { pos: '50% 28%', posM: '44% 50%' },    // los arcos del acueducto arriba
+  'angra-islands': { pos: '50% 42%' },
+  lagoons: { pos: '50% 38%' },
+  'remote-beaches': { pos: '50% 55%', posM: '46% 50%' },      // palmera inclinada al centro
+};
+const hero = data.hero;
+const heroKind = !hero
+  ? null
+  : hero.width < 1200
+    ? 'narrow'                       // 800×600: marco 832, ancho intrínseco
+    : hero.width / hero.height > 2.3
+      ? 'pano'                       // Caxadaço 1600:588
+      : 'wide';
+const frame = HERO_FRAME[data.translationKey] ?? {};
+const heroStyle = [
+  `view-transition-name: vt-${data.translationKey}`,
+  frame.pos && `--pos: ${frame.pos}`,
+  frame.posM && `--pos-m: ${frame.posM}`,
+].filter(Boolean).join('; ');
+// Marco 1216 con gutter 20/32/48; narrow: hasta 800 dentro del marco de lectura.
+const heroSizes =
+  heroKind === 'narrow'
+    ? '(min-width: 840px) 800px, calc(100vw - 40px)'
+    : '(min-width: 1312px) 1216px, (min-width: 1200px) calc(100vw - 96px), (min-width: 768px) calc(100vw - 64px), calc(100vw - 40px)';
+const heroWidths = heroKind === 'narrow' ? [400, 600, 800] : [640, 960, 1280, 1600, 1920];
+
+const fichaProps = {
+  facts: data.facts,
+  kind: data.kind,
+  lang,
+  variant: 'head' as const,
+  label: t(lang, 'facts_title'),
+  directoryHref: directoryHref(data.translationKey, lang),
+};
 
 const schemas: object[] = [
   {
@@ -97,73 +164,92 @@ if (data.faq && data.faq.length > 0) {
   ogImage={og}
   ogType="article"
 >
-  <article class="article article--post" data-kind={data.kind} style={`--avatar: url(${avatarSrc})`}>
+  <article
+    class:list={['post', hero ? `post--${heroKind}` : 'post--plain']}
+    data-kind={data.kind}
+    style={`--avatar: url(${avatarSrc})`}
+  >
     <div class="read-progress" aria-hidden="true"></div>
-    <div class:list={[{ 'post-band': !data.hero }]}>
-      <header class="article__head">
-        <Breadcrumbs
-          lang={lang}
-          items={[
-            { label: t(lang, 'nav_home'), href: localizedPath(lang, '') },
-            { label: hub.label, href: hub.href },
-            { label: data.title },
-          ]}
-        />
-        <p class="tag">{kindLabel(entry)}</p>
-        <h1>{data.title}</h1>
-        <Byline lang={lang} author={data.author} updated={data.updatedDate} />
-      </header>
-      {!data.hero && <Coast class="post-band__coast" />}
+
+    <div class="reading-shell post-crumbs">
+      <Breadcrumbs
+        lang={lang}
+        items={[
+          { label: t(lang, 'nav_home'), href: localizedPath(lang, '') },
+          { label: hub.label, href: hub.href },
+          { label: data.title },
+        ]}
+      />
     </div>
 
-    {data.hero && (
-      <figure class="post-hero">
-        <Image
-          src={data.hero}
-          alt={data.heroAlt ?? ''}
-          widths={[640, 960, 1280, 1600, 1920]}
-          sizes="(min-width: 84rem) 81rem, 100vw"
-          loading="eager"
-          fetchpriority="high"
-          style={`view-transition-name: vt-${data.translationKey}`}
-        />
-      </figure>
-    )}
+    {hero ? (
+      <>
+        <header class="reading-shell post-head">
+          <p class="tag">{kindLabel(entry)}</p>
+          <h1 class="title-post">{frNbsp(data.title, lang)}</h1>
+          <Byline lang={lang} author={data.author} updated={data.updatedDate} />
+        </header>
 
-    <dl class:list={['facts', 'post-facts', { 'post-facts--plain': !data.hero }]} aria-label={t(lang, 'facts_title')}>
-      {data.facts.map((f) => (
-        <div class="facts__item"><dt>{f.label}</dt><dd>{f.value}</dd></div>
-      ))}
-    </dl>
+        <figure class:list={['post-hero', `post-hero--${heroKind}`, heroKind === 'narrow' ? 'reading-shell' : 'frame']}>
+          <Image
+            src={hero}
+            alt={data.heroAlt ?? ''}
+            widths={heroWidths}
+            sizes={heroSizes}
+            loading="eager"
+            fetchpriority="high"
+            style={heroStyle}
+          />
+        </figure>
+      </>
+    ) : null}
 
-    <div class="post-layout">
-      <div class="post-layout__toc">
+    {/* v5: UN marco con dos columnas EN FLUJO (alturas reales, sin reservas):
+        · principal: ficha (o el panel sin foto) → índice → texto;
+        · margen (≥1200): «Seguí leyendo» y las postales, desde el borde
+          superior de la ficha (justo debajo de la foto) hasta el final del texto.
+        Por debajo de 1200 se funden en una columna (display: contents): las
+        postales van al final del texto, antes del autor. */}
+    <div class:list={['reading-shell post-flow', { 'post-flow--plain': !hero }]}>
+      <div class="post-flow__main">
+        {hero ? (
+          <Ficha {...fichaProps} class="post-ficha" />
+        ) : (
+          <header class="post-intro">
+            <p class="tag">{kindLabel(entry)}</p>
+            <h1 class="title-post">{frNbsp(data.title, lang)}</h1>
+            <Byline lang={lang} author={data.author} updated={data.updatedDate} />
+            <Ficha {...fichaProps} class="post-intro__ficha" />
+          </header>
+        )}
         <Toc lang={lang} headings={headings} />
+        <div class="reading-main prose post-body read-scope">
+          <Content components={{ PostCards }} />
+        </div>
       </div>
-      <div class="prose post-body">
-        <Content components={{ PostCards }} />
+      {related.length > 0 && (
+        <div class="post-flow__side">
+          <Postales posts={marginPosts} extraFrom={related.length} title={t(lang, 'related_title')} id="related-title" />
+        </div>
+      )}
+    </div>
+    <div class="reading-shell">
+      <div class="post-after prose">
+        <AuthorBox lang={lang} author={data.author} />
+        <Faq lang={lang} items={data.faq} />
       </div>
     </div>
   </article>
 
-  <div class="prose prose--after" data-kind={data.kind}>
-    <AuthorBox lang={lang} author={data.author} />
-    <Faq lang={lang} items={data.faq} />
-  </div>
-
-  {related.length > 0 && (
-    <section class="related" aria-labelledby="related-title">
-      <Coast class="related__coast" fill="var(--c-voice)" flip />
-      <div class="container">
-        <h2 id="related-title">{t(lang, 'related_title')}</h2>
-        <div class="card-grid">
-          {related.map((p) => <PostCard post={p} vt class="reveal" />)}
-        </div>
+  {/* Cierre: solo el regreso al hub (las relacionadas ya están en las postales) */}
+  <section class="post-more post-more--compact" aria-label={hub.label}>
+    <div class="reading-shell">
+      <div class="post-more__head" data-in="rise">
+        <a class="post-more__back" href={hub.href}>
+          <span class="post-more__arrow" aria-hidden="true">←</span>
+          <span>{tf(lang, 'back_to_hub', hub.label)}</span>
+        </a>
       </div>
-    </section>
-  )}
-
-  <p class="back-to-hub">
-    <a href={hub.href}><span aria-hidden="true">←</span> {tf(lang, 'back_to_hub', hub.label)}</a>
-  </p>
+    </div>
+  </section>
 </BaseLayout>

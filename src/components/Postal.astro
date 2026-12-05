@@ -1,0 +1,87 @@
+---
+// Una postal: foto recortada (PlacePhoto) + pie. La comparten la foto de
+// apertura de las guías (as="figure", variant="open") y cada postal de
+// <Postales> (as="li", variant="tall" | "wide"; sin foto: bloque tipográfico).
+//  - Con `post` (una entrada del blog): pie «tipo · lugar →» con UN solo enlace
+//    estirado a toda la pieza, hover «visor» + flecha.
+//  - Sin `post` (apertura con foto propia de la guía, src/data/secciones):
+//    pie con el texto del idioma y la atribución enlazada (PhotoCredit); sin
+//    enlace estirado ni gestos de tarjeta.
+// Apertura ≥1200: 4:5, salvo que la foto pida 3:2 (frame.wide: el motivo no
+// entra con aire en vertical). Estilos: global.css §7b.
+import PlacePhoto, { type Tramo } from './PlacePhoto.astro';
+import PhotoCredit from './PhotoCredit.astro';
+import { entryPath, kindLabel, placeName, type Post } from '../lib/content';
+import type { Photo } from '../lib/postales';
+import type { Credit } from '../lib/section-photos';
+import type { Lang } from '../i18n/config';
+import { frNbsp } from '../lib/typo';
+
+interface Props {
+  post?: Post;
+  photo?: Photo;
+  variant: 'open' | 'tall' | 'wide';
+  as?: 'li' | 'figure';
+  // apertura de «Cómo llegar» (sigue el mapa de rutas): 16:9 en celular
+  low?: boolean;
+  // solo en la columna de margen (≥1200): relleno de entradas y más allá de 4
+  extra?: boolean;
+  loading?: 'lazy' | 'eager';
+  // apertura con foto propia (sin entrada): pie, crédito, fuente, idioma
+  caption?: string;
+  credit?: Credit;
+  source?: string;
+  lang?: Lang;
+}
+const { post, photo, variant, as = 'li', low = false, extra = false, loading = 'lazy', caption, credit, source, lang } = Astro.props;
+const open = variant === 'open';
+const openWide = open && !!photo?.frame.wide;
+const Tag = as;
+const Cap = as === 'figure' ? 'figcaption' : 'p';
+// la foto viaja al hero de la entrada (View Transition) solo si ES ese hero
+const vt = post && photo && post.data.hero && photo.src.src === post.data.hero.src ? `vt-${post.data.translationKey}` : undefined;
+
+const tramos: Tramo[] = open
+  ? [
+      { media: '(min-width: 1200px)', ratio: openWide ? 3 / 2 : 4 / 5, widths: [320, 640], sizes: '20rem' },
+      { media: '(min-width: 768px)', ratio: 21 / 9, widths: [704, 832, 1408, 1664], sizes: 'min(832px, 100vw - 64px)' },
+      { ratio: low ? 16 / 9 : 3 / 2, widths: [360, 540, 727, 1080, 1454], sizes: 'calc(100vw - 40px)' },
+    ]
+  : [
+      { media: '(min-width: 1200px)', ratio: variant === 'tall' ? 4 / 5 : 3 / 2, widths: [320, 640], sizes: '20rem' },
+      { media: '(min-width: 480px)', ratio: 3 / 2, widths: [400, 600, 808], sizes: '(min-width: 896px) 404px, calc(50vw - 42px)' },
+      { ratio: 16 / 9, widths: [440, 880], sizes: 'calc(100vw - 40px)' },
+    ];
+---
+<Tag
+  class:list={['postal', photo ? `postal--${variant}` : 'postal--text', { 'postal--low': low, 'postal--extra': extra, 'postal--open-wide': openWide, 'postal--doc': !post }]}
+  data-kind={post?.data.kind}
+>
+  {photo && (
+    <div class="postal__media" data-in={open ? undefined : 'photo'}>
+      <PlacePhoto
+        src={photo.src}
+        alt={photo.alt}
+        pos={photo.frame.pos}
+        tramos={tramos}
+        loading={loading}
+        fetchpriority={open ? 'high' : undefined}
+        data-vt={vt}
+      />
+      {post && <span class="card__visor" aria-hidden="true"></span>}
+    </div>
+  )}
+  <Cap class:list={['postal__cap', { 'sec-photo__cap': !post }]}>
+    {post ? (
+      <a class="postal__link" href={entryPath(post)}>
+        <span class="tag postal__tag">{kindLabel(post)}</span>
+        <span class="postal__name">{frNbsp(placeName(post), post.data.lang)}<span class="postal__arrow" aria-hidden="true">→</span></span>
+      </a>
+    ) : (
+      <>
+        <span class="sec-photo__text">{caption}</span>
+        {lang && <PhotoCredit credit={credit} source={source} lang={lang} />}
+      </>
+    )}
+  </Cap>
+</Tag>
