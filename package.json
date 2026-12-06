@@ -19,6 +19,7 @@
     "astro": "^6.4.5"
   },
   "devDependencies": {
+    "pagefind": "1.6.0",
     "wrangler": "^4.99.0"
   }
 }

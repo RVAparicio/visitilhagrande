@@ -1,0 +1,26 @@
+---
+// Card de «Seguir leyendo» dentro del cuerpo de una entrada (pasada 14):
+// rótulo chico + una postal (foto 3:2 + tipo + nombre, un solo enlace, sin
+// sombra; hover: color y el zoom suave de la foto, nunca subrayado). Solo
+// ≥1200, flotando a la derecha del texto (tpl-post.css); por debajo de 1200
+// no se muestra y el mismo enlace está en el bloque de relacionadas del final.
+import Postal from './Postal.astro';
+import { frameOf } from '../lib/postales';
+import { t } from '../i18n/ui';
+import type { Post } from '../lib/content';
+import type { Lang } from '../i18n/config';
+
+interface Props {
+  post: Post;
+  reason: 'enlace' | 'tipo';
+  lang: Lang;
+}
+const { post, reason, lang } = Astro.props;
+const hero = post.data.hero!;
+---
+<aside class="read-card" data-pagefind-ignore data-read-card data-reason={reason} aria-label={t(lang, 'related_title')}>
+  <p class="read-card__label">{t(lang, 'related_title')}</p>
+  <ul class="read-card__list" role="list">
+    <Postal post={post} photo={{ src: hero, alt: post.data.heroAlt ?? '', frame: frameOf(hero) }} variant="wide" />
+  </ul>
+</aside>

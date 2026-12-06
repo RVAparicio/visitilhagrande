@@ -1024,6 +1024,142 @@ html.menu-open { overflow: hidden; }
   @keyframes caps-out { to { opacity: 0; } }
 }
 
+/* --- Buscador del menú (MenuSearch.astro, pasada 17 · variante A) ---
+   Solo con JS (.has-srch la pone el script): el campo va arriba del menú, a
+   lo ancho del área de navegación; los resultados ocupan el lugar de la lista
+   (.is-results oculta la navegación) y sin resultados queda el aviso con los
+   tres capítulos debajo (.is-empty oculta las guías y los extra). Campo
+   grande en la tipografía de títulos (≥ 28 px: iOS no hace zoom); sin caja,
+   sombra ni blur; el hover de los resultados solo cambia color y muestra la
+   flecha; el foco es el anillo de siempre. */
+.msrch:not([hidden]) { display: contents; }
+.site-menu__body.has-srch { grid-template-areas: 'srch srch' 'nav nav' 'langs copy'; grid-template-rows: auto 1fr auto; }
+.site-menu__body.has-srch.is-empty { grid-template-areas: 'srch srch' 'empty empty' 'nav nav' 'langs copy'; grid-template-rows: auto auto 1fr auto; }
+.site-menu__body.has-srch .srch { grid-area: srch; }
+.site-menu__body.has-srch .srch-res { grid-area: nav; align-self: start; margin-bottom: var(--space-9); }
+.site-menu__body.has-srch .srch-empty { grid-area: empty; }
+.site-menu__body.is-results .site-menu__nav { display: none; }
+.site-menu__body.is-empty :is(.site-menu__groups, .site-menu__extra) { display: none; }
+@media (max-width: 559.98px) {
+  .site-menu__body.has-srch { grid-template-areas: 'langs' 'srch' 'nav' 'copy'; grid-template-rows: auto auto 1fr auto; }
+  .site-menu__body.has-srch.is-empty { grid-template-areas: 'langs' 'srch' 'empty' 'nav' 'copy'; grid-template-rows: auto auto auto 1fr auto; }
+  .site-menu__body.has-srch .srch-res { margin-bottom: 0; }
+}
+@media (min-width: 1024px) {
+  .site-menu__body.has-srch { grid-template-rows: auto auto auto; align-content: start; row-gap: var(--space-9); }
+  .site-menu__body.has-srch.is-empty { grid-template-rows: auto auto auto auto; row-gap: var(--space-7); }
+}
+.srch { max-width: 52rem; margin: 0; }
+.srch__label {
+  display: block;
+  margin: 0 0 var(--space-2);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8fb1bb;
+}
+/* foco: SOLO la línea de base, de gris fino (1 px) a sol (2 px); el píxel que
+   falta se reserva con padding para que el contenido no salte. Sin recuadro. */
+.srch__row { display: flex; align-items: center; gap: 0.6rem; padding-bottom: 1px; border-bottom: 1px solid rgba(255, 255, 255, 0.34); transition: border-color 160ms var(--ease-ui); }
+.srch__row:focus-within { padding-bottom: 0; border-bottom: 2px solid var(--sun); }
+.srch__icon { flex: none; width: clamp(1.5rem, 1.1rem + 1.2vw, 2.25rem); height: auto; color: var(--on-deep); }
+.srch__input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.35rem 0 0.5rem;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: #fff;
+  font-family: var(--font-head);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: clamp(1.75rem, 1.2rem + 2.4vw, 3.25rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  appearance: none;
+}
+/* angosto: el placeholder entra entero (≥ 21 px, nunca menos de 16) */
+@media (max-width: 559.98px) {
+  .srch__input { font-size: max(1rem, min(1.75rem, 6vw)); }
+}
+.srch__input::placeholder { color: color-mix(in srgb, var(--on-deep) 62%, transparent); opacity: 1; }
+.srch__input:focus { outline: none; }
+
+.srch__input::-webkit-search-cancel-button,
+.srch__input::-webkit-search-decoration { -webkit-appearance: none; display: none; }
+.srch__note { margin: var(--space-2) 0 0; font-size: 0.8125rem; color: #8fb1bb; }
+.srch__note--error { font-size: 0.9375rem; color: #fff; }
+.srch-res { display: grid; gap: var(--space-8) var(--space-10); max-width: 76rem; }
+@media (min-width: 900px) { .srch-res { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.srch-res ol { margin: 0; padding: 0; list-style: none; }
+.srch-group__title {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8fb1bb;
+}
+.srch-group__title span { margin-left: 0.4em; font-weight: 400; }
+.srch-hit {
+  display: grid;
+  gap: 4px;
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--menu-rule);
+  color: #fff;
+  text-decoration: none;
+}
+.srch-hit:hover { color: #fff; text-decoration: none; }
+.srch-hit:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; border-radius: 4px; text-decoration: none; }
+.srch-hit__kind { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--sun); }
+.srch-hit__title {
+  font-family: var(--font-head);
+  font-size: clamp(1.25rem, 1.05rem + 0.6vw, 1.5rem);
+  font-weight: 520;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: #fff;
+  transition: color 160ms var(--ease-ui);
+}
+.srch-hit__arrow { display: inline-block; width: 0; overflow: visible; white-space: nowrap; color: var(--sun); opacity: 0; transform: translateX(-4px); transition: opacity 160ms, transform 160ms; }
+.srch-hit:hover .srch-hit__title { color: var(--sun); }
+.srch-hit:is(:hover, :focus-visible) .srch-hit__arrow { opacity: 1; transform: none; }
+.srch-hit__ex { font-size: 0.9375rem; line-height: 1.5; color: var(--on-deep); }
+.srch-hit__ex mark { padding: 0 0.15em; border-radius: 3px; background: rgba(255, 201, 74, 0.26); color: #fff; }
+.srch-more {
+  display: inline-flex;
+  gap: 0.3em;
+  min-height: 44px;
+  align-items: center;
+  margin-top: var(--space-2);
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--sun);
+  cursor: pointer;
+  transition: color 160ms var(--ease-ui);
+}
+.srch-more:hover { color: #fff; }
+.srch-more:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; border-radius: 4px; }
+.srch-empty { max-width: 52rem; color: var(--on-deep); }
+.site-menu .srch-empty__title {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-head);
+  font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  font-weight: 500;
+  line-height: 1.2;
+  color: #fff;
+}
+.srch-empty p { margin: 0; font-size: 1rem; }
+
 /* ===========================================================
    6. Footer: banda profunda, borde recto, tres momentos del viaje y firma
    =========================================================== */
@@ -1409,30 +1545,72 @@ html.menu-open { overflow: hidden; }
   .post-flow__side .postal--wide .postal__media { aspect-ratio: 3 / 2; }
 }
 
-/* «Lugares de la isla» al final de las guías pilar: grilla de hasta 4
-   (1 · 2 desde 480 · 4 desde 1200), todas en 3:2; a 1216 desde 1200 */
+/* «Lugares de la isla» al final de las guías pilar (PlacesText): a 1216 desde 1200 */
 @media (min-width: 1200px) {
   .reading-shell > .guide-places,
   .reading-shell.guide-places > * { max-width: none; }
-  .postales--grid .postales__list { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 24px; }
+}
+
+/* «Lugares de la isla», SOLO TEXTO (PlacesText.astro, pasada 12): rótulo de
+   tipo chico + nombre en la tipografía de títulos, sin fotos ni tarjetas.
+   1 columna (filete entre filas) · 2×2 desde 600 · fila de 4 desde 900 con
+   filetes verticales finos. Hover: solo color (el subrayado nunca aparece). */
+.places-text { margin: var(--space-10) 0 0; padding-top: var(--space-6); border-top: 1px solid var(--line); }
+.places-text__list { display: grid; grid-template-columns: minmax(0, 1fr); margin: 0; padding: 0; list-style: none; }
+.places-text__item { min-width: 0; border-top: 1px solid var(--line); }
+.places-text__item:first-child { border-top: 0; }
+.places-text__link {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-4) 0;
+  color: var(--heading);
+  text-decoration: none;
+}
+.places-text__link:hover { color: var(--kind); text-decoration: none; }
+.places-text__link:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; border-radius: 2px; }
+.places-text__tag { margin: 0; }
+.places-text__name {
+  font-family: var(--font-head);
+  font-size: 1.25rem;
+  font-weight: 540;
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+  text-wrap: pretty;
+  transition: color 200ms var(--ease-ui);
+}
+@media (min-width: 600px) {
+  .places-text__list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); }
+  .places-text__item:nth-child(2) { border-top: 0; }
+}
+@media (min-width: 900px) {
+  .places-text__list { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 0; }
+  .places-text__item { border-top: 0; border-left: 1px solid var(--line); padding: 0 var(--space-5); }
+  .places-text__item:first-child { border-left: 0; padding-left: 0; }
+  .places-text__link { padding: var(--space-2) 0; }
+}
+@media (min-width: 1200px) {
+  .reading-shell > .guide-places .places-text,
+  .reading-shell.guide-places > .places-text { max-width: none; }
 }
 
 /* ===========================================================
    7c. Fotos de SECCIÓN de las guías pilar (SectionFigure.astro)
-   Cada figura va en el cuerpo, justo después de su H2.
-   <1200: en línea, a la medida del texto (672), 3:2 (16:9 <480), radio 16.
+   Cada figura va en el cuerpo, justo después de su título (H2 o H3).
+   <1200: en línea, 16:9 hasta 640 de ancho (las verticales marcadas inline
+   4:5, compactas: 280 en celular, 320 en tablet), radio 16.
    ≥1200: en la columna de margen (320), con el borde superior a la altura
-   de su H2. Técnica, sin JS: el H2 que tiene foto pasa a ser un float
+   de su título. Técnica, sin JS: el H2 o H3 que tiene foto pasa a ser un float
    izquierdo a todo el ancho y la figura un float derecho sacado al margen
    (margen negativo = 64 + 320): un float puede subir hasta el borde superior
-   del float anterior, así la figura arranca a la par del H2. Lo que sigue
+   del float anterior, así la figura arranca a la par del título. Lo que sigue
    limpia el float izquierdo (clear: left), así el texto corre igual que
    antes; la figura limpia los floats derechos (clear: right): se apila
    debajo de la foto anterior o de la apertura y nunca se pisan.
-   Los floats no colapsan márgenes: los 72 de aire sobre el H2 pasan al
-   margen inferior del bloque previo (el texto queda idéntico) y la figura
-   arranca sin margen: a la par del H2 o, si la empuja la anterior, 32 px
-   debajo de ella.
+   Los floats no colapsan márgenes: el aire sobre el título (72 sobre un H2,
+   32 sobre un H3) pasa al margen inferior del bloque previo (el texto queda
+   idéntico) y la figura arranca sin margen: a la par del título o, si la
+   empuja la anterior, 32 px debajo de ella.
    =========================================================== */
 .sec-photo { margin: var(--space-2) 0 var(--space-7); max-width: var(--measure); }
 /* <1200: horizontales 16:9 hasta 640 de ancho (máx. 360 de alto), alineadas
@@ -1451,12 +1629,46 @@ html.menu-open { overflow: hidden; }
 .sec-photo .postal__link .sec-photo__text { color: var(--heading); }
 .sec-photo:not(.sec-photo--link) .card__visor { display: none; }
 
-/* Atribución (PhotoCredit.astro): 12/1,45, tono apagado, una o dos líneas.
-   Autor y fuente cortan donde haga falta (texto al 200 %, columnas de 320);
-   solo el nombre corto de la licencia no se parte. Los enlaces se distinguen
-   con un subrayado fino PERMANENTE (no aparece ni cambia en hover: el hover
-   cambia el color) y foco de 3 px. Queda por encima del enlace estirado de
-   una postal con entrada. */
+/* --- 7d. Notas al margen (pasada 12; activable por guía con marginNotes en
+   src/data/secciones/<guía>.ts, hoy solo «Cómo pagar»): desde 1200 y SOLO
+   en pantalla, los recuadros breves del cuerpo (blockquote con emoji, de
+   rehype-blog) salen a la columna de margen (320) con la misma técnica que
+   las fotos de sección: float derecho con margen negativo, a la altura en
+   que están en el texto, clear: right para apilarse debajo de una foto o de
+   otra nota y nunca pisarse. Mismo contenido y mismo orden del DOM; por
+   debajo de 1200 y al imprimir quedan como siempre.
+   · caja: el recuadro de siempre, compacto (texto 15/1,5, relleno 16).
+   · filete: más liviano, sin fondo: filete de 2 px a la izquierda, texto 15. --- */
+@media screen and (min-width: 1200px) {
+  .reading-shell .reading-main--notas > blockquote.callout--emoji:not(.callout--long) {
+    float: right;
+    clear: right;
+    width: 20rem;
+    max-width: none;
+    margin: 0 calc(-1 * (var(--space-10) + 20rem)) var(--space-7) 0;
+    padding: var(--space-4);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+  .reading-main--notas > blockquote.callout--emoji:not(.callout--long) p { font-size: inherit; line-height: inherit; margin-bottom: var(--space-2); }
+  .reading-main--notas > blockquote.callout--emoji:not(.callout--long) > :last-child { margin-bottom: 0; }
+  .reading-shell .reading-main--notas-filete > blockquote.callout--emoji:not(.callout--long) {
+    padding: 0 0 0 var(--space-4);
+    border-left: 2px solid var(--kind);
+    border-radius: 0;
+    background: none;
+  }
+}
+
+/* Atribución en el pie (PhotoCredit.astro): 12/1,45, tono apagado, una o dos
+   líneas, TEXTO PLANO (sin enlaces desde la pasada 11). Autor y fuente cortan
+   donde haga falta (texto al 200 %, columnas de 320); solo el nombre corto de
+   la licencia no se parte. Queda por encima del enlace estirado de una postal
+   con entrada.
+   «Créditos de las fotos» (PhotoCredits.astro), al final de la guía: 13/1,5,
+   tono apagado, a lo ancho de la columna de lectura, sin caja ni sombra. Sus
+   enlaces se distinguen con un subrayado fino PERMANENTE (no aparece ni cambia
+   en hover: el hover cambia el color) y foco de 3 px. */
 .photo-credit {
   position: relative;
   z-index: 3;
@@ -1468,8 +1680,45 @@ html.menu-open { overflow: hidden; }
   overflow-wrap: anywhere;
 }
 .photo-credit__lic { white-space: nowrap; }
-.prose .photo-credit a.photo-credit__link,
-.photo-credit a.photo-credit__link {
+/* Pasada 15: plegada (<details> cerrado), un renglón de 12 px; abierta, 12/1,45
+   en una columna y en dos desde 900. Sin filete ni caja; 24 px de aire arriba. */
+.photo-credits {
+  margin: var(--space-6) 0 0;
+  font-size: 0.75rem;
+  line-height: 1.45;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.prose .photo-credits__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--muted);
+  cursor: pointer;
+  list-style: none;
+  border-radius: 2px;
+  transition: color 160ms var(--ease-ui);
+}
+.photo-credits__title::-webkit-details-marker { display: none; }
+.photo-credits__title::before { content: '+'; display: inline-block; width: 0.8em; text-align: center; }
+.photo-credits__fold[open] > .photo-credits__title::before { content: '−'; }
+.prose .photo-credits__title:hover { color: var(--heading); }
+.photo-credits__title:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+.prose .photo-credits__list { margin: var(--space-2) 0 0; padding: 0; list-style: none; }
+.prose .photo-credits__list li { margin: 0 0 2px; break-inside: avoid; }
+@media (min-width: 900px) {
+  .prose .photo-credits__list { columns: 2; column-gap: var(--space-7); }
+}
+.photo-credits__cap { color: var(--muted); }
+/* el aire de arriba va en el contenedor: .prose > :first-child anula el margen de la lista */
+.guide-credits { margin-top: var(--space-6); }
+.photo-credits__lic { white-space: nowrap; }
+.prose .photo-credits a.photo-credit__link,
+.photo-credits a.photo-credit__link {
   color: var(--muted);
   text-decoration: underline;
   text-decoration-color: color-mix(in srgb, var(--muted) 45%, transparent);
@@ -1478,15 +1727,16 @@ html.menu-open { overflow: hidden; }
   border-radius: 2px;
   transition: color 160ms var(--ease-ui);
 }
-.prose .photo-credit a.photo-credit__link:hover,
-.photo-credit a.photo-credit__link:hover { color: var(--heading); background: none; }
-.photo-credit a.photo-credit__link:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+.prose .photo-credits a.photo-credit__link:hover,
+.photo-credits a.photo-credit__link:hover { color: var(--heading); background: none; }
+.photo-credits a.photo-credit__link:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
 
 @media (min-width: 1200px) {
-  .prose > h2:has(+ .sec-photo) { float: left; width: 100%; }
-  .guide .reading-main > h2:has(+ .sec-photo) { margin-top: 0; }
+  .prose > :is(h2, h3):has(+ .sec-photo) { float: left; width: 100%; }
+  .guide .reading-main > :is(h2, h3):has(+ .sec-photo) { margin-top: 0; }
   .prose > :has(+ h2 + .sec-photo) { margin-bottom: 72px; }
-  .prose > h2 + .sec-photo + * { clear: left; }
+  .prose > :has(+ h3 + .sec-photo) { margin-bottom: 32px; }
+  .prose > :is(h2, h3) + .sec-photo + * { clear: left; }
   .reading-shell .prose > figure.sec-photo {
     float: right;
     clear: right;
@@ -1903,6 +2153,65 @@ html.menu-open { overflow: hidden; }
   }
 }
 
+/* --- Tablas en celular, SIN scroll de costado (pasada 12) ---
+   rehype-blog.mjs cuenta las columnas: .table-wrap--cols-N y, desde 4,
+   .table-wrap--stack; cada td trae data-label (el th de su columna) y la
+   tabla sus role (table/row/cell…), así sigue leyéndose como tabla.
+   · Por debajo de 640, 2–3 columnas: tabla compacta que parte el texto en
+     líneas (sin ancho mínimo, relleno y letra más chicos, encabezado que
+     parte), sin columna fija ni sombra.
+   · Por debajo de 640, 4+ columnas: cada fila es un bloque apilado: la 1.ª
+     celda como título de la fila y las demás como pares «RÓTULO · valor»
+     (rótulo chico, mayúsculas, apagado, como los encabezados). Filete fino
+     entre filas; sin tarjetas, sombras ni sticky. Desde 640, como siempre. */
+@media (max-width: 639.98px) {
+  .table-wrap:is(.table-wrap--cols-1, .table-wrap--cols-2, .table-wrap--cols-3, .table-wrap--stack) { overflow-x: visible; background: #fff; }
+  .table-wrap:is(.table-wrap--cols-1, .table-wrap--cols-2, .table-wrap--cols-3) table { font-size: 0.875rem; }
+  .table-wrap:is(.table-wrap--cols-1, .table-wrap--cols-2, .table-wrap--cols-3) :is(th, td) {
+    min-width: 0;
+    padding: 0.6rem 0.65rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+  .table-wrap:is(.table-wrap--cols-1, .table-wrap--cols-2, .table-wrap--cols-3, .table-wrap--stack) :is(th, td):first-child {
+    position: static;
+    width: auto;
+    box-shadow: none;
+  }
+  .table-wrap--stack table,
+  .table-wrap--stack tbody,
+  .table-wrap--stack tr,
+  .table-wrap--stack td { display: block; width: auto; }
+  .table-wrap--stack thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .table-wrap--stack tr { padding: var(--space-4) var(--space-4) var(--space-3); border-bottom: 1px solid var(--line); }
+  .table-wrap--stack tr:last-child { border-bottom: 0; }
+  .prose .table-wrap--stack td { min-width: 0; padding: 0; border-bottom: 0; overflow-wrap: anywhere; }
+  .prose .table-wrap--stack td:first-child { margin-bottom: var(--space-2); font-size: 1rem; }
+  /* «RÓTULO valor» en línea: el rótulo (inline-block) va primero y el valor
+     sigue al lado y parte donde haga falta, mezcle texto, negritas o enlaces */
+  .prose .table-wrap--stack td:not(:first-child) { padding: 0.15rem 0; }
+  .table-wrap--stack td:not(:first-child)::before {
+    content: attr(data-label);
+    display: inline-block;
+    margin-right: 0.5rem;
+    color: var(--muted);
+    font-size: var(--fs-label);
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .table-wrap--stack td:not(:first-child):empty { display: none; }
+}
+
 /* --- Avisos (blockquote del Markdown; rehype-blog.mjs pone las clases) ---
    blockquote genérico: filete lateral 3 px, tinte mínimo, sin icono.
    .callout--emoji (aviso informativo breve): tinte del tipo, padding 20.
@@ -2240,8 +2549,8 @@ html.js-motion :is(.prose, .ficha, table, .callout--local, form) [data-in]:not(.
   .guide-flow, .post-flow { display: block !important; }
   .post-flow__side { display: none !important; }
   .prose > h2, .prose > h3 { float: none !important; width: auto !important; break-after: avoid; page-break-after: avoid; }
-  .prose > :has(+ h2 + .sec-photo) { margin-bottom: 18px !important; }
-  .prose > h2 + .sec-photo + * { clear: none !important; }
+  .prose > :has(+ :is(h2, h3) + .sec-photo) { margin-bottom: 18px !important; }
+  .prose > :is(h2, h3) + .sec-photo + * { clear: none !important; }
   figure, .postal, .sec-photo, .table-wrap, blockquote, .callout--local { break-inside: avoid; page-break-inside: avoid; }
   .guide-flow__main > .postal--open,
   .reading-shell .prose > figure.sec-photo {

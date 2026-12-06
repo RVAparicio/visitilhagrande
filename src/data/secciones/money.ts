@@ -1,10 +1,16 @@
-// H2 3, 4 y 6 sin foto (3: el tema cambia según el idioma; 4: la calle pasó a la apertura; 6: la del muelle no explicaba la tasa).
-// H2 3 sin foto a propósito: el tema cambia según el idioma (es: Argentina/Pix; en/fr: cobro en reales vs. conversión
-// dinámica; pt: resolver el dinero antes de la barca).
+// Fotos por sección de «Cómo pagar» (9 H2). Fotos reales: H2 1 (billete) y H2 2 (puesto con Pix); apertura: calle
+// comercial de Vila do Abraão. Pasada 12 (Sebastián): sin imágenes generadas con IA; el margen lo ocupan los
+// recuadros del texto como NOTAS AL MARGEN (marginNotes, abajo; GuideArticle + global.css §7d).
 import type { SectionPhoto } from '../../lib/section-photos';
 import nota20 from '../../assets/secciones/money/nota-20-reais.jpg';
 import aceitoPix from '../../assets/secciones/money/placa-aceito-pix-vicosa.jpg';
 import ruaComercial from '../../assets/secciones/money/rua-comercial-vila-do-abraao-ilha-grande.jpg';
+// Imágenes ILUSTRATIVAS generadas con IA (ai: true): no son un lugar ni un
+// negocio real; van sin pie visible (solo alt).
+
+// Recuadros (blockquote con emoji) del cuerpo como notas al margen ≥1200: 'caja' (el recuadro de siempre,
+// compacto) o 'filete' (solo un filete a la izquierda). Activable por guía; hoy solo en esta.
+export const marginNotes = 'caja';
 
 export default [
   {

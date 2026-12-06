@@ -6,7 +6,7 @@
 // Migas, cabecera, herramienta, índice, cuerpo (672) y piezas anchas (832)
 // arrancan en ese borde. Pilares: foto de apertura y fotos POR SECCIÓN en el
 // margen (src/lib/section-photos.ts, SectionBody.astro) y «Lugares de la isla»
-// al final (Postales.astro). Hubs: tarjetas y consulta en 1216.
+// al final (PlacesText.astro, solo texto desde la pasada 12). Hubs: tarjetas y consulta en 1216.
 // Playas y Senderos son además hubs: dentro de su .mdx usan <PostCards …/> y
 // acá se emite su ItemList. About es una variante (article--about).
 // title, description, H1 y URL salen del frontmatter, igual que antes.
@@ -25,13 +25,14 @@ import BeachesMap from './BeachesMap.astro';
 import BeachesDirectory from './BeachesDirectory.astro';
 import ContactForm from './ContactForm.astro';
 import Portrait from './Portrait.astro';
-import Postales from './Postales.astro';
+import PlacesText from './PlacesText.astro';
 import Postal from './Postal.astro';
 import PlacePhoto from './PlacePhoto.astro';
 import { entryPath, findPost, getAlternates, type Guide, type Hub, type Post } from '../lib/content';
 import { openerFor, placeOfPhoto, placesFor } from '../lib/postales';
-import { openerPhotoFor, sectionPhotosFor } from '../lib/section-photos';
+import { marginNotesFor, openerPhotoFor, sectionPhotosFor } from '../lib/section-photos';
 import SectionBody from './SectionBody.astro';
+import PhotoCredits from './PhotoCredits.astro';
 import { breadcrumbSchema, itemListSchema } from '../lib/schema';
 import { localizedPath } from '../i18n/config';
 import { guideLabel } from '../i18n/routes';
@@ -198,6 +199,8 @@ const isPillar = !isHub && !isAbout;
 const ownOpener = isPillar ? openerPhotoFor(key) : undefined;
 const opener = isPillar && !ownOpener ? openerFor(key, posts, data.lang) : undefined;
 const secPhotos = isPillar ? sectionPhotosFor(key) : [];
+// recuadros del cuerpo como notas al margen ≥1200 (activable por guía; global.css §7d)
+const marginNotes = isPillar ? marginNotesFor(key) : undefined;
 const shown = [opener?.post.data.translationKey, ...secPhotos.flatMap((p) => [p.post, placeOfPhoto(p.src)]), ownOpener && placeOfPhoto(ownOpener.src)].filter((k): k is string => !!k);
 const postales = isPillar ? placesFor(key, posts, data.lang, shown).slice(0, 4) : [];
 
@@ -205,6 +208,23 @@ const postales = isPillar ? placesFor(key, posts, data.lang, shown).slice(0, 4) 
 // en los 4 idiomas. Se marca por CSS (último H2 del cuerpo y lo que le sigue),
 // sin mover párrafos ni tocar el .mdx; solo si el último H2 es de verdad esa red.
 const h2s = headings.filter((h) => h.depth === 2);
+
+// «Créditos de las fotos» (PhotoCredits.astro): la apertura propia y las fotos
+// de sección de terceros que se publican en este idioma, en el orden en que
+// aparecen (posición de su título entre los H2/H3 del cuerpo).
+const headingPos = (p: { h2?: number; h3?: number }) => {
+  const depth = p.h3 ? 3 : 2;
+  const n = (p.h3 ?? p.h2 ?? 0) - 1;
+  const h = headings.filter((x) => x.depth === depth)[n];
+  return h ? headings.indexOf(h) : 1e6;
+};
+const creditItems = [
+  ...(ownOpener ? [{ ...ownOpener, pos: -1 }] : []),
+  ...secPhotos.filter((p) => !p.ai && (!p.only || p.only.includes(data.lang))).map((p) => ({ ...p, pos: headingPos(p) })),
+]
+  .filter((p) => p.credit || p.source)
+  .sort((a, b) => a.pos - b.pos)
+  .map((p) => ({ caption: frNbsp(p.caption?.[data.lang] ?? p.caption?.en ?? '', data.lang), credit: p.credit, source: p.source }));
 const trailsNetTail = key === 'trails' && /T1\s*[–-]\s*T16/.test(h2s.at(-1)?.text ?? '');
 ---
 <BaseLayout
@@ -219,6 +239,9 @@ const trailsNetTail = key === 'trails' && /T1\s*[–-]\s*T16/.test(h2s.at(-1)?.t
   <article
     class:list={['guide', isHub ? `guide--hub guide--${key}` : isAbout ? 'article--about' : 'guide--pillar']}
     data-kind={hubKind}
+    data-pagefind-body={isAbout ? undefined : ''}
+    data-pagefind-filter={isAbout ? undefined : 'group:guias'}
+    data-pagefind-meta={isAbout ? undefined : `kind:${t(data.lang, 'search_kind_guide')}`}
   >
     <div class="read-progress" aria-hidden="true"></div>
 
@@ -234,7 +257,7 @@ const trailsNetTail = key === 'trails' && /T1\s*[–-]\s*T16/.test(h2s.at(-1)?.t
             <h1 class="title-post">{frNbsp(data.title, data.lang)}</h1>
             <Byline lang={data.lang} author={data.author} updated={data.updatedDate} />
           </div>
-          <figure class="guide-open__media shell-side">
+          <figure class="guide-open__media shell-side" data-pagefind-ignore>
             <PlacePhoto
               src={hubHero.src}
               alt={hubHero.alt}
@@ -306,10 +329,10 @@ const trailsNetTail = key === 'trails' && /T1\s*[–-]\s*T16/.test(h2s.at(-1)?.t
           </header>
           {tool === 'route' && (
             /* RouteMap va INTACTO: solo se alinea este contenedor externo */
-            <div class="guide-tool"><RouteMap lang={data.lang} /></div>
+            <div class="guide-tool" data-pagefind-ignore><RouteMap lang={data.lang} /></div>
           )}
           <Toc lang={data.lang} headings={headings} />
-          <div class="reading-main prose read-scope">
+          <div class:list={['reading-main prose read-scope', marginNotes && `reading-main--notas reading-main--notas-${marginNotes}`]}>
             <SectionBody photos={secPhotos} lang={data.lang} posts={posts} guide={key}>
               <Content components={{ PostCards }} />
             </SectionBody>
@@ -318,7 +341,7 @@ const trailsNetTail = key === 'trails' && /T1\s*[–-]\s*T16/.test(h2s.at(-1)?.t
       </div>
       {postales.length > 0 && (
         <div class="reading-shell guide-places">
-          <Postales posts={postales} title={t(data.lang, 'postcards_title')} id="postales-title" grid />
+          <PlacesText posts={postales} title={t(data.lang, 'postcards_title')} id="postales-title" />
         </div>
       )}
       </>
@@ -327,7 +350,7 @@ const trailsNetTail = key === 'trails' && /T1\s*[–-]\s*T16/.test(h2s.at(-1)?.t
          herramienta y cuerpo en sus marcos */
       <>
       {tool === 'island' && (
-        <div class="reading-shell guide-tool">
+        <div class="reading-shell guide-tool" data-pagefind-ignore>
           <IslandMap lang={data.lang} variant="tool" />
         </div>
       )}
@@ -356,5 +379,7 @@ const trailsNetTail = key === 'trails' && /T1\s*[–-]\s*T16/.test(h2s.at(-1)?.t
       <AuthorBox lang={data.lang} author={data.author} compact={isAbout} />
       <Faq lang={data.lang} items={data.faq} />
     </div>
+    {/* «Créditos de las fotos»: fuera del cuerpo de Ricardo (no es .reading-main), al ancho de la columna de lectura */}
+    {creditItems.length > 0 && <div class="prose guide-credits"><PhotoCredits items={creditItems} lang={data.lang} /></div>}
   </div>
 </BaseLayout>

@@ -14,7 +14,7 @@ interface Props {
 }
 const { lang, author, updated } = Astro.props;
 ---
-<div class="byline">
+<div class="byline" data-pagefind-ignore>
   <Image class="byline__avatar" src={avatar} alt="" width={80} height={80} loading="eager" />
   <p>
     <a class="byline__name" href={localizedPath(lang, routes.about[lang])}>{author}</a>

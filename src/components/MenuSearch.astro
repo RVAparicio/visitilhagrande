@@ -1,0 +1,230 @@
+---
+// Buscador dentro del Menú (pasada 17, variante A elegida por Sebastián).
+// Arriba del menú a pantalla completa: un campo grande; al escribir, los
+// resultados (Guías / Entradas, con tipo, título y extracto con la palabra
+// resaltada) reemplazan la lista del menú; sin resultados, el aviso y debajo
+// los tres capítulos. Al borrar el campo vuelve el menú normal.
+// Motor: Pagefind (índice estático por idioma, src/lib/pagefind-integration.mjs),
+// cargado en diferido recién al enfocar el campo por primera vez. Sin JS, o si
+// el motor no carga, el campo no se muestra y el menú queda como siempre
+// (en `astro dev` sin índice, un aviso discreto).
+// Estilos: global.css §5 (Buscador del menú).
+import { t } from '../i18n/ui';
+import type { Lang } from '../i18n/config';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const strings = {
+  guides: t(lang, 'search_guides'),
+  entries: t(lang, 'search_entries'),
+  more: t(lang, 'search_more'),
+  none: t(lang, 'search_none'),
+  one: t(lang, 'search_count_one'),
+  many: t(lang, 'search_count'),
+  dev: t(lang, 'search_dev_missing'),
+  error: t(lang, 'search_error'),
+};
+---
+<div class="msrch" data-msrch data-strings={JSON.stringify(strings)} data-dev={import.meta.env.DEV ? '' : undefined} hidden>
+  <form class="srch" role="search" action="#" data-msrch-form>
+    <label class="srch__label" for="msrch-q">{t(lang, 'search_label')}</label>
+    <div class="srch__row">
+      <svg class="srch__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+      <input id="msrch-q" class="srch__input" type="search" name="q" autocomplete="off" enterkeyhint="search" spellcheck="false" placeholder={t(lang, 'search_placeholder')} />
+    </div>
+    <p class="srch__note" data-msrch-note hidden></p>
+    <p class="srch__note srch__note--error" data-msrch-error hidden></p>
+  </form>
+  <p class="visually-hidden" aria-live="polite" data-msrch-live></p>
+  <div class="srch-res" data-msrch-res hidden></div>
+  <div class="srch-empty" data-msrch-empty hidden>
+    <p class="srch-empty__title" data-msrch-empty-title></p>
+    <p>{t(lang, 'search_none_help')}</p>
+  </div>
+</div>
+
+<script>
+  type Hit = { url: string; title: string; kind: string; excerpt: string };
+  type Result = { data: () => Promise<any> };
+  type PF = {
+    options: (o: object) => Promise<void>;
+    init: () => Promise<void>;
+    search: (q: string, o?: object) => Promise<{ results: Result[] } | null>;
+  };
+  const box = document.querySelector<HTMLElement>('[data-msrch]');
+  const body = box?.closest<HTMLElement>('.site-menu__body');
+  const dlg = box?.closest<HTMLDialogElement>('dialog');
+  if (box && body && dlg) {
+    const S = JSON.parse(box.dataset.strings || '{}');
+    const input = box.querySelector<HTMLInputElement>('.srch__input')!;
+    const form = box.querySelector<HTMLFormElement>('[data-msrch-form]')!;
+    const res = box.querySelector<HTMLElement>('[data-msrch-res]')!;
+    const empty = box.querySelector<HTMLElement>('[data-msrch-empty]')!;
+    const emptyTitle = box.querySelector<HTMLElement>('[data-msrch-empty-title]')!;
+    const live = box.querySelector<HTMLElement>('[data-msrch-live]')!;
+    const note = box.querySelector<HTMLElement>('[data-msrch-note]')!;
+    const error = box.querySelector<HTMLElement>('[data-msrch-error]')!;
+    const PER_GROUP = 5;
+    let loading: Promise<PF | null> | null = null;
+    // cada cambio del campo invalida lo que esté en curso (respuestas viejas se descartan)
+    let token = 0;
+    let timer = 0;
+
+    box.hidden = false;
+    body.classList.add('has-srch');
+
+    const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+    const fill = (tpl: string, v: Record<string, string | number>) => tpl.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''));
+
+    const engine = () => {
+      loading ??= (async () => {
+        try {
+          const url = '/pagefind/pagefind.js';
+          const mod = (await import(/* @vite-ignore */ url)) as PF;
+          await mod.options({ excerptLength: 26 });
+          await mod.init();
+          return mod;
+        } catch {
+          if (box.dataset.dev !== undefined) {
+            note.textContent = S.dev;
+            note.hidden = false;
+          } else {
+            box.hidden = true;
+            body.classList.remove('has-srch', 'is-results', 'is-empty');
+          }
+          return null;
+        }
+      })();
+      return loading;
+    };
+
+    // vuelve al menú normal (sin resultados, sin aviso de error)
+    const clear = () => {
+      res.hidden = true;
+      res.innerHTML = '';
+      empty.hidden = true;
+      error.hidden = true;
+      body.classList.remove('is-results', 'is-empty');
+    };
+    const reset = () => {
+      token++;
+      window.clearTimeout(timer);
+      clear();
+      live.textContent = '';
+    };
+    // la búsqueda falló (red cortada, índice que no responde): se limpian los
+    // resultados viejos y queda un aviso corto; al volver a escribir se reintenta
+    const fail = () => {
+      clear();
+      error.textContent = S.error;
+      error.hidden = false;
+      live.textContent = S.error;
+    };
+
+    const hitHtml = (h: Hit) =>
+      `<li><a class="srch-hit" href="${esc(h.url)}"><span class="srch-hit__kind">${esc(h.kind)}</span>` +
+      `<span class="srch-hit__title">${esc(h.title)}&nbsp;<span class="srch-hit__arrow" aria-hidden="true">→</span></span>` +
+      `<span class="srch-hit__ex">${h.excerpt}</span></a></li>`;
+
+    // la puntuación pegada a la palabra queda fuera del resaltado (el texto no cambia)
+    const PUNCT = '.,;:!?)(«»“”…"\'';
+    const tidy = (html: string) =>
+      (html || '').replace(/<mark>([\s\S]*?)<\/mark>/g, (_m, inner: string) => {
+        let a = 0, z = inner.length;
+        while (a < z && PUNCT.includes(inner[a])) a++;
+        while (z > a && PUNCT.includes(inner[z - 1])) z--;
+        return a === z ? inner : inner.slice(0, a) + '<mark>' + inner.slice(a, z) + '</mark>' + inner.slice(z);
+      });
+
+    const toHit = async (r: Result): Promise<Hit> => {
+      const d = await r.data();
+      // el ancla de la sección más cercana, si Pagefind la da (nuestros títulos tienen id)
+      const sub = (d.sub_results || []).find((s: any) => s.url && s.url.includes('#') && s.excerpt);
+      return { url: sub ? sub.url : d.url, title: d.meta?.title || '', kind: d.meta?.kind || '', excerpt: tidy(sub ? sub.excerpt : d.excerpt) };
+    };
+    // los datos de varios resultados: los que fallen sueltos se saltean
+    const hitsOf = async (rs: Result[]) =>
+      (await Promise.allSettled(rs.map(toHit))).filter((x): x is PromiseFulfilledResult<Hit> => x.status === 'fulfilled').map((x) => x.value);
+
+    const group = (title: string, all: Result[], hits: Hit[]) => {
+      const sec = document.createElement('section');
+      sec.className = 'srch-group';
+      sec.innerHTML =
+        `<h2 class="srch-group__title">${esc(title)} <span>${all.length}</span></h2><ol>${hits.map(hitHtml).join('')}</ol>` +
+        (all.length > PER_GROUP ? `<button type="button" class="srch-more">${esc(fill(S.more, { n: all.length }))} <span aria-hidden="true">→</span></button>` : '');
+      const more = sec.querySelector<HTMLButtonElement>('.srch-more');
+      let busy = false;
+      more?.addEventListener('click', async () => {
+        if (busy) return; // un segundo clic mientras baja el resto no lo agrega dos veces
+        busy = true;
+        more.setAttribute('aria-disabled', 'true');
+        const my = token;
+        const rest = await hitsOf(all.slice(PER_GROUP));
+        if (my !== token || !sec.isConnected) return;
+        if (!rest.length) { busy = false; more.removeAttribute('aria-disabled'); return; }
+        const ol = sec.querySelector('ol')!;
+        const before = ol.children.length;
+        ol.insertAdjacentHTML('beforeend', rest.map(hitHtml).join(''));
+        ol.querySelectorAll<HTMLAnchorElement>('a')[before]?.focus();
+        more.remove();
+      });
+      return sec;
+    };
+
+    const run = async (q: string, my: number) => {
+      const ready = await engine();
+      if (!ready || my !== token) return;
+      try {
+        const [g, e] = await Promise.all([
+          ready.search(q, { filters: { group: 'guias' } }),
+          ready.search(q, { filters: { group: 'entradas' } }),
+        ]);
+        if (my !== token || !g || !e) return;
+        const total = g.results.length + e.results.length;
+        if (!total) {
+          clear();
+          emptyTitle.textContent = fill(S.none, { q });
+          empty.hidden = false;
+          body.classList.add('is-empty');
+          live.textContent = emptyTitle.textContent;
+          return;
+        }
+        const [gh, eh] = await Promise.all([hitsOf(g.results.slice(0, PER_GROUP)), hitsOf(e.results.slice(0, PER_GROUP))]);
+        if (my !== token) return;
+        if (!gh.length && !eh.length) { fail(); return; }
+        clear();
+        if (gh.length) res.append(group(S.guides, g.results, gh));
+        if (eh.length) res.append(group(S.entries, e.results, eh));
+        res.hidden = false;
+        body.classList.add('is-results');
+        live.textContent = total === 1 ? S.one : fill(S.many, { n: total });
+      } catch {
+        if (my === token) fail();
+      }
+    };
+
+    input.addEventListener('focus', () => { void engine(); }, { once: true });
+    input.addEventListener('input', () => {
+      const q = input.value.trim();
+      const my = ++token; // lo que estaba en curso ya no pinta
+      window.clearTimeout(timer);
+      if (q.length < 2) { reset(); return; }
+      timer = window.setTimeout(() => { void run(q, my); }, 150);
+    });
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      const q = input.value.trim();
+      if (q.length >= 2) { window.clearTimeout(timer); void run(q, ++token); }
+    });
+    // Esc cierra el menú (no solo borra el campo de búsqueda)
+    input.addEventListener('keydown', (ev) => {
+      if (ev.key !== 'Escape') return;
+      ev.preventDefault();
+      dlg.querySelector<HTMLElement>('[data-menu-close]')?.click();
+    });
+    // al cerrar el menú, el campo y los resultados vuelven a cero
+    dlg.addEventListener('close', () => { input.value = ''; reset(); });
+  }
+</script>

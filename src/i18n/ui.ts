@@ -61,7 +61,20 @@ export type UIKey =
   | 'map_enlarge'
   | 'postcards_title'
   | 'photo_credit'
-  | 'photo_cropped';
+  | 'photo_cropped'
+  | 'photo_credits_title'
+  | 'search_label'
+  | 'search_placeholder'
+  | 'search_guides'
+  | 'search_entries'
+  | 'search_more'
+  | 'search_none'
+  | 'search_none_help'
+  | 'search_count_one'
+  | 'search_count'
+  | 'search_kind_guide'
+  | 'search_dev_missing'
+  | 'search_error';
 
 export const ui: Record<Lang, Record<UIKey, string>> = {
   en: {
@@ -70,6 +83,19 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     postcards_title: "Places on the island",
     photo_credit: "Photo",
     photo_cropped: "cropped",
+    photo_credits_title: "Photo credits",
+    search_label: "Search Visit Ilha Grande",
+    search_placeholder: "Beaches, trails, boats…",
+    search_guides: "Guides",
+    search_entries: "Posts",
+    search_more: "See all {n}",
+    search_none: "No results for “{q}”",
+    search_none_help: "Try another word, or start with one of these sections:",
+    search_count_one: "1 result",
+    search_count: "{n} results",
+    search_kind_guide: "Guide",
+    search_dev_missing: "Search index not available in dev: run astro build once.",
+    search_error: "Search failed. Please try again.",
     journey_before: "Before you go",
     journey_arrive: "When you arrive",
     journey_island: "On the island",
@@ -132,6 +158,19 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     postcards_title: "Lieux de l’île",
     photo_credit: "Photo",
     photo_cropped: "recadrée",
+    photo_credits_title: "Crédits photo",
+    search_label: "Rechercher sur Visit Ilha Grande",
+    search_placeholder: "Plages, sentiers, bateaux…",
+    search_guides: "Guides",
+    search_entries: "Articles",
+    search_more: "Voir les {n}",
+    search_none: "Aucun résultat pour « {q} »",
+    search_none_help: "Essayez un autre mot, ou commencez par l’une de ces rubriques :",
+    search_count_one: "1 résultat",
+    search_count: "{n} résultats",
+    search_kind_guide: "Guide",
+    search_dev_missing: "Index de recherche indisponible en dev : lancez astro build une fois.",
+    search_error: "La recherche a échoué. Réessayez.",
     journey_before: "Avant de partir",
     journey_arrive: "À l’arrivée",
     journey_island: "Sur l’île",
@@ -194,6 +233,19 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     postcards_title: "Lugares da ilha",
     photo_credit: "Foto",
     photo_cropped: "recortada",
+    photo_credits_title: "Créditos das fotos",
+    search_label: "Buscar na Visit Ilha Grande",
+    search_placeholder: "Praias, trilhas, barcos…",
+    search_guides: "Guias",
+    search_entries: "Posts",
+    search_more: "Ver os {n}",
+    search_none: "Nenhum resultado para «{q}»",
+    search_none_help: "Tente outra palavra ou comece por uma destas seções:",
+    search_count_one: "1 resultado",
+    search_count: "{n} resultados",
+    search_kind_guide: "Guia",
+    search_dev_missing: "Índice de busca indisponível em dev: rode astro build uma vez.",
+    search_error: "Não foi possível buscar. Tente de novo.",
     journey_before: "Antes de viajar",
     journey_arrive: "Ao chegar",
     journey_island: "Na ilha",
@@ -256,6 +308,19 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     postcards_title: "Lugares de la isla",
     photo_credit: "Foto",
     photo_cropped: "recortada",
+    photo_credits_title: "Créditos de las fotos",
+    search_label: "Buscar en Visit Ilha Grande",
+    search_placeholder: "Playas, senderos, barcos…",
+    search_guides: "Guías",
+    search_entries: "Entradas",
+    search_more: "Ver los {n}",
+    search_none: "Sin resultados para «{q}»",
+    search_none_help: "Probá con otra palabra o empezá por una de estas secciones:",
+    search_count_one: "1 resultado",
+    search_count: "{n} resultados",
+    search_kind_guide: "Guía",
+    search_dev_missing: "Índice de búsqueda no disponible en dev: corré astro build una vez.",
+    search_error: "No se pudo buscar. Probá de nuevo.",
     journey_before: "Antes de viajar",
     journey_arrive: "Al llegar",
     journey_island: "En la isla",

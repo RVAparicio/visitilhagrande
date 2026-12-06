@@ -24,13 +24,13 @@ const rows = Math.ceil(items.length / 2);
 ---
 {items.length >= 2 && (
   <>
-    <nav class="toc toc--flow" aria-label={title}>
+    <nav class="toc toc--flow" data-pagefind-ignore aria-label={title}>
       <p class="toc__title" aria-hidden="true">{title}</p>
       <ol style={`--toc-rows: ${rows}`}>
         {items.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
       </ol>
     </nav>
-    <details class="toc toc--fold">
+    <details class="toc toc--fold" data-pagefind-ignore>
       <summary>
         <span>{title}</span>
         <span class="toc__count">{items.length}</span>

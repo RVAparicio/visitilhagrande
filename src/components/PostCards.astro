@@ -31,11 +31,11 @@ const list = keys.map((k) => findPost(posts, k, lang)).filter((p) => p !== undef
 ---
 {list.length > 0 && (
   variant === 'small' ? (
-    <div class="card-grid card-grid--in-prose">
+    <div class="card-grid card-grid--in-prose" data-pagefind-ignore>
       {list.map((p) => <PostCard post={p} />)}
     </div>
   ) : (
-    <div class="hub-cards">
+    <div class="hub-cards" data-pagefind-ignore>
       {list.map((p) => <HubCard post={p} hub={hub} extraAnchors={anchors[p.data.translationKey]} />)}
     </div>
   )

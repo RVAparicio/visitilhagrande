@@ -9,7 +9,9 @@
 // POST_BY_NUM de BeachesDirectory.astro (lopes-mendes → #praia-16, dois-rios →
 // #praia-19). Nunca calcularlo por parecido de nombre.
 // Nada de movimiento aquí: la ficha siempre visible y quieta.
-// Estilos: global.css §8.
+// Cantidad de datos en clase y variable (ficha--nN, --n): la cabecera de las
+// entradas reparte las columnas según cuántos hay, sin filas a medio llenar
+// (tpl-post.css, pasada 14). Estilos: global.css §8.
 import type { Lang } from '../i18n/config';
 import { t } from '../i18n/ui';
 
@@ -30,7 +32,7 @@ const T_CODE = /^T\d+(\s*[+\/,–-]\s*T\d+)*$/;
 const isBaliza = (v: string) => T_CODE.test(v.trim());
 ---
 {facts.length > 0 && (
-  <div class:list={['ficha', `ficha--${variant}`, cls]} data-kind={kind}>
+  <div class:list={['ficha', `ficha--${variant}`, `ficha--n${facts.length}`, cls]} data-kind={kind} style={`--n: ${facts.length}`} data-pagefind-ignore>
     <dl class="ficha__list" aria-label={label}>
       {facts.map((f) => (
         <div class:list={['ficha__item', { 'ficha__item--baliza': isBaliza(f.value) }]}>

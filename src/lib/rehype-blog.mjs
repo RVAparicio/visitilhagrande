@@ -2,6 +2,12 @@
 // los archivos de contenido.
 //  1. Envuelve cada <table> en un contenedor con scroll horizontal propio
 //     (así una tabla ancha nunca hace desbordar la página en el móvil).
+//     Pasada 12: cuenta las columnas (.table-wrap--cols-N, sumando colspan) y, desde 4,
+//     marca .table-wrap--stack: por debajo de 640 cada fila se apila (CSS),
+//     sin scroll de costado. Cada <td> lleva data-label con el texto del
+//     <th> de su columna (el rótulo del par «RÓTULO · valor»), y la tabla los
+//     role de tabla (table/rowgroup/row/columnheader/rowheader/cell) porque el
+//     CSS apilado le saca display: table. Texto y orden del DOM no cambian.
 //  2. Marca como "aviso" (tinte cálido) los callouts que empiezan con ⚠️ o
 //     cuyo título en negrita habla de "qué evitar".
 //  3. Agrupa cada sección "Qué evitar / What to avoid / À éviter / O que evitar"
@@ -140,11 +146,45 @@ export default function rehypeBlog() {
         const head = [];
         walk(node, (c) => { if (isEl(c, 'th')) head.push(textOf(c).trim()); });
         const label = head.filter(Boolean).join(' · ').slice(0, 120) || 'Table';
+        // columnas, rótulos por columna (del primer <tr> con <th>) y roles
+        const rows = [];
+        walk(node, (c) => { if (isEl(c, 'tr')) rows.push(c); });
+        const cellsOf = (r) => (r.children || []).filter((c) => isEl(c, 'th') || isEl(c, 'td'));
+        // posición REAL de columna (sumando colspan); rowspan o un thead de más
+        // de una fila: la tabla queda como tabla normal (sin apilar ni rótulos),
+        // mejor que rotular mal
+        const spanOf = (c, k) => Math.max(1, parseInt(String((c.properties || {})[k] ?? 1), 10) || 1);
+        const posOf = (r) => { let p = 0; return cellsOf(r).map((c) => { const at = p; p += spanOf(c, 'colSpan'); return at; }); };
+        const widthOf = (r) => cellsOf(r).reduce((n, c) => n + spanOf(c, 'colSpan'), 0);
+        const cols = Math.max(0, ...rows.map(widthOf));
+        let theadRows = 0;
+        walk(node, (c) => { if (isEl(c, 'thead')) walk(c, (x) => { if (isEl(x, 'tr')) theadRows++; }); });
+        const complex = theadRows > 1 || rows.some((r) => cellsOf(r).some((c) => spanOf(c, 'rowSpan') > 1));
+        const headRow = complex ? undefined : rows.find((r) => cellsOf(r).some((c) => isEl(c, 'th')));
+        const labels = [];
+        if (headRow) {
+          const ps = posOf(headRow);
+          cellsOf(headRow).forEach((c, i) => { for (let k = 0; k < spanOf(c, 'colSpan'); k++) labels[ps[i] + k] = textOf(c).trim(); });
+        }
+        const stack = cols >= 4 && !complex;
+        node.properties = { ...(node.properties || {}), role: 'table' };
+        walk(node, (c) => { if (isEl(c, 'thead') || isEl(c, 'tbody')) c.properties = { ...(c.properties || {}), role: 'rowgroup' }; });
+        for (const r of rows) {
+          r.properties = { ...(r.properties || {}), role: 'row' };
+          const ps = posOf(r);
+          cellsOf(r).forEach((c, i) => {
+            if (isEl(c, 'th')) c.properties = { ...(c.properties || {}), role: 'columnheader' };
+            else {
+              c.properties = { ...(c.properties || {}), role: ps[i] === 0 ? 'rowheader' : 'cell' };
+              if (labels[ps[i]]) c.properties.dataLabel = labels[ps[i]];
+            }
+          });
+        }
         const idx = parent.children.indexOf(node);
         parent.children[idx] = {
           type: 'element',
           tagName: 'div',
-          properties: { className: ['table-wrap'], tabIndex: 0, role: 'region', ariaLabel: label },
+          properties: { className: ['table-wrap', `table-wrap--cols-${cols}`, ...(stack ? ['table-wrap--stack'] : [])], tabIndex: 0, role: 'region', ariaLabel: label },
           children: [node],
         };
       }

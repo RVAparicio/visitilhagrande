@@ -2,16 +2,24 @@
 // Cuerpo de una guía pilar con sus FOTOS DE SECCIÓN, sin tocar el contenido.
 // Renderiza <Content /> (slot) a HTML una sola vez y lo recorre con un lector
 // mínimo de etiquetas (sabe de comentarios y de elementos vacíos y lleva la
-// profundidad): cuenta SOLO los H2 de nivel superior del cuerpo, los que son
-// hijos directos de .reading-main. Un H2 dentro de un blockquote, de otro
-// bloque o de un comentario no cuenta. Corta el HTML justo después del cierre
-// de cada H2 con foto y emite los trozos (set:html) con su <SectionFigure>.
-// No cambia ids, anclas ni el orden de los H2; cada figura aparece una vez.
-// Validación al compilar: si una foto apunta a un H2 que no existe en ese
-// idioma, o dos fotos apuntan al mismo H2, el build falla con guía, idioma y
-// n.º de H2. Sin fotos, el cuerpo sale completo tal cual.
+// profundidad): cuenta SOLO los H2 y los H3 de nivel superior del cuerpo, los
+// que son hijos directos de .reading-main (por separado: H2 n.º 1, 2…; H3
+// n.º 1, 2…). Un título dentro de un blockquote, de otro bloque o de un
+// comentario no cuenta. Corta el HTML justo después del cierre de cada título
+// con foto y emite los trozos (set:html) con su <SectionFigure>.
+// No cambia ids, anclas ni el orden de los títulos; cada figura aparece una vez.
+// Validación al compilar: si una foto no dice a qué título pertenece (h2 o h3,
+// uno solo), apunta a un título que no existe en ese idioma, o dos fotos
+// apuntan al mismo título, el build falla con guía, idioma y título. Una
+// imagen generada con IA (ai) con credit o source también lo hace fallar.
+// Una foto con `only` (lista de idiomas) solo se inserta, y se valida, en esos
+// idiomas: para guías cuyo cuerpo no es el mismo en los 4.
+// El lector y la validación están en src/lib/section-anchors.ts (lógica pura,
+// con pruebas); los datos de todas las guías se validan además al cargarse
+// (section-photos.ts). Sin fotos, el cuerpo sale completo tal cual.
 import SectionFigure from './SectionFigure.astro';
 import type { SectionPhoto } from '../lib/section-photos';
+import { planCuts } from '../lib/section-anchors';
 import type { Post } from '../lib/content';
 import type { Lang } from '../i18n/config';
 
@@ -21,61 +29,21 @@ interface Props {
   posts: Post[];
   guide: string;
 }
-const { photos, lang, posts, guide } = Astro.props;
+const { photos: all, lang, posts, guide } = Astro.props;
 const html = String(await Astro.slots.render('default'));
 
-/** Final (offset) de cada H2 de nivel superior, en orden. */
-function topLevelH2Ends(src: string): number[] {
-  const VOID = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']);
-  const RAW = new Set(['script', 'style', 'textarea']);
-  const re = /<!--[\s\S]*?-->|<(\/?)([a-zA-Z][a-zA-Z0-9-]*)\b(?:[^>"']|"[^"]*"|'[^']*')*?(\/?)>/g;
-  const ends: number[] = [];
-  let depth = 0;
-  let inH2 = false;
-  for (let m; (m = re.exec(src)); ) {
-    if (m[0].startsWith('<!--')) continue;
-    const [, close, rawName, selfClose] = m;
-    const name = rawName.toLowerCase();
-    if (!close && RAW.has(name)) {
-      // saltar el contenido crudo hasta su cierre
-      const endTag = src.toLowerCase().indexOf(`</${name}`, re.lastIndex);
-      re.lastIndex = endTag < 0 ? src.length : endTag;
-      continue;
-    }
-    if (VOID.has(name) || selfClose) continue;
-    if (close) {
-      depth--;
-      if (inH2 && depth === 0 && name === 'h2') {
-        ends.push(re.lastIndex);
-        inH2 = false;
-      }
-    } else {
-      if (depth === 0 && name === 'h2') inH2 = true;
-      depth++;
-    }
-  }
-  return ends;
-}
-
-const ends = photos.length ? topLevelH2Ends(html) : [];
-const fail = (msg: string) => {
+const fail = (msg: string): never => {
   throw new Error(`[fotos de sección] guía «${guide}» (${lang}): ${msg}`);
 };
-const seen = new Set<number>();
-for (const p of photos) {
-  if (seen.has(p.h2)) fail(`dos fotos para el H2 ${p.h2} (una por H2)`);
-  seen.add(p.h2);
-  if (ends[p.h2 - 1] === undefined) fail(`la foto del H2 ${p.h2} apunta a un H2 que no existe (el cuerpo tiene ${ends.length})`);
-}
+// fotos de este idioma (only), validadas contra el cuerpo y ordenadas
+const cuts = planCuts(html, all, lang, fail);
 
-// trozos: [html hasta el H2 n.º k] + [foto de ese H2] …
-const cuts = [...seen].sort((a, b) => a - b);
+// trozos: [html hasta el título con foto] + [su foto] …
 const parts: { html: string; fig?: SectionPhoto }[] = [];
 let from = 0;
-for (const n of cuts) {
-  const at = ends[n - 1];
-  parts.push({ html: html.slice(from, at), fig: photos.find((p) => p.h2 === n) });
-  from = at;
+for (const c of cuts) {
+  parts.push({ html: html.slice(from, c.at), fig: c.fig });
+  from = c.at;
 }
 parts.push({ html: html.slice(from) });
 ---

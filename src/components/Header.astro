@@ -15,9 +15,11 @@
 // La lista de idiomas del menú va ANTES de la navegación en el DOM (orden de
 // teclado = orden visual en celular, donde se ve arriba); en ≥560 la grilla la
 // pinta al pie, junto al ©.
+// Arriba del menú, el buscador (MenuSearch.astro, pasada 17).
 // Estilos: global.css §5.
 import { Image } from 'astro:assets';
 import LangSwitcher from './LangSwitcher.astro';
+import MenuSearch from './MenuSearch.astro';
 import logo from '../assets/logo-round.png';
 import { localizedPath, type Lang } from '../i18n/config';
 import { routes, guideNav, journeyMoments, type RouteKey } from '../i18n/routes';
@@ -97,6 +99,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
     <div class="site-menu__langs" style="--d:5">
       <LangSwitcher lang={lang} alternates={alternates} variant="list" />
     </div>
+    <MenuSearch lang={lang} />
     <nav class="site-menu__nav" aria-label={t(lang, 'nav_label')}>
       <ol class="site-menu__chapters">
         {chapters.filter((c) => c.href).map((c, i) => (

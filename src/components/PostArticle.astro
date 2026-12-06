@@ -29,6 +29,9 @@ import Ficha from './Ficha.astro';
 import Toc from './Toc.astro';
 import Faq from './Faq.astro';
 import Postales from './Postales.astro';
+import PlacesText from './PlacesText.astro';
+import PostBody from './PostBody.astro';
+import { planForPost } from '../lib/post-cards';
 import PostCards from './PostCards.astro';
 import avatar from '../assets/richard-avatar.jpg';
 import { findPost, getAlternates, hubLink, kindLabel, type Post } from '../lib/content';
@@ -78,6 +81,11 @@ const related = data.related
 const marginPosts = related.length
   ? postalesForPost(entry, related, posts, lang, postalCount(bodyWords(entry.body), bodyPhotos(entry.body)))
   : [];
+// Pasada 14 (V2): cards de «Seguir leyendo» en el cuerpo (≥1200) y, al final,
+// la fila de solo texto con las relacionadas que no salieron como card.
+const cardPlan = planForPost(entry, posts, lang, marginPosts.length ? marginPosts : related);
+const carded = new Set(cardPlan.map((c) => c.target.data.translationKey));
+const endRow = marginPosts.filter((p) => !carded.has(p.data.translationKey)).slice(0, 4);
 
 // --- Foto de cabecera: marco y encuadre por asset -------------------------
 // pos = object-position en 2:1 (≥768); posM = en 4:3 (móvil). Revisado foto
@@ -168,6 +176,9 @@ if (data.faq && data.faq.length > 0) {
     class:list={['post', hero ? `post--${heroKind}` : 'post--plain']}
     data-kind={data.kind}
     style={`--avatar: url(${avatarSrc})`}
+    data-pagefind-body
+    data-pagefind-filter={`group:${data.translationKey === 'boat-tours' ? 'guias' : 'entradas'}`}
+    data-pagefind-meta={`kind:${kindLabel(entry)}`}
   >
     <div class="read-progress" aria-hidden="true"></div>
 
@@ -190,7 +201,7 @@ if (data.faq && data.faq.length > 0) {
           <Byline lang={lang} author={data.author} updated={data.updatedDate} />
         </header>
 
-        <figure class:list={['post-hero', `post-hero--${heroKind}`, heroKind === 'narrow' ? 'reading-shell' : 'frame']}>
+        <figure data-pagefind-ignore class:list={['post-hero', `post-hero--${heroKind}`, heroKind === 'narrow' ? 'reading-shell' : 'frame']}>
           <Image
             src={hero}
             alt={data.heroAlt ?? ''}
@@ -224,17 +235,25 @@ if (data.faq && data.faq.length > 0) {
         )}
         <Toc lang={lang} headings={headings} />
         <div class="reading-main prose post-body read-scope">
-          <Content components={{ PostCards }} />
+          <PostBody plan={cardPlan} lang={lang}><Content components={{ PostCards }} /></PostBody>
         </div>
       </div>
       {related.length > 0 && (
+        /* <1200: las relacionadas al final del texto, con fotos, como siempre;
+           ≥1200 se ocultan (ahí van las cards del cuerpo y la fila de abajo) */
         <div class="post-flow__side">
           <Postales posts={marginPosts} extraFrom={related.length} title={t(lang, 'related_title')} id="related-title" />
         </div>
       )}
     </div>
+    {endRow.length > 0 && (
+      /* ≥1200: fila de solo texto con las relacionadas que no salieron como card */
+      <div class="reading-shell post-places">
+        <PlacesText posts={endRow} title={t(lang, 'postcards_title')} id="post-places-title" />
+      </div>
+    )}
     <div class="reading-shell">
-      <div class="post-after prose">
+      <div class="post-after prose" data-pagefind-ignore>
         <AuthorBox lang={lang} author={data.author} />
         <Faq lang={lang} items={data.faq} />
       </div>

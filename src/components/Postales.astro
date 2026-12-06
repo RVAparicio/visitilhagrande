@@ -1,10 +1,7 @@
 ---
-// «Postales»: fotos de lugares de la isla. Dos usos, UNA sola lista en el DOM:
-//  - entradas: las relacionadas, en la columna de margen ≥1200 (desde la
-//    ficha hasta el final del cuerpo, repartidas con flex + space-between,
-//    debajo de un rótulo chico con el título de la colección);
-//  - guías pilar (grid): «Lugares de la isla», sección al final del
-//    artículo en todos los anchos (4 columnas ≥1200, 2 en tablet, 1 <480).
+// «Postales»: fotos de lugares de la isla: las relacionadas de las ENTRADAS.
+// (La variante de grilla de las guías pilar se retiró en la pasada 18: ahí va
+// «Lugares de la isla» solo texto, PlacesText.astro.)
 //  - <1200: sección al final del artículo (antes de autor/FAQ), título
 //    visible, grilla 2 columnas (1 debajo de 480, fotos 16:9), máximo 4: las
 //    demás llevan .postal--extra (solo margen).
@@ -24,17 +21,15 @@ interface Props {
   // desde este índice, las postales son relleno del margen: solo ≥1200
   // (entradas: por debajo se ven solo las relacionadas)
   extraFrom?: number;
-  // sección al final (guías pilar): todas en 3:2, sin margen
-  grid?: boolean;
 }
-const { posts, title, id, extraFrom = Infinity, grid = false } = Astro.props;
+const { posts, title, id, extraFrom = Infinity } = Astro.props;
 const MAX_BELOW = 4; // máximo visible por debajo de 1200
 
 // formato: alternado (empieza vertical) salvo las fotos que solo van en 3:2
 let prev: 'tall' | 'wide' = 'wide';
 const items = posts.map((p, i) => {
   const frame = p.data.hero ? frameOf(p.data.hero) : undefined;
-  const variant: 'tall' | 'wide' = grid || frame?.wide ? 'wide' : prev === 'tall' ? 'wide' : 'tall';
+  const variant: 'tall' | 'wide' = frame?.wide ? 'wide' : prev === 'tall' ? 'wide' : 'tall';
   if (frame) prev = variant;
   return {
     post: p,
@@ -45,7 +40,7 @@ const items = posts.map((p, i) => {
 });
 ---
 {items.length > 0 && (
-  <aside class:list={['postales', { 'postales--grid': grid }]} aria-labelledby={id}>
+  <aside class="postales" data-pagefind-ignore aria-labelledby={id}>
     <h2 class="postales__title" id={id}>{title}</h2>
     <ul class="postales__list" role="list">
       {items.map((it) => <Postal post={it.post} photo={it.photo} variant={it.variant} extra={it.extra} />)}

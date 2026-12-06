@@ -17,8 +17,9 @@ import { findPost, POST_ORDER, type Post } from './content';
 export const GUIDE_OPENER: Record<string, { post: string; file: string }> = {
   // el amanecer despejado desde el Pico: el tiempo que se busca
   'best-time': { post: 'pico-do-papagaio', file: 'pico-do-papagaio-summit-sunrise-ilha-grande.jpg' },
-  // el lugar central de casi todos los itinerarios
-  itineraries: { post: 'lopes-mendes', file: 'lopes-mendes-aerial-ilha-grande.jpg' },
+  // Aventureiro, parada de la Volta à Ilha: la isla entera, del otro lado de
+  // Abraão (antes Lopes Mendes aérea, que repetía la foto del H2 3)
+  itineraries: { post: 'remote-beaches', file: 'praia-do-aventureiro-leaning-palm-ilha-grande.jpg' },
   // el bar flotante de Lagoa Azul: comer y beber en el paseo
   food: { post: 'lagoons', file: 'lagoa-azul-floating-bar-ilha-grande.jpg' },
   // «Desde Argentina» (es) / «Desde Río» (en, fr, pt): llegar a la isla; Lopes Mendes, la playa que más se busca

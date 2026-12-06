@@ -1,0 +1,33 @@
+---
+// «Lugares de la isla» al final de las guías pilar, SOLO TEXTO (pasada 12,
+// pedido de Sebastián: sin fotos). Mismos enlaces que la versión con postales
+// (mismo href y mismo texto: rótulo de tipo + nombre del lugar + flecha), en
+// una fila de 4 columnas separadas por filetes finos ≥900, 2×2 en tablet y
+// lista de una columna en celular. Sin tarjetas, sombras ni fotos; hover: solo
+// color. Las entradas siguen usando <Postales> (con fotos) en su margen.
+// Estilos: global.css §7b («Lugares de la isla», solo texto).
+import { entryPath, kindLabel, placeName, type Post } from '../lib/content';
+import { frNbsp } from '../lib/typo';
+
+interface Props {
+  posts: Post[];
+  title: string;
+  id: string;
+}
+const { posts, title, id } = Astro.props;
+---
+{posts.length > 0 && (
+  <aside class="places-text" data-pagefind-ignore aria-labelledby={id}>
+    <h2 class="postales__title places-text__title" id={id}>{title}</h2>
+    <ul class="places-text__list" role="list">
+      {posts.map((p) => (
+        <li class="places-text__item" data-kind={p.data.kind}>
+          <a class="places-text__link" href={entryPath(p)}>
+            <span class="tag places-text__tag">{kindLabel(p)}</span>{' '}
+            <span class="places-text__name">{frNbsp(placeName(p), p.data.lang)}<span class="postal__arrow" aria-hidden="true">→</span></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </aside>
+)}

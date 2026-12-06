@@ -1,15 +1,17 @@
 ---
-// Atribución de una foto de terceros (src/lib/section-photos.ts → Credit):
+// Atribución de una foto de terceros en su pie (src/lib/section-photos.ts → Credit),
+// como TEXTO PLANO, sin enlaces (pasada 11, pedido de Sebastián):
 //   «Foto: Autor · Wikimedia Commons · CC BY-SA 4.0 · recortada»
-// «Wikimedia Commons» enlaza a la ficha de origen y la licencia a su texto
-// legal (versión exacta, rel="license"). Si la ficha exige una línea de
-// atribución propia (p. ej. Mike Peel), se usa tal cual en lugar de «Foto:
-// autor». La nota de recorte va siempre que la foto esté modificada (todas lo
-// están: PlacePhoto las recorta al formato de su caja). Sin crédito pero con
-// fuente (dominio público): solo la fuente enlazada.
+// Los enlaces que piden las licencias CC (a la ficha de origen y al texto legal
+// de la licencia) van juntos en «Créditos de las fotos», al final de la guía
+// (PhotoCredits.astro). Si la ficha exige una línea de atribución propia (p. ej.
+// Mike Peel), se usa tal cual en lugar de «Foto: autor». La nota de recorte va
+// siempre que la foto esté modificada (todas lo están: PlacePhoto las recorta
+// al formato de su caja). Sin crédito pero con fuente (dominio público): solo
+// el nombre de la fuente.
 // Reflujo: autor y fuente cortan donde haga falta; solo el nombre corto de la
 // licencia no se parte. Estilos: global.css §7c.
-import { LICENSES, sourceName, type Credit } from '../lib/section-photos';
+import { sourceName, type Credit } from '../lib/section-photos';
 import { t } from '../i18n/ui';
 import type { Lang } from '../i18n/config';
 
@@ -23,12 +25,10 @@ const who = credit?.attribution ?? (credit?.author ? `${t(lang, 'photo_credit')}
 const modified = credit ? credit.modified !== false : false;
 ---
 {(credit || source) && (
-  <small class="photo-credit">
-    {who && (credit?.authorUrl
-      ? <a class="photo-credit__link photo-credit__who" href={credit.authorUrl} rel="noopener">{who}</a>
-      : <span class="photo-credit__who">{who}</span>)}
-    {source && <>{who && ' · '}<a class="photo-credit__link photo-credit__src" href={source} rel="noopener">{sourceName(source)}</a></>}
-    {credit && <>{' · '}<a class="photo-credit__link photo-credit__lic" href={LICENSES[credit.license]} rel="noopener license">{credit.license}</a></>}
+  <small class="photo-credit" data-source={source}>
+    {who && <span class="photo-credit__who">{who}</span>}
+    {source && <>{who && ' · '}<span class="photo-credit__src">{sourceName(source)}</span></>}
+    {credit && <>{' · '}<span class="photo-credit__lic">{credit.license}</span></>}
     {modified && <>{' · '}<span class="photo-credit__mod">{t(lang, 'photo_cropped')}</span></>}
   </small>
 )}

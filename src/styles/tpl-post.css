@@ -52,18 +52,35 @@
 }
 
 /* --- Ficha: debajo de la foto, en el marco de lectura (832).
-       Desde 768, 3 columnas; el último dato completa la fila (5 = 3 + 2,
-       4 = 3 + 1 a lo ancho): nunca una celda huérfana. --- */
+       Columnas según la cantidad de datos (ver abajo, pasada 14): nunca una
+       celda huérfana ni una fila a medio llenar. --- */
 .post-ficha { margin-top: var(--space-6); }
 /* celular: el índice plegado va pegado a la ficha y su filete superior es el
    único cierre de la ficha (antes: filete de ficha + hueco + filete de índice) */
 @media (max-width: 767.98px) {
   .post-flow:has(.toc--fold) .post-ficha { margin-bottom: 0; border-bottom: 0; }
 }
+/* Pasada 14: la ficha nunca deja una celda vacía ni una fila a medio llenar.
+   Cantidad de datos en .ficha--nN / --n (Ficha.astro). 768–1199: 2 por fila
+   (si sobra uno, ocupa el ancho). ≥1200 (marco de 1216): hasta 5 en UNA fila;
+   6 → 3 + 3; 7 → 4 + 3 (grilla de 12: las de la última fila se reparten el
+   ancho); 8 → 4 + 4; más, de a 4 con la última fila repartida. */
 @media (min-width: 768px) {
-  .post-ficha.ficha--head .ficha__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .post-ficha .ficha__item:last-child:nth-child(3n + 2) { grid-column: span 2; }
-  .post-ficha .ficha__item:last-child:nth-child(3n + 1) { grid-column: 1 / -1; }
+  .post-ficha.ficha--head .ficha__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .post-ficha .ficha__item:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (min-width: 1200px) {
+  .post-ficha.ficha--head .ficha__list { grid-template-columns: repeat(var(--n), minmax(0, 1fr)); }
+  .post-ficha .ficha__item:last-child:nth-child(odd) { grid-column: auto; }
+  .post-ficha.ficha--n6 .ficha__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .post-ficha.ficha--n8 .ficha__list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .post-ficha:is(.ficha--n7, .ficha--n9, .ficha--n10, .ficha--n11) .ficha__list { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .post-ficha:is(.ficha--n7, .ficha--n9, .ficha--n10, .ficha--n11) .ficha__item { grid-column: span 3; }
+  .post-ficha.ficha--n7 .ficha__item:nth-child(n + 5),
+  .post-ficha.ficha--n11 .ficha__item:nth-child(n + 9) { grid-column: span 4; }
+  .post-ficha.ficha--n9 .ficha__item:nth-child(9),
+  .post-ficha.ficha--n10 .ficha__item:nth-child(n + 9) { grid-column: span 6; }
+  .post-ficha.ficha--n9 .ficha__item:nth-child(9) { grid-column: 1 / -1; }
 }
 
 /* --- Sin foto: panel tipográfico sobre wash, en el marco de lectura --- */
@@ -185,4 +202,86 @@
 @media (prefers-reduced-motion: reduce) {
   .post-more__back:hover .post-more__arrow,
   .post-more__back:focus-visible .post-more__arrow { transform: none; }
+}
+
+/* ===========================================================
+   Pasada 14 · maqueta V2 elegida por Sebastián (≥1200)
+   Sin columna de margen. Texto (párrafos, listas, títulos, recuadros, «Qué
+   evitar») a la medida de lectura de 740, alineado al logo; fotos del cuerpo
+   y tablas a todo el ancho del marco (1216, hasta donde llega la apertura).
+   Fotos anchas recortadas 2:1 (object-fit: cover; el encuadre por foto en
+   --pos, PostBody.astro); las chicas (<780 px de archivo) a su ancho.
+   En el blanco a la derecha del texto, cards de «Seguir leyendo»
+   (ReadCard.astro, float derecho) solo al principio de tramos de texto
+   largos: nunca empujan una pieza ancha (todas llevan clear: right y el
+   guard auditvig/cards-v14.mjs lo verifica en 0 px).
+   Por debajo de 1200 todo queda como antes: sin cards (display: none) y con
+   las relacionadas al final (.post-flow__side); la fila de solo texto del
+   final (.post-places) es solo ≥1200, con las que no salieron como card.
+   =========================================================== */
+.read-card,
+.post-places { display: none; }
+/* fondo de reserva de las fotos del cuerpo mientras cargan (no blanco puro) */
+.post-body p > img,
+.post-body p > picture img { background: var(--kind-wash, #eef4f5); }
+@media (min-width: 1200px) {
+  .post-flow { --post-measure: 740px; display: block; }
+  .post-flow__main { display: flow-root; max-width: none; }
+  .post-flow__side { display: none; }
+  .reading-shell .post-flow .post-body,
+  .reading-shell .post-flow .post-body > * { max-width: var(--post-measure); }
+  .reading-shell .post-flow .post-body { max-width: none; }
+  .post-flow .prose > .callout--local { max-width: var(--post-measure); }
+  /* piezas anchas: a todo el marco y siempre debajo de una card (clear) */
+  .reading-shell .post-flow .post-body > :is(.table-wrap, .body-photo--wide) {
+    width: auto;
+    max-width: none;
+    margin-inline: 0;
+  }
+  .post-flow .post-body > :is(.table-wrap, .body-photo, .avoid, p:has(> img), p:has(> picture)) { clear: right; }
+  .post-flow .post-body > .body-photo--wide img {
+    width: 100%;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    object-position: var(--pos, 50% 50%);
+  }
+  .post-flow .post-body > .body-photo--narrow { max-width: none; }
+  /* card de «Seguir leyendo»: a la derecha del texto, a ras del marco */
+  .post-flow .post-body > .read-card {
+    display: block;
+    float: right;
+    clear: right;
+    width: 20rem;
+    max-width: none;
+    margin: 0 0 var(--space-7) 0;
+  }
+  .read-card__label {
+    margin: 0 0 var(--space-3);
+    font-size: var(--fs-label);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .prose .read-card__list { margin: 0; padding: 0; list-style: none; }
+  .prose .read-card__list > li { margin: 0; }
+  .post-places { display: block; }
+  .reading-shell.post-places > * { max-width: none; }
+}
+@media print {
+  .read-card { display: none !important; }
+}
+/* Apertura chica (Dois Rios, 800×600) ≥1200: con el layout V2 la ficha y el
+   índice van a todo el marco, así que la foto también (2:1, recortada), para
+   no dejar un hueco a su derecha. Por debajo de 1200, como antes. */
+@media (min-width: 1200px) {
+  .reading-shell.post-hero--narrow > * { max-width: none; }
+  .post-hero--narrow img {
+    width: 100%;
+    max-width: none;
+    aspect-ratio: 2 / 1;
+    object-position: var(--pos, 50% 50%);
+  }
 }

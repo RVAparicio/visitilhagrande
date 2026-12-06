@@ -6,8 +6,11 @@ import pouso from '../../assets/secciones/best-time/praia-do-pouso-ilha-grande.j
 import cais from '../../assets/secciones/best-time/cais-do-abraao-31-dezembro-ilha-grande.jpg';
 import carnaval from '../../assets/secciones/best-time/carnaval-sambodromo-rio-de-janeiro.jpg';
 import riacho from '../../assets/secciones/best-time/riacho-trilha-dois-rios-ilha-grande.jpg';
+import atardecerVelero from '../../assets/secciones/best-time/playa-atardecer-velero-fondeado.jpg';
+// Imágenes ILUSTRATIVAS generadas con IA (ai: true): no son un lugar ni un
+// negocio real; van sin pie visible (solo alt).
 
-// Fotos por sección de «La mejor época» (8 H2; el 1 es la tabla «De un vistazo», sin foto).
+// Fotos por sección de «La mejor época» (8 H2; el 1, la tabla «De un vistazo», lleva una imagen ilustrativa generada con IA).
 // Las de estaciones llevan el mes en que se tomaron (fecha de la cámara según Commons).
 export default [
   {
@@ -142,5 +145,23 @@ export default [
     credit: { author: 'Guilherme Bonelli', license: 'CC BY-SA 3.0' },
     source: 'https://commons.wikimedia.org/wiki/File:Caminho_sereno.JPG',
     format: '16:9',
+  },
+  {
+    h2: 1, // De un vistazo — foto real (3:2)
+    // Foto real de un álbum de viaje (sin crédito: no requiere atribución); registro en auditvig/fotos-secciones.md
+    src: atardecerVelero,
+    alt: {
+      en: 'The sun low over the sea seen from a sandy beach with footprints; a sailboat at anchor and hills against the light',
+      fr: 'Le soleil bas sur la mer vu depuis une plage de sable marquée de pas ; un voilier au mouillage et des mornes à contre-jour',
+      pt: 'O sol baixo sobre o mar visto de uma praia de areia com pegadas; um veleiro fundeado e morros contra a luz',
+      es: 'El sol bajo sobre el mar visto desde una playa de arena con huellas; un velero fondeado y morros a contraluz',
+    },
+    caption: {
+      en: 'Sunset on the beach, with a sailboat at anchor',
+      fr: 'Coucher de soleil sur la plage, avec un voilier au mouillage',
+      pt: 'Pôr do sol na praia, com um veleiro fundeado',
+      es: 'Atardecer en la playa, con un velero fondeado',
+    },
+    format: '3:2',
   },
 ] satisfies SectionPhoto[];

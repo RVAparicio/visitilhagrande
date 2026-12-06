@@ -5,7 +5,7 @@
 //  - Con `post` (una entrada del blog): pie «tipo · lugar →» con UN solo enlace
 //    estirado a toda la pieza, hover «visor» + flecha.
 //  - Sin `post` (apertura con foto propia de la guía, src/data/secciones):
-//    pie con el texto del idioma y la atribución enlazada (PhotoCredit); sin
+//    pie con el texto del idioma y la atribución en texto plano (PhotoCredit); sin
 //    enlace estirado ni gestos de tarjeta.
 // Apertura ≥1200: 4:5, salvo que la foto pida 3:2 (frame.wide: el motivo no
 // entra con aire en vertical). Estilos: global.css §7b.
@@ -54,6 +54,7 @@ const tramos: Tramo[] = open
     ];
 ---
 <Tag
+  data-pagefind-ignore
   class:list={['postal', photo ? `postal--${variant}` : 'postal--text', { 'postal--low': low, 'postal--extra': extra, 'postal--open-wide': openWide, 'postal--doc': !post }]}
   data-kind={post?.data.kind}
 >

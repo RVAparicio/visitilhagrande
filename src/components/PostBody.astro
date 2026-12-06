@@ -1,0 +1,75 @@
+---
+// Cuerpo de una ENTRADA (pasada 14, maqueta V2): el HTML de <Content /> tal
+// cual, con tres retoques que no cambian texto, enlaces ni orden:
+//  1. cada foto del cuerpo se marca como ancha (.body-photo--wide: a todo el
+//     ancho ≥1200, recorte 2:1) si el archivo da para eso (≥ 780 px de ancho),
+//     o angosta (.body-photo--narrow: su ancho, como hoy); el `sizes` se
+//     ajusta a 1216 y la PRIMERA foto del cuerpo va eager (las demás lazy,
+//     con fondo de reserva en CSS);
+//  2. cards de «Seguir leyendo» (≥1200, float a la derecha del texto) al
+//     principio de los tramos de texto largos (src/lib/post-body.ts): a la
+//     entrada que ese tramo enlaza o, si no enlaza ninguna, a una del mismo
+//     tipo. Por debajo de 1200 no se muestran (display: none) y queda el
+//     bloque de relacionadas al final, como siempre;
+//  3. data-read-card en cada card: la comparación del texto del cuerpo
+//     (auditvig/cuerpo-texto.mjs) la ignora, como a las fotos de sección.
+// El plan de cards lo calcula PostArticle (src/lib/post-cards.ts, sobre
+// entry.rendered.html) para saber también cuáles no repetir al final; acá se
+// comprueba con la firma de cada bloque que se inserta en el mismo lugar.
+import ReadCard from './ReadCard.astro';
+import type { Lang } from '../i18n/config';
+import { topLevelBlocks } from '../lib/post-body';
+import { blockSig, type CardPlan } from '../lib/post-cards';
+
+interface Props {
+  plan: CardPlan[];
+  lang: Lang;
+}
+const { plan, lang } = Astro.props;
+const html = String(await Astro.slots.render('default'));
+
+// 1. fotos: ancho, sizes y la primera eager
+const SIZES_OLD = '(min-width: 896px) 832px, (min-width: 768px) calc(100vw - 64px), calc(100vw - 40px)';
+const SIZES_NEW = '(min-width: 1312px) 1216px, (min-width: 1200px) calc(100vw - 96px), (min-width: 896px) 832px, (min-width: 768px) calc(100vw - 64px), calc(100vw - 40px)';
+let firstImg = true;
+// encuadre del recorte 2:1 (≥1200) por archivo, revisado foto por foto en la
+// hoja auditvig/shots-guias-v5/despues14-hoja-fotos-cuerpo.jpg: solo las que
+// el centro cortaba (la cabeza de la caminante a contraluz, la de la roca)
+const BODY_FRAME: Record<string, string> = {
+  'pico-do-papagaio-summit-sunrise-clouds': '50% 6%',
+  'pico-do-papagaio-summit-overhang': '50% 25%',
+};
+const blocks = topLevelBlocks(html);
+const isPhoto = (h: string) => /^<p>\s*(<img\b[^>]*>|<picture\b[\s\S]*?<\/picture>)\s*<\/p>$/.test(h);
+let from = 0;
+const cardAt = new Map(plan.map((c) => [c.block, c]));
+for (const c of plan) {
+  const b = blocks[c.block];
+  if (!b || blockSig(b.html) !== c.sig) throw new Error(`[cards] el bloque ${c.block} no coincide con el del plan («${c.sig}» vs «${b ? blockSig(b.html) : "—"}»)`);
+}
+const chunks: { html: string; card?: CardPlan }[] = [];
+blocks.forEach((b, i) => {
+  let h = b.html;
+  if (b.kind === 'wide' && isPhoto(h)) {
+    const w = Number(h.match(/\bwidth="(\d+)"/)?.[1] ?? 0);
+    const natural = Number(h.match(/\bdata-natural-width="(\d+)"/)?.[1] ?? 0) || w;
+    const pos = Object.entries(BODY_FRAME).find(([k]) => h.includes(k))?.[1];
+    h = h.replace(/^<p>/, `<p class="body-photo body-photo--${natural >= 780 ? 'wide' : 'narrow'}"${pos ? ` style="--pos: ${pos}"` : ''}>`);
+    h = h.split(SIZES_OLD).join(SIZES_NEW);
+  }
+  if (firstImg && /<img\b/.test(h)) {
+    h = h.replace(/(<img\b[^>]*?)\bloading="lazy"/, '$1loading="eager"');
+    firstImg = false;
+  }
+  chunks.push({ html: html.slice(from, b.start), card: cardAt.get(i) });
+  chunks.push({ html: h });
+  from = b.end;
+});
+chunks.push({ html: html.slice(from) });
+---
+{chunks.map((c) => (
+  <>
+    {c.card && <ReadCard post={c.card.target} reason={c.card.reason} lang={lang} />}
+    <Fragment set:html={c.html} />
+  </>
+))}

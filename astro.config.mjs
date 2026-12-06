@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
 import rehypeBlog from './src/lib/rehype-blog.mjs';
 import { sitemapAlternates } from './src/lib/sitemap-alternates.mjs';
+import pagefindIndex from './src/lib/pagefind-integration.mjs';
 
 const SITE = 'https://visitilhagrande.com';
 
@@ -36,6 +37,9 @@ export default defineConfig({
 
   integrations: [
     mdx(),
+    // Buscador del menú: índice de Pagefind al final de cada build (y su copia
+    // para astro dev). Ver src/lib/pagefind-integration.mjs.
+    pagefindIndex(),
     sitemap({
       // Cada URL lleva sus <xhtml:link rel="alternate" hreflang> (+ x-default)
       // calculados desde el frontmatter de las colecciones.

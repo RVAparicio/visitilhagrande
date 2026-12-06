@@ -1,0 +1,55 @@
+---
+// «Créditos de las fotos» al final de una guía (pasada 11): las atribuciones de
+// las fotos de terceros CON SUS ENLACES, que en los pies van como texto plano
+// (PhotoCredit.astro). Las licencias CC BY / BY-SA piden enlazar la obra y la
+// licencia: acá están, una línea por foto, en el orden en que aparecen.
+//   «Pie de la foto — Foto: Autor · Wikimedia Commons (enlace a la ficha) ·
+//    CC BY-SA 4.0 (enlace al texto legal) · recortada»
+// Solo fotos con credit o source: las propias y las generadas con IA no
+// figuran. Sin fotos de terceros, no se renderiza. No es un título (no cambia
+// el índice ni los ordinales de las fotos de sección). Estilos: global.css §7c.
+// Pasada 15 (Sebastián: «que no ocupe tanto espacio»): un <details> CERRADO
+// por defecto, sin JS; cerrado es un solo renglón (el rótulo, 12 px, apagado).
+// Los enlaces siguen en el HTML aunque esté cerrado; la atribución a la vista
+// es la del pie de cada foto (PhotoCredit, texto plano).
+import { LICENSES, sourceName, type Credit } from '../lib/section-photos';
+import { t } from '../i18n/ui';
+import type { Lang } from '../i18n/config';
+
+export interface CreditItem {
+  caption: string;
+  credit?: Credit;
+  source?: string;
+}
+interface Props {
+  items: CreditItem[];
+  lang: Lang;
+}
+const { items, lang } = Astro.props;
+const list = items.filter((i) => i.credit || i.source);
+const who = (c?: Credit) => c?.attribution ?? (c?.author ? `${t(lang, 'photo_credit')}: ${c.author}` : undefined);
+---
+{list.length > 0 && (
+  <aside class="photo-credits" data-pagefind-ignore aria-labelledby="photo-credits-title">
+    <details class="photo-credits__fold">
+    <summary class="photo-credits__title" id="photo-credits-title">{t(lang, 'photo_credits_title')}</summary>
+    <ul class="photo-credits__list">
+      {list.map((i) => {
+        const w = who(i.credit);
+        return (
+          <li data-credit-source={i.source}>
+            <span class="photo-credits__cap">{i.caption}</span>
+            {(w || i.source || i.credit) && ' — '}
+            {w && (i.credit?.authorUrl
+              ? <a class="photo-credit__link" href={i.credit.authorUrl} rel="noopener">{w}</a>
+              : <span>{w}</span>)}
+            {i.source && <>{w && ' · '}<a class="photo-credit__link photo-credits__src" href={i.source} rel="noopener">{sourceName(i.source)}</a></>}
+            {i.credit && <>{' · '}<a class="photo-credit__link photo-credits__lic" href={LICENSES[i.credit.license]} rel="noopener license">{i.credit.license}</a></>}
+            {i.credit && i.credit.modified !== false && <>{' · '}<span>{t(lang, 'photo_cropped')}</span></>}
+          </li>
+        );
+      })}
+    </ul>
+    </details>
+  </aside>
+)}

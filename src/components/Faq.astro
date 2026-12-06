@@ -10,7 +10,7 @@ interface Props {
 const { lang, items = [] } = Astro.props;
 ---
 {items.length > 0 && (
-  <section class="faq" aria-label={t(lang, 'faq_title')}>
+  <section class="faq" data-pagefind-ignore aria-label={t(lang, 'faq_title')}>
     <h2>{t(lang, 'faq_title')}</h2>
     {items.map((item) => (
       <details>

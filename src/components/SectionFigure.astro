@@ -1,16 +1,22 @@
 ---
 // Foto de SECCIÓN de una guía pilar (src/lib/section-photos.ts): acompaña al
-// H2 n.º photo.h2. SectionBody la inserta justo después de ese H2.
-//  - ≥1200: en la columna de margen, con el borde superior a la altura del H2
-//    (float + margen negativo; ver global.css §7c).
-//  - <1200: en línea, después del H2: 16:9 hasta 640 de ancho; las verticales
+// H2 n.º photo.h2 o al H3 n.º photo.h3. SectionBody la inserta justo después
+// de ese título.
+//  - ≥1200: en la columna de margen, con el borde superior a la altura del
+//    título (float + margen negativo; ver global.css §7c).
+//  - <1200: en línea, después del título: 16:9 hasta 640 de ancho; las verticales
 //    marcadas inline.format '4:5' van compactas (280 en celular, 320 en
 //    tablet) para no perder el motivo.
 // Formato y encuadre por tramo: format/position (margen), inline (en línea).
+// En línea, los anchos del recurso 16:9 incluyen 1050: a 390 px con DPR 3 la
+// caja (~350) pide ~1050 y el navegador no baja el de 1280 (que queda para
+// tablet con DPR 2).
 // Cada tramo recibe un recurso recortado de verdad a su formato (PlacePhoto).
 // Pie: el texto del idioma; si hay `post`, enlazado a esa entrada con su rótulo
 // de tipo (un solo enlace estirado, hover «visor» + flecha, como las postales);
-// debajo, la atribución con enlaces a la ficha y a la licencia (PhotoCredit).
+// debajo, la atribución en texto plano (PhotoCredit); los enlaces a la ficha y
+// a la licencia van en «Créditos de las fotos», al final de la guía.
+// Imagen generada con IA (ai: true): sin figcaption (pasada 11).
 // Marcada con data-sec-photo (la comparación del texto del cuerpo la ignora:
 // es pieza nueva, no texto de Ricardo).
 import PlacePhoto from './PlacePhoto.astro';
@@ -31,13 +37,19 @@ const RATIO = { '4:5': 4 / 5, '3:2': 3 / 2, '16:9': 16 / 9 } as const;
 const fmt = photo.format ?? '3:2';
 const tall = fmt === '4:5';
 const inlineTall = photo.inline?.format === '4:5';
-const caption = frNbsp(photo.caption[lang] ?? photo.caption.en, lang);
+// Imagen generada con IA (ai): SIN pie visible (ni texto ni crédito; pasada 11,
+// pedido de Sebastián). Solo el alt. La figura termina en la imagen y conserva
+// su margen inferior (32 px), como cualquier otra.
+const caption = photo.ai || !photo.caption ? undefined : frNbsp(photo.caption[lang] ?? photo.caption.en, lang);
 ---
 <figure
+  data-pagefind-ignore
   class:list={['postal sec-photo', `sec-photo--${tall ? 'tall' : fmt === '16:9' ? 'video' : 'wide'}`, { 'sec-photo--link': post, 'sec-photo--inline-tall': inlineTall }]}
   data-sec-photo
-  data-h2={photo.h2}
+  data-h2={photo.h3 ? undefined : photo.h2}
+  data-h3={photo.h3}
   data-kind={post?.data.kind}
+  data-ai={photo.ai ? '' : undefined}
 >
   <div class="postal__media" data-in="photo">
     <PlacePhoto
@@ -48,12 +60,12 @@ const caption = frNbsp(photo.caption[lang] ?? photo.caption.en, lang);
         { media: '(min-width: 1200px)', ratio: RATIO[fmt], widths: [320, 640], sizes: '20rem' },
         inlineTall
           ? { ratio: 4 / 5, widths: [280, 320, 560, 640], sizes: '(min-width: 768px) 320px, min(280px, 100vw - 40px)', pos: photo.inline?.position }
-          : { ratio: 16 / 9, widths: [440, 640, 880, 1280], sizes: 'min(640px, 100vw - 40px)', pos: photo.inline?.position },
+          : { ratio: 16 / 9, widths: [440, 640, 880, 1050, 1280], sizes: 'min(640px, 100vw - 40px)', pos: photo.inline?.position },
       ]}
     />
     {post && <span class="card__visor" aria-hidden="true"></span>}
   </div>
-  <figcaption class="postal__cap sec-photo__cap">
+  {caption && <figcaption class="postal__cap sec-photo__cap">
     {post ? (
       <a class="postal__link" href={entryPath(post)}>
         <span class="tag postal__tag">{kindLabel(post)}</span>
@@ -63,5 +75,5 @@ const caption = frNbsp(photo.caption[lang] ?? photo.caption.en, lang);
       <span class="sec-photo__text">{caption}</span>
     )}
     <PhotoCredit credit={photo.credit} source={photo.source} lang={lang} />
-  </figcaption>
+  </figcaption>}
 </figure>

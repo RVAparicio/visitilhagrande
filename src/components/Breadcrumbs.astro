@@ -9,7 +9,7 @@ interface Props {
 }
 const { lang, items } = Astro.props;
 ---
-<nav class="crumbs" aria-label={t(lang, 'breadcrumb')}>
+<nav class="crumbs" data-pagefind-ignore aria-label={t(lang, 'breadcrumb')}>
   <ol>
     {items.map((it, i) => (
       <li>

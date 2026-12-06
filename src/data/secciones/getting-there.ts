@@ -8,6 +8,10 @@ import caisAngra from '../../assets/secciones/getting-there/cais-angra-dos-reis.
 import tempestade from '../../assets/secciones/getting-there/tempestade-vila-do-abraao-ilha-grande.jpg';
 import taxiBoats from '../../assets/secciones/getting-there/taxi-boats-vila-do-abraao-ilha-grande.jpg';
 import chegada from '../../assets/secciones/getting-there/chegada-vila-do-abraao-ilha-grande.jpg';
+import muelleAtardecer from '../../assets/secciones/getting-there/muelle-lanchas-atardecer.jpg';
+import iaLlaves from '../../assets/secciones/getting-there/entrega-llaves-auto-ia.jpg';
+// Imágenes ILUSTRATIVAS generadas con IA (ai: true): no son un lugar ni un
+// negocio real; van sin pie visible (solo alt).
 
 export default [
   {
@@ -186,5 +190,35 @@ export default [
     source: 'https://commons.wikimedia.org/wiki/File:Ilha_Grande_-_Chegada.JPG',
     format: '3:2', // apertura horizontal: en vertical, media foto sería agua
     position: 'top',
+  },
+  {
+    h2: 1, // Resumen rápido — foto real (4:5)
+    // Foto real de un álbum de viaje (sin crédito: no requiere atribución); registro en auditvig/fotos-secciones.md
+    src: muelleAtardecer,
+    alt: {
+      en: 'A wooden pier on the left, a motorboat at anchor on still water and the orange sunset sky behind the hills',
+      fr: 'Un ponton en bois à gauche, une vedette au mouillage sur l’eau calme et le ciel orangé du couchant derrière les mornes',
+      pt: 'Um píer de madeira à esquerda, uma lancha fundeada na água parada e o céu laranja do entardecer atrás dos morros',
+      es: 'Un muelle de madera a la izquierda, una lancha fondeada en el agua quieta y el cielo naranja del atardecer detrás de los morros',
+    },
+    caption: {
+      en: 'A wooden pier and boats at anchor at sunset',
+      fr: 'Un ponton en bois et des bateaux au mouillage au coucher du soleil',
+      pt: 'Um píer de madeira e lanchas fundeadas ao entardecer',
+      es: 'Un muelle de madera y lanchas fondeadas al atardecer',
+    },
+    format: '4:5',
+  },
+  {
+    h2: 9, // ¿Vas en auto? Dónde dejarlo — ilustrativa, generada con IA (4:5)
+    src: iaLlaves,
+    ai: true,
+    alt: {
+      en: 'One hand passes a set of car keys to another open hand, with parked cars blurred in the background',
+      fr: 'Une main tend des clés de voiture à une autre main ouverte, avec des voitures garées floues au fond',
+      pt: 'Uma mão entrega a chave do carro a outra mão aberta, com carros estacionados desfocados ao fundo',
+      es: 'Una mano entrega las llaves de un auto a otra mano abierta, con autos estacionados desenfocados al fondo',
+    },
+    format: '4:5',
   },
 ] satisfies SectionPhoto[];
