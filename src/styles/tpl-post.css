@@ -168,8 +168,12 @@
 .post-body p > img,
 .post-body p > picture img { width: auto; max-width: 100%; }
 
-/* autor + FAQ: misma columna que el cuerpo */
-.post-after { padding-bottom: var(--space-4); }
+/* autor + FAQ: misma columna que el cuerpo; separado de la fila de enlaces o
+   de las postales de arriba por el aire de una sección (32 → 48 desde 1200) */
+.post-after { margin-top: var(--space-7); padding-bottom: var(--space-4); }
+@media (min-width: 1200px) { .post-after { margin-top: var(--space-9); } }
+/* el rótulo «Guía» de «Para planear el viaje» solo en la fila ancha (≥1200) */
+.plan-links .places-text__tag { display: none; }
 
 /* --- Cierre: «Seguí leyendo» + regreso al hub en la misma cabecera --- */
 .post-more { padding-block: var(--space-9) var(--section-y); }
@@ -269,6 +273,12 @@
   .prose .read-card__list > li { margin: 0; }
   .post-places { display: block; }
   .reading-shell.post-places > * { max-width: none; }
+  /* «Para planear el viaje» (PlanLinks): misma fila que «Lugares de la isla»
+     (todo el marco, 4 columnas, filetes y aire iguales), con el rótulo «Guía»;
+     siempre debajo de las cards flotantes */
+  .post-flow__main > .plan-links { max-width: none; clear: both; }
+  .plan-links .places-text__item { --kind: var(--link); }
+  .plan-links .places-text__tag { display: inline-flex; }
 }
 @media print {
   .read-card { display: none !important; }

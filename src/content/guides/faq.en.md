@@ -1,9 +1,11 @@
 ---
 title: "Practical FAQ for Ilha Grande (money, water, internet & more)"
-description: "The practical things to know before visiting Ilha Grande, from a local: no ATMs, drinking water, the Taxa Viva Angra access fee, mobile signal, mosquitoes, power cuts, safety and what to pack."
+seoTitle: "Practical FAQ for Ilha Grande: money, water, internet & more"
+description: "What to know before visiting Ilha Grande, from a local: no ATMs, drinking water, the Taxa Viva Angra fee, mobile signal, mosquitoes, power cuts and safety."
 lang: "en"
 slug: "ilha-grande-travel-tips"
 translationKey: "faq"
+publishedDate: 2026-06-10
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:

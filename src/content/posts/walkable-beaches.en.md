@@ -20,6 +20,13 @@ related: [historic-circuit, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Which beaches can you walk to on Ilha Grande?"
+    a: "From Vila do Abraão, the only place on the island you can set off on foot. Heading north, Praia Preta (~10 min, flat) and Praia do Galego, wild and with no kiosks; heading east, Praia da Júlia (~15 min), then Crena and Abraãozinho (~30 min), with restaurants. Further out, as real hikes: Palmas (about 1h40), Lopes Mendes (2h30–3h15) and Dois Rios (about 2h30)."
+  - q: "Can I take a boat back from Crena or Abraãozinho?"
+    a: "Yes: the taxi-boat is about R$50 return, and the official boats are black and yellow. They leave between 9:30 am and 1 pm and come back until about 5:30–6 pm. A great option is to walk there and come back by boat."
+  - q: "Do I need to check the tide to walk to Abraãozinho?"
+    a: "Yes: the tide changes every day, and at high tide the water covers some stretches of the coastal path. Check that day's tide table or ask where you are staying; if the crossing is covered, do not cross on foot and take the taxi-boat."
 ---
 
 Vila do Abraão is your base on the island, and it's the one place you can set off from on foot. Almost everything else on Ilha Grande arrives by boat — but there's a surprising stretch of coast you can reach with nothing more than good shoes and a bottle of water. Here's where I'd point you, by feel first; the planning numbers are tucked in under each walk.

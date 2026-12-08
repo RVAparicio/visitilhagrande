@@ -22,6 +22,13 @@ related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Como chegar em Lopes Mendes?"
+    a: "A pé, pelas trilhas T10 + T11 saindo do Abraão: cerca de 7,2 km e 2h30–3h15 só de ida, uma caminhada de verdade pela mata. De barco, a escuna (R$35 só ida) ou o táxi-boat, mais rápido, saem do Abraão, e o último trecho é a pé: ~1 km de trilha desde o Pouso (30–40 min). A jogada é ir a pé e voltar de barco."
+  - q: "Qual o último barco de volta de Lopes Mendes e quanto custa?"
+    a: "A escuna de volta sai do Mangues, ao lado do Pouso, às 15h30 o ano todo, mais 16h30 e 17h30 na alta temporada (R$35 só ida, R$70 ida e volta). No táxi-boat, o horário da volta é definido na compra (15h, 16h ou 17h): R$100 ida e volta, ou R$60 um trecho só, que faz mais sentido para voltar depois de ir a pé. Pegue a pulseira oficial de retorno antes de sair."
+  - q: "Dá para surfar em Lopes Mendes?"
+    a: "Dá: as ondas suaves fazem dela uma das preferidas de quem está começando no surfe. Nos dias com um pouco de vento, costuma ter professores de surfe na praia, que dão aula e alugam pranchas."
 ---
 
 Não importa o que mais o seu roteiro inclua, conheça **Lopes Mendes.** Há duas formas de chegar: caminhando pelas trilhas **T10 + T11** (uma trilha de verdade, **2h30–3h15 só de ida**), ou de barco a partir do Abraão, fazendo a pé apenas o último quilômetro. Todos os horários, tarifas e avisos de reserva estão na seção **[De barco](#de-barco-escuna-ou-táxi-boat)**, mais abaixo.

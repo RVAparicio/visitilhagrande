@@ -9,14 +9,26 @@ import { glob } from 'astro/loaders';
 const faqItem = z.object({
   q: z.string(),
   a: z.string(),
+  // Enlaces opcionales (ej. ficha de Google Maps de un lugar): Faq.astro los
+  // muestra debajo de la respuesta; el JSON-LD FAQPage no los usa (text sin enlaces).
+  links: z.array(z.object({ label: z.string(), url: z.string().url() })).optional(),
 });
+
+// Topes de SEO (Google corta más allá). El título de las entradas y la descripción
+// de guías y entradas; en las guías el tope va sobre el título EFECTIVO del
+// <title> (seoTitle ?? title), porque su `title` es también el H1 y no se toca.
+const titleField = z.string().max(60, 'title: máximo 60 caracteres');
+const descriptionField = z
+  .string()
+  .min(130, 'description: mínimo 130 caracteres')
+  .max(158, 'description: máximo 158 caracteres');
 
 const lang = z.enum(['en', 'fr', 'pt', 'es']);
 
 // Campos comunes a todas las colecciones.
 const baseFields = {
   title: z.string(),
-  description: z.string(),
+  description: descriptionField,
   lang,
   // Slug localizado de ESTA versión (sin prefijo de idioma).
   // Ej: 'how-to-get-to-ilha-grande' / 'comment-aller-a-ilha-grande'.
@@ -35,7 +47,20 @@ const baseFields = {
 // Playas y Senderos son además "hubs": muestran tarjetas hacia las entradas.
 const guides = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/guides' }),
-  schema: z.object({ ...baseFields }),
+  schema: z.object({
+    ...baseFields,
+    // Fecha de publicación (primer commit del archivo). Opcional: sin ella
+    // (About), el JSON-LD usa updatedDate como antes.
+    publishedDate: z.coerce.date().optional(),
+    // Título para Google y la pestaña (<title>) cuando el H1 (`title`) es más
+    // largo: el H1, el headline del JSON-LD, og:title, menú y cards siguen con `title`.
+    seoTitle: titleField.optional(),
+  }).superRefine((d, ctx) => {
+    const t = d.seoTitle ?? d.title;
+    if (t.length > 60) {
+      ctx.addIssue({ code: 'custom', path: [d.seoTitle ? 'seoTitle' : 'title'], message: `título del <title> de ${t.length} caracteres (máximo 60): agregá un seoTitle más corto` });
+    }
+  }),
 });
 
 // Entradas del blog: una por lugar/tema (src/content/posts/<translationKey>.<lang>.md).
@@ -54,8 +79,8 @@ const posts = defineCollection({
   schema: ({ image }) =>
     z
       .object({
-        title: z.string().max(60, 'title: máximo 60 caracteres'),
-        description: z.string().min(130, 'description: mínimo 130 caracteres').max(158, 'description: máximo 158 caracteres'),
+        title: titleField,
+        description: descriptionField,
         lang,
         slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'slug: solo minúsculas, números y guiones'),
         translationKey: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),

@@ -22,6 +22,11 @@ related: [lagoons, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Quelle excursion en bateau choisir, et à quel prix ?"
+    a: "Pour le sud en pleine mer, Super Sul (~300 R$) réunit le meilleur du sud en une journée et Volta à Ilha (~200 R$) fait le tour complet de l'île. Pour l'eau calme du nord, Meia Volta (~150 R$) passe par les deux lagunes, et l'excursion Gruta do Acaiá (~200 R$) ajoute la grotte marine. Ces prix sont indicatifs, par personne, et varient selon la saison ; pour une journée entière, prenez une lancha plutôt qu'un CF."
+  - q: "Combien coûte un taxi-boat ?"
+    a: "Il y a trois tarifs confirmés, tous depuis Abraão. Lopes Mendes : 100 R$ aller-retour, ou 60 R$ pour un seul trajet, utile surtout pour rentrer après y être allé à pied. Crena et Abraãozinho : 50 R$ aller-retour ; et le retour depuis Feiticeira : 35 R$ par personne."
 ---
 
 La plus grande partie d'Ilha Grande ne voit jamais de route. Les plages qui vous coupent le souffle en pleine phrase — criques turquoise, baies de snorkeling où les poissons viennent à vous, grottes marines qui scintillent — bordent un littoral que l'on ne peut atteindre qu'en coque. Une journée en bateau ici, c'est ce qui se rapproche le plus de la façon dont les pêcheurs caiçaras ont toujours vu l'île : lentement, depuis l'eau, une baie après l'autre. Si vous ne faites qu'une seule excursion pendant votre séjour, c'est de cette journée-là que vous montrerez les photos pendant des années.

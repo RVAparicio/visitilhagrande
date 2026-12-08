@@ -22,6 +22,13 @@ related: [feiticeira, walkable-beaches, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "O que são as ruínas do Lazareto?"
+    a: "Uma construção do século XIX, com o aqueduto ainda de pé no meio das árvores, erguida como estação de quarentena para os imigrantes que chegavam por mar e, mais tarde, transformada em leprosário. São o coração do Circuito Histórico."
+  - q: "Quanto tempo leva o Circuito Histórico e onde começa?"
+    a: "São ~3 km, cerca de 1 hora, plano e fácil: dá para toda a família. Começa ao lado do cais principal da Vila do Abraão, na guarita amarela da entrada do Parque Estadual, e o aqueduto é o ponto de virar para voltar."
+  - q: "O que levar e o que evitar?"
+    a: "Leve água, e comida se pretende ficar numa praia: no caminho não tem quiosque nem loja. Não passe do aqueduto, porque ali começa a trilha mais longa da Feiticeira. Depois da chuva, o barro fica escorregadio."
 ---
 
 Esta é a trilha tranquila. Em cerca de uma hora, quase toda plana, a ilha inteira é entregue de mão beijada para você — a história, a mata, as praiazinhas silenciosas — sem que você precise conquistar nada com uma subida pesada. É a caminhada que eu indico para famílias: pare onde algo chamar a sua atenção, enrole o tempo que as crianças quiserem, e deixe que nada exija de você além de estar entre as árvores.

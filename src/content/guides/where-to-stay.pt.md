@@ -1,9 +1,10 @@
 ---
 title: "Onde ficar na Ilha Grande (Vila do Abraão) — um guia honesto"
-description: "Onde se hospedar na Ilha Grande, por orçamento e por região: opções honestas de quem mora aqui — um hostel, uma pousada de gama média e uma opção alta — além da parte da Vila do Abraão que facilita a sua viagem."
+description: "Onde se hospedar na Ilha Grande, por orçamento e região: opções honestas de quem mora aqui — hostel, pousada média, opção alta — e a parte certa de Abraão."
 lang: "pt"
 slug: "onde-ficar-ilha-grande"
 translationKey: "where-to-stay"
+publishedDate: 2026-06-10
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
@@ -36,23 +37,17 @@ Uma palavra honesta sobre preços: como tudo na ilha, a hospedagem é **mais car
 - **Gama média** = quarto privativo numa pousada da vila.
 - **Alta** = lodge numa praia retirada, com traslado de barco.
 
-<!-- NOTA DO EDITOR (auditoria de legibilidade): o auditor pede uma âncora de preço aproximada por categoria (ex.: "a partir de ~R$X a cama / ~R$Y o quarto duplo na baixa temporada"). Não se inventam números neste draft — preencher com valores reais aproximados antes de publicar. -->
-
 **Uma coisa guia minhas escolhas:** eu prefiro lugares **atendidos pelos próprios donos**, não por funcionários. Sem desmerecer ninguém — mas quando os donos estão presentes, o cuidado é simplesmente diferente: mais caloroso, mais humano, mais atencioso. Os três abaixo são atendidos pelos donos ou por uma família, e dá para sentir. E, para fechar o mapa da seção anterior, em cada um eu digo em que parte ele cai.
 
 ### Econômico — MPB
 
 Para um orçamento mais apertado, **MPB** é o hostel que eu indicaria. É atendido pela dona, a **Sol**, que cuida de verdade do lugar e dos hóspedes — calorosa e atenciosa. No mapa da vila, ele cai no extremo **tranquilo** do eixo: um pouco escondido do burburinho, e isso faz parte do charme. A **infraestrutura é excelente**: camas robustas e um atendimento difícil de igualar. Bem avaliado no Booking.
 
-<!-- NOTA DO EDITOR: falta o dado duro de em que lado o MPB fica (oeste calçado ou centro-leste de terra?). O público dele — mochileiros carregando bagagem — é exatamente quem precisa disso. Preencher com o dado real; nada foi inventado aqui. -->
-
 ### Gama média — Pousada CostaVerde *(a minha — total transparência)*
 
 Com total transparência: **é a pousada que eu administro**, então leve minhas palavras com a devida reserva — mas prefiro muito mais dizer isso abertamente do que fingir que este guia não tem um autor. E sim: pela própria lógica acima, a CostaVerde também é atendida pelo dono — eu.
 
 A CostaVerde é uma **casa rústica** — que é o que uma *pousada* realmente é no Brasil: a casa do dono, aberta aos hóspedes. Fica no **lado oeste calçado** do Abraão (fácil com bagagem) e é voltada para **adultos e trilheiros** — aliás, **não recebemos crianças**. Nossos hóspedes são em grande parte trilheiros, então colocamos **colchões ortopédicos** para as pernas cansadas, além de smart TVs, **Starlink** caso precise trabalhar, e os ponchos e guarda-chuvas que poucos lugares emprestam. Muito bem avaliada no Booking e citada no **Lonely Planet** impresso; o resto — fotos, avaliações — você vê em **[pousadacostaverde.com](https://pousadacostaverde.com)**.
-
-<!-- NOTA DO EDITOR: as notas numéricas (9,5 Booking / 9,8 Expedia) foram retiradas para que as três fichas tenham a mesma estrutura de dados (o auditor apontou a assimetria: só a ficha do autor levava números e link para avaliações). Alternativa igualmente válida: colocar nota numérica + link do Booking nas TRÊS fichas. -->
 
 E se não for o ideal para você, as opções acima e abaixo são realmente boas. O objetivo deste guia é uma ótima viagem — não uma reserva.
 

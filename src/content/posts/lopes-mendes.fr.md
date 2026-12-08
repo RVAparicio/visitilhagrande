@@ -22,6 +22,13 @@ related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Comment aller à la plage de Lopes Mendes ?"
+    a: "À pied, les sentiers T10 + T11 depuis Abraão font environ 7,2 km et 2h30–3h15 l'aller simple : une vraie randonnée en forêt. En bateau, l'escuna (35 R$ l'aller) ou le taxi-boat, plus rapide, traverse depuis Abraão, puis il reste ~1 km de sentier depuis Pouso (30–40 min). Le plus malin : y aller à pied et revenir en bateau."
+  - q: "À quelle heure part le dernier bateau, et combien ça coûte ?"
+    a: "L'escuna du retour part de Praia dos Mangues, à côté de Pouso, à 15h30 toute l'année, plus 16h30 et 17h30 en haute saison (35 R$ l'aller, 70 R$ aller-retour). En taxi-boat, l'heure du retour est fixée à l'achat (15h, 16h ou 17h) : 100 R$ aller-retour, ou 60 R$ pour un seul trajet, qui sert surtout à rentrer après être venu à pied. Prenez le bracelet officiel de retour avant de partir."
+  - q: "Peut-on surfer à Lopes Mendes ?"
+    a: "Oui : sa houle douce en fait une plage prisée des surfeurs débutants. Les jours où il y a un peu de vent, il y a souvent des moniteurs de surf sur la plage, qui donnent des cours et louent des planches."
 ---
 
 Quoi que comporte par ailleurs votre voyage, allez voir **Lopes Mendes.** Deux façons d'y accéder : à pied par les sentiers **T10 + T11** (une vraie randonnée, **2h30–3h15 à l'aller**), ou en bateau depuis Abraão en ne marchant que le dernier kilomètre. Tous les horaires, tarifs et conseils de réservation se trouvent dans la section **[En bateau](#en-bateau--escuna-ou-taxi-boat)**, plus bas.

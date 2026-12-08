@@ -1,11 +1,14 @@
 ---
 // Acordeón de preguntas frecuentes (el FAQPage JSON-LD lo arma la plantilla).
+// Pasada 21 (pedido #232): cada pregunta puede traer `links` (ej. la ficha de
+// Google Maps de un lugar); van debajo de la respuesta como enlaces de texto
+// (subrayado fino fijo, hover solo color) y NO entran en el JSON-LD.
 import type { Lang } from '../i18n/config';
 import { t } from '../i18n/ui';
 
 interface Props {
   lang: Lang;
-  items?: { q: string; a: string }[];
+  items?: { q: string; a: string; links?: { label: string; url: string }[] }[];
 }
 const { lang, items = [] } = Astro.props;
 ---
@@ -16,6 +19,16 @@ const { lang, items = [] } = Astro.props;
       <details>
         <summary>{item.q}</summary>
         <p>{item.a}</p>
+        {item.links && item.links.length > 0 && (
+          <p class="faq__links">
+            {item.links.map((l, i) => (
+              <>
+                {i > 0 && <span class="faq__sep" aria-hidden="true"> · </span>}
+                <a href={l.url} target="_blank" rel="noopener">{l.label}</a>
+              </>
+            ))}
+          </p>
+        )}
       </details>
     ))}
   </section>

@@ -1,6 +1,6 @@
 ---
 title: "About This Guide — Who Writes It"
-description: "Who is behind Visit Ilha Grande: Ricardo Aparicio, who lives on the island and runs Pousada CostaVerde in Vila do Abraão — written openly, with full disclosure."
+description: "Who is behind Visit Ilha Grande: Ricardo Aparicio, who lives on the island and runs Pousada CostaVerde in Vila do Abraão, with full disclosure."
 lang: "en"
 slug: "about"
 translationKey: "about"

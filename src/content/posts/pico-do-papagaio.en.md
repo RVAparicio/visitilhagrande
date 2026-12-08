@@ -22,6 +22,11 @@ related: [dois-rios, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "How hard is Pico do Papagaio, and do I need a guide?"
+    a: "It is the toughest hike on the island: trail T13, ~12 km return, almost 1 km of climbing and 5 to 7 hours of walking to a 982 m summit. By day a guide is not compulsory; between 5 PM and 7 AM, which means the sunrise climb, a guide accredited by INEA for the Parque Estadual da Ilha Grande is required by law."
+  - q: "How much does a guided Pico do Papagaio climb cost?"
+    a: "Around R$230–R$380 per person for a guided sunrise climb. Almost any agency in Abraão will sell it, but it is better to arrange the guide yourself and check they are INEA-accredited; being on CADASTUR is not enough."
 ---
 
 You leave Abraão at around 2 in the morning, in the dark, on legs that have no business being awake. For three hours you climb almost a vertical kilometre by head-torch, and your whole world shrinks to the patch of trail in front of you and the breathing of the people around you. Then you step out at **982 m** — the island's second-highest point — and the sky starts to move. Red, then a deep indigo, then white, then a pale yellowish blue, and finally the sun itself lifts out of the sea. It's like watching dawn from the window of a plane, except you walked here. Clouds drift up to visit you. Nobody talks much. After the night you've had, arriving feels less like reaching a viewpoint and more like being forgiven for something.

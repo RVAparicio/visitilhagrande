@@ -1,9 +1,11 @@
 ---
 title: "Como chegar na Ilha Grande (do Rio, São Paulo, Paraty e Mangaratiba)"
-description: "O guia completo e atualizado para chegar à Vila do Abraão, na Ilha Grande: todas as rotas a partir do Rio de Janeiro, São Paulo, Paraty e Mangaratiba — barcos, tempos, preços, estacionamento por porto e o que acontece (de verdade) com o mau tempo. Por quem mora aqui."
+seoTitle: "Como chegar na Ilha Grande (do Rio, São Paulo e Paraty)"
+description: "Como chegar à Vila do Abraão, Ilha Grande, por quem mora aqui: rotas do Rio, São Paulo, Paraty e Mangaratiba — barcos, tempos, preços e o mau tempo."
 lang: "pt"
 slug: "como-chegar-na-ilha-grande"
 translationKey: "getting-there"
+publishedDate: 2026-06-10
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:

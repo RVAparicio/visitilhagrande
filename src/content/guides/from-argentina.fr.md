@@ -1,9 +1,11 @@
 ---
 title: "De Rio de Janeiro à Ilha Grande : comment y aller, payer malin et combien de nuits rester"
-description: "Un guide honnête pour rejoindre Ilha Grande depuis Rio de Janeiro, écrit par quelqu'un qui vit sur l'île : ce que l'île n'est pas, comment traverser jusqu'à Vila do Abraão, le piège du transfert au retour, payer par Pix (et pourquoi il n'y a pas de distributeur sur l'île), l'axe nord/sud de Rio et combien de nuits il faut vraiment."
+seoTitle: "De Rio de Janeiro à Ilha Grande : comment y aller et payer"
+description: "Rejoindre Ilha Grande depuis Rio de Janeiro, par quelqu'un qui vit sur l'île : la traversée vers Abraão, le piège du transfert, le Pix et combien de nuits."
 lang: "fr"
 slug: "de-rio-de-janeiro-a-ilha-grande"
 translationKey: "arrival"
+publishedDate: 2026-07-13
 updatedDate: 2026-07-13
 author: "Ricardo Aparicio"
 faq:

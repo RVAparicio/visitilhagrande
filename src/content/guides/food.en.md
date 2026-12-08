@@ -1,11 +1,27 @@
 ---
 title: "Where to Eat on Ilha Grande: a local's two honest picks"
-description: "Where to eat on Ilha Grande, by a local host: not a restaurant directory, just the two places I'd actually send you to — one to treat yourselves, one easy on the budget. Find both on Google Maps."
+seoTitle: "Where to Eat on Ilha Grande: a local's three honest picks"
+description: "Where to eat on Ilha Grande, by a local host: not a directory, just the three places I'd send you to, from a treat to easy on the budget."
 lang: "en"
 slug: "where-to-eat-ilha-grande"
 translationKey: "food"
+publishedDate: 2026-06-25
 updatedDate: 2026-08-19
 author: "Ricardo Aparicio"
+faq:
+  - q: "What are the best restaurants in Ilha Grande?"
+    a: "To treat yourselves, Dom Mário: the chef runs the kitchen himself, and don't miss the local fish with passion-fruit sauce; it opens only in the evening. To eat well without spending much, Banana da Terra, with home-style caiçara cooking and the one place on the island for a really good feijoada; best by day. And a third, cheaper pick: Pizza na Praça."
+    links:
+      - { label: "Pizza na Praça", url: "https://www.google.com/maps/place/Pizza+Na+Pra%C3%A7a+-+Ilha+Grande/@-23.140261,-44.168245,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c0be0549cbf:0x496baf7024a5a948!8m2!3d-23.140261!4d-44.168245!16s%2Fg%2F11fy4qd02v" }
+  - q: "How much does a meal cost in Ilha Grande?"
+    a: "It depends on the time of day: at lunchtime there are more budget options, such as pay-by-weight buffets and all-you-can-eat, while in the evening fewer places fill you up for little. As a guide, per person: Pizza na Praça about R$70–75 with a drink, Banana da Terra R$80–110 and Dom Mário R$160–210 (R$320–420 for two), or more depending on the dish."
+    links:
+      - { label: "Pizza na Praça", url: "https://www.google.com/maps/place/Pizza+Na+Pra%C3%A7a+-+Ilha+Grande/@-23.140261,-44.168245,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c0be0549cbf:0x496baf7024a5a948!8m2!3d-23.140261!4d-44.168245!16s%2Fg%2F11fy4qd02v" }
+  - q: "Are there vegetarian options in Ilha Grande?"
+    a: "Yes. Many places have a veggie option, and the simple fix is a pay-by-weight restaurant where you skip the animal protein. There are also two places with vegan owners who cook vegan food with separate utensils: Las Sorrentinas, with a vegan menu, excellent pasta and highly recommended homemade sorrentinos (it can run to around R$180–190 per person), and Gurisa, with excellent poke bowls."
+    links:
+      - { label: "Las Sorrentinas", url: "https://www.google.com/maps/place/Las+Sorrentinas/@-23.1431855,-44.1641469,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c0e425f7d2d:0xa6fbdb63c761ab2b!8m2!3d-23.1431855!4d-44.1641469!16s%2Fg%2F11bw61yg87" }
+      - { label: "Gurisa", url: "https://www.google.com/maps/place/Gurisa/@-23.1395492,-44.1686238,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5db701be7651:0xb0573d736bac928a!8m2!3d-23.1395492!4d-44.1686238!16s%2Fg%2F11qntv_5jm" }
 ---
 
 Eating out on Ilha Grande is part of the fun — though it's **noticeably pricier than the mainland**, since everything arrives by boat, food included. I'm not going to hand you a directory: just the **two places I'd actually send you to**, one to treat yourselves and one easy on the budget. You'll find both on **Google Maps** — no need for an address.
@@ -27,3 +43,9 @@ The menu leans on salmon in an herb sauce, octopus, a very good filé mignon and
 This is the one I point people to when they want a good meal that's easy on the wallet. It's run by its two owners, and you can taste it: proper **home-style caiçara cooking** — the food of the caiçara culture, the Brazilian tradition of this coast — the kind where the homemade *tempero* (the seasoning) does all the work. It's the **one place on the island for a really good feijoada**.
 
 The portions are generous and the whole thing is simple, welcoming and honest — the sort of place you'll want to come back to before you've even finished. Look up **Banana da Terra** on Google Maps.
+
+## Pizza na Praça — the cheapest of the three
+
+**Best for:** eating without spending a lot. **Price:** about R$70–75 per person, with a drink.
+
+Of the three, it's the easiest on the wallet: as a guide, about **R$70–75 per person with a drink**. Find **[Pizza na Praça](https://www.google.com/maps/place/Pizza+Na+Pra%C3%A7a+-+Ilha+Grande/@-23.140261,-44.168245,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c0be0549cbf:0x496baf7024a5a948!8m2!3d-23.140261!4d-44.168245!16s%2Fg%2F11fy4qd02v)** on Google Maps.

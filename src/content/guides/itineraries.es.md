@@ -1,9 +1,11 @@
 ---
 title: "Itinerario de Ilha Grande: planes reales de 2, 5 y 7 noches, día por día"
-description: "Cuántas noches quedarse en Ilha Grande y qué hacer cada día, contado por alguien que vive en la isla: planes día por día para 2–3, 5 y 7+ noches con horarios y precios reales, la regla de oro para ordenar los días según el clima y los errores que más viajes arruinan."
+seoTitle: "Itinerario de Ilha Grande: planes reales de 2, 5 y 7 noches"
+description: "Cuántas noches quedarse en Ilha Grande y qué hacer cada día, por alguien que vive en la isla: planes para 2–3, 5 y 7+ noches con horarios y precios reales."
 lang: "es"
 slug: "itinerario-ilha-grande"
 translationKey: "itineraries"
+publishedDate: 2026-12-02
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:

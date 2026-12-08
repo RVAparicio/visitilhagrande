@@ -20,6 +20,13 @@ related: [historic-circuit, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "¿A qué playas se puede ir caminando en Ilha Grande?"
+    a: "Desde Vila do Abraão, el único lugar desde el que podés partir a pie. Hacia el norte, Praia Preta (~10 min, llano) y Praia do Galego, salvajes y sin quioscos; hacia el este, Praia da Júlia (~15 min) y después Crena y Abraãozinho (~30 min), con restaurantes. Más lejos, como caminatas de verdad: Palmas (unos 1h40), Lopes Mendes (2h30–3h15) y Dois Rios (unas 2h30)."
+  - q: "¿Se puede volver en barco desde Crena o Abraãozinho?"
+    a: "Sí: el taxi-barco cuesta unos R$50 ida y vuelta, y los oficiales son negros y amarillos. Salen entre las 9:30 y las 13:00 y regresan hasta cerca de las 17:30–18:00. Una gran opción es hacer la ida caminando y volver en barco."
+  - q: "¿Hay que mirar la marea para caminar hacia Abraãozinho?"
+    a: "Sí: la marea cambia todos los días y, con marea alta, el agua cubre algunos tramos del camino costero. Antes de salir mirá la tabla de mareas de ese día o preguntá en tu alojamiento; si el paso está cubierto, no cruces a pie y tomá el taxi-barco."
 ---
 
 Vila do Abraão es tu base en la isla, y es el único lugar desde el que podés partir a pie. A casi todo lo demás en Ilha Grande se llega en barco, pero hay un sorprendente tramo de costa que podés alcanzar con poco más que un buen calzado y una botella de agua. Acá te indico hacia dónde te dirigiría, primero por intuición; los datos para planificar están bajo cada caminata.

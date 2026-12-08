@@ -1,9 +1,11 @@
 ---
 title: "Infos pratiques pour Ilha Grande (argent, eau, internet et plus)"
-description: "Ce qu'il faut savoir avant de visiter Ilha Grande, par un local : pas de distributeurs, l'eau potable, la taxe d'accès Viva Angra, le réseau mobile, les moustiques, les coupures de courant, la sécurité et quoi emporter."
+seoTitle: "Infos pratiques pour Ilha Grande (argent, eau, internet…)"
+description: "Ce qu'il faut savoir avant Ilha Grande, par un local : pas de distributeurs, eau potable, taxe Viva Angra, réseau, moustiques, coupures et sécurité."
 lang: "fr"
 slug: "infos-pratiques-ilha-grande"
 translationKey: "faq"
+publishedDate: 2026-06-10
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:

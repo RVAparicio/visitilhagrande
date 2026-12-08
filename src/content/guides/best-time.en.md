@@ -4,6 +4,7 @@ description: "When to go to Ilha Grande, Brazil: weather, seasons, crowds and pr
 lang: "en"
 slug: "best-time-to-visit-ilha-grande"
 translationKey: "best-time"
+publishedDate: 2026-06-10
 updatedDate: 2026-06-10
 author: "Ricardo Aparicio"
 faq:

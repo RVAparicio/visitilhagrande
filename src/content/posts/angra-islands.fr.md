@@ -22,6 +22,13 @@ related: [boat-tours, lagoons, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Quelles îles visite l'excursion Ilhas Paradisíacas ?"
+    a: "Cataguás (quatre îlots dans une eau turquoise), Praia do Dentista sur l'Ilha da Gipóia (une eau presque émeraude), Botinas (le meilleur snorkeling de l'itinéraire, sans plage) et l'Ilha da Piedade, que certaines excursions remplacent par Praia de Flechas. Départ du quai d'Abraão, de 10h30 à 17h30, environ une heure par arrêt, pour ~170–180 R$."
+  - q: "Où mange-t-on pendant l'excursion ?"
+    a: "Le repas n'est pas inclus. Si un vrai arrêt pour déjeuner compte pour vous, demandez à la réservation la version avec Praia de Flechas, qui a un restaurant."
+  - q: "L'excursion vaut-elle le coup par temps nuageux ?"
+    a: "Non : c'est une excursion à faire seulement par grand soleil. Plus que toute autre, elle dépend de la lumière ; avec des nuages ou de la pluie, les couleurs s'éteignent et ça ne vaut pas la peine."
 ---
 
 Ce sont les îles qui inondent votre fil — ces clichés au turquoise dégradé, au sable blanc, ce « tu n'aurais pas un peu retouché ça ? ». Elles sont vraiment paradisiaques, et elles ne se trouvent en réalité pas du tout sur Ilha Grande : elles s'étendent au large, dans la baie d'Angra dos Reis, autour de **Gipóia**, tout près d'Angra. La bonne nouvelle, c'est que vous n'avez pas à les courir une par une — une seule excursion, les **Ilhas Paradisíacas**, réunit tout l'archipel, environ une heure à chaque escale, et part malgré tout de l'embarcadère d'**Abraão** comme tout le reste.

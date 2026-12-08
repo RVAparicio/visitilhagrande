@@ -1,0 +1,80 @@
+# Redirecciones 301 de URLs viejas (pedido #232). Cloudflare Workers Static Assets lee este
+# archivo del directorio de assets (dist) y lo aplica ANTES de buscar el asset.
+# La coincidencia distingue la barra final: cada origen va con y sin barra.
+# Orden: primero todas las reglas exactas (también las de /en/...), al final el comodín /en/*.
+
+/lopes-mendes/                                  /lopes-mendes-ilha-grande/                        301
+/lopes-mendes                                   /lopes-mendes-ilha-grande/                        301
+/en/lopes-mendes-beach/                         /lopes-mendes-ilha-grande/                        301
+/en/lopes-mendes-beach                          /lopes-mendes-ilha-grande/                        301
+/pt/lopes-mendes/                               /pt/lopes-mendes-ilha-grande/                     301
+/pt/lopes-mendes                                /pt/lopes-mendes-ilha-grande/                     301
+/pt/praia-lopes-mendes/                         /pt/lopes-mendes-ilha-grande/                     301
+/pt/praia-lopes-mendes                          /pt/lopes-mendes-ilha-grande/                     301
+/pt/praias/lopes-mendes/                        /pt/lopes-mendes-ilha-grande/                     301
+/pt/praias/lopes-mendes                         /pt/lopes-mendes-ilha-grande/                     301
+/es/atracones/playa-de-lopes-mendes/            /es/lopes-mendes-ilha-grande/                     301
+/es/atracones/playa-de-lopes-mendes             /es/lopes-mendes-ilha-grande/                     301
+/fr/atracoes/praia-de-lopes-mendes/             /fr/lopes-mendes-ilha-grande/                     301
+/fr/atracoes/praia-de-lopes-mendes              /fr/lopes-mendes-ilha-grande/                     301
+/pt/lagoa-azul/                                 /pt/lagoa-azul-lagoa-verde-ilha-grande/           301
+/pt/lagoa-azul                                  /pt/lagoa-azul-lagoa-verde-ilha-grande/           301
+/en/blue-lagoon-ilha-grande/                    /lagoa-azul-lagoa-verde-ilha-grande/              301
+/en/blue-lagoon-ilha-grande                     /lagoa-azul-lagoa-verde-ilha-grande/              301
+/pt/aventureiro/                                /pt/aventureiro-praias-desertas-ilha-grande/      301
+/pt/aventureiro                                 /pt/aventureiro-praias-desertas-ilha-grande/      301
+/pt/praia-do-caxadaco/                          /pt/aventureiro-praias-desertas-ilha-grande/      301
+/pt/praia-do-caxadaco                           /pt/aventureiro-praias-desertas-ilha-grande/      301
+/pt/passeios-de-lancha/                         /pt/passeios-de-barco-ilha-grande/                301
+/pt/passeios-de-lancha                          /pt/passeios-de-barco-ilha-grande/                301
+/fr/tours/pico-do-papagaio/                     /fr/pico-do-papagaio-ilha-grande/                 301
+/fr/tours/pico-do-papagaio                      /fr/pico-do-papagaio-ilha-grande/                 301
+/ilha-grande-hiking/                            /ilha-grande-trails/                              301
+/ilha-grande-hiking                             /ilha-grande-trails/                              301
+/es/playas/                                     /es/playas-ilha-grande/                           301
+/es/playas                                      /es/playas-ilha-grande/                           301
+/es/playas-de-ilha-grande/                      /es/playas-ilha-grande/                           301
+/es/playas-de-ilha-grande                       /es/playas-ilha-grande/                           301
+/es/como-llegar-ilha-grande/                    /es/como-llegar-a-ilha-grande/                    301
+/es/como-llegar-ilha-grande                     /es/como-llegar-a-ilha-grande/                    301
+/how-to-get-there/                              /how-to-get-to-ilha-grande/                       301
+/how-to-get-there                               /how-to-get-to-ilha-grande/                       301
+/fr/sentiers-ilha-grande/sentiers-ilha-grande/  /fr/sentiers-ilha-grande/                         301
+/fr/sentiers-ilha-grande/sentiers-ilha-grande   /fr/sentiers-ilha-grande/                         301
+
+# Variantes /en/ de los orígenes viejos de la raíz: directo al destino final (un solo salto).
+/en/lopes-mendes/                               /lopes-mendes-ilha-grande/                        301
+/en/lopes-mendes                                /lopes-mendes-ilha-grande/                        301
+/en/ilha-grande-hiking/                         /ilha-grande-trails/                              301
+/en/ilha-grande-hiking                          /ilha-grande-trails/                              301
+/en/how-to-get-there/                           /how-to-get-to-ilha-grande/                       301
+/en/how-to-get-there                            /how-to-get-to-ilha-grande/                       301
+
+# Páginas en inglés pedidas como /en/<slug> SIN barra: directo a /<slug>/ en un solo salto
+# (con el comodín serían dos: 301 a /<slug> y el 307 de Static Assets a la barra final).
+# Es solo por rendimiento de saltos: si se suma una página en inglés, conviene agregarla acá.
+/en/about                                       /about/                                           301
+/en/abraao-historic-circuit                     /abraao-historic-circuit/                         301
+/en/angra-dos-reis-islands-tour                 /angra-dos-reis-islands-tour/                     301
+/en/aventureiro-remote-beaches-ilha-grande      /aventureiro-remote-beaches-ilha-grande/          301
+/en/beaches-near-abraao-on-foot                 /beaches-near-abraao-on-foot/                     301
+/en/best-time-to-visit-ilha-grande              /best-time-to-visit-ilha-grande/                  301
+/en/dois-rios-ilha-grande                       /dois-rios-ilha-grande/                           301
+/en/feiticeira-waterfall-ilha-grande            /feiticeira-waterfall-ilha-grande/                301
+/en/how-to-get-to-ilha-grande                   /how-to-get-to-ilha-grande/                       301
+/en/ilha-grande-beaches                         /ilha-grande-beaches/                             301
+/en/ilha-grande-boat-tours                      /ilha-grande-boat-tours/                          301
+/en/ilha-grande-itinerary                       /ilha-grande-itinerary/                           301
+/en/ilha-grande-trails                          /ilha-grande-trails/                              301
+/en/ilha-grande-travel-tips                     /ilha-grande-travel-tips/                         301
+/en/lagoa-azul-lagoa-verde-ilha-grande          /lagoa-azul-lagoa-verde-ilha-grande/              301
+/en/lopes-mendes-ilha-grande                    /lopes-mendes-ilha-grande/                        301
+/en/paying-in-ilha-grande                       /paying-in-ilha-grande/                           301
+/en/pico-do-papagaio-ilha-grande                /pico-do-papagaio-ilha-grande/                    301
+/en/rio-de-janeiro-to-ilha-grande               /rio-de-janeiro-to-ilha-grande/                   301
+/en/where-to-eat-ilha-grande                    /where-to-eat-ilha-grande/                        301
+/en/where-to-stay-ilha-grande                   /where-to-stay-ilha-grande/                       301
+
+# /en sin barra va a la portada; el resto de /en/... va a la misma ruta sin /en (archivos incluidos).
+/en                                             /                                                 301
+/en/*                                           /:splat                                           301

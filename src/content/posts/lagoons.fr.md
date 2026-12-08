@@ -22,6 +22,16 @@ related: [boat-tours, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Qu'est-ce que le « lagon bleu » d'Ilha Grande et comment y aller ?"
+    a: "La Lagoa Azul n'est pas une plage mais une lagune turquoise et peu profonde entre des îlots, sur la côte nord de l'île. On y va en bateau depuis Abraão : elle figure dans presque toutes les excursions en escuna et en lancha, comme la Meia Volta (~150 R$) ou l'excursion Gruta do Acaiá (~200 R$)."
+  - q: "Où faire du snorkeling ?"
+    a: "La Lagoa Azul est l'arrêt snorkeling phare de l'île, avec une eau calme et cristalline pleine de poissons ; à la Lagoa Verde, plus près d'Abraão, la visibilité est excellente et il y a presque toujours des tortues. Apportez ou louez un masque : c'est idéal pour les débutants et les familles."
+  - q: "Peut-on faire de la plongée avec bouteille à Ilha Grande ?"
+    a: "Oui. À Vila do Abraão, plusieurs centres de plongée accueillent les plongeurs certifiés comme ceux qui n'ont jamais plongé, avec des baptêmes. Les deux principaux sont Dive & Cia et Elite Dive Center, tous deux rue Santana ; ma première recommandation est Dive & Cia, qui sort toujours."
+    links:
+      - { label: "Dive & Cia", url: "https://www.google.com/maps/place/Dive+%26+Cia/@-23.1413706,-44.1667409,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5d521aecf5f1:0x2de03e83170d4dcd!8m2!3d-23.1413706!4d-44.1667409!16s%2Fg%2F11f61d4klm" }
+      - { label: "Elite Dive Center", url: "https://www.google.com/maps/place/Elite+Dive+Center/@-23.1421472,-44.1672474,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c09464a2511:0xaf8956af181c73c5!8m2!3d-23.1421472!4d-44.1672474!16s%2Fg%2F11f_d83pbh" }
 ---
 
 La gloire du nord, c'est son eau abritée. Les deux lagunes — **Lagoa Azul**, prisée pour sa transparence, et **Lagoa Verde**, où les tortues sont presque toujours présentes et où la couleur de l'eau change radicalement — offrent le snorkeling le plus calme et le plus limpide de l'île, parfait pour les familles et les nageurs craintifs. *(Une note d'honnêteté sur Lagoa Azul : des travaux récents à proximité ont commencé à perturber l'écoulement naturel de l'eau.)*

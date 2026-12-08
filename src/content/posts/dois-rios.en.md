@@ -23,6 +23,11 @@ related: [lopes-mendes, pico-do-papagaio, boat-tours]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Can you visit the old prison at Dois Rios?"
+    a: "Yes: the prison ran from 1904 to 1994, when it was demolished and turned into a museum. The whole site belongs to UERJ, and when you arrive the prison police still posted there give you a calm check. Give the beach and the museum a few unhurried hours."
+  - q: "How do I get to Dois Rios and back?"
+    a: "On foot along T14 from Abraão: ~7.2 km and about 2h30 each way on a wide dirt road, topping out at 235 m. There is no scheduled boat back; sometimes an informal one leaves, expensive (~R$150–R$200 per person) and not guaranteed. Plan to walk back and leave Dois Rios by 15:30 at the latest."
 ---
 
 A dramatic beach in a cove **between two steep mountains**, framed by the two freshwater rivers that give it its name — their water dark but clean and cool. Behind it lies the haunting near-ghost-town of the old maximum-security prison (1904–1994), now a museum and university campus slowly being reclaimed by the forest. Reached on foot via **T14 (~7 km)** or by boat tour. There's little infrastructure, so bring water and food. Full walking details are [below](#getting-there-on-foot-t14).

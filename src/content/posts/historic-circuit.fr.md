@@ -22,6 +22,13 @@ related: [feiticeira, walkable-beaches, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Que sont les ruines du Lazareto ?"
+    a: "Un bâtiment du XIXe siècle, avec son aqueduc encore debout entre les arbres, construit comme station de quarantaine pour les immigrants arrivés par la mer, puis transformé en léproserie. C'est le cœur du Circuit Historique."
+  - q: "Combien de temps dure le Circuit Historique et où commence-t-il ?"
+    a: "Environ 3 km, à peu près 1 heure, plat et facile : idéal en famille. Il part à côté du quai principal de Vila do Abraão, à la guérite jaune des gardes à l'entrée du Parque Estadual, et l'aqueduc est l'endroit où l'on fait demi-tour."
+  - q: "À quoi faut-il faire attention ?"
+    a: "Emportez de l'eau, et votre repas si vous comptez rester sur une plage : il n'y a ni kiosque ni boutique en chemin. Ne dépassez pas l'aqueduc, où commence le sentier plus long de la Feiticeira. Après la pluie, l'argile devient glissante."
 ---
 
 C'est la marche douce. En une heure environ, presque tout plat, on vous tend toute l'histoire de l'île — son passé, sa forêt, ses petites plages tranquilles — sans jamais avoir à la mériter par une montée difficile. C'est celle que je conseille aux familles : on s'arrête dès que quelque chose attire l'œil, on flâne aussi longtemps que les enfants le veulent, et rien ne vous demande quoi que ce soit, sinon d'être parmi les arbres.

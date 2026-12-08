@@ -4,6 +4,7 @@ description: "Quando ir para a Ilha Grande, Brasil: clima, estações, movimento
 lang: "pt"
 slug: "melhor-epoca-ilha-grande"
 translationKey: "best-time"
+publishedDate: 2026-06-10
 updatedDate: 2026-06-10
 author: "Ricardo Aparicio"
 faq:

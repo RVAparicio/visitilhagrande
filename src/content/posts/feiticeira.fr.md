@@ -23,6 +23,13 @@ related: [historic-circuit, walkable-beaches, dois-rios]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Comment aller à pied à la cascade de la Feiticeira ?"
+    a: "Depuis Vila do Abraão par les sentiers T1 + T2, en partant de la guérite jaune des gardes à l'entrée du Parque Estadual. Il y a ~3,9 km jusqu'à la plage, avec une seule montée jusqu'à ~160 m : ~1h40–2h l'aller avec le détour par la cascade."
+  - q: "Peut-on rentrer en bateau depuis la Feiticeira ?"
+    a: "Oui, et c'est facile : depuis la Praia da Feiticeira, le bateau du retour vers Abraão coûte environ 35 R$ par personne. C'est le dernier arrêt des excursions en bateau les plus populaires, donc il y a presque toujours des taxi-boats informels et des bateaux avec une place libre."
+  - q: "Qu'est-ce qu'il vaut mieux éviter ?"
+    a: "Rester sur la plage après 15h30, quand elle se remplit avec les excursions. Partir sans répulsif ni chaussures adaptées : la pierre, le bois et l'argile rouge glissent. Et inutile de refaire la cascade au retour : sans le détour, comptez ~1h20–1h40."
 ---
 
 Voici celle pour une marche un peu plus longue, vers l'intérieur. Vous grimpez régulièrement à travers une jungle chaude et humide jusqu'à la **Cachoeira da Feiticeira** — une cascade et une piscine naturelle, splendide en été après la chaleur de la marche. Poussez encore un peu et vous descendez jusqu'à la **Praia da Feiticeira**, une petite plage très jolie.

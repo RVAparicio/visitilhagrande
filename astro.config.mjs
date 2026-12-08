@@ -3,7 +3,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
 import rehypeBlog from './src/lib/rehype-blog.mjs';
-import { sitemapAlternates } from './src/lib/sitemap-alternates.mjs';
+import { sitemapAlternates, sitemapLastmod } from './src/lib/sitemap-alternates.mjs';
 import pagefindIndex from './src/lib/pagefind-integration.mjs';
 
 const SITE = 'https://visitilhagrande.com';
@@ -11,6 +11,8 @@ const SITE = 'https://visitilhagrande.com';
 // Versiones por idioma de cada URL, agrupadas por translationKey (no por path:
 // los slugs cambian entre idiomas, ej. /ilha-grande-beaches/ ↔ /es/playas-ilha-grande/).
 const alternates = sitemapAlternates(SITE);
+// <lastmod> = updatedDate de cada guía/entrada (las portadas no tienen fecha propia: sin lastmod).
+const lastmods = sitemapLastmod(SITE);
 
 // https://astro.build/config
 export default defineConfig({
@@ -42,10 +44,12 @@ export default defineConfig({
     pagefindIndex(),
     sitemap({
       // Cada URL lleva sus <xhtml:link rel="alternate" hreflang> (+ x-default)
-      // calculados desde el frontmatter de las colecciones.
+      // calculados desde el frontmatter de las colecciones, y su <lastmod>.
       serialize(item) {
         const links = alternates.get(item.url);
         if (links) item.links = links;
+        const lastmod = lastmods.get(item.url);
+        if (lastmod) item.lastmod = lastmod;
         return item;
       },
     }),

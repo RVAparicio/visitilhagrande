@@ -1,9 +1,11 @@
 ---
 title: "Como pagar em Ilha Grande: Pix, cartão e dinheiro vivo (não tem caixa eletrônico na ilha)"
-description: "O dinheiro em Ilha Grande explicado por quem mora lá: por que o Pix manda (até a água de coco se paga assim), onde o cartão funciona e onde não, quanto dinheiro vivo levar, por que não dá pra contar com caixa eletrônico e o que aconteceu com a Taxa Viva (a cobrança está suspensa)."
+seoTitle: "Como pagar em Ilha Grande: Pix, cartão e dinheiro vivo"
+description: "O dinheiro em Ilha Grande explicado por quem mora lá: por que o Pix manda, onde o cartão funciona, quanto dinheiro vivo levar e a Taxa Viva (suspensa)."
 lang: "pt"
 slug: "como-pagar-ilha-grande"
 translationKey: "money"
+publishedDate: 2026-12-02
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:

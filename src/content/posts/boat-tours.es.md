@@ -22,6 +22,13 @@ related: [lagoons, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "¿Cuánto salen las excursiones en barco en Ilha Grande?"
+    a: "Precios aproximados por persona, que fluctúan con la temporada: Meia Volta ~R$150, Volta à Ilha ~R$200, Gruta do Acaiá ~R$200, Ilhas Paradisíacas ~R$170–180 y Super Sul ~R$300. El de Jerónimo ronda los R$250 y es de los pocos que incluye la comida. El alquiler privado se cobra por barco: unos R$1.500 por salida, a repartir entre hasta 10 pasajeros."
+  - q: "¿Vuelta a la isla o media vuelta?"
+    a: "La Volta à Ilha es la vuelta completa y el día más largo en el agua (09:30–17:30): el sur de mar abierto, con Caxadaço, Parnaioca, Aventureiro y Meros. La Meia Volta es la media vuelta suave por el norte tranquilo (10:30–16:30): las dos lagunas, Praia do Amor y Praia da Feiticeira. Si hacés la Volta à Ilha, que sea en lancha y no en un CF."
+  - q: "¿Las excursiones se reservan antes o en la isla?"
+    a: "En la isla: cualquiera de las agencias del frente marítimo de Abraão vende estos paseos, y todos salen del muelle de Abraão. Reservá con uno o dos días de antelación, porque los buenos se llenan. Para un día entero, mejor en una agencia física y conocida, y preguntá qué clase de barco es."
 ---
 
 La mayor parte de Ilha Grande no conoce las carreteras. Las playas que te dejan sin palabras a media frase —calas turquesa, bahías de snorkel donde los peces vienen a vos, cuevas marinas que brillan— están en un litoral al que solo se llega por agua. Un día de barco acá es lo más parecido a ver la isla como siempre la vieron los pescadores caiçaras: despacio, desde el agua, una bahía a la vez. Si hacés un solo paseo durante tu estadía, este es el día cuyas fotos vas a estar mostrando durante años.

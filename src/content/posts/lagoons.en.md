@@ -22,6 +22,16 @@ related: [boat-tours, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "What is the Blue Lagoon in Ilha Grande and how do I get there?"
+    a: "Lagoa Azul, the Blue Lagoon, is not a beach but a shallow turquoise lagoon between islets on the north side of the island. You get there by boat from Abraão: it is on almost every escuna and lancha tour, such as Meia Volta (~R$150) or the Gruta do Acaiá tour (~R$200)."
+  - q: "Where is the best snorkelling?"
+    a: "Lagoa Azul is the island's signature snorkelling stop, with calm, crystal-clear water full of fish; Lagoa Verde, closer to Abraão, has excellent visibility and turtles almost always. Bring or rent a mask: it is ideal for beginners and families."
+  - q: "Can you scuba dive in Ilha Grande?"
+    a: "Yes. Vila do Abraão has several dive operators, for certified divers and for people who have never dived, with try dives. The two main ones are Dive & Cia and Elite Dive Center, both on Rua Santana; my first recommendation is Dive & Cia, which always goes out."
+    links:
+      - { label: "Dive & Cia", url: "https://www.google.com/maps/place/Dive+%26+Cia/@-23.1413706,-44.1667409,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5d521aecf5f1:0x2de03e83170d4dcd!8m2!3d-23.1413706!4d-44.1667409!16s%2Fg%2F11f61d4klm" }
+      - { label: "Elite Dive Center", url: "https://www.google.com/maps/place/Elite+Dive+Center/@-23.1421472,-44.1672474,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c09464a2511:0xaf8956af181c73c5!8m2!3d-23.1421472!4d-44.1672474!16s%2Fg%2F11f_d83pbh" }
 ---
 
 The north's glory is its sheltered water. The two lagoons — **Lagoa Azul**, prized for its transparency, and **Lagoa Verde**, where turtles are almost always about and the water colour shifts dramatically — are the calmest, clearest snorkelling on the island, perfect for families and nervous swimmers. *(A note of honesty on Lagoa Azul: recent construction nearby has begun to disturb the natural water flow.)*

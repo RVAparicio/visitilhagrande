@@ -22,6 +22,13 @@ related: [lagoons, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Which Ilha Grande boat tour is best?"
+    a: "It depends on the water you want. For the open-sea south, Super Sul packs the best of the south into one day and Volta à Ilha goes all the way round the island; for calm water, Meia Volta covers both lagoons, and the Gruta do Acaiá tour adds the sea cave, the most memorable thing on the calm side if you are not claustrophobic. For a full day, pay a bit more and go in a lancha, not a CF."
+  - q: "How much do the boat tours cost?"
+    a: "Rough prices per person, which fluctuate with the season: Meia Volta ~R$150, Volta à Ilha ~R$200, Gruta do Acaiá ~R$200, Ilhas Paradisíacas ~R$170–180 and Super Sul ~R$300. Private hire is charged per boat: about R$1,500 per outing, shared among up to 10 passengers."
+  - q: "How much is a taxi boat?"
+    a: "The confirmed fares are three, all from Abraão. Lopes Mendes: R$100 return, or R$60 for a single leg, which makes most sense for the way back after walking there. Crena and Abraãozinho: R$50 return; and the ride back from Feiticeira: R$35 per person."
 ---
 
 Most of Ilha Grande never sees a road. The beaches that stop you mid-sentence — turquoise coves, snorkelling bays where the fish come to you, sea caves that glow — sit on a coastline you can only reach by hull. A boat day here is the closest thing to seeing the island the way the caiçara fishermen always have: slowly, from the water, one bay at a time. If you take just one tour from your stay, this is the day you'll be showing people photos of for years.

@@ -1,9 +1,11 @@
 ---
 title: "Comment payer à Ilha Grande : Pix, carte et espèces (ni distributeur, ni bureau de change)"
-description: "L'argent à Ilha Grande expliqué par un habitant : pourquoi le Pix est roi, où la carte passe et où elle ne passe pas, pourquoi les euros ne servent à rien, ce qu'il en est de la Taxa Viva (la perception est suspendue) — et le réflexe qui évite de payer trop cher à chaque coup de carte : refuser la conversion dynamique et exiger les réais."
+seoTitle: "Comment payer à Ilha Grande : Pix, carte et espèces"
+description: "L'argent à Ilha Grande expliqué par un habitant : pourquoi le Pix est roi, où la carte passe, pourquoi les euros ne servent à rien, et payer en réais."
 lang: "fr"
 slug: "payer-a-ilha-grande"
 translationKey: "money"
+publishedDate: 2026-12-02
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:

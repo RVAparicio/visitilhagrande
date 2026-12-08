@@ -23,6 +23,13 @@ related: [historic-circuit, walkable-beaches, dois-rios]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Como chegar a pé na Cachoeira da Feiticeira?"
+    a: "Saindo da Vila do Abraão pelas trilhas T1 + T2, a partir da guarita amarela na entrada do Parque Estadual. São ~3,9 km até a praia, com uma única subida até ~160 m: ~1h40–2h de ida com o desvio até a cachoeira."
+  - q: "Dá para voltar de barco da Feiticeira?"
+    a: "Dá, e é fácil: da Praia da Feiticeira, o barco de volta ao Abraão custa cerca de R$35 por pessoa. É a última parada dos passeios de barco mais populares, então quase sempre tem táxi-boat informal e barco com lugar sobrando."
+  - q: "O que evitar na trilha da Feiticeira?"
+    a: "Ficar na praia depois das 15h30, quando ela enche com o pessoal dos passeios. Sair sem repelente nem calçado adequado: pedra, madeira e barro vermelho escorregam. E não precisa repetir a cachoeira na volta: sem o desvio, são ~1h20–1h40."
 ---
 
 Esta é para uma caminhada um pouco mais longa mata adentro. Você sobe de forma constante por uma mata quente e úmida até a **Cachoeira da Feiticeira** — uma queda d'água e piscina natural que é gloriosa no verão, depois do calor da caminhada. Avance um pouco mais e você desce até a **Praia da Feiticeira**, uma praia pequena e muito bonita.

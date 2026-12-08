@@ -22,6 +22,11 @@ related: [dois-rios, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Le Pico do Papagaio est-il difficile, et faut-il un guide ?"
+    a: "C'est la randonnée la plus exigeante de l'île : sentier T13, ~12 km aller-retour, près de 1 km de dénivelé et 5 à 7 h de marche jusqu'au sommet, à 982 m. De jour, le guide n'est pas obligatoire ; entre 17h et 7h, donc pour la montée à l'aube, un guide accrédité par l'INEA pour le Parque Estadual da Ilha Grande est obligatoire."
+  - q: "Combien coûte la montée avec un guide ?"
+    a: "Environ 230 à 380 R$ par personne pour la montée guidée à l'aube. Presque toutes les agences d'Abraão la vendent, mais mieux vaut choisir le guide vous-même et vérifier qu'il est accrédité par l'INEA."
 ---
 
 Vous quittez Abraão vers 2 heures du matin, dans le noir, sur des jambes qui n'ont rien à faire debout à cette heure. Pendant trois heures vous montez près d'un kilomètre vertical à la lampe frontale, et votre monde tout entier se réduit au bout de sentier devant vous et au souffle des gens autour de vous. Puis vous débouchez à **982 m** — le deuxième point le plus haut de l'île — et le ciel se met à bouger. Rouge, puis un indigo profond, puis blanc, puis un bleu jaunâtre pâle, et enfin le soleil lui-même se hisse hors de la mer. C'est comme regarder l'aube par le hublot d'un avion, sauf que vous êtes venu à pied. Les nuages montent vous rendre visite. Personne ne parle beaucoup. Après la nuit que vous venez de passer, arriver ressemble moins à atteindre un point de vue qu'à être pardonné pour quelque chose.

@@ -22,6 +22,13 @@ related: [boat-tours, lagoons, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "¿Qué islas visita el paseo Ilhas Paradisíacas?"
+    a: "Cataguás (cuatro islotes en agua turquesa), Praia do Dentista en la Ilha da Gipóia (agua casi esmeralda), Botinas (el mejor snorkel de la ruta, sin playa) e Ilha da Piedade, que algunos paseos cambian por Praia de Flechas. Sale del muelle de Abraão, de 10:30 a 17:30, con alrededor de una hora por parada, por ~R$170–180."
+  - q: "¿Dónde se come en el paseo a las islas de Angra?"
+    a: "La comida no está incluida. Si te importa una parada fija para almorzar, pedí al reservar la versión con Praia de Flechas, que tiene restaurante."
+  - q: "¿Vale la pena el paseo con el día nublado?"
+    a: "No: es solo para días soleados. Más que ningún otro paseo, depende de la luz; con nubes o lluvia los colores se apagan y no vale la pena."
 ---
 
 Son las islas que inundan tu feed: esas fotos de turquesa en degradado, arena blanquísima y agua de "¿eso lo retocaste con Photoshop?". Son genuinamente paradisíacas, y en realidad no están en Ilha Grande: quedan ahí afuera, en la bahía de Angra dos Reis, alrededor de **Gipóia**, muy cerca de Angra. La buena noticia es que no tenés que ir persiguiéndolas una por una: un solo paseo, las **Ilhas Paradisíacas**, te empaqueta el archipiélago entero, alrededor de una hora en cada parada, y aun así sale del muelle de **Abraão** como todo lo demás.

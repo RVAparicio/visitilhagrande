@@ -1,6 +1,6 @@
 ---
 title: "Sobre este guia — quem o escreve"
-description: "Quem está por trás do Visit Ilha Grande: Ricardo Aparicio, que mora na ilha e administra a Pousada CostaVerde na Vila do Abraão — escrito com total transparência."
+description: "Quem está por trás do Visit Ilha Grande: Ricardo Aparicio, que mora na ilha e administra a Pousada CostaVerde na Vila do Abraão, com total transparência."
 lang: "pt"
 slug: "sobre"
 translationKey: "about"

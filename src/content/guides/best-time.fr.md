@@ -1,9 +1,11 @@
 ---
 title: "La meilleure période pour visiter Ilha Grande (mois par mois)"
+seoTitle: "Meilleure période pour visiter Ilha Grande (mois par mois)"
 description: "Quand partir à Ilha Grande, Brésil : météo, saisons, affluence et prix mois par mois — et les mois creux qu'un local choisirait pour le meilleur équilibre."
 lang: "fr"
 slug: "quand-visiter-ilha-grande"
 translationKey: "best-time"
+publishedDate: 2026-06-10
 updatedDate: 2026-06-10
 author: "Ricardo Aparicio"
 faq:

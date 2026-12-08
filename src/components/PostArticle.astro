@@ -30,6 +30,7 @@ import Toc from './Toc.astro';
 import Faq from './Faq.astro';
 import Postales from './Postales.astro';
 import PlacesText from './PlacesText.astro';
+import PlanLinks from './PlanLinks.astro';
 import PostBody from './PostBody.astro';
 import { planForPost } from '../lib/post-cards';
 import PostCards from './PostCards.astro';
@@ -237,6 +238,8 @@ if (data.faq && data.faq.length > 0) {
         <div class="reading-main prose post-body read-scope">
           <PostBody plan={cardPlan} lang={lang}><Content components={{ PostCards }} /></PostBody>
         </div>
+        {/* «Para planear el viaje»: después del texto, antes de las relacionadas */}
+        <PlanLinks lang={lang} id="post-plan-title" />
       </div>
       {related.length > 0 && (
         /* <1200: las relacionadas al final del texto, con fotos, como siempre;

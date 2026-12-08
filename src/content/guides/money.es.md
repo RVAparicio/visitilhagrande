@@ -1,9 +1,11 @@
 ---
 title: "Cómo pagar en Ilha Grande: Pix, tarjeta y efectivo (no hay cajeros ni casa de cambio)"
-description: "El dinero en Ilha Grande explicado por un local: por qué el Pix manda, dónde aceptan tarjeta y dónde no, por qué los dólares no sirven, qué pasa con la Taxa Viva (el cobro está suspendido) y el truco del Pix para que el argentino no regale un 30%."
+seoTitle: "Cómo pagar en Ilha Grande: Pix, tarjeta y efectivo"
+description: "El dinero en Ilha Grande explicado por un local: por qué manda el Pix, dónde aceptan tarjeta, por qué los dólares no sirven y qué pasa con la Taxa Viva."
 lang: "es"
 slug: "como-pagar-en-ilha-grande"
 translationKey: "money"
+publishedDate: 2026-12-02
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:

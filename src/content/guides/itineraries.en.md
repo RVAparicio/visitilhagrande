@@ -1,9 +1,11 @@
 ---
 title: "Ilha Grande Itinerary: Real 2, 5 and 7-Night Plans, Day by Day"
-description: "How many nights to stay on Ilha Grande and what to do each day, from someone who lives on the island: day-by-day plans for 2–3, 5 and 7+ nights with real times and prices, the golden rule for ordering your days around the weather, and the mistakes that ruin the most trips."
+seoTitle: "Ilha Grande Itinerary: 2, 5 and 7-Night Plans, Day by Day"
+description: "How many nights to stay on Ilha Grande and what to do each day, from a local: plans for 2–3, 5 and 7+ nights with real times and prices, and what to avoid."
 lang: "en"
 slug: "ilha-grande-itinerary"
 translationKey: "itineraries"
+publishedDate: 2026-12-02
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:

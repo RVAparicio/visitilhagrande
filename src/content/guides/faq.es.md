@@ -1,9 +1,11 @@
 ---
 title: "Info práctica para Ilha Grande (dinero, agua, internet y más)"
-description: "Lo que hay que saber antes de visitar Ilha Grande, por un local: sin cajeros, agua potable, la Taxa Viva Angra, señal de celular, mosquitos, cortes de luz, seguridad y qué llevar."
+seoTitle: "Info práctica para Ilha Grande: dinero, agua, internet y más"
+description: "Lo que hay que saber antes de visitar Ilha Grande, por un local: sin cajeros, agua potable, la Taxa Viva Angra, señal, mosquitos, cortes de luz, seguridad."
 lang: "es"
 slug: "info-practica-ilha-grande"
 translationKey: "faq"
+publishedDate: 2026-06-10
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:

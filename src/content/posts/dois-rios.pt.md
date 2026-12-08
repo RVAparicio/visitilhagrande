@@ -23,6 +23,11 @@ related: [lopes-mendes, pico-do-papagaio, boat-tours]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Dá para visitar o antigo presídio de Dois Rios?"
+    a: "Dá: o presídio funcionou de 1904 a 1994, quando foi demolido e virou museu. Toda a área pertence à UERJ, e na chegada a polícia penal que ainda fica ali faz uma revista tranquila. Vale reservar algumas horas para a praia e o museu."
+  - q: "Como chegar em Dois Rios e como voltar?"
+    a: "A pé pela T14 saindo do Abraão: ~7,2 km e cerca de 2h30 de ida por uma estrada larga de terra, com altitude máxima de 235 m. Não há barco com horário de volta; às vezes sai um informal, caro (~R$150–R$200 por pessoa) e sem garantia. Planeje voltar a pé e saia de Dois Rios às 15h30, no máximo."
 ---
 
 Uma praia dramática numa enseada **entre dois morros íngremes**, emoldurada pelos dois rios de água doce que dão nome a ela — água escura, mas limpa e fresca. Atrás fica o vilarejo quase fantasma da antiga prisão de segurança máxima (1904–1994), hoje um museu e um campus universitário aos poucos tomado pela mata. Chega-se a pé pela **T14 (~7 km)** ou em passeio de barco. Há pouca estrutura, então leve água e comida. Detalhes completos da caminhada [mais abaixo](#como-chegar-a-pé-t14).

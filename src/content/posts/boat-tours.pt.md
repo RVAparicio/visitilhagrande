@@ -22,6 +22,13 @@ related: [lagoons, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Quanto custam os passeios de barco na Ilha Grande?"
+    a: "Preços aproximados por pessoa, que variam com a temporada: Meia Volta ~R$150, Volta à Ilha ~R$200, Gruta do Acaiá ~R$200, Ilhas Paradisíacas ~R$170–180 e Super Sul ~R$300. O fretamento privado é cobrado por barco: cerca de R$1.500 por saída, dividido entre até 10 passageiros."
+  - q: "Qual o melhor passeio de barco na Ilha Grande?"
+    a: "Depende do mar que você quer. No sul de mar aberto, a Super Sul reúne os destaques num dia só e a Volta à Ilha dá a volta inteira; no norte calmo, a Meia Volta passa pelas duas lagoas, e o passeio da Gruta do Acaiá acrescenta a gruta marinha. Para um dia inteiro, pague um pouco mais e vá de lancha, não de CF."
+  - q: "Quanto custa o táxi-boat?"
+    a: "Os preços confirmados são três, todos saindo do Abraão. Lopes Mendes: R$100 ida e volta, ou R$60 um trecho só, que faz mais sentido para a volta depois de ir a pé. Crena e Abraãozinho: R$50 ida e volta; e a volta da Feiticeira: R$35 por pessoa."
 ---
 
 A maior parte da Ilha Grande nunca conheceu uma estrada. As praias que fazem você parar no meio de uma frase — enseadas turquesa, baías de mergulho onde os peixes vêm até você, grutas marinhas que brilham — ficam num litoral que só dá para alcançar de barco. Um dia de barco aqui é o mais perto que dá de ver a ilha como os pescadores caiçaras sempre viram: devagar, a partir da água, uma baía de cada vez. Se você fizer só um passeio durante a sua estadia, este é o dia cujas fotos você vai mostrar para as pessoas por anos.

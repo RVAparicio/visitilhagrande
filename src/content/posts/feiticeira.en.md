@@ -23,6 +23,13 @@ related: [historic-circuit, walkable-beaches, dois-rios]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "How do I walk to the Feiticeira Waterfall?"
+    a: "From Vila do Abraão on trails T1 + T2, starting at the yellow ranger booth at the Parque Estadual entrance. It is ~3.9 km to the beach, with a single climb to ~160 m: ~1h40–2h one way including the detour to the waterfall."
+  - q: "Can I get back from Feiticeira by boat?"
+    a: "Yes, and it is easy: from Praia da Feiticeira the boat back to Abraão costs around R$35 per person. It is the last stop of the island's most popular boat tours, so there are almost always informal taxi-boats and boats with a spare seat."
+  - q: "What should I avoid on the Feiticeira walk?"
+    a: "Staying on the beach past 15:30, when it fills up with the boat-tour crowds. Setting off without repellent or proper shoes, because the stone, wood and red clay are slippery. And you do not need to repeat the waterfall on the way back: skipping the detour, it is ~1h20–1h40."
 ---
 
 This one is for a slightly longer walk inland. You climb steadily through hot, humid jungle to the **Cachoeira da Feiticeira** — a waterfall and natural pool that is glorious in summer after the heat of the walk. Push on a little further and you drop down to **Praia da Feiticeira**, a small, very pretty beach.

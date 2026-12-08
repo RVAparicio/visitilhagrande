@@ -1,9 +1,11 @@
 ---
 title: "Dicas práticas para a Ilha Grande (dinheiro, água, internet e mais)"
-description: "O que saber antes de visitar a Ilha Grande, por quem mora aqui: sem caixas eletrônicos, água potável, a Taxa Viva Angra, sinal de celular, mosquitos, quedas de luz, segurança e o que levar."
+seoTitle: "Dicas práticas para a Ilha Grande: dinheiro, água, internet"
+description: "O que saber antes de visitar a Ilha Grande, por quem mora aqui: sem caixas eletrônicos, água potável, Taxa Viva Angra, sinal, mosquitos e quedas de luz."
 lang: "pt"
 slug: "dicas-praticas-ilha-grande"
 translationKey: "faq"
+publishedDate: 2026-06-10
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:

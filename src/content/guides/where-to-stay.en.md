@@ -1,9 +1,11 @@
 ---
 title: "Where to Stay in Ilha Grande (Vila do Abraão) — an honest guide"
-description: "Where to stay on Ilha Grande, by budget and by neighbourhood: honest options from a local — a hostel, a mid-range pousada and an upscale stay — plus the part of Vila do Abraão that makes your trip easier."
+seoTitle: "Where to Stay in Ilha Grande (Abraão) — an honest guide"
+description: "Where to stay on Ilha Grande, by budget and area: honest options from a local — a hostel, a mid-range pousada, an upscale stay — and where in Abraão to be."
 lang: "en"
 slug: "where-to-stay-ilha-grande"
 translationKey: "where-to-stay"
+publishedDate: 2026-06-10
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
@@ -36,23 +38,17 @@ A quick, honest word on prices: like everything on the island, accommodation run
 - **Mid-range** = a private room in a pousada in the village.
 - **Upscale** = a lodge on a secluded beach, reached by boat.
 
-<!-- EDITOR'S NOTE (readability audit): the auditor asks for a rough price anchor per tier (e.g. "from ~R$X a bed / ~R$Y a double in low season"). No figures are invented in this draft — fill in real approximate values before publishing. -->
-
 **One thing guides my picks:** I choose places **run by their owners**, not by staff. I mean no disrespect to anyone — but when the owners are there, the care is simply different: warmer, more human, more attentive. All three below are owner- or family-run, and you feel it. And to close the map from the previous section, for each one I'll tell you where it falls.
 
 ### Budget — MPB
 
 On a tighter budget, **MPB** is the hostel I'd point you to. It's run by its owner, **Sol**, who genuinely looks after both the place and her guests — warm and attentive. On the village map it falls at the **quiet end** of the scale: a little tucked away from the bustle, and that's part of the charm. The **infrastructure is excellent**: sturdy beds and service that's hard to beat. Well rated on Booking.
 
-<!-- EDITOR'S NOTE: the hard fact of which side MPB is on (cobbled west vs unpaved central-east) is missing — its audience, backpackers hauling their luggage, is exactly who needs it. Fill in the real detail; nothing is invented here. -->
-
 ### Mid-range — Pousada CostaVerde *(my own — full disclosure)*
 
 Full disclosure: **this is the pousada I run**, so take my word with the appropriate pinch of salt — but I'd far rather tell you openly than pretend this guide doesn't have an author. And yes: by the very logic above, CostaVerde is owner-run too — by me.
 
 CostaVerde is a **rustic house** — which is really what a *pousada* is in Brazil: the owner's home, opened to guests. It's on the **cobbled west side** of Abraão (easy with luggage) and is geared to **adults and hikers** — in fact, we **don't take children**. Most of our guests are trekkers, so we've put in **orthopedic mattresses** for tired legs, along with smart TVs, **Starlink** if you need to work online, and the ponchos and umbrellas few places lend. Very well rated on Booking and mentioned in the printed **Lonely Planet**; the rest — photos, reviews — is at **[pousadacostaverde.com](https://pousadacostaverde.com)**.
-
-<!-- EDITOR'S NOTE: the numeric scores (9.5 Booking / 9.8 Expedia) were removed so the three cards share the same data structure (the audit flagged the asymmetry: only the author's listing carried figures and a link to reviews). Equally valid alternative: add a numeric score + Booking link to ALL THREE cards. -->
 
 And if it isn't the right fit for you, the options above and below are genuinely good. The point of this guide is a great trip — not a booking.
 

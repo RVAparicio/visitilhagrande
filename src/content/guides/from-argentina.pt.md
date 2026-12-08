@@ -1,9 +1,11 @@
 ---
 title: "Ilha Grande saindo do Rio (e de São Paulo): como chegar, quantas noites ficar e os erros frequentes"
-description: "Guia honesto para ir a Ilha Grande saindo do Rio de Janeiro ou de São Paulo, escrito por quem mora na ilha: como chegar a Vila do Abraão, o transfer na volta (onde o Uber te ferra), o lance do dinheiro (Pix e cadê o caixa), quantas noites ficar e os erros que quase todo mundo comete."
+seoTitle: "Ilha Grande saindo do Rio (e de São Paulo): como chegar"
+description: "Como ir a Ilha Grande saindo do Rio ou de São Paulo, por quem mora na ilha: chegar à Vila do Abraão, o transfer na volta, o Pix, as noites e os erros."
 lang: "pt"
 slug: "ilha-grande-saindo-do-rio"
 translationKey: "arrival"
+publishedDate: 2026-07-13
 updatedDate: 2026-07-13
 author: "Ricardo Aparicio"
 faq:

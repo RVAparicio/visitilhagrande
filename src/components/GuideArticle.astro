@@ -59,6 +59,24 @@ const homeUrl = new URL(localizedPath(data.lang, ''), site).href;
 const labelKey = guideLabel(data.translationKey);
 const crumbLabel = labelKey ? t(data.lang, labelKey) : data.title;
 
+// Imagen social (OG) por pilar: cuando alguien comparte el link por
+// WhatsApp/redes, aparece una postal de la isla en vez de una URL pelada.
+const OG_BY_KEY: Record<string, string> = {
+  'getting-there': '/og/getting-there.jpg',
+  'where-to-stay': '/og/where-to-stay.jpg',
+  beaches: '/og/beaches.jpg',
+  trails: '/og/trails.jpg',
+  'best-time': '/og/best-time.jpg',
+  faq: '/og/faq.jpg',
+  food: '/og/food.jpg',
+  about: '/og/about.jpg',
+  // pasada 21 (pedido #232): propias, desde fotos reales del repo (auditvig/og-v21.mjs)
+  arrival: '/og/arrival.jpg',
+  itineraries: '/og/itineraries.jpg',
+  money: '/og/money.jpg',
+};
+const ogImage = OG_BY_KEY[data.translationKey] ?? '/og/default.jpg';
+
 // --- Datos estructurados de la página ---
 const schemas: object[] = [
   {
@@ -67,9 +85,14 @@ const schemas: object[] = [
     headline: data.title,
     description: data.description,
     inLanguage: data.lang,
-    datePublished: data.updatedDate.toISOString(),
+    // Publicación = primer commit del archivo (publishedDate del frontmatter);
+    // sin ella (About) queda como antes, igual a la última actualización.
+    datePublished: (data.publishedDate ?? data.updatedDate).toISOString(),
     dateModified: data.updatedDate.toISOString(),
+    // Mismo criterio que BlogPosting en las entradas: la imagen social y la organización del sitio.
+    image: [new URL(ogImage, site).href],
     author: { '@type': 'Person', name: data.author },
+    publisher: { '@id': `${site.origin}/#organization` },
     mainEntityOfPage: canonical,
   },
   breadcrumbSchema([
@@ -136,19 +159,6 @@ if (data.translationKey === 'about') {
   });
 }
 
-// Imagen social (OG) por pilar: cuando alguien comparte el link por
-// WhatsApp/redes, aparece una postal de la isla en vez de una URL pelada.
-const OG_BY_KEY: Record<string, string> = {
-  'getting-there': '/og/getting-there.jpg',
-  'where-to-stay': '/og/where-to-stay.jpg',
-  beaches: '/og/beaches.jpg',
-  trails: '/og/trails.jpg',
-  'best-time': '/og/best-time.jpg',
-  faq: '/og/faq.jpg',
-  food: '/og/food.jpg',
-  about: '/og/about.jpg',
-};
-const ogImage = OG_BY_KEY[data.translationKey] ?? '/og/default.jpg';
 const key = data.translationKey;
 
 // --- Variantes de la plantilla (v2 «Guía de campo», estilos en tpl-guide.css) ---
@@ -230,6 +240,7 @@ const trailsNetTail = key === 'trails' && /T1\s*[–-]\s*T16/.test(h2s.at(-1)?.t
 <BaseLayout
   lang={data.lang}
   title={data.title}
+  docTitle={data.seoTitle}
   description={data.description}
   path={data.slug}
   alternates={alternates}

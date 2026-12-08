@@ -1,0 +1,39 @@
+---
+// «Para planear el viaje» al final de cada entrada (pasada 21, pedido #232):
+// fila de SOLO TEXTO hacia las cuatro guías pilar del viaje, con el mismo
+// patrón que <PlacesText> (filetes finos, 1 col → 2×2 desde 600 → 4 desde 900,
+// hover solo color) y los mismos rótulos del menú (nav_*). Va después del
+// texto y antes de las relacionadas. ≥1200 es una fila más del mismo sistema
+// que «Lugares de la isla»: todo el marco y rótulo chico «Guía»
+// (search_kind_guide); por debajo, sin rótulo. Estilos: global.css §7b + tpl-post.css.
+import { localizedPath, type Lang } from '../i18n/config';
+import { routes } from '../i18n/routes';
+import { t, type UIKey } from '../i18n/ui';
+import { frNbsp } from '../lib/typo';
+
+interface Props {
+  lang: Lang;
+  id: string;
+}
+const { lang, id } = Astro.props;
+
+const items: { route: keyof typeof routes; label: UIKey }[] = [
+  { route: 'gettingThere', label: 'nav_getting_there' },
+  { route: 'whereToStay', label: 'nav_stay' },
+  { route: 'bestTime', label: 'nav_best_time' },
+  { route: 'money', label: 'nav_money' },
+];
+---
+<aside class="places-text plan-links" data-pagefind-ignore aria-labelledby={id}>
+  <h2 class="postales__title places-text__title" id={id}>{t(lang, 'plan_title')}</h2>
+  <ul class="places-text__list" role="list">
+    {items.map((it) => (
+      <li class="places-text__item">
+        <a class="places-text__link" href={localizedPath(lang, (routes[it.route] as Record<Lang, string>)[lang])}>
+          <span class="tag places-text__tag">{t(lang, 'search_kind_guide')}</span>{' '}
+          <span class="places-text__name">{frNbsp(t(lang, it.label), lang)}<span class="postal__arrow" aria-hidden="true">→</span></span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</aside>

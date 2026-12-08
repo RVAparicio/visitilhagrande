@@ -22,6 +22,13 @@ related: [boat-tours, dois-rios, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Como chegar ao Aventureiro?"
+    a: "De barco (está no roteiro da Volta à Ilha) ou por terra, pela trilha T9 saindo de Provetá (~4,3 km); não se chega a pé desde o Abraão. Uma visita curta não precisa de permissão, mas ficar mais de duas horas exige autorização, por isso os passeios param lá cerca de 1h30."
+  - q: "Dá para dormir no Aventureiro?"
+    a: "Dá, é possível passar a noite. O Aventureiro é uma comunidade minúscula de pescadores num lugar totalmente selvagem: dorme-se em casas de pescadores e há uma ou outra suíte alugada por temporada. Fica dentro da reserva biológica, então ficar exige autorização."
+  - q: "Pode acampar na Ilha Grande?"
+    a: "No Aventureiro, dentro de uma reserva biológica rigorosa, o camping é regulado. Parnaioca, uma das praias mais remotas da costa sul, tem um camping simples para armar a barraca e passar a noite; chega-se pela trilha T16 saindo de Dois Rios ou de barco."
 ---
 
 ## Aventureiro

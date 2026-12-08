@@ -2391,6 +2391,11 @@ html.menu-open { overflow: hidden; }
 .faq details[open] summary::before { content: '–'; }
 .faq summary:focus-visible { border-radius: 8px; }
 .faq details p { margin: 0 0 18px 36px; }
+/* enlaces de la respuesta (fichas de Google Maps): subrayado fino fijo del
+   `a` global, hover solo color; pegados a la respuesta */
+.faq details p:has(+ .faq__links) { margin-bottom: 6px; }
+.faq .faq__links { font-size: 0.9375rem; }
+.faq__sep { color: var(--muted); }
 
 /* ===========================================================
    10. 404

@@ -60,6 +60,7 @@ export type UIKey =
   | 'ficha_directory'
   | 'map_enlarge'
   | 'postcards_title'
+  | 'plan_title'
   | 'photo_credit'
   | 'photo_cropped'
   | 'photo_credits_title'
@@ -81,6 +82,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     ficha_directory: "View in the directory",
     map_enlarge: "Enlarge map",
     postcards_title: "Places on the island",
+    plan_title: "Plan your trip",
     photo_credit: "Photo",
     photo_cropped: "cropped",
     photo_credits_title: "Photo credits",
@@ -156,6 +158,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     ficha_directory: "Voir dans le répertoire",
     map_enlarge: "Agrandir la carte",
     postcards_title: "Lieux de l’île",
+    plan_title: "Pour préparer le voyage",
     photo_credit: "Photo",
     photo_cropped: "recadrée",
     photo_credits_title: "Crédits photo",
@@ -231,6 +234,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     ficha_directory: "Ver no diretório",
     map_enlarge: "Ampliar mapa",
     postcards_title: "Lugares da ilha",
+    plan_title: "Para planejar a viagem",
     photo_credit: "Foto",
     photo_cropped: "recortada",
     photo_credits_title: "Créditos das fotos",
@@ -306,6 +310,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     ficha_directory: "Ver en el directorio",
     map_enlarge: "Ampliar mapa",
     postcards_title: "Lugares de la isla",
+    plan_title: "Para planear el viaje",
     photo_credit: "Foto",
     photo_cropped: "recortada",
     photo_credits_title: "Créditos de las fotos",

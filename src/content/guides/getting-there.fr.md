@@ -1,9 +1,11 @@
 ---
 title: "Comment aller à Ilha Grande (depuis Rio, São Paulo, Paraty et Mangaratiba)"
-description: "Le guide complet et à jour pour rejoindre Vila do Abraão, à Ilha Grande : tous les itinéraires depuis Rio de Janeiro, São Paulo, Paraty et Mangaratiba — bateaux, durées, prix, parking par port et ce qui se passe (vraiment) par mauvais temps. Par un local."
+seoTitle: "Comment aller à Ilha Grande depuis Rio, São Paulo et Paraty"
+description: "Rejoindre Vila do Abraão, Ilha Grande, par un local : itinéraires depuis Rio, São Paulo, Paraty et Mangaratiba — bateaux, durées, prix, mauvais temps."
 lang: "fr"
 slug: "comment-aller-a-ilha-grande"
 translationKey: "getting-there"
+publishedDate: 2026-06-10
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:

@@ -22,6 +22,13 @@ related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "¿Cuánto se tarda caminando a Lopes Mendes?"
+    a: "Por los senderos T10 + T11 desde Abraão son unos 7,2 km y 2h30–3h15 solo de ida, según tu ritmo: una caminata real por la selva, bastante exigente. Ida y vuelta a pie son cinco a seis horas de sendero, así que lo que conviene es ir caminando y volver en barco."
+  - q: "¿Cuánto cuesta el barco a Lopes Mendes?"
+    a: "Desde Abraão cruzan dos servicios. La escuna cuesta R$35 la ida y R$70 ida y vuelta; el taxi-boat, R$100 ida y vuelta o R$60 un solo tramo: lo que tiene sentido es ir caminando y volver en barco. Los barcos no atracan en la playa: desde Pouso quedan ~1 km de sendero (30–40 min)."
+  - q: "¿A qué hora sale el último barco de Lopes Mendes?"
+    a: "La escuna de regreso sale de Praia dos Mangues, al lado de Pouso, a las 15:30 todo el año, más 16:30 y 17:30 en temporada alta. En el taxi-boat, la hora de la vuelta queda fija al comprar (15:00, 16:00 o 17:00) y te recogen en Praia do Pouso. Pedí la pulsera oficial de regreso antes de salir."
 ---
 
 Sea cual sea el resto de tu viaje, no dejes de conocer **Lopes Mendes.** Hay dos formas de llegar: caminando por los senderos **T10 + T11** (una caminata en serio, **2h30–3h15 solo de ida**), o cruzando en barco desde Abraão y caminando solo el último kilómetro. Todos los horarios, tarifas y avisos para reservar están en la sección **[En barco](#en-barco-escuna-o-taxi-boat)**, más abajo.

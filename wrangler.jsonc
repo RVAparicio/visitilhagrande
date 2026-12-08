@@ -3,7 +3,9 @@
   "name": "visitilhagrande",
   "compatibility_date": "2025-01-01",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    // URL inexistente → la 404.html del build con estado 404 (sin esto, 404 vacío).
+    "not_found_handling": "404-page"
   },
   "routes": [
     { "pattern": "visitilhagrande.com", "custom_domain": true },

@@ -21,6 +21,9 @@ import { t } from '../i18n/ui';
 interface Props {
   lang: Lang;
   title: string;
+  // Texto del <title> (Google y la pestaña) cuando difiere del título de la
+  // página: guías con seoTitle. og:title y twitter:title siguen con `title`.
+  docTitle?: string;
   description: string;
   // Slug lógico de la página actual en su idioma (sin prefijo de idioma).
   // Ej: 'beaches', 'fr/plages' NO -> solo 'plages'. Para la home: ''.
@@ -48,6 +51,7 @@ interface Props {
 const {
   lang,
   title,
+  docTitle,
   description,
   path = '',
   alternates,
@@ -107,7 +111,7 @@ const jsonLd = {
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="generator" content={Astro.generator} />
 
-    <title>{title}</title>
+    <title>{docTitle ?? title}</title>
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
 

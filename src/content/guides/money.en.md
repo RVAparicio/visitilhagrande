@@ -1,9 +1,11 @@
 ---
 title: "Paying in Ilha Grande: Pix, card and cash (there are no ATMs or currency exchange)"
-description: "Money on Ilha Grande explained by a local: why Pix rules, where cards work and where they don't, why your dollars are useless on the island, what's going on with the Taxa Viva fee (collection is suspended), and the one rule that saves you money — always get charged in reais."
+seoTitle: "Paying in Ilha Grande: Pix, card and cash (no ATMs)"
+description: "Money on Ilha Grande, explained by a local: why Pix rules, where cards work, why dollars are useless, the Taxa Viva (suspended) and why to pay in reais."
 lang: "en"
 slug: "paying-in-ilha-grande"
 translationKey: "money"
+publishedDate: 2026-12-02
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:

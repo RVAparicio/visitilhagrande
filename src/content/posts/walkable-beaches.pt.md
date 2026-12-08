@@ -20,6 +20,13 @@ related: [historic-circuit, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Quais praias dá para ir a pé na Ilha Grande?"
+    a: "Saindo da Vila do Abraão, o único lugar da ilha de onde dá para sair a pé. Rumo ao norte, Praia Preta (~10 min, plano) e Praia do Galego, selvagens e sem quiosques; rumo a leste, Praia da Júlia (~15 min) e depois Crena e Abraãozinho (~30 min), com restaurantes. Mais longe, já como trilhas de verdade: Palmas (cerca de 1h40), Lopes Mendes (2h30–3h15) e Dois Rios (cerca de 2h30)."
+  - q: "Dá para voltar de barco da Crena ou do Abraãozinho?"
+    a: "Dá: o táxi-boat custa cerca de R$50 ida e volta, e os oficiais são pretos e amarelos. Saem entre 9h30 e 13h e voltam até por volta de 17h30–18h. Uma ótima opção é ir a pé e voltar de barco."
+  - q: "Precisa olhar a maré para ir a pé até o Abraãozinho?"
+    a: "Precisa: a maré muda todos os dias e, na maré alta, a água cobre alguns trechos do caminho pela costa. Antes de sair, veja a tábua de marés do dia ou pergunte na sua hospedagem; se a passagem estiver coberta, não atravesse a pé e pegue o táxi-boat."
 ---
 
 A Vila do Abraão é a sua base na ilha, e é o único lugar de onde dá para partir a pé. Quase todo o resto da Ilha Grande se alcança de barco — mas há um trecho surpreendente de costa que você consegue chegar com nada além de um bom calçado e uma garrafa d'água. Aqui vão minhas sugestões, primeiro pelo sentimento; os números para planejamento estão logo abaixo de cada caminhada.

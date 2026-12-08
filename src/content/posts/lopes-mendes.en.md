@@ -22,6 +22,13 @@ related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "How do I get to Lopes Mendes: hike or boat?"
+    a: "On foot, trails T10 + T11 from Abraão are about 7.2 km and 2h30–3h15 one way, a real jungle hike. By boat, the escuna (R$35 one way) or the faster taxi-boat crosses from Abraão, and you walk the last ~1 km from Pouso (30–40 min). The smart move is to hike in and come back by boat."
+  - q: "What time is the last boat back from Lopes Mendes, and what does it cost?"
+    a: "The return escuna leaves Praia dos Mangues, next to Pouso, at 3:30 pm all year, plus 4:30 and 5:30 in high season (R$35 one way, R$70 return). With the taxi-boat your return time is fixed when you buy (3, 4 or 5 pm); it costs R$100 return, or R$60 for a single leg, which makes most sense for the way back after hiking in. Get the official return wristband before you set off."
+  - q: "Can you surf at Lopes Mendes?"
+    a: "Yes: its gentle swell makes it a favourite with beginner surfers. On days with a bit of wind there are usually surf instructors on the beach who give lessons and rent boards."
 ---
 
 Whatever else your trip includes, see **Lopes Mendes.** Two ways in: walk trails **T10 + T11** (a real hike, **2h30–3h15** one way), or cross by boat from Abraão and walk only the last kilometre. All the timetables, fares and booking warnings are in the **[By boat](#by-boat-escuna-or-taxi-boat)** section, below.

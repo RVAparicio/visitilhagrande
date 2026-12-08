@@ -22,6 +22,13 @@ related: [boat-tours, lagoons, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Which islands does the Ilhas Paradisíacas tour visit?"
+    a: "Cataguás (four islets in turquoise water), Praia do Dentista on Ilha da Gipóia (almost emerald water), Botinas (the best snorkelling on the route, no beach) and Ilha da Piedade, which some tours swap for Praia de Flechas. It leaves from the Abraão pier, 10:30–17:30, with about an hour per stop, for ~R$170–180."
+  - q: "Where do you eat on the Angra islands tour?"
+    a: "Lunch is not included. If a proper lunch stop matters to you, ask for the version with Praia de Flechas when you book: it has a restaurant."
+  - q: "Is the tour worth it on a cloudy day?"
+    a: "No: it is a sunny-day-only tour. More than any other, it lives or dies by the light; with clouds or rain the colours fade and it simply is not worth it."
 ---
 
 These are the islands that flood your feed — the gradient-turquoise, white-sand, did-you-Photoshop-that shots. They're genuinely paradisiacal, and they're not actually on Ilha Grande at all: they sit out in the Angra dos Reis bay, around **Gipóia**, very close to Angra. The good news is you don't have to chase them one by one — a single tour, the **Ilhas Paradisíacas**, packages the whole archipelago, about an hour at each stop, and still leaves from the **Abraão** pier like everything else.

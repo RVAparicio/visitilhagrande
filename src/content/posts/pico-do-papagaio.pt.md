@@ -22,6 +22,13 @@ related: [dois-rios, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Precisa de guia para subir o Pico do Papagaio?"
+    a: "De dia, não é obrigatório. Entre 17h e 7h, ou seja, para a subida do amanhecer, o guia credenciado pelo INEA para o Parque Estadual da Ilha Grande é obrigatório por lei; estar no CADASTUR não basta. Cada guia leva no máximo 6 pessoas."
+  - q: "Quanto custa subir o Pico do Papagaio com guia?"
+    a: "Cerca de R$230–R$380 por pessoa para a subida guiada do amanhecer. Quase toda agência do Abraão vende, mas vale contratar o guia você mesmo e confirmar que ele é credenciado pelo INEA."
+  - q: "O Pico do Papagaio é muito difícil?"
+    a: "É a trilha mais puxada da ilha: T13, ~12 km ida e volta, quase 1 km de desnível e 5 a 7 h de caminhada, com o cume a 982 m. A descida é tão longa quanto a subida (2,5–3,5 h) e pesa mais nos joelhos: leve bastões."
 ---
 
 Você sai do Abraão por volta das 2 da manhã, no escuro, com as pernas que não tinham a menor obrigação de estar acordadas. Por três horas você sobe quase um quilômetro na vertical à luz da lanterna de cabeça, e o seu mundo inteiro encolhe até o pedaço de trilha à sua frente e a respiração de quem está ao seu lado. Aí você chega lá em cima, a **982 m** — o segundo ponto mais alto da ilha — e o céu começa a se mover. Vermelho, depois um anil profundo, depois branco, depois um azul amarelado e pálido e, por fim, o próprio sol se levanta do mar. É como ver o amanhecer pela janela de um avião, só que você veio andando. As nuvens sobem para te visitar. Ninguém fala muito. Depois da noite que você teve, chegar lá parece menos alcançar um mirante e mais ser perdoado por alguma coisa.

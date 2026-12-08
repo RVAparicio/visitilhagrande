@@ -1,9 +1,11 @@
 ---
 title: "Roteiro de Ilha Grande: planos reais de 2, 5 e 7 noites, dia a dia"
-description: "Quantas noites ficar em Ilha Grande e o que fazer em cada dia, contado por quem mora na ilha: roteiros dia a dia para 2–3 noites (o feriadão), 5 e 7+ noites com horários e preços reais, a regra de ouro para ordenar os dias conforme o tempo e os erros que mais estragam viagens."
+seoTitle: "Roteiro de Ilha Grande: planos de 2, 5 e 7 noites, dia a dia"
+description: "Quantas noites ficar em Ilha Grande e o que fazer em cada dia, por quem mora na ilha: roteiros de 2–3, 5 e 7+ noites com horários e preços reais."
 lang: "pt"
 slug: "roteiro-ilha-grande"
 translationKey: "itineraries"
+publishedDate: 2026-12-02
 updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:

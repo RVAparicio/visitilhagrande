@@ -23,6 +23,11 @@ related: [lopes-mendes, pico-do-papagaio, boat-tours]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "¿Se puede visitar la antigua prisión de Dois Rios?"
+    a: "Sí: la prisión funcionó de 1904 a 1994, cuando fue demolida y transformada en museo. Todo el predio pertenece a la UERJ, y al llegar la policía penal que todavía está apostada ahí te hace un registro tranquilo. Vale la pena darle unas horas a la playa y al museo."
+  - q: "¿Cómo se llega a Dois Rios y cómo se vuelve?"
+    a: "A pie por el T14 desde Abraão: ~7,2 km y cerca de 2h30 de ida por un camino ancho de ripio, con altitud máxima de 235 m. No hay barco con horario de vuelta; a veces sale uno informal, caro (~R$150–R$200 por persona) y no garantizado. Planeá volver a pie y salí de Dois Rios a las 15:30 a más tardar."
 ---
 
 Una playa dramática en una cala **entre dos morros empinados**, enmarcada por los dos ríos de agua dulce que le dan el nombre — agua oscura pero limpia y fresca. Detrás está el pueblo casi fantasma de la antigua prisión de máxima seguridad (1904–1994), hoy un museo y un campus universitario que la selva va reclamando. Se llega a pie por el **T14 (~7 km)** o en paseo de barco. Hay poca infraestructura, así que llevá agua y comida. Detalles completos de la caminata [más abajo](#cómo-llegar-a-pie-t14).

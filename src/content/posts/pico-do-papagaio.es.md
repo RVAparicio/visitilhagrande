@@ -22,6 +22,13 @@ related: [dois-rios, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "¿Hace falta guía para subir al Pico do Papagaio?"
+    a: "De día no es obligatorio. Entre las 17:00 y las 07:00, o sea para la subida del amanecer, es obligatorio por ley un guía acreditado por el INEA para el Parque Estadual da Ilha Grande; figurar en CADASTUR no alcanza. Cada guía lleva como máximo 6 personas."
+  - q: "¿Cuánto cuesta subir al Pico do Papagaio con guía?"
+    a: "Alrededor de R$230–R$380 por persona para la subida del amanecer con guía. Casi cualquier agencia de Abraão te la vende, pero conviene gestionar el guía vos mismo y confirmar que esté acreditado por el INEA."
+  - q: "¿Qué tan difícil es el Pico do Papagaio?"
+    a: "Es la caminata más exigente de la isla: sendero T13, ~12 km ida y vuelta, casi 1 km de desnivel y 5 a 7 h de caminata, con la cima a 982 m. La bajada es tan larga como la subida (2,5–3,5 h) y más dura para las rodillas: llevá bastones."
 ---
 
 Salís de Abraão cerca de las 2 de la madrugada, a oscuras, con unas piernas que no tendrían por qué estar despiertas. Durante tres horas subís casi un kilómetro vertical alumbrado por la linterna frontal, y tu mundo entero se reduce al pedacito de sendero que tenés adelante y a la respiración de la gente que va con vos. Y entonces salís a cielo abierto a **982 m** — el segundo punto más alto de la isla — y el cielo empieza a moverse. Rojo, después un índigo profundo, después blanco, después un azul amarillento pálido, y al final el sol mismo se levanta del mar. Es como ver el amanecer desde la ventanilla de un avión, salvo que acá llegaste caminando. Las nubes suben a visitarte. Casi nadie habla. Después de la noche que pasaste, llegar se siente menos como alcanzar un mirador y más como si te perdonaran algo.

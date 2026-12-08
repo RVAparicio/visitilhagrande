@@ -22,6 +22,13 @@ related: [boat-tours, lagoons, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
+faq:
+  - q: "Quais ilhas o passeio Ilhas Paradisíacas visita?"
+    a: "Cataguás (quatro ilhotas em água turquesa), Praia do Dentista na Ilha da Gipóia (água quase esmeralda), Botinas (o melhor mergulho do roteiro, sem praia) e a Ilha da Piedade, que alguns passeios trocam pela Praia de Flechas. Sai do píer do Abraão, das 10h30 às 17h30, com cerca de uma hora por parada, por ~R$170–180."
+  - q: "Onde se almoça no passeio das ilhas de Angra?"
+    a: "O almoço não está incluído. Se uma parada certa para almoçar importa para você, peça na reserva a versão com a Praia de Flechas, que tem restaurante."
+  - q: "Vale a pena fazer o passeio com tempo nublado?"
+    a: "Não: é passeio só para dia de sol. Mais que qualquer outro, depende da luz; com nuvem ou chuva, as cores se apagam e não vale a pena."
 ---
 
 São essas as ilhas que inundam o seu feed — aqueles cliques de turquesa em degradê, areia branca e cara de "isso é Photoshop?". São genuinamente paradisíacas e, na verdade, não ficam na Ilha Grande: estão lá fora, na baía de Angra dos Reis, em torno da **Gipóia**, bem pertinho de Angra. A boa notícia é que você não precisa caçá-las uma a uma — um único passeio, o **Ilhas Paradisíacas**, embrulha o arquipélago inteiro, cerca de uma hora em cada parada, e mesmo assim sai do píer do **Abraão**, como tudo por aqui.
