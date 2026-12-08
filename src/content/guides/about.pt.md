@@ -42,7 +42,7 @@ Acho que você merece saber quem está falando com você, então vou dizer clara
 ## Por que você pode confiar nas informações
 
 - **Moro na Ilha Grande o ano todo desde 2019** — isto não é escrito de uma mesa em outro lugar.
-- A Pousada CostaVerde está entre os **melhores lugares para ficar na Ilha Grande** no **Lonely Planet Brazil** (edição impressa *50 Years of Travel*) e avaliada com **9,6 no Booking.com** e **9,8 na Expedia** — sinal de que o conhecimento local aqui é de verdade.
+- A Pousada CostaVerde está entre os **melhores lugares para ficar na Ilha Grande** no **Lonely Planet Brazil** (edição impressa *50 Years of Travel*) e avaliada com **9,5 no Booking.com** e **9,8 na Expedia** — sinal de que o conhecimento local aqui é de verdade.
 
 ## Entrar em contato
 

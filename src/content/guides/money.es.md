@@ -10,18 +10,18 @@ updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "¿Hay cajeros automáticos o bancos en Ilha Grande?"
-    a: "No. En Vila do Abraão no hay cajeros, bancos ni casa de cambio. El dinero se resuelve en el continente, antes de cruzar: Pix configurado, tarjeta y algo de efectivo en reales de reserva. Una vez en la isla no hay dónde sacar plata ni cambiar moneda."
+    a: "No. En Vila do Abraão no hay cajero, banco ni casa de cambio. Hay un solo comercio que a veces cambia plata y, como es el único, el cambio no es el más conveniente ni el del banco. El dinero se resuelve en el continente, antes de cruzar: Pix configurado y tarjeta. Efectivo no hace falta; si igual preferís viajar con algo encima, que no pase de lo que cuesta una cena, y traelo en reales desde el continente."
   - q: "¿Se puede pagar con tarjeta en Ilha Grande?"
     a: "Sí: la mayoría de los restaurantes, pousadas, tiendas y paseos en barco de Vila do Abraão aceptan tarjeta sin problema. Donde no conviene contar con ella es en los quioscos de playa y en los rincones alejados, donde muchas veces no hay señal: ahí mandan el Pix y el efectivo."
   - q: "¿Qué es el Pix y puedo usarlo siendo turista?"
     a: "El Pix es el sistema de pagos instantáneos de Brasil: escaneás un QR con el celular, confirmás y el pago se acredita al instante. En la isla es el medio de pago dominante — hasta el agua de coco se paga con Pix. Los visitantes pueden usarlo con apps que convierten su moneda al momento del pago, como Belo en el caso de los argentinos."
   - q: "¿Conviene llevar dólares a Ilha Grande?"
-    a: "No. En la isla no hay casa de cambio ni ningún lugar donde cambiar dólares o euros. Si llevás efectivo, que sean reales, y solo como reserva: casi todo se paga con Pix o tarjeta."
+    a: "No. En la isla no hay casa de cambio: hay un solo comercio que a veces cambia plata y, como es el único, el cambio no es el más conveniente ni el del banco. Efectivo no hace falta: con tarjeta y Pix te manejás. Si igual preferís viajar con algo encima, que no pase de lo que cuesta una cena, y traelo en reales desde el continente."
   - q: "¿Hay que pagar la Taxa Viva Angra?"
     a: "Hoy no: el cobro está suspendido desde el 10 de noviembre de 2026, cuando la Prefeitura rescindió el contrato con la empresa que operaba el sistema, y a inicios de diciembre confirmó que no hay fecha para retomarlo. No hay QR que pagar ni comprobante que guardar. Cuando se cobraba eran R$50 con alojamiento legalizado y registrado, R$100 si no; si el cobro vuelve, chequeá valores y reglas al reservar."
 ---
 
-Cada tanto llega alguien al muelle de Vila do Abraão con la billetera llena de dólares y una pregunta: "¿dónde hay un cajero?". La cara que pone al escuchar la respuesta es siempre la misma. Así que mejor te lo digo ahora, con la anticipación que a esa persona le faltó: **en Ilha Grande no hay cajeros automáticos, ni bancos, ni casa de cambio. El Pix manda, la tarjeta acompaña y el efectivo — en reales — es solo una reserva.** Todo se resuelve en el continente, antes de subir al barco. Cómo hacerlo bien, paso a paso, te lo cuenta alguien que vive en la isla hace casi siete años.
+Cada tanto llega alguien al muelle de Vila do Abraão con la billetera llena de dólares y una pregunta: "¿dónde hay un cajero?". La cara que pone al escuchar la respuesta es siempre la misma. Así que mejor te lo digo ahora, con la anticipación que a esa persona le faltó: **en Ilha Grande no hay cajeros automáticos, ni bancos, ni casa de cambio. El Pix manda, la tarjeta acompaña y el efectivo no hace falta.** Todo se resuelve en el continente, antes de subir al barco. Cómo hacerlo bien, paso a paso, te lo cuenta alguien que vive en la isla hace casi siete años.
 
 ## ¿Qué llevar en la billetera? La respuesta corta
 
@@ -29,8 +29,8 @@ Cada tanto llega alguien al muelle de Vila do Abraão con la billetera llena de 
 |---|---|
 | **Pix configurado** (app lista desde casa) | El medio de pago principal: restaurantes, pousadas, paseos, el agua de coco en la playa |
 | **Tarjeta** (con límite diario puesto) | El respaldo: la mayoría de los comercios de Abraão la aceptan |
-| **Reales en efectivo** | Reserva chica para quioscos de playa y rincones sin señal |
-| **Dólares o euros** | Para nada: en la isla no se cambian en ningún lado |
+| **Reales en efectivo** | No hacen falta. Si igual preferís viajar con algo encima, que no pase de lo que cuesta una cena |
+| **Dólares o euros** | No conviene traerlos: mejor resolver el cambio en el continente |
 
 Con eso resuelto, el resto del artículo son los detalles — que es donde se pierde o se salva la plata.
 
@@ -40,7 +40,7 @@ El **Pix** es el sistema de pagos instantáneos de Brasil, y acá no es "una opc
 
 ¿Y el visitante sin cuenta bancaria brasileña? Existen apps pensadas exactamente para eso: cargás tu moneda y, cuando pagás un Pix, la conversión se hace al momento. Para los argentinos, la referencia son las apps tipo **Belo** (el detalle, en la sección siguiente). El punto clave, vengas de donde vengas, es el mismo: **traelo instalado, verificado y probado desde casa** — no lo dejes para configurarlo con el Wi-Fi de la villa.
 
-> 📶 Un detalle que nadie avisa: el Pix necesita señal de internet. En la villa y cerca de la costa anda; en las playas remotas, muchas veces no. Por eso el efectivo de reserva sigue teniendo sentido — para eso, y casi solo para eso.
+> 📶 Un detalle que nadie avisa: el Pix necesita señal de internet. En la villa y cerca de la costa anda; en las playas remotas, muchas veces no.
 
 ## ¿Venís desde Argentina? Leé esto antes que nada
 
@@ -72,11 +72,11 @@ Un hábito prudente en todo Brasil, no solo acá: **ponele un límite diario a l
 
 ## ¿Cuánto efectivo llevar? Reales sí, dólares no
 
-**Si llevás efectivo, que sean reales.** En la isla no hay casa de cambio: los dólares no se cambian en ningún lado, y los euros tampoco. Un billete de dólares acá no te compra ni un agua de coco.
+**En Ilha Grande no hace falta efectivo: con tarjeta y Pix te manejás.** Si igual preferís viajar con algo encima, que no pase de lo que cuesta una cena, y traelo en reales desde el continente. Un billete de dólares acá no te compra ni un agua de coco.
 
-El efectivo se resuelve **en el continente, antes de cruzar** — en Río, en Angra o donde arranque tu viaje (las rutas y puertos están en [cómo llegar a Ilha Grande](/es/como-llegar-a-ilha-grande/)). Y no hace falta un fajo: es una reserva para quioscos y rincones sin señal, no tu medio de pago principal.
+En Vila do Abraão no hay cajero, banco ni casa de cambio. Hay un solo comercio que a veces cambia plata y, como es el único, el cambio no es el más conveniente ni el del banco. Mejor llegar con eso resuelto: si traés algo de efectivo, se resuelve **en el continente, antes de cruzar** — en Río, en Angra o donde arranque tu viaje (las rutas y puertos están en [cómo llegar a Ilha Grande](/es/como-llegar-a-ilha-grande/)).
 
-Un dato para el presupuesto, ya que estamos: la isla es **bastante más cara que el continente**, supermercado y comida incluidos, porque todo llega en barco. Los artículos de higiene y cuidado personal conviene comprarlos antes de cruzar — más consejos de ese estilo en nuestra [info práctica](/es/info-practica-ilha-grande/).
+Un dato para el presupuesto, ya que estamos: la isla es **bastante más cara que el continente**, supermercado y comida incluidos, porque todo llega en barco. Aun así, los precios de todo son razonables y accesibles; la excepción, a veces, es la cena. Los artículos de higiene y cuidado personal conviene comprarlos antes de cruzar — más consejos de ese estilo en nuestra [info práctica](/es/info-practica-ilha-grande/).
 
 ## ¿Hay que pagar la Taxa Viva Angra? Hoy no: el cobro está suspendido
 
@@ -95,8 +95,8 @@ Fácil: el **10% de servicio** (el *serviço*) ya viene incluido en la cuenta. S
 
 ## ¿Qué errores evitar con la plata? Los clásicos
 
-- **Llegar sin nada resuelto.** El barco no es el lugar para descubrir que tu app de pagos pide una verificación que tarda días. Pix probado, tarjeta habilitada para el exterior y reales en el bolsillo — todo antes de cruzar.
-- **Traer dólares.** El error más repetido. No hay dónde cambiarlos: ni casa de cambio, ni banco, ni "un conocido que cambia". En la isla, el dólar es papel.
+- **Llegar sin nada resuelto.** El barco no es el lugar para descubrir que tu app de pagos pide una verificación que tarda días. Pix probado y tarjeta habilitada para el exterior — todo antes de cruzar.
+- **Traer dólares.** El error más repetido. No hay casa de cambio ni banco: mejor llegar con el cambio resuelto en el continente.
 - **Confiar en encontrar un cajero.** No hay. No es que esté lejos o que a veces no funcione: no existe.
 - **Pagarle la "Taxa Viva" a cualquiera.** El cobro oficial está suspendido desde noviembre de 2026: mientras siga así, no hay tasa que pagar — y quien te la quiera cobrar en el muelle no es el canal oficial.
 - **Aceptar sin confirmar el precio.** La isla funciona en portugués y el inglés se habla poco; con español te las arreglás bien, pero confirmá el precio con claridad antes de decir que sí — a cualquier cosa.

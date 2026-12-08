@@ -10,9 +10,9 @@ updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "¿Hay cajeros automáticos en Ilha Grande?"
-    a: "No. No hay cajeros ni bancos en Vila do Abraão. Las tarjetas se aceptan en restaurantes, tiendas y paseos en barco, y el PIX es muy popular: podés arreglártelas sin mucho efectivo — pero llevá algo de reserva y resolvé el dinero en el continente antes de llegar."
+    a: "No. No hay cajeros ni bancos en Vila do Abraão. Las tarjetas se aceptan en restaurantes, tiendas y paseos en barco, y el PIX es muy popular: no hace falta efectivo. Si igual preferís viajar con algo encima, que no pase de lo que cuesta una cena, y traelo en reales desde el continente."
   - q: "¿Se puede tomar el agua de la canilla en Ilha Grande?"
-    a: "No — como en el resto de Brasil, el agua de la canilla no es potable. El agua de vertiente de la isla es hermosa, pero el tratamiento y la distribución son precarios. Tomá agua embotellada y evitá el hielo en gaseosas, jugos y licuados, porque el hielo se hace con la misma agua. Cepillarte los dientes y bañarte está bien."
+    a: "No. En la isla, el agua de la canilla no es apta para consumo humano. Tomá agua embotellada y evitá el hielo en gaseosas, jugos y licuados, porque el hielo se hace con la misma agua. Cepillarte los dientes y bañarte está bien."
   - q: "¿Qué es la Taxa Viva Angra y cuánto cuesta?"
     a: "Es la tasa ambiental de acceso de Angra dos Reis — pero hoy no se paga: el cobro está suspendido desde el 10 de noviembre de 2026, tras la rescisión del contrato con la empresa que operaba el sistema, y a inicios de diciembre la Prefeitura confirmó que no hay fecha para retomarlo. No hay QR que pagar ni comprobante que guardar. Cuando se cobraba eran R$50 con alojamiento legalizado y registrado reservado, o R$100 si no (unos 10–20 €); niños, mayores de 60 y moradores no pagaban. Si el cobro vuelve, chequealo al reservar — y mientras siga suspendida, desconfiá de quien te la quiera cobrar."
   - q: "¿Hay señal de celular y Wi-Fi?"
@@ -49,9 +49,9 @@ Ilha Grande es maravillosamente salvaje — sin autos, sin bancos, selva atlánt
 
 ## Dinero: traé tarjeta, no un fajo de billetes
 
-No hay **cajeros ni bancos** en Vila do Abraão, así que no cuentes con sacar plata una vez acá — resolvelo en el continente. La buena noticia: las **tarjetas se aceptan** en restaurantes, tiendas y [paseos en barco](/es/paseos-en-barco-ilha-grande/), y el **PIX** es muy popular. Casi no necesitás efectivo; llevá solo un poco de reserva.
+No hay **cajeros ni bancos** en Vila do Abraão, así que no cuentes con sacar plata una vez acá. La buena noticia: las **tarjetas se aceptan** en restaurantes, tiendas y [paseos en barco](/es/paseos-en-barco-ilha-grande/), y el **PIX** es muy popular. No hace falta efectivo: con tarjeta y Pix te manejás. Si igual preferís viajar con algo encima, que no pase de lo que cuesta una cena, y traelo en reales desde el continente.
 
-Algo para presupuestar: la isla es **bastante más cara que el continente**, sobre todo en supermercado y comida, ya que todo llega en barco.
+Algo para presupuestar: la isla es **bastante más cara que el continente**, sobre todo en supermercado y comida, ya que todo llega en barco. Aun así, los precios de todo son razonables y accesibles; la excepción, a veces, es la cena.
 
 ## Internet & señal de celular
 
@@ -72,7 +72,7 @@ Angra dos Reis cobraba una **tasa ambiental de acceso** — pero **el cobro est�
 
 ## Agua: siempre embotellada, sin hielo
 
-El **agua de la canilla no es potable** — como en todo Brasil. En el origen es una hermosa agua de vertiente de la selva, pero el almacenamiento, el filtrado y la desinfección en el camino son precarios: no arriesgues.
+En la isla, el **agua de la canilla no es apta para consumo humano**: no es potable. Estamos en una reserva ecológica, con animales sueltos.
 
 - **Tomá agua embotellada** y **evitá el hielo** en gaseosas, jugos, *vitaminas* y licuados — el hielo de la isla se hace con la misma agua.
 - La frase a aprender: ***sem gelo*** (suena "seng YÉ-lo"), que en portugués significa **"sin hielo"**. Al pedir cualquier bebida, agregá *"sem gelo, por favor"* — tu portugués más útil en la isla.
@@ -102,7 +102,7 @@ No hay **autos** en Ilha Grande. Las calles mezclan arena, empedrado y tierra, y
 - **Calzado de trekking** (o buenas sandalias para días secos)
 - Una **capa de lluvia o poncho liviano** — traé el tuyo; acá las posadas en general no prestan paraguas ni capas
 - Un **power bank**
-- Una **tarjeta** (y algo de efectivo de reserva)
+- Una **tarjeta** (efectivo no hace falta)
 - Una **buena botella reutilizable** — tip de oro: los paseos en barco incluyen agua mineral a voluntad, pero la sirven en vasitos descartables minúsculos, así que una botella te ahorra plata (y sed)
 - Los **artículos de higiene y cuidado personal** que te resulten caros — cuestan más en la isla, así que abastecete en el continente antes
 

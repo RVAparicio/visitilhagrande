@@ -10,9 +10,9 @@ updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Y a-t-il des distributeurs (ATM) à Ilha Grande ?"
-    a: "Non. Il n'y a ni distributeurs ni banques à Vila do Abraão. Les cartes sont largement acceptées dans les restaurants, les boutiques et les sorties en bateau, et le PIX est très répandu : vous pouvez vous passer de beaucoup d'espèces — mais prévoyez un peu de liquide en secours et retirez sur le continent avant d'arriver."
+    a: "Non. Il n'y a ni distributeurs ni banques à Vila do Abraão. Les cartes sont largement acceptées dans les restaurants, les boutiques et les sorties en bateau, et le PIX est très répandu : les espèces ne sont pas nécessaires. Si vous préférez quand même voyager avec un peu de liquide sur vous, ne dépassez pas le prix d'un dîner, et emportez-le en réais depuis le continent."
   - q: "Peut-on boire l'eau du robinet à Ilha Grande ?"
-    a: "Non — comme dans le reste du Brésil, l'eau du robinet n'est pas potable. L'eau de source de l'île est belle, mais le traitement et la distribution sont précaires. Buvez de l'eau en bouteille et évitez la glace dans les sodas, jus et smoothies, car elle est faite avec la même eau. Se brosser les dents et se doucher ne posent pas de problème."
+    a: "Non. Sur l'île, l'eau du robinet n'est pas propre à la consommation humaine. Buvez de l'eau en bouteille et évitez la glace dans les sodas, jus et smoothies, car elle est faite avec la même eau. Se brosser les dents et se doucher ne posent pas de problème."
   - q: "Qu'est-ce que la Taxa Viva Angra et combien coûte-t-elle ?"
     a: "C'est la taxe d'accès environnementale d'Angra dos Reis — mais pour l'instant on ne la paie pas : la perception est suspendue depuis le 10 novembre 2026, après la résiliation du contrat avec l'entreprise qui gérait le système, et début décembre la mairie a confirmé qu'aucune date de reprise n'est prévue. Il n'y a ni QR code à payer ni justificatif à garder. Quand elle était perçue, c'était 50 R$ avec un hébergement enregistré et légal réservé, sinon 100 R$ (environ 10–20 €) ; enfants, plus de 60 ans et résidents étaient exemptés. Si la perception reprend, revérifiez au moment de réserver — et tant qu'elle est suspendue, méfiez-vous de quiconque voudrait vous la faire payer."
   - q: "Y a-t-il du réseau mobile et du Wi-Fi ?"
@@ -49,9 +49,9 @@ Ilha Grande est merveilleusement sauvage — pas de voitures, pas de banques, de
 
 ## L'argent : une carte, pas une liasse de billets
 
-Il n'y a **ni distributeurs ni banques** à Vila do Abraão : ne comptez pas retirer de l'argent une fois ici — réglez ça sur le continent. La bonne nouvelle : les **cartes sont largement acceptées** dans les restaurants, les boutiques et les [sorties en bateau](/fr/excursions-bateau-ilha-grande/), et le **PIX** est très répandu. Vous avez à peine besoin d'espèces ; prévoyez juste un peu de liquide en secours.
+Il n'y a **ni distributeurs ni banques** à Vila do Abraão : ne comptez pas retirer de l'argent une fois ici. La bonne nouvelle : les **cartes sont largement acceptées** dans les restaurants, les boutiques et les [sorties en bateau](/fr/excursions-bateau-ilha-grande/), et le **PIX** est très répandu. Les espèces ne sont pas nécessaires : avec la carte et le Pix, vous vous en sortez. Si vous préférez quand même voyager avec un peu de liquide sur vous, ne dépassez pas le prix d'un dîner, et emportez-le en réais depuis le continent.
 
-Une chose à budgéter : l'île est **nettement plus chère que le continent**, surtout pour l'épicerie et la nourriture, puisque tout arrive par bateau.
+Une chose à budgéter : l'île est **nettement plus chère que le continent**, surtout pour l'épicerie et la nourriture, puisque tout arrive par bateau. Cela dit, les prix de tout restent raisonnables et abordables ; l'exception, parfois, c'est le dîner.
 
 ## Internet & réseau mobile
 
@@ -72,7 +72,7 @@ Angra dos Reis prélevait une **taxe d'accès environnementale** — mais **la p
 
 ## L'eau : toujours en bouteille, sans glace
 
-L'**eau du robinet n'est pas potable** — comme partout au Brésil. Au départ, c'est une belle eau de source de la forêt, mais le stockage, le filtrage et la désinfection en chemin sont précaires : ne prenez pas de risque.
+Sur l'île, l'**eau du robinet n'est pas propre à la consommation humaine** : elle n'est pas potable. Nous sommes dans une réserve écologique, avec des animaux en liberté.
 
 - **Buvez de l'eau en bouteille** et **évitez la glace** dans les sodas, jus, *vitaminas* et smoothies — la glace de l'île est faite avec la même eau.
 - **La phrase à retenir :** *sem gelo* (« sain JÉ-lou ») veut dire **« sans glace »**. Quand vous commandez une boisson, ajoutez *« sem gelo, por favor »* — votre portugais le plus utile sur l'île.
@@ -102,7 +102,7 @@ Il n'y a **pas de voitures** à Ilha Grande. Les rues mêlent sable, pavés et t
 - **Chaussures de randonnée** (ou de bonnes sandales pour les jours secs)
 - Un **coupe-pluie ou poncho léger** — apportez le vôtre ; ici, les pousadas ne fournissent généralement ni parapluie ni protection contre la pluie
 - Une **batterie externe**
-- Une **carte** (et un peu d'espèces en secours)
+- Une **carte** (pas besoin d'espèces)
 - Une **bonne gourde réutilisable** — astuce en or : les sorties en bateau incluent de l'eau minérale à volonté, mais servie dans de minuscules gobelets jetables ; une gourde vous évite de dépenser (et d'avoir soif)
 - Les **articles d'hygiène et de toilette** que vous trouvez chers — ils coûtent plus sur l'île, faites le plein sur le continent
 

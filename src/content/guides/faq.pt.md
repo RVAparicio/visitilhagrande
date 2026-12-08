@@ -10,9 +10,9 @@ updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Tem caixa eletrônico na Ilha Grande?"
-    a: "Não. Não há caixas eletrônicos nem bancos na Vila do Abraão. Cartões são amplamente aceitos em restaurantes, lojas e passeios de barco, e o PIX é muito popular: dá para se virar com pouco dinheiro vivo — mas leve um pouco de reserva e resolva o dinheiro no continente antes de chegar."
+    a: "Não. Não há caixas eletrônicos nem bancos na Vila do Abraão. Cartões são amplamente aceitos em restaurantes, lojas e passeios de barco, e o PIX é muito popular: dinheiro vivo não faz falta. Se mesmo assim você preferir viajar com algum, que não passe do que custa um jantar, e traga do continente."
   - q: "Pode beber a água da torneira na Ilha Grande?"
-    a: "Não — como no resto do Brasil, a água da torneira não é potável. A água de nascente da ilha é linda, mas o tratamento e a distribuição são precários. Beba água engarrafada e evite gelo em refrigerantes, sucos e smoothies, pois o gelo é feito com a mesma água. Escovar os dentes e tomar banho é tranquilo."
+    a: "Não. Na ilha, a água da torneira não é própria para consumo humano. Beba água engarrafada e evite gelo em refrigerantes, sucos e smoothies, pois o gelo é feito com a mesma água. Escovar os dentes e tomar banho é tranquilo."
   - q: "O que é a Taxa Viva Angra e quanto custa?"
     a: "É a taxa ambiental de acesso de Angra dos Reis — mas hoje não se paga: a cobrança está suspensa desde 10 de novembro de 2026, depois que a Prefeitura rescindiu o contrato com a empresa que operava o sistema, e no início de dezembro ela confirmou que não há previsão de retorno. Não tem QR code pra pagar nem comprovante pra guardar. Quando era cobrada, custava R$50 com hospedagem legalizada e registrada reservada, ou R$100 caso contrário; crianças, maiores de 60 anos e moradores não pagavam. Se a cobrança voltar, confira na hora de reservar — e, enquanto estiver suspensa, desconfie de quem quiser te cobrar a taxa."
   - q: "Tem sinal de celular e Wi-Fi?"
@@ -49,9 +49,9 @@ A Ilha Grande é maravilhosamente selvagem — sem carros, sem bancos, mata atl�
 
 ## Dinheiro: leve cartão, não maço de notas
 
-Não há **caixas eletrônicos nem bancos** na Vila do Abraão, então não conte com sacar dinheiro aqui — resolva isso no continente. A boa notícia: **cartões são amplamente aceitos** em restaurantes, lojas e [passeios de barco](/pt/passeios-de-barco-ilha-grande/), e o **PIX** é muito popular. Você quase não precisa de dinheiro vivo; leve só um pouco de reserva.
+Não há **caixas eletrônicos nem bancos** na Vila do Abraão, então não conte com sacar dinheiro aqui. A boa notícia: **cartões são amplamente aceitos** em restaurantes, lojas e [passeios de barco](/pt/passeios-de-barco-ilha-grande/), e o **PIX** é muito popular. Dinheiro vivo não faz falta: com cartão e Pix você se vira. Se mesmo assim preferir viajar com algum, que não passe do que custa um jantar, e traga do continente.
 
-Uma coisa para colocar no orçamento: a ilha é **bem mais cara que o continente**, sobretudo em mercado e comida, já que tudo chega de barco.
+Uma coisa para colocar no orçamento: a ilha é **bem mais cara que o continente**, sobretudo em mercado e comida, já que tudo chega de barco. Mesmo assim, os preços de tudo são razoáveis e acessíveis; a exceção, às vezes, é o jantar.
 
 ## Internet & sinal de celular
 
@@ -72,7 +72,7 @@ Angra dos Reis cobrava uma **taxa ambiental de acesso** — mas **a cobrança es
 
 ## Água: sempre engarrafada, sem gelo
 
-A **água da torneira não é potável** — como em todo o Brasil. Na origem é uma linda água de nascente da mata, mas o armazenamento, a filtragem e a desinfecção pelo caminho são precários: não arrisque.
+Na ilha, a **água da torneira não é própria para consumo humano**: não é potável. Estamos numa reserva ecológica, com animais soltos.
 
 - **Beba água engarrafada** e **evite gelo** em refrigerantes, sucos, *vitaminas* e smoothies — o gelo da ilha é feito com a mesma água.
 - A dica de ouro: **peça sempre *sem gelo***. Ao pedir qualquer bebida, diga *"sem gelo, por favor"*.
@@ -102,7 +102,7 @@ Não há **carros** na Ilha Grande. As ruas misturam areia, paralelepípedos e t
 - **Tênis de trilha** (ou boas sandálias para dias secos)
 - Uma **capa de chuva ou poncho leve** — traga o seu; aqui as pousadas em geral não emprestam guarda-chuva nem capa
 - Um **power bank**
-- Um **cartão** (e um pouco de dinheiro de reserva)
+- Um **cartão** (dinheiro vivo não faz falta)
 - Uma **boa garrafa reutilizável** — dica de ouro: os passeios de barco incluem água mineral à vontade, mas servem em copinhos descartáveis minúsculos, então uma garrafa economiza dinheiro (e sede)
 - Os **itens de higiene e cuidado pessoal** que você achar caros — custam mais na ilha, então abasteça-se no continente antes
 

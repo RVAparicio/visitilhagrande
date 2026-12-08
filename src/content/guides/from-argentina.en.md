@@ -12,7 +12,7 @@ faq:
   - q: "How do I get from Rio de Janeiro to Ilha Grande?"
     a: "You reach the coast and then cross by boat — the island has no cars, bridges or airport, and everyone lands at the same pier in Vila do Abraão. From Rio, the easiest way is a shared transfer (a van by road plus a speedboat for the crossing), door to pier, about 3 hours in low season (3.5 to 4 in high season). The cheapest is the Costa Verde bus from the Novo Rio terminal to Conceição de Jacareí or Angra dos Reis, then a speedboat."
   - q: "Should I pay by card or bring cash on Ilha Grande?"
-    a: "In Brazil, Pix — the instant bank transfer — is king, and it's usually the cheapest way to pay. If you use a card, ask to be charged in reais, not your home currency: 'dynamic currency conversion' quietly adds a bad exchange rate on top of your bank's fee. There is no ATM or exchange office on the island, so bring some reais in cash before you cross."
+    a: "In Brazil, Pix — the instant bank transfer — is king, and it's usually the cheapest way to pay. If you use a card, ask to be charged in reais, not your home currency: 'dynamic currency conversion' quietly adds a bad exchange rate on top of your bank's fee. There is no ATM or exchange office on the island, and you don't need cash; if you'd still rather travel with some on you, keep it to no more than the cost of a dinner, and bring it in reais from the mainland."
   - q: "How many nights should I stay on Ilha Grande?"
     a: "At least five nights, and seven or more is ideal. With five, the odds are on your side: one day may be rainy and the rest are usually spectacular. With two or three, if you hit clouds you can leave without ever seeing the island."
   - q: "Can I combine Ilha Grande with Búzios or Arraial do Cabo?"
@@ -55,7 +55,7 @@ Rio de Janeiro is your gateway — you fly into **Galeão (GIG)**, Rio's interna
 **In Brazil, Pix rules.** It's the instant bank-transfer system, and locals pay for everything with it — right down to a coconut on the beach. As a visitor, two moves save you money and headaches:
 
 1. **If you pay by card, get charged in reais — not your home currency.** When a machine offers to bill you in dollars, euros or pounds ("dynamic currency conversion"), it's quietly adding a worse exchange rate on top of whatever your bank already charges. Always choose reais.
-2. **Bring some cash in reais before you cross.** There is **no ATM and no exchange office** on the island. In Vila do Abraão most restaurants and pousadas take cards, but beach kiosks and the remoter corners are often cash-only — and there, Pix or cash is all that works.
+2. **You don't need cash — but if you'd still rather bring some, make it reais from the mainland, and no more than the cost of a dinner.** There is **no ATM and no exchange office** on the island. In Vila do Abraão most restaurants and pousadas take cards, but at beach kiosks and in the remoter corners, Pix or cash is often all that works.
 
 ## How many nights to stay (and where)
 

@@ -42,7 +42,7 @@ Je pense que vous méritez de savoir qui vous parle, alors disons-le clairement 
 ## Pourquoi vous pouvez faire confiance aux informations
 
 - Je **vis à Ilha Grande toute l'année depuis 2019** — ce n'est pas écrit depuis un bureau ailleurs.
-- La Pousada CostaVerde figure parmi les **meilleurs hébergements d'Ilha Grande** dans **Lonely Planet Brazil** (édition imprimée *50 Years of Travel*), et notée **9,6 sur Booking.com** et **9,8 sur Expedia** — un signe que le savoir local est bien réel.
+- La Pousada CostaVerde figure parmi les **meilleurs hébergements d'Ilha Grande** dans **Lonely Planet Brazil** (édition imprimée *50 Years of Travel*), et notée **9,5 sur Booking.com** et **9,8 sur Expedia** — un signe que le savoir local est bien réel.
 
 ## Me contacter
 

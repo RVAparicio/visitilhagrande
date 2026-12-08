@@ -10,9 +10,9 @@ updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Are there ATMs on Ilha Grande?"
-    a: "No. There are no ATMs or banks in Vila do Abraão. Cards are widely accepted in restaurants, shops and boat tours, and PIX is very popular, so you can get by without much cash — but bring a little as backup, and sort out money on the mainland before you arrive."
+    a: "No. There are no ATMs or banks in Vila do Abraão. Cards are widely accepted in restaurants, shops and boat tours, and PIX is very popular, so you don't need cash. If you'd still rather travel with some on you, keep it to no more than the cost of a dinner, and bring it in reais from the mainland."
   - q: "Can you drink the tap water on Ilha Grande?"
-    a: "No — like in the rest of Brazil, tap water isn't safe to drink. The island's spring water is lovely but the treatment and distribution are precarious. Always drink bottled water and avoid ice in soft drinks, juices and smoothies, since the ice is made from the same water. Brushing your teeth and showering are fine."
+    a: "No. On the island, tap water isn't fit for human consumption. Always drink bottled water and avoid ice in soft drinks, juices and smoothies, since the ice is made from the same water. Brushing your teeth and showering are fine."
   - q: "What is the Taxa Viva Angra and how much is it?"
     a: "It's Angra dos Reis's environmental access fee — but right now you don't pay it: collection has been suspended since November 10, 2026, after the city terminated the contract with the company that ran the system, and in early December the city confirmed there is no date for it to resume. There's no QR code to pay and no receipt to keep. When it was charged, it was R$50 with a registered, legal accommodation booked, or R$100 otherwise (roughly €10–20); children, over-60s and residents were exempt. If collection resumes, double-check when you book — and while it stays suspended, be wary of anyone trying to charge you the fee."
   - q: "Is there mobile signal and Wi-Fi?"
@@ -49,9 +49,9 @@ Ilha Grande is wonderfully wild — no cars, no banks, real rainforest — and t
 
 ## Money: bring a card, not a wallet of cash
 
-There are **no ATMs or banks** in Vila do Abraão, so don't plan to withdraw cash once you're here — sort that out on the mainland. The good news: **cards are widely accepted** in restaurants, shops and [boat tours](/ilha-grande-boat-tours/), and **PIX** is very popular too. You barely need cash; just bring a little as backup.
+There are **no ATMs or banks** in Vila do Abraão, so don't plan to withdraw cash once you're here. The good news: **cards are widely accepted** in restaurants, shops and [boat tours](/ilha-grande-boat-tours/), and **PIX** is very popular too. You don't need cash: card and Pix get you by. If you'd still rather travel with some on you, keep it to no more than the cost of a dinner, and bring it in reais from the mainland.
 
-One thing to budget for: the island is **noticeably more expensive than the mainland**, especially groceries and food, since everything arrives by boat.
+One thing to budget for: the island is **noticeably more expensive than the mainland**, especially groceries and food, since everything arrives by boat. That said, prices for everything are reasonable and affordable; the exception, sometimes, is dinner.
 
 ## Internet & phone signal
 
@@ -72,7 +72,7 @@ Angra dos Reis used to charge an **environmental access fee** — but **collecti
 
 ## Drinking water: always bottled, skip the ice
 
-The **tap water isn't safe to drink** — as across Brazil. The island's water actually starts as beautiful spring water from the forest, but the storage, filtering and disinfection along the way are precarious, so don't risk it.
+On the island, the **tap water isn't fit for human consumption**: it isn't safe to drink. We're in an ecological reserve, with animals roaming free.
 
 - **Drink bottled water**, and **avoid ice** in soft drinks, juices, *vitaminas* and smoothies — the island's ice is made from the same water.
 - **The one phrase to learn:** *sem gelo* (sounds like "seng JEH-loo") means **"no ice"**. When you order any drink, add *"sem gelo, por favor"* — easily your most useful Portuguese on the island.
@@ -102,7 +102,7 @@ There are **no cars** on Ilha Grande. Streets are a mix of sand, cobblestones an
 - **Trekking shoes** (or good-quality sandals for dry days)
 - A **light rain layer or poncho** — bring your own; pousadas here generally don't provide umbrellas or rain gear
 - A **power bank**
-- A **card** (and a little cash as backup)
+- A **card** (you don't need cash)
 - A **good reusable water bottle** — a golden tip: boat tours include unlimited mineral water but serve it in tiny disposable cups, so a refillable bottle saves you money (and thirst)
 - Any **toiletries and personal-care items** you'd find pricey — they cost more on the island, so stock up on the mainland first
 

@@ -14,7 +14,7 @@ faq:
   - q: "¿Conviene pagar con tarjeta de crédito argentina en Brasil?"
     a: "No es lo más conveniente. Pagando en pesos con tarjeta te aplican la percepción del 30% a cuenta de Ganancias, además del dólar tarjeta. Lo más eficiente es pagar en reales por Pix (con apps tipo Belo, que convierten al momento): esquivás la percepción."
   - q: "¿Necesito llevar dólares o efectivo a Ilha Grande?"
-    a: "No hace falta efectivo: casi todo se paga con Pix. Y si llevás algo de cash, que sean reales, nunca dólares — en la isla no hay cajero ni casa de cambio, el dólar no lo cambiás en ningún lado."
+    a: "No hace falta efectivo: casi todo se paga con Pix. Y si llevás algo de cash, que sean reales, nunca dólares — en la isla no hay cajero ni casa de cambio, y el único comercio que a veces cambia plata no te da el cambio más conveniente."
   - q: "¿Cuántas noches conviene quedarse en Ilha Grande?"
     a: "Al menos cinco noches; lo ideal, siete o más. Con cinco, la estadística juega a favor: una puede tocar con lluvia y las otras suelen ser espectaculares. Con dos o tres, si se pone feo el clima, te fuiste sin conocer la isla."
   - q: "¿Es seguro Ilha Grande para el turista argentino?"
@@ -67,7 +67,7 @@ Esta es la parte específicamente argentina, y la más valiosa.
 La solución es simple, y son dos pasos:
 
 1. **Pagá por Pix, no con tarjeta.** Pix es el sistema de pagos instantáneos de Brasil, y esquiva la percepción porque pagás directo en reales. Hay apps (tipo **Belo**) donde cargás pesos y te hacen la conversión en el momento del pago; si te sobra saldo, te queda a favor.
-2. **Si llevás efectivo, que sean reales, no dólares.** En la isla **no hay cajero ni casa de cambio**: el dólar no lo cambiás en ningún lado. Y total casi no lo vas a necesitar — en Brasil, hasta el agua de coco en la playa se paga con Pix.
+2. **Si llevás efectivo, que sean reales, no dólares.** En la isla **no hay cajero ni casa de cambio**: hay un solo comercio que a veces cambia plata y, como es el único, el cambio no es el más conveniente ni el del banco. Y total no lo vas a necesitar — en Brasil, hasta el agua de coco en la playa se paga con Pix.
 
 > 💱 Ojo: esto es la realidad cambiaria **a julio de 2026**, y en Argentina la cosa cambia seguido — confirmá cómo viene la mano antes de viajar. Lo estructural igual se mantiene: en reales por Pix siempre te va a convenir más que con tarjeta en pesos.
 

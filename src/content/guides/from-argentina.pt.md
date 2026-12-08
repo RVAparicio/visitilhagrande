@@ -14,7 +14,7 @@ faq:
   - q: "E saindo de São Paulo?"
     a: "Não há barco direto de São Paulo. O caminho é ônibus da rodoviária do Tietê até Angra dos Reis — cerca de 7,5 horas — e de lá a lancha até Abraão. O truque é pegar o ônibus noturno: sai de SP por volta das 22h e chega em Angra de manhã, com o dia inteiro para atravessar."
   - q: "Preciso levar dinheiro? Tem caixa eletrônico na ilha?"
-    a: "Na ilha não há caixa eletrônico nem casa de câmbio. Em Vila do Abraão o cartão funciona na maioria dos lugares, mas leve algum dinheiro e conte com o Pix — na ilha o Pix paga até a água de coco. Nas praias e nos cantos mais afastados, muita coisa é só dinheiro ou Pix."
+    a: "Na ilha não há caixa eletrônico nem casa de câmbio. Em Vila do Abraão o cartão funciona na maioria dos lugares, dinheiro vivo não faz falta e dá pra contar com o Pix — na ilha o Pix paga até a água de coco. Nas praias e nos cantos mais afastados, muita coisa é só dinheiro ou Pix."
   - q: "Quantas noites vale a pena ficar em Ilha Grande?"
     a: "No mínimo cinco; o ideal, sete ou mais. Com cinco noites a estatística joga a seu favor: uma pode pegar chuva e as outras costumam ser espetaculares. Com duas ou três, se pegar tempo ruim, você vai embora sem conhecer a ilha."
   - q: "Ilha Grande é segura?"
@@ -63,7 +63,7 @@ Não há barco direto de São Paulo, e, sendo honesto, é o ponto de partida men
 
 Nada de drama de câmbio aqui — você já tem reais e Pix. Mas tem uma armadilha que pega gente todo fim de semana:
 
-**Na ilha não há caixa eletrônico nem casa de câmbio.** Em Vila do Abraão o cartão funciona na maioria dos restaurantes e pousadas, mas nas praias, nos quiosques e nos cantos mais afastados muita coisa é **só dinheiro ou Pix**. Então: leve algum dinheiro do continente e conte com o **Pix**, que na ilha paga de tudo — até a água de coco na praia. O que você **não** deve fazer é contar em sacar dinheiro depois de desembarcar, porque caixa aqui não tem.
+**Na ilha não há caixa eletrônico nem casa de câmbio.** Em Vila do Abraão o cartão funciona na maioria dos restaurantes e pousadas, mas nas praias, nos quiosques e nos cantos mais afastados muita coisa é **só dinheiro ou Pix**. Então: dinheiro vivo não faz falta — conte com o **Pix**, que na ilha paga de tudo, até a água de coco na praia. Se mesmo assim preferir levar algum, que não passe do que custa um jantar, e traga do continente. O que você **não** deve fazer é contar em sacar dinheiro depois de desembarcar, porque caixa aqui não tem.
 
 ## Quantas noites ficar (e onde)
 

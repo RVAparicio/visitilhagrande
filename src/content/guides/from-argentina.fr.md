@@ -12,7 +12,7 @@ faq:
   - q: "Comment aller de Rio de Janeiro à Ilha Grande ?"
     a: "On rejoint la côte, puis on traverse en bateau : l'île n'a ni voitures, ni ponts, ni aéroport, et tout le monde débarque au même endroit, le quai de Vila do Abraão. Le plus simple depuis Rio est un transfert partagé (une navette par la route puis une vedette), porte à quai, en 3 heures environ en basse saison (3h30 à 4 h en haute). Le moins cher : le bus Costa Verde depuis la gare routière Novo Rio jusqu'à Conceição de Jacareí ou Angra dos Reis, puis une vedette."
   - q: "Faut-il payer par carte ou emporter des espèces au Brésil ?"
-    a: "Au Brésil, le Pix (le virement bancaire instantané) est roi et souvent le moyen le moins cher. Si vous payez par carte, demandez à être débité en réais, pas dans votre monnaie : la « conversion dynamique » ajoute un mauvais taux par-dessus les frais de votre banque. Il n'y a ni distributeur ni bureau de change sur l'île : emportez quelques réais en espèces avant de traverser."
+    a: "Au Brésil, le Pix (le virement bancaire instantané) est roi et souvent le moyen le moins cher. Si vous payez par carte, demandez à être débité en réais, pas dans votre monnaie : la « conversion dynamique » ajoute un mauvais taux par-dessus les frais de votre banque. Il n'y a ni distributeur ni bureau de change sur l'île, et les espèces ne sont pas nécessaires ; si vous préférez quand même voyager avec un peu de liquide sur vous, ne dépassez pas le prix d'un dîner, et emportez-le en réais depuis le continent."
   - q: "Combien de nuits rester à Ilha Grande ?"
     a: "Au moins cinq ; l'idéal, sept ou plus. Avec cinq nuits, les probabilités jouent pour vous : une peut être pluvieuse et les autres sont en général splendides. Avec deux ou trois, si vous tombez sur les nuages, vous repartez sans avoir vu l'île."
   - q: "Peut-on combiner Búzios ou Arraial do Cabo et Ilha Grande dans le même voyage ?"
@@ -55,7 +55,7 @@ Si vous voyagez au plus juste, l'**option la moins chère** reste le bus Costa V
 **Au Brésil, le Pix est roi.** C'est le système de virement instantané, et les habitants paient tout avec — jusqu'à une noix de coco sur la plage. Pour un visiteur, deux réflexes font gagner de l'argent et évitent les ennuis :
 
 1. **Si vous payez par carte, faites-vous débiter en réais — jamais dans votre monnaie.** Quand un terminal propose de vous facturer en euros ou en dollars (« conversion dynamique »), il ajoute discrètement un taux de change défavorable par-dessus ce que votre banque prélève déjà. Choisissez toujours les réais.
-2. **Emportez quelques réais en espèces avant de traverser.** Il n'y a **ni distributeur ni bureau de change** sur l'île. À Vila do Abraão, la plupart des restaurants et des pousadas prennent la carte ; sur les plages et dans les coins reculés, c'est souvent espèces ou Pix uniquement.
+2. **Les espèces ne sont pas nécessaires — mais si vous préférez en emporter, prenez des réais sur le continent, et pas plus que le prix d'un dîner.** Il n'y a **ni distributeur ni bureau de change** sur l'île. À Vila do Abraão, la plupart des restaurants et des pousadas prennent la carte ; sur les plages et dans les coins reculés, c'est souvent espèces ou Pix uniquement.
 
 ## Combien de nuits rester (et où)
 

@@ -10,18 +10,18 @@ updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Y a-t-il des distributeurs automatiques ou des banques à Ilha Grande ?"
-    a: "Non. À Vila do Abraão, il n'y a ni distributeur, ni banque, ni bureau de change. L'argent se règle sur le continent, avant la traversée : Pix configuré, carte prête et quelques réais en espèces en réserve. Une fois sur l'île, il n'y a nulle part où retirer ni changer de l'argent."
+    a: "Non. À Vila do Abraão, il n'y a ni distributeur, ni banque, ni bureau de change. Un seul commerce change parfois de l'argent et, comme c'est le seul, le taux n'est ni le plus avantageux ni celui de la banque. L'argent se règle sur le continent, avant la traversée : Pix configuré et carte prête. Les espèces ne sont pas nécessaires ; si vous préférez quand même voyager avec un peu de liquide sur vous, ne dépassez pas le prix d'un dîner, et emportez-le en réais depuis le continent."
   - q: "Peut-on payer par carte à Ilha Grande ?"
     a: "Oui : la plupart des restaurants, pousadas, boutiques et sorties en bateau de Vila do Abraão acceptent la carte sans problème. Un réflexe qui vaut de l'argent : si le terminal propose de vous débiter en euros, refusez — faites-vous toujours débiter en réais. Là où il ne faut pas compter sur la carte : les kiosques de plage et les coins reculés, souvent sans réseau — le Pix et les espèces y font la loi."
   - q: "Qu'est-ce que le Pix, et un touriste peut-il l'utiliser ?"
     a: "Le Pix est le système de paiement instantané du Brésil : on scanne un QR avec son téléphone, on confirme, et le paiement est crédité dans l'instant. Sur l'île, c'est le moyen de paiement dominant — même la noix de coco se paie en Pix. Certaines applications permettent aux visiteurs de payer un Pix en convertissant leur monnaie au moment du paiement — Revolut, par exemple, l'a ouvert à ses clients européens en voyage au Brésil. Installez, vérifiez et testez tout avant de partir."
   - q: "Faut-il emporter des euros ou des dollars à Ilha Grande ?"
-    a: "Non. Il n'y a sur l'île ni bureau de change ni le moindre endroit où changer des euros ou des dollars. Si vous emportez des espèces, que ce soit des réais, et seulement en réserve : presque tout se paie par Pix ou par carte."
+    a: "Non. Il n'y a pas de bureau de change sur l'île : un seul commerce change parfois de l'argent et, comme c'est le seul, le taux n'est ni le plus avantageux ni celui de la banque. Les espèces ne sont pas nécessaires : avec la carte et le Pix, vous vous en sortez. Si vous préférez quand même voyager avec un peu de liquide sur vous, ne dépassez pas le prix d'un dîner, et emportez-le en réais depuis le continent."
   - q: "Faut-il payer la Taxa Viva Angra ?"
     a: "Pas pour l'instant : la perception est suspendue depuis le 10 novembre 2026, quand la mairie d'Angra a résilié le contrat avec l'entreprise qui gérait le système, et début décembre elle a confirmé qu'aucune date de reprise n'est prévue. Il n'y a ni QR à payer ni justificatif à garder. Quand elle était perçue, c'était 50 R$ avec un hébergement enregistré, 100 R$ sinon ; si la perception reprend, revérifiez tarifs et règles au moment de réserver."
 ---
 
-De temps en temps, quelqu'un débarque au quai de Vila do Abraão, le portefeuille plein d'euros, avec une question : « où y a-t-il un distributeur ? ». La tête qu'il fait en entendant la réponse est toujours la même. Alors autant vous le dire maintenant, avec l'avance dont cette personne aurait eu besoin : **à Ilha Grande, il n'y a ni distributeurs automatiques, ni banques, ni bureau de change. Le Pix est roi, la carte l'accompagne, et les espèces — en réais — ne sont qu'une réserve.** Tout se règle sur le continent, avant de monter dans le bateau. Comment bien s'y prendre, pas à pas — raconté par quelqu'un qui vit sur l'île depuis presque sept ans.
+De temps en temps, quelqu'un débarque au quai de Vila do Abraão, le portefeuille plein d'euros, avec une question : « où y a-t-il un distributeur ? ». La tête qu'il fait en entendant la réponse est toujours la même. Alors autant vous le dire maintenant, avec l'avance dont cette personne aurait eu besoin : **à Ilha Grande, il n'y a ni distributeurs automatiques, ni banques, ni bureau de change. Le Pix est roi, la carte l'accompagne, et les espèces ne sont pas nécessaires.** Tout se règle sur le continent, avant de monter dans le bateau. Comment bien s'y prendre, pas à pas — raconté par quelqu'un qui vit sur l'île depuis presque sept ans.
 
 ## La réponse courte : ce qu'il faut avoir dans son portefeuille
 
@@ -29,8 +29,8 @@ De temps en temps, quelqu'un débarque au quai de Vila do Abraão, le portefeuil
 |---|---|
 | **Le Pix configuré** (appli prête depuis chez vous) | Le moyen de paiement principal : restaurants, pousadas, [sorties en bateau](/fr/excursions-bateau-ilha-grande/), la noix de coco sur la plage |
 | **Une carte** (avec un plafond journalier fixé) | Le plan B : la plupart des commerces d'Abraão l'acceptent |
-| **Des réais en espèces** | Une petite réserve pour les kiosques de plage et les coins sans réseau |
-| **Des euros ou des dollars** | À rien : sur l'île, personne ne les change |
+| **Des réais en espèces** | Pas nécessaires. Si vous préférez quand même en avoir sur vous, pas plus que le prix d'un dîner |
+| **Des euros ou des dollars** | Mieux vaut ne pas en emporter : faites le change sur le continent |
 
 Cela réglé, le reste de l'article, ce sont les détails — et c'est là que l'argent se perd ou se sauve.
 
@@ -40,7 +40,7 @@ Le **Pix** est le système de paiement instantané du Brésil, et ici ce n'est p
 
 Et le visiteur sans compte bancaire brésilien ? Des applications existent exactement pour cela : vous payez un QR Pix et la conversion depuis votre monnaie se fait au moment du paiement. **Revolut**, par exemple, a ouvert le paiement Pix à ses clients européens en voyage au Brésil ; d'autres acteurs s'y mettent — vérifiez que la fonction est active dans votre pays. Le point clé, d'où que vous veniez, est le même : **installez, vérifiez et testez tout depuis chez vous** — ne comptez pas sur le Wi-Fi du village pour la configuration.
 
-> 📶 Un détail que personne ne signale : le Pix a besoin d'une connexion internet. Dans le village et près de la côte, ça passe ; sur les plages isolées, souvent non. C'est pour cela que la réserve d'espèces garde son sens — pour ça, et presque uniquement pour ça.
+> 📶 Un détail que personne ne signale : le Pix a besoin d'une connexion internet. Dans le village et près de la côte, ça passe ; sur les plages isolées, souvent non.
 
 ## Payez en réais, jamais en euros : le piège de la conversion dynamique
 
@@ -72,11 +72,11 @@ Une habitude prudente dans tout le Brésil, pas seulement ici : **fixez un plafo
 
 ## Combien d'espèces emporter ? Des réais, oui — des euros, non
 
-**Si vous emportez des espèces, que ce soit des réais.** Sur l'île, il n'y a pas de bureau de change : les euros ne se changent nulle part, et les dollars pas davantage. Un billet en euros n'achète ici même pas une noix de coco.
+**À Ilha Grande, les espèces ne sont pas nécessaires : avec la carte et le Pix, vous vous en sortez.** Si vous préférez quand même voyager avec un peu de liquide sur vous, ne dépassez pas le prix d'un dîner, et emportez-le en réais depuis le continent. Un billet en euros n'achète ici même pas une noix de coco.
 
-La question des espèces se règle **sur le continent, avant la traversée** — à Rio, à Angra ou au point de départ de votre voyage (les itinéraires et les ports sont dans [comment aller à Ilha Grande](/fr/comment-aller-a-ilha-grande/)). Et pas besoin d'une liasse : c'est une réserve pour les kiosques et les coins sans réseau, pas votre moyen de paiement principal.
+À Vila do Abraão, il n'y a ni distributeur, ni banque, ni bureau de change. Un seul commerce change parfois de l'argent et, comme c'est le seul, le taux n'est ni le plus avantageux ni celui de la banque. Mieux vaut arriver avec la question réglée : si vous emportez des espèces, cela se règle **sur le continent, avant la traversée** — à Rio, à Angra ou au point de départ de votre voyage (les itinéraires et les ports sont dans [comment aller à Ilha Grande](/fr/comment-aller-a-ilha-grande/)).
 
-Une donnée pour le budget, tant qu'on y est : l'île est **nettement plus chère que le continent**, supermarché et repas compris, parce que tout arrive en bateau. Les articles d'hygiène et de soin, mieux vaut les acheter avant de traverser — d'autres conseils du même genre dans nos [infos pratiques](/fr/infos-pratiques-ilha-grande/).
+Une donnée pour le budget, tant qu'on y est : l'île est **nettement plus chère que le continent**, supermarché et repas compris, parce que tout arrive en bateau. Cela dit, les prix de tout restent raisonnables et abordables ; l'exception, parfois, c'est le dîner. Les articles d'hygiène et de soin, mieux vaut les acheter avant de traverser — d'autres conseils du même genre dans nos [infos pratiques](/fr/infos-pratiques-ilha-grande/).
 
 ## Faut-il payer la Taxa Viva Angra ? Pas pour l'instant : la perception est suspendue
 
@@ -95,8 +95,8 @@ C'est simple : les **10 % de service** (le *serviço*) sont déjà inclus dans l
 
 ## À éviter (les erreurs classiques avec l'argent)
 
-- **Arriver sans rien avoir réglé.** Le bateau n'est pas l'endroit pour découvrir que votre appli de paiement exige une vérification de plusieurs jours. Pix testé, carte activée pour l'étranger et des réais en poche — tout cela avant de traverser.
-- **Apporter des euros ou des dollars.** L'erreur la plus répétée. Il n'y a nulle part où les changer : ni bureau de change, ni banque, ni « quelqu'un qui connaît quelqu'un ». Sur l'île, l'euro n'est que du papier.
+- **Arriver sans rien avoir réglé.** Le bateau n'est pas l'endroit pour découvrir que votre appli de paiement exige une vérification de plusieurs jours. Pix testé et carte activée pour l'étranger — tout cela avant de traverser.
+- **Apporter des euros ou des dollars.** L'erreur la plus répétée. Il n'y a ni bureau de change ni banque : mieux vaut avoir fait le change sur le continent avant d'arriver.
 - **Compter trouver un distributeur.** Il n'y en a pas. Ce n'est pas qu'il est loin ou qu'il tombe parfois en panne : il n'existe pas.
 - **Payer la « Taxa Viva » à n'importe qui.** La perception officielle est suspendue depuis novembre 2026 : tant que cela dure, il n'y a pas de taxe à payer — et qui veut vous la faire payer sur le quai n'est pas le canal officiel.
 - **Accepter sans confirmer le prix.** L'île fonctionne en portugais, l'anglais s'y parle peu et le français encore moins. Confirmez le prix clairement avant de dire oui — à quoi que ce soit. Et au terminal de carte, encore une fois : en réais.

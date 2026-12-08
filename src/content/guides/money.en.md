@@ -10,18 +10,18 @@ updatedDate: 2026-12-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Are there ATMs or banks on Ilha Grande?"
-    a: "No. Vila do Abraão has no ATMs, no banks and no currency exchange. Money gets sorted on the mainland, before you cross: Pix set up, a card, and some cash in reais as a reserve. Once you're on the island, there is nowhere to withdraw or exchange money."
+    a: "No. Vila do Abraão has no ATM, no bank and no currency exchange office. There's a single shop that sometimes changes money and, since it's the only one, the rate it offers is neither the best nor a bank's rate. Money gets sorted on the mainland, before you cross: Pix set up and a card. You don't need cash; if you'd still rather travel with some on you, keep it to no more than the cost of a dinner, and bring it in reais from the mainland."
   - q: "Can you pay by card on Ilha Grande?"
     a: "Yes: most restaurants, pousadas, shops and boat tours in Vila do Abraão take cards without a problem. Where you shouldn't count on them is at beach kiosks and remote corners, where there's often no signal: there, Pix and cash rule. And if a card machine ever offers to charge you in your home currency, always choose reais."
   - q: "What is Pix and can I use it as a tourist?"
     a: "Pix is Brazil's instant payment system: you scan a QR code with your phone, confirm, and the payment clears on the spot. On the island it's the dominant way to pay — even the coconut water is paid with Pix. Visitors can use it through international apps that convert their money at the moment of payment; check which ones work for your country before you travel."
   - q: "Should I bring US dollars to Ilha Grande?"
-    a: "No. There is no currency exchange on the island and nowhere to change dollars or euros. If you carry cash, make it Brazilian reais, and only as a reserve: almost everything is paid with Pix or card."
+    a: "No. There is no currency exchange office on the island: there's a single shop that sometimes changes money and, since it's the only one, the rate it offers is neither the best nor a bank's rate. You don't need cash: card and Pix get you by. If you'd still rather travel with some on you, keep it to no more than the cost of a dinner, and bring it in Brazilian reais from the mainland."
   - q: "Do you have to pay the Taxa Viva Angra?"
     a: "Not right now: collection has been suspended since November 10, 2026, when the city of Angra terminated the contract with the company that ran the system, and in early December it confirmed there is no date for bringing the fee back. There's no QR code to pay and no receipt to keep. When it was charged, it was R$50 with a booking at registered accommodation, R$100 without; if collection resumes, double-check rates and rules when you book."
 ---
 
-Every so often, someone steps onto the pier at Vila do Abraão with a wallet full of dollars and one question: "Where's the nearest ATM?" The look on their face when they hear the answer is always the same. So let me tell you now, with the head start that person never got: **there are no ATMs on Ilha Grande, no banks, and no currency exchange. Pix rules, cards back it up, and cash — in reais — is only a reserve.** Everything gets sorted on the mainland, before you board the boat. How to do it right, step by step, from someone who has lived on the island for almost seven years.
+Every so often, someone steps onto the pier at Vila do Abraão with a wallet full of dollars and one question: "Where's the nearest ATM?" The look on their face when they hear the answer is always the same. So let me tell you now, with the head start that person never got: **there are no ATMs on Ilha Grande, no banks, and no currency exchange office. Pix rules, cards back it up, and you don't need cash.** Everything gets sorted on the mainland, before you board the boat. How to do it right, step by step, from someone who has lived on the island for almost seven years.
 
 ## What should you carry in your wallet? The short answer
 
@@ -29,8 +29,8 @@ Every so often, someone steps onto the pier at Vila do Abraão with a wallet ful
 |---|---|
 | **Pix, set up and tested** (app ready before you leave home) | Your main way to pay: restaurants, pousadas, [boat tours](/ilha-grande-boat-tours/), the coconut water on the beach |
 | **A card** (with a daily limit set) | Your backup: most businesses in Abraão take it |
-| **Brazilian reais in cash** | A small reserve for beach kiosks and corners with no signal |
-| **Dollars or euros** | Nothing: there is nowhere on the island to exchange them |
+| **Brazilian reais in cash** | You don't need them. If you'd still rather carry some, no more than the cost of a dinner |
+| **Dollars or euros** | Best left at home: sort out any currency exchange on the mainland |
 
 With that sorted, the rest of this guide is the details — which is exactly where money gets lost or saved.
 
@@ -40,7 +40,7 @@ With that sorted, the rest of this guide is the details — which is exactly whe
 
 What about a visitor with no Brazilian bank account? There are apps built for exactly that: you load your own currency and, when you pay a Pix, the conversion happens at the moment of payment. A handful of international money apps now support scanning and paying Pix QR codes, and the list keeps growing — check which one works for your country before you fly. The key point is the same wherever you're from: **arrive with it installed, verified and tested from home** — don't leave the setup for the village Wi-Fi.
 
-> 📶 A detail nobody warns you about: Pix needs an internet signal. In the village and near the coast it works; on the remote beaches, often it doesn't. That's why the cash reserve still earns its place — for that, and for little else.
+> 📶 A detail nobody warns you about: Pix needs an internet signal. In the village and near the coast it works; on the remote beaches, often it doesn't.
 
 ## Paying by card? One rule saves you money: always in reais
 
@@ -72,11 +72,11 @@ One prudent habit for all of Brazil, not just here: **set a daily limit on your 
 
 ## How much cash should you bring? Reais yes, dollars no
 
-**If you carry cash, make it reais.** There is no currency exchange on the island: dollars can't be changed anywhere, and neither can euros. A hundred-dollar bill won't buy you a coconut water here.
+**On Ilha Grande you don't need cash: card and Pix get you by.** If you'd still rather travel with some on you, keep it to no more than the cost of a dinner, and bring it in reais from the mainland. A hundred-dollar bill won't buy you a coconut water here.
 
-Cash gets sorted **on the mainland, before you cross** — in Rio, in Angra, or wherever your trip starts (routes and ports are in [how to get to Ilha Grande](/how-to-get-to-ilha-grande/)). And you don't need a wad: it's a reserve for kiosks and corners with no signal, not your main way to pay.
+In Vila do Abraão there's no ATM, no bank and no currency exchange office. There's a single shop that sometimes changes money and, since it's the only one, the rate it offers is neither the best nor a bank's rate. Better to arrive with that sorted: if you bring some cash, it gets sorted **on the mainland, before you cross** — in Rio, in Angra, or wherever your trip starts (routes and ports are in [how to get to Ilha Grande](/how-to-get-to-ilha-grande/)).
 
-One budget note while we're at it: the island is **noticeably more expensive than the mainland**, supermarket and food included, because everything arrives by boat. Toiletries and personal care items are worth buying before you cross — more tips like that in our [travel tips](/ilha-grande-travel-tips/).
+One budget note while we're at it: the island is **noticeably more expensive than the mainland**, supermarket and food included, because everything arrives by boat. That said, prices for everything are reasonable and affordable; the exception, sometimes, is dinner. Toiletries and personal care items are worth buying before you cross — more tips like that in our [travel tips](/ilha-grande-travel-tips/).
 
 ## Do you have to pay the Taxa Viva Angra? Not right now — collection is suspended
 
@@ -95,8 +95,8 @@ Easy one: the **10% service charge** (the *serviço*) already comes on the bill.
 
 ## What money mistakes should you avoid?
 
-- **Arriving with nothing sorted.** The boat is not the place to discover your payment app needs a three-day verification. Pix tested, card enabled for international use, reais in your pocket — all before you cross.
-- **Bringing dollars.** The most repeated mistake of all. There's nowhere to change them: no exchange office, no bank, no "guy who knows a guy." On the island, a dollar is paper.
+- **Arriving with nothing sorted.** The boat is not the place to discover your payment app needs a three-day verification. Pix tested and card enabled for international use — all before you cross.
+- **Bringing dollars.** The most repeated mistake of all. There's no exchange office and no bank: better to sort out any currency exchange on the mainland before you arrive.
 - **Counting on finding an ATM.** There isn't one. It's not far away, it's not sometimes out of order: it does not exist.
 - **Paying the "Taxa Viva" to just anyone.** Official collection has been suspended since November 2026: while that holds, there is no fee to pay — and whoever tries to charge you one on the pier is not the official channel.
 - **Saying yes without confirming the price.** The island runs on Portuguese, and English is thinner on the ground than in Rio. A translation app gets you far — but confirm the price clearly before agreeing to anything.
