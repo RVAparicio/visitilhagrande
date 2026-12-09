@@ -10,23 +10,23 @@ hubAnchors:
   beaches: "lopes-mendes"
   trails: "lopes-mendes-t10--t11"
 excerpt: "Près de 3 km de sable fin et pâle : y aller à pied par le T10 + T11 ou en bateau depuis Abraão, et ce qu'il faut éviter."
-summary: "Longue plage de près de 3 km de sable blanc et d'eaux cristallines sur la côte est, inhabitée et préservée, célèbre pour sa beauté et ses vagues de surf. Accès en bateau jusqu'à Pouso + ~1 km de sentier (ou le sentier complet depuis Abraão). À pied, les sentiers T10 + T11 demandent 2h30–3h15 à l'aller. En bateau, l'escuna part d'Abraão à 10h30 (35 R$ l'aller simple) et le taxi-boat traverse en ~15 min (60 R$ l'aller simple)."
+summary: "Longue plage de près de 3 km de sable blanc et d'eaux cristallines sur la côte est, inhabitée et préservée, célèbre pour sa beauté et ses vagues de surf. Accès en bateau jusqu'à Pouso + ~1 km de sentier (ou le sentier complet depuis Abraão). À pied, les sentiers T10 + T11 demandent 2h30–3h15 à l'aller. En bateau, l'escuna part d'Abraão à 10h30 (35 R$ l'aller simple) et le taxi-boat traverse en ~15 min (100 R$ aller-retour ; 60 R$ le retour seul)."
 facts:
   - { label: "À pied", value: "T10 + T11 · ~7,2 km · 2h30–3h15 à l'aller" }
   - { label: "Escuna", value: "10h30 depuis Abraão · 35 R$ aller simple · 70 R$ aller-retour" }
-  - { label: "Taxi-boat", value: "~15 min · 60 R$ aller simple · 100 R$ aller-retour" }
+  - { label: "Taxi-boat", value: "~15 min · 100 R$ aller-retour · 60 R$ retour seul" }
   - { label: "La plage", value: "Près de 3 km de sable fin · presque aucun aménagement" }
 hero: "../../assets/lopes-mendes-aerial-ilha-grande.jpg"
 heroAlt: "Vue aérienne de la plage de Lopes Mendes, Ilha Grande"
 related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 faq:
   - q: "Comment aller à la plage de Lopes Mendes ?"
     a: "À pied, les sentiers T10 + T11 depuis Abraão font environ 7,2 km et 2h30–3h15 l'aller simple : une vraie randonnée en forêt. En bateau, l'escuna (35 R$ l'aller) ou le taxi-boat, plus rapide, traverse depuis Abraão, puis il reste ~1 km de sentier depuis Pouso (30–40 min). Le plus malin : y aller à pied et revenir en bateau."
   - q: "À quelle heure part le dernier bateau, et combien ça coûte ?"
-    a: "L'escuna du retour part de Praia dos Mangues, à côté de Pouso, à 15h30 toute l'année, plus 16h30 et 17h30 en haute saison (35 R$ l'aller, 70 R$ aller-retour). En taxi-boat, l'heure du retour est fixée à l'achat (15h, 16h ou 17h) : 100 R$ aller-retour, ou 60 R$ pour un seul trajet, qui sert surtout à rentrer après être venu à pied. Prenez le bracelet officiel de retour avant de partir."
+    a: "L'escuna du retour part de Praia dos Mangues, à côté de Pouso, à 15h30 toute l'année, plus 16h30 et 17h30 en haute saison (35 R$ l'aller, 70 R$ aller-retour). En taxi-boat, l'heure du retour est fixée à l'achat (15h, 16h ou 17h) : 100 R$ aller-retour, ou 60 R$ le retour seul si vous êtes venu à pied. Prenez le bracelet officiel de retour avant de partir."
   - q: "Peut-on surfer à Lopes Mendes ?"
     a: "Oui : sa houle douce en fait une plage prisée des surfeurs débutants. Les jours où il y a un peu de vent, il y a souvent des moniteurs de surf sur la plage, qui donnent des cours et louent des planches."
 ---
@@ -73,7 +73,7 @@ Les bateaux ne peuvent pas accoster à Lopes Mendes même — quel que soit le c
 | Bateau | Départ depuis | Heure de départ | Traversée | Vous dépose à | Aller simple | Aller-retour |
 |---|---|---|---|---|---|---|
 | **Escuna** | Embarcadère principal d'Abraão (cais principal) | **10h30** toute l'année *(+9h30 et 11h30 en haute saison)* | ~50 min | **Praia dos Mangues**, à ~50 m de Pouso | **35 R$** | **70 R$** |
-| **Taxi-boat** | Abraão | à partir de **~10h30** *(voir note)* | **~15 min** | **Praia do Pouso** | **60 R$** | **100 R$** |
+| **Taxi-boat** | Abraão | à partir de **~10h30** *(voir note)* | **~15 min** | **Praia do Pouso** | **60 R$** *(retour seul, si vous êtes venu à pied)* | **100 R$** |
 
 Le retour de l'escuna **part de Mangues** (la plage juste à côté de Pouso — vous y revenez à pied) à **15h30** toute l'année *(+16h30 et 17h30 en haute saison, pour les longues soirées d'été)*.
 

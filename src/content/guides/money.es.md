@@ -1,12 +1,12 @@
 ---
 title: "Cómo pagar en Ilha Grande: Pix, tarjeta y efectivo (no hay cajeros ni casa de cambio)"
 seoTitle: "Cómo pagar en Ilha Grande: Pix, tarjeta y efectivo"
-description: "El dinero en Ilha Grande explicado por un local: por qué manda el Pix, dónde aceptan tarjeta, por qué los dólares no sirven y qué pasa con la Taxa Viva."
+description: "El dinero en Ilha Grande explicado por un local: por qué manda el Pix, dónde aceptan tarjeta, por qué no hace falta efectivo y qué pasa con la Taxa Viva."
 lang: "es"
 slug: "como-pagar-en-ilha-grande"
 translationKey: "money"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 author: "Ricardo Aparicio"
 faq:
   - q: "¿Hay cajeros automáticos o bancos en Ilha Grande?"
@@ -72,7 +72,7 @@ Un hábito prudente en todo Brasil, no solo acá: **ponele un límite diario a l
 
 ## ¿Cuánto efectivo llevar? Reales sí, dólares no
 
-**En Ilha Grande no hace falta efectivo: con tarjeta y Pix te manejás.** Si igual preferís viajar con algo encima, que no pase de lo que cuesta una cena, y traelo en reales desde el continente. Un billete de dólares acá no te compra ni un agua de coco.
+**En Ilha Grande no hace falta efectivo: con tarjeta y Pix te manejás.** Si igual preferís viajar con algo encima, que no pase de lo que cuesta una cena, y traelo en reales desde el continente.
 
 En Vila do Abraão no hay cajero, banco ni casa de cambio. Hay un solo comercio que a veces cambia plata y, como es el único, el cambio no es el más conveniente ni el del banco. Mejor llegar con eso resuelto: si traés algo de efectivo, se resuelve **en el continente, antes de cruzar** — en Río, en Angra o donde arranque tu viaje (las rutas y puertos están en [cómo llegar a Ilha Grande](/es/como-llegar-a-ilha-grande/)).
 

@@ -1,16 +1,16 @@
 ---
-title: "Dónde comer en Ilha Grande: las dos opciones honestas de un local"
-seoTitle: "Dónde comer en Ilha Grande: las tres opciones de un local"
+title: "Dónde comer en Ilha Grande: tres lugares bien distintos"
+seoTitle: "Dónde comer en Ilha Grande: tres lugares bien distintos"
 description: "Dónde comer en Ilha Grande, por un anfitrión local: no es un directorio, solo los tres lugares a los que te mandaría, de darte un gusto a lo económico."
 lang: "es"
 slug: "donde-comer-ilha-grande"
 translationKey: "food"
 publishedDate: 2026-06-25
-updatedDate: 2026-08-19
+updatedDate: 2026-12-09
 author: "Ricardo Aparicio"
 faq:
   - q: "¿Dónde comer en Ilha Grande?"
-    a: "Para darte un gusto, Dom Mário: la cocina la lleva el propio chef, y no te pierdas el pescado local con salsa de maracuyá; abre solo de noche. Para comer bien sin gastar mucho, Banana da Terra, con comida casera caiçara y el único lugar de la isla para una feijoada realmente buena; mejor de día. Y una tercera, más económica: Pizza na Praça."
+    a: "Para darte un gusto, Dom Mário: la cocina la lleva el propio chef, y no te pierdas el pescado local con salsa de maracuyá; abre solo de noche. Para comer bien sin gastar mucho, Banana da Terra, con comida casera caiçara y el único lugar de la isla para una feijoada realmente buena; mejor de día. Y una tercera, práctica y más económica: Pizza na Praça, que abre de corrido del mediodía a la noche."
     links:
       - { label: "Pizza na Praça", url: "https://www.google.com/maps/place/Pizza+Na+Pra%C3%A7a+-+Ilha+Grande/@-23.140261,-44.168245,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c0be0549cbf:0x496baf7024a5a948!8m2!3d-23.140261!4d-44.168245!16s%2Fg%2F11fy4qd02v" }
   - q: "¿Cuánto cuesta comer en Ilha Grande?"
@@ -18,15 +18,15 @@ faq:
     links:
       - { label: "Pizza na Praça", url: "https://www.google.com/maps/place/Pizza+Na+Pra%C3%A7a+-+Ilha+Grande/@-23.140261,-44.168245,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c0be0549cbf:0x496baf7024a5a948!8m2!3d-23.140261!4d-44.168245!16s%2Fg%2F11fy4qd02v" }
   - q: "¿Hay opciones vegetarianas en Ilha Grande?"
-    a: "Sí. Muchos lugares tienen opción veggie, y lo simple es ir a un restaurante por kilo y saltear la proteína animal. Además hay dos lugares de dueñas veganas que cocinan lo vegano en utensilios aparte: Las Sorrentinas, con menú vegano, pasta excelente y sorrentinos caseros recomendadísimos (puede llegar a unos R$180–190 por persona), y Gurisa, con poke bowls excelentes."
+    a: "Sí. Muchos lugares tienen opción veggie, y lo simple es ir a un restaurante por kilo y saltear la proteína animal. Además hay dos lugares de dueñas veganas que cocinan lo vegano en utensilios aparte: Las Sorrentinas, con menú vegano, pasta excelente y sorrentinos caseros recomendadísimos (como máximo, unos R$180–190 por persona), y Gurisa, con poke bowls excelentes."
     links:
       - { label: "Las Sorrentinas", url: "https://www.google.com/maps/place/Las+Sorrentinas/@-23.1431855,-44.1641469,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c0e425f7d2d:0xa6fbdb63c761ab2b!8m2!3d-23.1431855!4d-44.1641469!16s%2Fg%2F11bw61yg87" }
       - { label: "Gurisa", url: "https://www.google.com/maps/place/Gurisa/@-23.1395492,-44.1686238,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5db701be7651:0xb0573d736bac928a!8m2!3d-23.1395492!4d-44.1686238!16s%2Fg%2F11qntv_5jm" }
 ---
 
-Salir a comer en Ilha Grande es parte de la diversión — aunque es **bastante más caro que en el continente**, porque todo llega en barco, la comida incluida. No te voy a dar un directorio: solo los **dos lugares a los que de verdad te mandaría**, uno para darse un gusto y otro amable con el presupuesto. A los dos los encontrás en **Google Maps** — no hace falta dirección.
+Salir a comer en Ilha Grande es parte de la diversión — aunque es **bastante más caro que en el continente**, porque todo llega en barco, la comida incluida. No te voy a dar un directorio: solo los **tres lugares a los que de verdad te mandaría**, bien distintos entre sí: uno para darse un gusto, otro amable con el presupuesto y un tercero práctico, para sacarte el hambre por poca plata. A los tres los encontrás en **Google Maps** — no hace falta dirección.
 
-Hay una regla detrás de cada lugar que recomiendo, para comer o para dormir, y estos dos la cumplen: están atendidos por sus propios dueños. Que un dueño esté encima de la cocina, del personal y de cada detalle es algo raro en cualquier parte de Brasil — y hace una diferencia enorme en lo que llega a tu mesa.
+Hay una regla detrás de cada lugar que recomiendo, para comer o para dormir, y estos tres la cumplen: detrás de cada uno están sus propios dueños. Que un dueño esté encima de la cocina, del personal y de cada detalle es algo raro en cualquier parte de Brasil — y hace una diferencia enorme en lo que llega a tu mesa.
 
 ## Dom Mário — para darse un gusto
 
@@ -44,8 +44,8 @@ Este es el que recomiendo cuando alguien quiere una buena comida sin que pese en
 
 Las porciones son generosas y todo es sencillo, acogedor y honesto — de esos lugares a los que querés volver antes de haber terminado. Buscá **Banana da Terra** en Google Maps.
 
-## Pizza na Praça — la más económica de las tres
+## Pizza na Praça — la práctica, por poca plata
 
-**Ideal para:** comer sin gastar mucho. **Precio:** unos R$70–75 por persona, con bebida.
+**Ideal para:** sacarte el hambre sin gastar mucho. **Abre:** de corrido, del mediodía a la noche. **Precio:** unos R$70–75 por persona, con bebida.
 
-De las tres, es la que menos pesa en el bolsillo: como referencia, unos **R$70–75 por persona con bebida**. Buscá **[Pizza na Praça](https://www.google.com/maps/place/Pizza+Na+Pra%C3%A7a+-+Ilha+Grande/@-23.140261,-44.168245,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c0be0549cbf:0x496baf7024a5a948!8m2!3d-23.140261!4d-44.168245!16s%2Fg%2F11fy4qd02v)** en Google Maps.
+No tiene misterio: es un lugar práctico, que te saca el hambre por poca plata. De las tres, es la que menos pesa en el bolsillo: como referencia, unos **R$70–75 por persona con bebida**. La supervisa su dueña y abre **de corrido desde el mediodía hasta la noche**: almuerzo, cena y también a la tarde. Buscá **[Pizza na Praça](https://www.google.com/maps/place/Pizza+Na+Pra%C3%A7a+-+Ilha+Grande/@-23.140261,-44.168245,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c0be0549cbf:0x496baf7024a5a948!8m2!3d-23.140261!4d-44.168245!16s%2Fg%2F11fy4qd02v)** en Google Maps.

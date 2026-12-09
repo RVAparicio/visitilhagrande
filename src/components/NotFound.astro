@@ -1,0 +1,57 @@
+---
+// Página 404, una por idioma (pedido #232). Cloudflare Static Assets sirve la
+// 404.html más cercana subiendo por las carpetas: /es/… usa /es/404.html,
+// /fr/… /fr/404.html, /pt/… /pt/404.html y el resto la de la raíz (inglés).
+// noindex, sin canonical ni hreflang (BaseLayout se encarga con `noindex`).
+// Marco 832, dos áreas desde 768 (cifra decorativa 5 / texto 7). La cifra es
+// aria-hidden: no es un encabezado ni un dato.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { localizedPath, type Lang } from '../i18n/config';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+const TEXT: Record<Lang, { title: string; description: string; h1: string; body: string; back: string }> = {
+  en: {
+    title: 'Page not found — Visit Ilha Grande',
+    description: "The page you were looking for doesn't exist.",
+    h1: 'Page not found',
+    body: "The page you were looking for isn't here — the tide may have taken it.",
+    back: 'Back to the guide',
+  },
+  es: {
+    title: 'Página no encontrada — Visit Ilha Grande',
+    description: 'La página que buscabas no existe.',
+    h1: 'Página no encontrada',
+    body: 'La página que buscabas no está acá — capaz se la llevó la marea.',
+    back: 'Volver a la guía',
+  },
+  pt: {
+    title: 'Página não encontrada — Visit Ilha Grande',
+    description: 'A página que você procurava não existe.',
+    h1: 'Página não encontrada',
+    body: 'A página que você procurava não está aqui — talvez a maré tenha levado.',
+    back: 'Voltar ao guia',
+  },
+  fr: {
+    title: 'Page introuvable — Visit Ilha Grande',
+    description: "La page que vous cherchiez n'existe pas.",
+    h1: 'Page introuvable',
+    body: "La page que vous cherchiez n'est pas ici — la marée l'a peut-être emportée.",
+    back: 'Retour au guide',
+  },
+};
+const tx = TEXT[lang];
+---
+<BaseLayout lang={lang} title={tx.title} description={tx.description} path="" noindex>
+  <div class="frame frame--reading notfound">
+    <p class="notfound__code" aria-hidden="true">404</p>
+    <div class="notfound__body">
+      <h1>{tx.h1}</h1>
+      <p>{tx.body}</p>
+      <p><a class="btn" href={localizedPath(lang, '')}>{tx.back} <span class="btn__arrow" aria-hidden="true">→</span></a></p>
+    </div>
+  </div>
+</BaseLayout>

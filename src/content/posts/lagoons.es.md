@@ -21,17 +21,12 @@ heroAlt: "Vista aérea de Lagoa Verde, Ilha Grande, laguna de snorkel verde-azul
 related: [boat-tours, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 faq:
   - q: "¿Dónde queda la Lagoa Azul y cómo se llega?"
     a: "En el lado norte de la isla: no es una playa sino una laguna turquesa y poco profunda entre islotes. Se llega en barco desde Abraão; está en casi todos los paseos en escuna y lancha, como la Meia Volta (~R$150) o el paseo de la Gruta do Acaiá (~R$200)."
   - q: "¿Se puede hacer snorkel en las lagunas?"
     a: "Sí: Lagoa Azul es la parada de snorkel insignia de la isla, de agua calma y cristalina llena de peces, y en Lagoa Verde, más cerca de Abraão, hay excelente visibilidad y casi siempre hay tortugas. Llevá o alquilá una máscara; es ideal para principiantes y familias."
-  - q: "¿Se puede bucear con tanque en Ilha Grande?"
-    a: "Sí. En Vila do Abraão hay varias operadoras de buceo, para buzos certificados y para quien nunca buceó: hacen bautismos. Las dos principales son Dive & Cia y Elite Dive Center, las dos sobre la Rua Santana; mi primera recomendación es Dive & Cia, que sale siempre."
-    links:
-      - { label: "Dive & Cia", url: "https://www.google.com/maps/place/Dive+%26+Cia/@-23.1413706,-44.1667409,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5d521aecf5f1:0x2de03e83170d4dcd!8m2!3d-23.1413706!4d-44.1667409!16s%2Fg%2F11f61d4klm" }
-      - { label: "Elite Dive Center", url: "https://www.google.com/maps/place/Elite+Dive+Center/@-23.1421472,-44.1672474,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c09464a2511:0xaf8956af181c73c5!8m2!3d-23.1421472!4d-44.1672474!16s%2Fg%2F11f_d83pbh" }
 ---
 
 La gloria del norte son sus aguas resguardadas. Las dos lagunas —**Lagoa Azul**, apreciada por su transparencia, y **Lagoa Verde**, donde casi siempre hay tortugas y el color del agua cambia de forma espectacular— ofrecen el snorkel más tranquilo y cristalino de la isla, perfecto para familias y para nadadores poco seguros. *(Una nota de honestidad sobre Lagoa Azul: una construcción reciente en las cercanías ha empezado a alterar el flujo natural del agua.)*

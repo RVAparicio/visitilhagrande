@@ -21,14 +21,19 @@ heroAlt: "Vista aérea da enseada de Caxadaço, Ilha Grande, água turquesa e ar
 related: [lagoons, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 faq:
   - q: "Quanto custam os passeios de barco na Ilha Grande?"
     a: "Preços aproximados por pessoa, que variam com a temporada: Meia Volta ~R$150, Volta à Ilha ~R$200, Gruta do Acaiá ~R$200, Ilhas Paradisíacas ~R$170–180 e Super Sul ~R$300. O fretamento privado é cobrado por barco: cerca de R$1.500 por saída, dividido entre até 10 passageiros."
   - q: "Qual o melhor passeio de barco na Ilha Grande?"
     a: "Depende do mar que você quer. No sul de mar aberto, a Super Sul reúne os destaques num dia só e a Volta à Ilha dá a volta inteira; no norte calmo, a Meia Volta passa pelas duas lagoas, e o passeio da Gruta do Acaiá acrescenta a gruta marinha. Para um dia inteiro, pague um pouco mais e vá de lancha, não de CF."
   - q: "Quanto custa o táxi-boat?"
-    a: "Os preços confirmados são três, todos saindo do Abraão. Lopes Mendes: R$100 ida e volta, ou R$60 um trecho só, que faz mais sentido para a volta depois de ir a pé. Crena e Abraãozinho: R$50 ida e volta; e a volta da Feiticeira: R$35 por pessoa."
+    a: "Os preços confirmados são três, todos saindo do Abraão. Lopes Mendes: R$100 ida e volta, ou R$60 só a volta, se você foi a pé. Crena e Abraãozinho: R$50 ida e volta; e a volta da Feiticeira: R$35 por pessoa."
+  - q: "Dá para fazer mergulho com cilindro na Ilha Grande?"
+    a: "Dá. Na Vila do Abraão há várias operadoras de mergulho, para mergulhadores certificados e para quem nunca mergulhou, com batismo. As duas principais são a Dive & Cia e a Elite Dive Center, ambas na Rua Santana; minha primeira recomendação é a Dive & Cia, que sai sempre. Os pontos de mergulho ficam espalhados ao redor da ilha (norte, sul, leste e oeste): o mergulho não depende de nenhuma praia."
+    links:
+      - { label: "Dive & Cia", url: "https://www.google.com/maps/place/Dive+%26+Cia/@-23.1413706,-44.1667409,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5d521aecf5f1:0x2de03e83170d4dcd!8m2!3d-23.1413706!4d-44.1667409!16s%2Fg%2F11f61d4klm" }
+      - { label: "Elite Dive Center", url: "https://www.google.com/maps/place/Elite+Dive+Center/@-23.1421472,-44.1672474,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c09464a2511:0xaf8956af181c73c5!8m2!3d-23.1421472!4d-44.1672474!16s%2Fg%2F11f_d83pbh" }
 ---
 
 A maior parte da Ilha Grande nunca conheceu uma estrada. As praias que fazem você parar no meio de uma frase — enseadas turquesa, baías de mergulho onde os peixes vêm até você, grutas marinhas que brilham — ficam num litoral que só dá para alcançar de barco. Um dia de barco aqui é o mais perto que dá de ver a ilha como os pescadores caiçaras sempre viram: devagar, a partir da água, uma baía de cada vez. Se você fizer só um passeio durante a sua estadia, este é o dia cujas fotos você vai mostrar para as pessoas por anos.

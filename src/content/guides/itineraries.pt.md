@@ -6,7 +6,7 @@ lang: "pt"
 slug: "roteiro-ilha-grande"
 translationKey: "itineraries"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 author: "Ricardo Aparicio"
 faq:
   - q: "Quantos dias eu preciso para conhecer a Ilha Grande?"
@@ -87,7 +87,7 @@ Quase 3 km de areia fina e branca, ondas suaves (queridinha dos surfistas inicia
 | Opção de travessia | Saída do Abraão | Travessia | Só ida | Ida e volta |
 |---|---|---|---|---|
 | **Escuna** | 10h30 (na alta também 9h30 e 11h30) | ~50 min | R$35 | R$70 |
-| **Táxi-boat** | a partir de ~10h30, a cada 30 min até o meio-dia | ~15 min | R$60 | R$100 |
+| **Táxi-boat** | a partir de ~10h30, a cada 30 min até o meio-dia | ~15 min | R$60 *(só a volta, se você foi a pé)* | R$100 |
 | **A pé (T10+T11)** | cedo, na hora que você quiser | 2h30–3h15 | grátis | — |
 
 A escuna se compra na bilheteria dela, no cais; a volta sai do Mangues às **15h30** (na alta também 16h30 e 17h30). O táxi-boat, só na **Central de Táxi-Boat oficial** — são os amarelo e preto, te dão uma pulseira e o horário da volta fica **fixado na compra** (15h, 16h ou 17h): se você aparecer num mais tarde e estiver lotado, não te levam.
@@ -206,7 +206,7 @@ Um detalhe de calendário: algumas rotas de barco dependem de mar bom e podem n�
 - **Atravessar para Lopes Mendes depois do meio-dia.** Não vale a pena: vai-se de manhã ou deixa-se para outro dia.
 - **Comprar passeio na rua.** Agência física, assina-se ali, e sempre perguntando qual é o barco. Os táxi-boats oficiais são os amarelo e preto; um "barquinho" qualquer da orla pode te cobrar e nunca voltar para te buscar.
 
-Última observação prática: na ilha **não tem caixa eletrônico** — o dinheiro se resolve antes de atravessar. O Pix paga praticamente tudo, e o cartão funciona no Abraão, mas na praia nem sempre — o panorama completo está em [como pagar em Ilha Grande](/pt/como-pagar-ilha-grande/).
+Última observação prática: na ilha **não tem caixa eletrônico** — se você for levar dinheiro vivo, resolva antes de atravessar. O Pix paga praticamente tudo, e o cartão funciona no Abraão, mas na praia nem sempre — o panorama completo está em [como pagar em Ilha Grande](/pt/como-pagar-ilha-grande/).
 
 ## Uma nota de transparência
 

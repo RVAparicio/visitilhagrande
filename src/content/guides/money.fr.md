@@ -1,12 +1,12 @@
 ---
 title: "Comment payer à Ilha Grande : Pix, carte et espèces (ni distributeur, ni bureau de change)"
 seoTitle: "Comment payer à Ilha Grande : Pix, carte et espèces"
-description: "L'argent à Ilha Grande expliqué par un habitant : pourquoi le Pix est roi, où la carte passe, pourquoi les euros ne servent à rien, et payer en réais."
+description: "L'argent à Ilha Grande expliqué par un habitant : pourquoi le Pix est roi, où la carte passe, pourquoi les espèces ne sont pas nécessaires, et payer en réais."
 lang: "fr"
 slug: "payer-a-ilha-grande"
 translationKey: "money"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 author: "Ricardo Aparicio"
 faq:
   - q: "Y a-t-il des distributeurs automatiques ou des banques à Ilha Grande ?"
@@ -72,7 +72,7 @@ Une habitude prudente dans tout le Brésil, pas seulement ici : **fixez un plafo
 
 ## Combien d'espèces emporter ? Des réais, oui — des euros, non
 
-**À Ilha Grande, les espèces ne sont pas nécessaires : avec la carte et le Pix, vous vous en sortez.** Si vous préférez quand même voyager avec un peu de liquide sur vous, ne dépassez pas le prix d'un dîner, et emportez-le en réais depuis le continent. Un billet en euros n'achète ici même pas une noix de coco.
+**À Ilha Grande, les espèces ne sont pas nécessaires : avec la carte et le Pix, vous vous en sortez.** Si vous préférez quand même voyager avec un peu de liquide sur vous, ne dépassez pas le prix d'un dîner, et emportez-le en réais depuis le continent.
 
 À Vila do Abraão, il n'y a ni distributeur, ni banque, ni bureau de change. Un seul commerce change parfois de l'argent et, comme c'est le seul, le taux n'est ni le plus avantageux ni celui de la banque. Mieux vaut arriver avec la question réglée : si vous emportez des espèces, cela se règle **sur le continent, avant la traversée** — à Rio, à Angra ou au point de départ de votre voyage (les itinéraires et les ports sont dans [comment aller à Ilha Grande](/fr/comment-aller-a-ilha-grande/)).
 

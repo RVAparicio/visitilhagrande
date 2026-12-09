@@ -6,7 +6,7 @@ lang: "es"
 slug: "itinerario-ilha-grande"
 translationKey: "itineraries"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 author: "Ricardo Aparicio"
 faq:
   - q: "¿Cuántos días necesito para conocer Ilha Grande?"
@@ -87,7 +87,7 @@ Casi 3 km de arena fina y blanca, oleaje suave (favorita de surfistas principian
 | Opción de cruce | Salida de Abraão | Travesía | Solo ida | Ida y vuelta |
 |---|---|---|---|---|
 | **Escuna** | 10:30 (en alta también 9:30 y 11:30) | ~50 min | R$35 | R$70 |
-| **Taxi-boat** | desde ~10:30, cada 30 min hasta el mediodía | ~15 min | R$60 | R$100 |
+| **Taxi-boat** | desde ~10:30, cada 30 min hasta el mediodía | ~15 min | R$60 *(solo la vuelta, si fuiste caminando)* | R$100 |
 | **A pie (T10+T11)** | temprano, cuando quieras | 2h30–3h15 | gratis | — |
 
 La escuna se compra en su taquilla del muelle; regresa de Mangues a las **15:30** (en alta también 16:30 y 17:30). El taxi-boat, solo en la **Central de Táxi-Boat oficial** — son los amarillos y negros, te dan una pulsera y la hora de regreso queda **fija al comprar** (15, 16 o 17 h): si te presentás a uno más tarde y está lleno, no te llevan.
@@ -206,7 +206,7 @@ Un matiz de calendario: algunas rutas de barco dependen del buen mar y pueden no
 - **Cruzar a Lopes Mendes después del mediodía.** No vale la pena: se va de mañana o se deja para otro día.
 - **Comprar paseos en la calle.** Agencia física, se firma ahí, y siempre preguntando qué barco es. Los taxi-boats oficiales son los amarillos y negros; un "barquito" cualquiera del frente marítimo puede cobrarte y no volver a buscarte.
 
-Último apunte práctico: en la isla **no hay cajeros ni casa de cambio**, así que el efectivo se resuelve antes de cruzar — el panorama completo de tarjetas, Pix y la Taxa Viva está en [cómo pagar en Ilha Grande](/es/como-pagar-en-ilha-grande/).
+Último apunte práctico: en la isla **no hay cajeros ni casa de cambio**, así que, si traés efectivo, se resuelve antes de cruzar — el panorama completo de tarjetas, Pix y la Taxa Viva está en [cómo pagar en Ilha Grande](/es/como-pagar-en-ilha-grande/).
 
 ## Una nota de transparencia
 

@@ -6,7 +6,7 @@ lang: "en"
 slug: "ilha-grande-itinerary"
 translationKey: "itineraries"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 author: "Ricardo Aparicio"
 faq:
   - q: "How many days do I need on Ilha Grande?"
@@ -87,7 +87,7 @@ Nearly 3 km of fine white sand, gentle surf (a favourite with beginner surfers) 
 | Crossing option | Departs Abraão | Crossing time | One way | Round trip |
 |---|---|---|---|---|
 | **Schooner** | 10:30 (in high season also 9:30 and 11:30) | ~50 min | R$35 | R$70 |
-| **Taxi-boat** | from ~10:30, every 30 min until midday | ~15 min | R$60 | R$100 |
+| **Taxi-boat** | from ~10:30, every 30 min until midday | ~15 min | R$60 *(way back only, if you hiked in)* | R$100 |
 | **On foot (T10+T11)** | early, whenever you like | 2h30–3h15 | free | — |
 
 The schooner ticket is bought at its kiosk on the pier; it returns from Mangues at **15:30** (in high season also 16:30 and 17:30). The taxi-boat, only at the **official Central de Táxi-Boat** — they're the black-and-yellow boats, you get a wristband and your return time is **fixed at purchase** (3, 4 or 5 pm): if you turn up for a later one and it's full, they won't take you.
@@ -206,7 +206,7 @@ One calendar nuance: some boat routes depend on good seas and may not run in bad
 - **Crossing to Lopes Mendes after midday.** It's not worth it: you go in the morning, or leave it for another day.
 - **Buying tours on the street.** A physical agency, signing there, and always asking which boat it is. The official taxi-boats are the black-and-yellow ones; any random "little boat" on the seafront can take your money and never come back for you.
 
-One last practical note: on the island there are **no ATMs and no exchange office**, so cash — in reais — is sorted before you cross. The full picture of cards, Pix and the Taxa Viva is in [paying on Ilha Grande](/paying-in-ilha-grande/).
+One last practical note: on the island there are **no ATMs and no exchange office**, so if you bring cash, sort it out — in reais — before you cross. The full picture of cards, Pix and the Taxa Viva is in [paying on Ilha Grande](/paying-in-ilha-grande/).
 
 ## A note on transparency
 

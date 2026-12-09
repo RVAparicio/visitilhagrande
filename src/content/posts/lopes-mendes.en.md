@@ -10,23 +10,23 @@ hubAnchors:
   beaches: "lopes-mendes"
   trails: "lopes-mendes-t10--t11"
 excerpt: "Nearly 3 km of fine, pale sand: how to get there on foot via T10 + T11 or by boat from Abraão, and what to avoid."
-summary: "A long beach of almost 3 km of white sand and crystal-clear water on the east coast, uninhabited and protected, famous for its beauty and its surf. Reached by boat to Pouso plus a ~1 km trail (or the full trail from Abraão). On foot, trails T10 + T11 take 2h30–3h15 one way. By boat, the escuna leaves Abraão at 10:30 (R$35 one-way) and the taxi-boat crosses in ~15 min (R$60 one-way)."
+summary: "A long beach of almost 3 km of white sand and crystal-clear water on the east coast, uninhabited and protected, famous for its beauty and its surf. Reached by boat to Pouso plus a ~1 km trail (or the full trail from Abraão). On foot, trails T10 + T11 take 2h30–3h15 one way. By boat, the escuna leaves Abraão at 10:30 (R$35 one-way) and the taxi-boat crosses in ~15 min (R$100 round trip; R$60 for the way back only)."
 facts:
   - { label: "On foot", value: "T10 + T11 · ~7.2 km · 2h30–3h15 one way" }
   - { label: "Escuna", value: "10:30 from Abraão · R$35 one-way · R$70 round trip" }
-  - { label: "Taxi-boat", value: "~15 min · R$60 one-way · R$100 round trip" }
+  - { label: "Taxi-boat", value: "~15 min · R$100 round trip · R$60 way back only" }
   - { label: "The beach", value: "Nearly 3 km of fine sand · almost no development" }
 hero: "../../assets/lopes-mendes-aerial-ilha-grande.jpg"
 heroAlt: "Aerial view of Lopes Mendes beach, Ilha Grande"
 related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 faq:
   - q: "How do I get to Lopes Mendes: hike or boat?"
     a: "On foot, trails T10 + T11 from Abraão are about 7.2 km and 2h30–3h15 one way, a real jungle hike. By boat, the escuna (R$35 one way) or the faster taxi-boat crosses from Abraão, and you walk the last ~1 km from Pouso (30–40 min). The smart move is to hike in and come back by boat."
   - q: "What time is the last boat back from Lopes Mendes, and what does it cost?"
-    a: "The return escuna leaves Praia dos Mangues, next to Pouso, at 3:30 pm all year, plus 4:30 and 5:30 in high season (R$35 one way, R$70 return). With the taxi-boat your return time is fixed when you buy (3, 4 or 5 pm); it costs R$100 return, or R$60 for a single leg, which makes most sense for the way back after hiking in. Get the official return wristband before you set off."
+    a: "The return escuna leaves Praia dos Mangues, next to Pouso, at 3:30 pm all year, plus 4:30 and 5:30 in high season (R$35 one way, R$70 return). With the taxi-boat your return time is fixed when you buy (3, 4 or 5 pm); it costs R$100 return, or R$60 for the way back only if you hiked in. Get the official return wristband before you set off."
   - q: "Can you surf at Lopes Mendes?"
     a: "Yes: its gentle swell makes it a favourite with beginner surfers. On days with a bit of wind there are usually surf instructors on the beach who give lessons and rent boards."
 ---
@@ -73,7 +73,7 @@ Boats can't land at Lopes Mendes itself — whichever way you come, you finish o
 | Boat | Leaves from | Departs | Crossing | Drops you at | One-way | Round trip |
 |---|---|---|---|---|---|---|
 | **Escuna** | Abraão main pier (cais principal) | **10:30** all year *(+9:30 & 11:30 high season)* | ~50 min | **Praia dos Mangues**, ~50 m from Pouso | **R$35** | **R$70** |
-| **Taxi-boat** | Abraão | from **~10:30** *(see note)* | **~15 min** | **Praia do Pouso** | **R$60** | **R$100** |
+| **Taxi-boat** | Abraão | from **~10:30** *(see note)* | **~15 min** | **Praia do Pouso** | **R$60** *(way back only, if you hiked in)* | **R$100** |
 
 The escuna **return leaves from Mangues** (the beach right next to Pouso — you walk back over) at **3:30 pm** all year *(+4:30 & 5:30 in high season, for the long summer evenings)*.
 

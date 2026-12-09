@@ -1,22 +1,4 @@
 ---
-// 404: noindex, sin canonical ni hreflang (BaseLayout se encarga con `noindex`).
-// Marco 832, dos áreas desde 768 (cifra decorativa 5 / texto 7). La cifra es
-// aria-hidden: no es un encabezado ni un dato. H1, textos y href sin cambios.
-import BaseLayout from '../layouts/BaseLayout.astro';
+import NotFound from '../components/NotFound.astro';
 ---
-<BaseLayout
-  lang="en"
-  title="Page not found — Visit Ilha Grande"
-  description="The page you were looking for doesn't exist."
-  path=""
-  noindex
->
-  <div class="frame frame--reading notfound">
-    <p class="notfound__code" aria-hidden="true">404</p>
-    <div class="notfound__body">
-      <h1>Page not found</h1>
-      <p>The page you were looking for isn't here — the tide may have taken it.</p>
-      <p><a class="btn" href="/">Back to the guide <span class="btn__arrow" aria-hidden="true">→</span></a></p>
-    </div>
-  </div>
-</BaseLayout>
+<NotFound lang="en" />

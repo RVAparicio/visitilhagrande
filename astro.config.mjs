@@ -5,6 +5,8 @@ import mdx from '@astrojs/mdx';
 import rehypeBlog from './src/lib/rehype-blog.mjs';
 import { sitemapAlternates, sitemapLastmod } from './src/lib/sitemap-alternates.mjs';
 import pagefindIndex from './src/lib/pagefind-integration.mjs';
+import { rename, rm } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
 
 const SITE = 'https://visitilhagrande.com';
 
@@ -13,6 +15,22 @@ const SITE = 'https://visitilhagrande.com';
 const alternates = sitemapAlternates(SITE);
 // <lastmod> = updatedDate de cada guía/entrada (las portadas no tienen fecha propia: sin lastmod).
 const lastmods = sitemapLastmod(SITE);
+
+// 404 por idioma: Astro genera /es/404/index.html, pero Cloudflare Static Assets
+// (not_found_handling: "404-page") busca la 404.html más cercana subiendo por las
+// carpetas. Al terminar el build se mueve a /es/404.html (ídem fr y pt).
+const localized404 = {
+  name: 'visitilhagrande-404-por-idioma',
+  hooks: {
+    'astro:build:done': async ({ dir }) => {
+      const dist = fileURLToPath(dir);
+      for (const l of ['es', 'fr', 'pt']) {
+        await rename(`${dist}${l}/404/index.html`, `${dist}${l}/404.html`);
+        await rm(`${dist}${l}/404`, { recursive: true });
+      }
+    },
+  },
+};
 
 // https://astro.build/config
 export default defineConfig({
@@ -39,10 +57,13 @@ export default defineConfig({
 
   integrations: [
     mdx(),
+    localized404,
     // Buscador del menú: índice de Pagefind al final de cada build (y su copia
     // para astro dev). Ver src/lib/pagefind-integration.mjs.
     pagefindIndex(),
     sitemap({
+      // Las 404 por idioma no van al sitemap.
+      filter: (page) => !/\/404\/?$/.test(page),
       // Cada URL lleva sus <xhtml:link rel="alternate" hreflang> (+ x-default)
       // calculados desde el frontmatter de las colecciones, y su <lastmod>.
       serialize(item) {

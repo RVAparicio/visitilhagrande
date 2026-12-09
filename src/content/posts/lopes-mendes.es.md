@@ -10,23 +10,23 @@ hubAnchors:
   beaches: "lopes-mendes"
   trails: "lopes-mendes-t10--t11"
 excerpt: "Casi 3 km de arena fina y clara: cómo llegar a pie por el T10 + T11 o en barco desde Abraão, y qué evitar."
-summary: "Larga playa de casi 3 km de arena blanca y aguas cristalinas en la costa este, deshabitada y preservada, famosa por su belleza y su oleaje para surfear. Se llega en barco hasta Pouso + ~1 km de sendero (o por la trilha completa desde Abraão). A pie, por los senderos T10 + T11, son 2h30–3h15 solo de ida. En barco, la escuna sale de Abraão a las 10:30 (R$35 la ida) y el taxi-boat cruza en ~15 min (R$60 la ida)."
+summary: "Larga playa de casi 3 km de arena blanca y aguas cristalinas en la costa este, deshabitada y preservada, famosa por su belleza y su oleaje para surfear. Se llega en barco hasta Pouso + ~1 km de sendero (o por la trilha completa desde Abraão). A pie, por los senderos T10 + T11, son 2h30–3h15 solo de ida. En barco, la escuna sale de Abraão a las 10:30 (R$35 la ida) y el taxi-boat cruza en ~15 min (R$100 ida y vuelta; R$60 solo la vuelta)."
 facts:
   - { label: "A pie", value: "T10 + T11 · ~7,2 km · 2h30–3h15 solo de ida" }
   - { label: "Escuna", value: "10:30 desde Abraão · R$35 ida · R$70 ida y vuelta" }
-  - { label: "Taxi-boat", value: "~15 min · R$60 ida · R$100 ida y vuelta" }
+  - { label: "Taxi-boat", value: "~15 min · R$100 ida y vuelta · R$60 solo la vuelta" }
   - { label: "La playa", value: "Casi 3 km de arena fina · casi sin infraestructura" }
 hero: "../../assets/lopes-mendes-aerial-ilha-grande.jpg"
 heroAlt: "Vista aérea de la playa de Lopes Mendes, Ilha Grande"
 related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 faq:
   - q: "¿Cuánto se tarda caminando a Lopes Mendes?"
     a: "Por los senderos T10 + T11 desde Abraão son unos 7,2 km y 2h30–3h15 solo de ida, según tu ritmo: una caminata real por la selva, bastante exigente. Ida y vuelta a pie son cinco a seis horas de sendero, así que lo que conviene es ir caminando y volver en barco."
   - q: "¿Cuánto cuesta el barco a Lopes Mendes?"
-    a: "Desde Abraão cruzan dos servicios. La escuna cuesta R$35 la ida y R$70 ida y vuelta; el taxi-boat, R$100 ida y vuelta o R$60 un solo tramo: lo que tiene sentido es ir caminando y volver en barco. Los barcos no atracan en la playa: desde Pouso quedan ~1 km de sendero (30–40 min)."
+    a: "Desde Abraão cruzan dos servicios. La escuna cuesta R$35 la ida y R$70 ida y vuelta; el taxi-boat, R$100 ida y vuelta, o R$60 solo la vuelta si fuiste caminando. Los barcos no atracan en la playa: desde Pouso quedan ~1 km de sendero (30–40 min)."
   - q: "¿A qué hora sale el último barco de Lopes Mendes?"
     a: "La escuna de regreso sale de Praia dos Mangues, al lado de Pouso, a las 15:30 todo el año, más 16:30 y 17:30 en temporada alta. En el taxi-boat, la hora de la vuelta queda fija al comprar (15:00, 16:00 o 17:00) y te recogen en Praia do Pouso. Pedí la pulsera oficial de regreso antes de salir."
 ---
@@ -73,7 +73,7 @@ Los barcos no pueden atracar en la propia Lopes Mendes — llegues como llegues,
 | Barco | Sale de | Salida | Travesía | Te deja en | Solo ida | Ida y vuelta |
 |---|---|---|---|---|---|---|
 | **Escuna** | Muelle principal de Abraão (cais principal) | **10:30** todo el año *(+9:30 y 11:30 en temporada alta)* | ~50 min | **Praia dos Mangues**, a ~50 m de Pouso | **R$35** | **R$70** |
-| **Taxi-boat** | Abraão | desde las **~10:30** *(ver nota)* | **~15 min** | **Praia do Pouso** | **R$60** | **R$100** |
+| **Taxi-boat** | Abraão | desde las **~10:30** *(ver nota)* | **~15 min** | **Praia do Pouso** | **R$60** *(solo la vuelta, si fuiste caminando)* | **R$100** |
 
 La escuna de **regreso sale de Mangues** (la playa justo al lado de Pouso, volvés caminando hasta ahí) a las **15:30** todo el año *(+16:30 y 17:30 en temporada alta, para aprovechar las largas tardes de verano)*.
 

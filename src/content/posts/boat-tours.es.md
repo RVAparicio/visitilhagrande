@@ -21,7 +21,7 @@ heroAlt: "Vista aérea de la cala de Caxadaço, Ilha Grande, agua turquesa y are
 related: [lagoons, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 faq:
   - q: "¿Cuánto salen las excursiones en barco en Ilha Grande?"
     a: "Precios aproximados por persona, que fluctúan con la temporada: Meia Volta ~R$150, Volta à Ilha ~R$200, Gruta do Acaiá ~R$200, Ilhas Paradisíacas ~R$170–180 y Super Sul ~R$300. El de Jerónimo ronda los R$250 y es de los pocos que incluye la comida. El alquiler privado se cobra por barco: unos R$1.500 por salida, a repartir entre hasta 10 pasajeros."
@@ -29,6 +29,11 @@ faq:
     a: "La Volta à Ilha es la vuelta completa y el día más largo en el agua (09:30–17:30): el sur de mar abierto, con Caxadaço, Parnaioca, Aventureiro y Meros. La Meia Volta es la media vuelta suave por el norte tranquilo (10:30–16:30): las dos lagunas, Praia do Amor y Praia da Feiticeira. Si hacés la Volta à Ilha, que sea en lancha y no en un CF."
   - q: "¿Las excursiones se reservan antes o en la isla?"
     a: "En la isla: cualquiera de las agencias del frente marítimo de Abraão vende estos paseos, y todos salen del muelle de Abraão. Reservá con uno o dos días de antelación, porque los buenos se llenan. Para un día entero, mejor en una agencia física y conocida, y preguntá qué clase de barco es."
+  - q: "¿Se puede bucear con tanque en Ilha Grande?"
+    a: "Sí. En Vila do Abraão hay varias operadoras de buceo, para buzos certificados y para quien nunca buceó: hacen bautismos. Las dos principales son Dive & Cia y Elite Dive Center, las dos sobre la Rua Santana; mi primera recomendación es Dive & Cia, que sale siempre. Se bucea en varios puntos alrededor de la isla (al norte, al sur, al este y al oeste): el buceo no depende de ninguna playa."
+    links:
+      - { label: "Dive & Cia", url: "https://www.google.com/maps/place/Dive+%26+Cia/@-23.1413706,-44.1667409,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5d521aecf5f1:0x2de03e83170d4dcd!8m2!3d-23.1413706!4d-44.1667409!16s%2Fg%2F11f61d4klm" }
+      - { label: "Elite Dive Center", url: "https://www.google.com/maps/place/Elite+Dive+Center/@-23.1421472,-44.1672474,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c09464a2511:0xaf8956af181c73c5!8m2!3d-23.1421472!4d-44.1672474!16s%2Fg%2F11f_d83pbh" }
 ---
 
 La mayor parte de Ilha Grande no conoce las carreteras. Las playas que te dejan sin palabras a media frase —calas turquesa, bahías de snorkel donde los peces vienen a vos, cuevas marinas que brillan— están en un litoral al que solo se llega por agua. Un día de barco acá es lo más parecido a ver la isla como siempre la vieron los pescadores caiçaras: despacio, desde el agua, una bahía a la vez. Si hacés un solo paseo durante tu estadía, este es el día cuyas fotos vas a estar mostrando durante años.

@@ -10,23 +10,23 @@ hubAnchors:
   beaches: "lopes-mendes"
   trails: "lopes-mendes-t10--t11"
 excerpt: "Quase 3 km de areia fina e clara: como chegar a pé pela T10 + T11 ou de barco desde o Abraão, e o que evitar."
-summary: "Longa praia de quase 3 km de areia branca e águas cristalinas na costa leste, desabitada e preservada, famosa pela beleza e pelas ondas para o surfe. Chega-se de barco até o Pouso + ~1 km de trilha (ou pela trilha completa desde Abraão). A pé, pelas trilhas T10 + T11, são 2h30–3h15 só de ida. De barco, a escuna sai do Abraão às 10h30 (R$35 só ida) e o táxi-boat atravessa em ~15 min (R$60 só ida)."
+summary: "Longa praia de quase 3 km de areia branca e águas cristalinas na costa leste, desabitada e preservada, famosa pela beleza e pelas ondas para o surfe. Chega-se de barco até o Pouso + ~1 km de trilha (ou pela trilha completa desde Abraão). A pé, pelas trilhas T10 + T11, são 2h30–3h15 só de ida. De barco, a escuna sai do Abraão às 10h30 (R$35 só ida) e o táxi-boat atravessa em ~15 min (R$100 ida e volta; R$60 só a volta)."
 facts:
   - { label: "A pé", value: "T10 + T11 · ~7,2 km · 2h30–3h15 só de ida" }
   - { label: "Escuna", value: "10h30 do Abraão · R$35 só ida · R$70 ida e volta" }
-  - { label: "Táxi-boat", value: "~15 min · R$60 só ida · R$100 ida e volta" }
+  - { label: "Táxi-boat", value: "~15 min · R$100 ida e volta · R$60 só a volta" }
   - { label: "A praia", value: "Quase 3 km de areia fina · quase sem estrutura" }
 hero: "../../assets/lopes-mendes-aerial-ilha-grande.jpg"
 heroAlt: "Vista aérea da praia de Lopes Mendes, Ilha Grande"
 related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 faq:
   - q: "Como chegar em Lopes Mendes?"
     a: "A pé, pelas trilhas T10 + T11 saindo do Abraão: cerca de 7,2 km e 2h30–3h15 só de ida, uma caminhada de verdade pela mata. De barco, a escuna (R$35 só ida) ou o táxi-boat, mais rápido, saem do Abraão, e o último trecho é a pé: ~1 km de trilha desde o Pouso (30–40 min). A jogada é ir a pé e voltar de barco."
   - q: "Qual o último barco de volta de Lopes Mendes e quanto custa?"
-    a: "A escuna de volta sai do Mangues, ao lado do Pouso, às 15h30 o ano todo, mais 16h30 e 17h30 na alta temporada (R$35 só ida, R$70 ida e volta). No táxi-boat, o horário da volta é definido na compra (15h, 16h ou 17h): R$100 ida e volta, ou R$60 um trecho só, que faz mais sentido para voltar depois de ir a pé. Pegue a pulseira oficial de retorno antes de sair."
+    a: "A escuna de volta sai do Mangues, ao lado do Pouso, às 15h30 o ano todo, mais 16h30 e 17h30 na alta temporada (R$35 só ida, R$70 ida e volta). No táxi-boat, o horário da volta é definido na compra (15h, 16h ou 17h): R$100 ida e volta, ou R$60 só a volta, se você foi a pé. Pegue a pulseira oficial de retorno antes de sair."
   - q: "Dá para surfar em Lopes Mendes?"
     a: "Dá: as ondas suaves fazem dela uma das preferidas de quem está começando no surfe. Nos dias com um pouco de vento, costuma ter professores de surfe na praia, que dão aula e alugam pranchas."
 ---
@@ -73,7 +73,7 @@ Os barcos não atracam na própria Lopes Mendes — seja qual for o caminho, voc
 | Barco | Sai de | Saída | Travessia | Deixa você em | Só ida | Ida e volta |
 |---|---|---|---|---|---|---|
 | **Escuna** | Cais principal do Abraão | **10h30** o ano todo *(+9h30 e 11h30 na alta temporada)* | ~50 min | **Praia dos Mangues**, a ~50 m do Pouso | **R$35** | **R$70** |
-| **Táxi-boat** | Abraão | a partir das **~10h30** *(veja a nota)* | **~15 min** | **Praia do Pouso** | **R$60** | **R$100** |
+| **Táxi-boat** | Abraão | a partir das **~10h30** *(veja a nota)* | **~15 min** | **Praia do Pouso** | **R$60** *(só a volta, se você foi a pé)* | **R$100** |
 
 A volta da escuna **sai do Mangues** (a praia bem ao lado do Pouso — você atravessa a pé de volta) às **15h30** o ano todo *(+16h30 e 17h30 na alta temporada, para aproveitar os longos entardeceres de verão)*.
 

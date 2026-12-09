@@ -6,7 +6,7 @@ lang: "fr"
 slug: "itineraire-ilha-grande"
 translationKey: "itineraries"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 author: "Ricardo Aparicio"
 faq:
   - q: "Combien de jours faut-il pour découvrir Ilha Grande ?"
@@ -87,7 +87,7 @@ Près de 3 km de sable fin et blanc, des vagues douces (la favorite des surfeurs
 | Option de traversée | Départ d'Abraão | Traversée | Aller simple | Aller-retour |
 |---|---|---|---|---|
 | **Goélette (escuna)** | 10h30 (en haute saison aussi 9h30 et 11h30) | ~50 min | 35 R$ | 70 R$ |
-| **Taxi-boat** | dès ~10h30, toutes les 30 min jusqu'à midi | ~15 min | 60 R$ | 100 R$ |
+| **Taxi-boat** | dès ~10h30, toutes les 30 min jusqu'à midi | ~15 min | 60 R$ *(retour seul, si vous êtes venu à pied)* | 100 R$ |
 | **À pied (T10+T11)** | tôt, quand vous voulez | 2h30–3h15 | gratuit | — |
 
 La goélette s'achète à son guichet du quai ; elle repart de Mangues à **15h30** (en haute saison aussi 16h30 et 17h30). Le taxi-boat, uniquement à la **Central de Táxi-Boat officielle** — ce sont les bateaux jaunes et noirs, on vous remet un bracelet et l'heure du retour est **fixée à l'achat** (15 h, 16 h ou 17 h) : si vous vous présentez à un bateau plus tardif et qu'il est plein, on ne vous prend pas.
@@ -206,7 +206,7 @@ Une nuance de calendrier : certaines routes de bateau dépendent d'une mer clém
 - **Traverser vers Lopes Mendes après midi.** Cela ne vaut pas la peine : on y va le matin, ou on la garde pour un autre jour.
 - **Acheter des excursions dans la rue.** Une agence physique, on signe sur place, et on demande toujours quel bateau. Les taxi-boats officiels sont les jaunes et noirs ; un « petit bateau » quelconque du front de mer peut vous encaisser et ne jamais revenir vous chercher.
 
-Une dernière note pratique : sur l'île, il n'y a **ni distributeur ni bureau de change**, donc la question du liquide se règle avant la traversée — le panorama complet des cartes, du Pix et de la Taxa Viva est dans [comment payer à Ilha Grande](/fr/payer-a-ilha-grande/).
+Une dernière note pratique : sur l'île, il n'y a **ni distributeur ni bureau de change**, donc, si vous emportez du liquide, cela se règle avant la traversée — le panorama complet des cartes, du Pix et de la Taxa Viva est dans [comment payer à Ilha Grande](/fr/payer-a-ilha-grande/).
 
 ## Une note de transparence
 

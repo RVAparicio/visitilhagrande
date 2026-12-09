@@ -21,12 +21,17 @@ heroAlt: "Vue aérienne de la crique de Caxadaço, Ilha Grande, eau turquoise et
 related: [lagoons, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 faq:
   - q: "Quelle excursion en bateau choisir, et à quel prix ?"
     a: "Pour le sud en pleine mer, Super Sul (~300 R$) réunit le meilleur du sud en une journée et Volta à Ilha (~200 R$) fait le tour complet de l'île. Pour l'eau calme du nord, Meia Volta (~150 R$) passe par les deux lagunes, et l'excursion Gruta do Acaiá (~200 R$) ajoute la grotte marine. Ces prix sont indicatifs, par personne, et varient selon la saison ; pour une journée entière, prenez une lancha plutôt qu'un CF."
   - q: "Combien coûte un taxi-boat ?"
-    a: "Il y a trois tarifs confirmés, tous depuis Abraão. Lopes Mendes : 100 R$ aller-retour, ou 60 R$ pour un seul trajet, utile surtout pour rentrer après y être allé à pied. Crena et Abraãozinho : 50 R$ aller-retour ; et le retour depuis Feiticeira : 35 R$ par personne."
+    a: "Il y a trois tarifs confirmés, tous depuis Abraão. Lopes Mendes : 100 R$ aller-retour, ou 60 R$ le retour seul si vous y êtes allé à pied. Crena et Abraãozinho : 50 R$ aller-retour ; et le retour depuis Feiticeira : 35 R$ par personne."
+  - q: "Peut-on faire de la plongée avec bouteille à Ilha Grande ?"
+    a: "Oui. À Vila do Abraão, plusieurs centres de plongée accueillent les plongeurs certifiés comme ceux qui n'ont jamais plongé, avec des baptêmes. Les deux principaux sont Dive & Cia et Elite Dive Center, tous deux rue Santana ; ma première recommandation est Dive & Cia, qui sort toujours. Les sites de plongée sont répartis tout autour de l'île (au nord, au sud, à l'est et à l'ouest) : la plongée ne dépend d'aucune plage."
+    links:
+      - { label: "Dive & Cia", url: "https://www.google.com/maps/place/Dive+%26+Cia/@-23.1413706,-44.1667409,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5d521aecf5f1:0x2de03e83170d4dcd!8m2!3d-23.1413706!4d-44.1667409!16s%2Fg%2F11f61d4klm" }
+      - { label: "Elite Dive Center", url: "https://www.google.com/maps/place/Elite+Dive+Center/@-23.1421472,-44.1672474,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c09464a2511:0xaf8956af181c73c5!8m2!3d-23.1421472!4d-44.1672474!16s%2Fg%2F11f_d83pbh" }
 ---
 
 La plus grande partie d'Ilha Grande ne voit jamais de route. Les plages qui vous coupent le souffle en pleine phrase — criques turquoise, baies de snorkeling où les poissons viennent à vous, grottes marines qui scintillent — bordent un littoral que l'on ne peut atteindre qu'en coque. Une journée en bateau ici, c'est ce qui se rapproche le plus de la façon dont les pêcheurs caiçaras ont toujours vu l'île : lentement, depuis l'eau, une baie après l'autre. Si vous ne faites qu'une seule excursion pendant votre séjour, c'est de cette journée-là que vous montrerez les photos pendant des années.

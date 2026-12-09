@@ -21,17 +21,12 @@ heroAlt: "Vista aérea da Lagoa Verde, Ilha Grande, lagoa de mergulho verde-azul
 related: [boat-tours, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 faq:
   - q: "Onde fica a Lagoa Azul?"
     a: "No lado norte da ilha: não é uma praia, mas uma lagoa turquesa e rasa entre ilhotas. Chega-se de barco saindo do Abraão; ela está em quase todos os passeios de escuna e lancha, como a Meia Volta (~R$150) ou o passeio da Gruta do Acaiá (~R$200)."
   - q: "Dá para fazer snorkel nas lagoas?"
     a: "Dá: a Lagoa Azul é a parada de snorkel mais famosa da ilha, de água calma e cristalina cheia de peixes, e na Lagoa Verde, mais perto do Abraão, a visibilidade é excelente e quase sempre tem tartarugas. Leve ou alugue uma máscara; é ideal para iniciantes e famílias."
-  - q: "Dá para fazer mergulho com cilindro na Ilha Grande?"
-    a: "Dá. Na Vila do Abraão há várias operadoras de mergulho, para mergulhadores certificados e para quem nunca mergulhou, com batismo. As duas principais são a Dive & Cia e a Elite Dive Center, ambas na Rua Santana; minha primeira recomendação é a Dive & Cia, que sai sempre."
-    links:
-      - { label: "Dive & Cia", url: "https://www.google.com/maps/place/Dive+%26+Cia/@-23.1413706,-44.1667409,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5d521aecf5f1:0x2de03e83170d4dcd!8m2!3d-23.1413706!4d-44.1667409!16s%2Fg%2F11f61d4klm" }
-      - { label: "Elite Dive Center", url: "https://www.google.com/maps/place/Elite+Dive+Center/@-23.1421472,-44.1672474,17z/data=!3m1!4b1!4m6!3m5!1s0x9c5c09464a2511:0xaf8956af181c73c5!8m2!3d-23.1421472!4d-44.1672474!16s%2Fg%2F11f_d83pbh" }
 ---
 
 A glória do norte é sua água protegida. As duas lagoas — a **Lagoa Azul**, valorizada pela transparência, e a **Lagoa Verde**, onde quase sempre há tartarugas por perto e a cor da água muda drasticamente — oferecem o mergulho mais calmo e mais cristalino da ilha, perfeito para famílias e para quem nada com receio. *(Uma nota de honestidade sobre a Lagoa Azul: obras recentes nas redondezas começaram a perturbar o fluxo natural da água.)*

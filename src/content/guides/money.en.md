@@ -1,12 +1,12 @@
 ---
 title: "Paying in Ilha Grande: Pix, card and cash (there are no ATMs or currency exchange)"
 seoTitle: "Paying in Ilha Grande: Pix, card and cash (no ATMs)"
-description: "Money on Ilha Grande, explained by a local: why Pix rules, where cards work, why dollars are useless, the Taxa Viva (suspended) and why to pay in reais."
+description: "Money on Ilha Grande, explained by a local: why Pix rules, where cards work, why you don't need cash, the Taxa Viva (suspended) and why to pay in reais."
 lang: "en"
 slug: "paying-in-ilha-grande"
 translationKey: "money"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-09
 author: "Ricardo Aparicio"
 faq:
   - q: "Are there ATMs or banks on Ilha Grande?"
@@ -72,7 +72,7 @@ One prudent habit for all of Brazil, not just here: **set a daily limit on your 
 
 ## How much cash should you bring? Reais yes, dollars no
 
-**On Ilha Grande you don't need cash: card and Pix get you by.** If you'd still rather travel with some on you, keep it to no more than the cost of a dinner, and bring it in reais from the mainland. A hundred-dollar bill won't buy you a coconut water here.
+**On Ilha Grande you don't need cash: card and Pix get you by.** If you'd still rather travel with some on you, keep it to no more than the cost of a dinner, and bring it in reais from the mainland.
 
 In Vila do Abraão there's no ATM, no bank and no currency exchange office. There's a single shop that sometimes changes money and, since it's the only one, the rate it offers is neither the best nor a bank's rate. Better to arrive with that sorted: if you bring some cash, it gets sorted **on the mainland, before you cross** — in Rio, in Angra, or wherever your trip starts (routes and ports are in [how to get to Ilha Grande](/how-to-get-to-ilha-grande/)).
 
