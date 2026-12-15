@@ -98,4 +98,4 @@ La escuna de **regreso sale de Mangues** (la playa justo al lado de Pouso, volv�
 
 ## Dónde dormir para ir a Lopes Mendes
 
-En la playa no se puede dormir ni acampar: la base es **Vila do Abraão**, de donde salen el sendero T10 y los barcos. Con total transparencia: esta guía la escribe Ricardo Aparicio, que maneja la **Pousada Costa Verde**, en Abraão, a unos 350 m del muelle. Si te quedás con nosotros, te reservamos el barco oficial esa misma mañana. Lo contamos en **[Dónde dormir para ir a Lopes Mendes](https://pousadacostaverde.com/es/donde-dormir-lopes-mendes/)**. Y si te alojás en otro lado, todo lo de esta página te sirve igual.
+En la playa no se puede dormir ni acampar: la base es **Vila do Abraão**, de donde salen el sendero T10 y los barcos. Con total transparencia: esta guía la escribe Ricardo Aparicio, que maneja la **Pousada Costa Verde**, en Abraão, a unos 350 m del muelle. Te contamos cómo es en **[Dónde dormir para ir a Lopes Mendes](https://pousadacostaverde.com/es/donde-dormir-lopes-mendes/)**. Y si te alojás en otro lado, todo lo de esta página te sirve igual.

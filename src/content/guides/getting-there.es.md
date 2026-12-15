@@ -1,7 +1,7 @@
 ---
 title: "Cómo llegar a Ilha Grande (desde Río, São Paulo, Paraty y Mangaratiba)"
-seoTitle: "Cómo llegar a Ilha Grande (desde Río, São Paulo y Paraty)"
-description: "Cómo llegar a Vila do Abraão, Ilha Grande, por un local: rutas desde Río, São Paulo, Paraty y Mangaratiba — barcos, tiempos, precios y el mal tiempo."
+seoTitle: "Cómo llegar a Isla Grande (Ilha Grande), Brasil"
+description: "Cómo llegar a Vila do Abraão, en Isla Grande (Ilha Grande), por un local: rutas desde Río, São Paulo, Paraty y Mangaratiba, con barcos, tiempos y precios."
 lang: "es"
 slug: "como-llegar-a-ilha-grande"
 translationKey: "getting-there"
@@ -169,4 +169,4 @@ La pregunta de ansiedad número uno del que tiene vuelo de vuelta — y la respu
 
 ## Reservar el transfer compartido
 
-El transfer compartido van + lancha se suele organizar a través de una pousada de Abraão. Con total transparencia: esta guía la escribe Ricardo Aparicio, que vive en la isla y maneja la **[Pousada CostaVerde](https://pousadacostaverde.com)** — así que si te quedás con nosotros, te reservamos el transfer, y si no, cualquier pousada seria hace lo mismo. En cualquier caso, la información de rutas de arriba es la misma.
+El transfer compartido van + lancha se suele organizar a través de la pousada donde te alojás: pedíselo cuando reserves, que cualquier pousada seria de Abraão lo hace. Con total transparencia: esta guía la escribe Ricardo Aparicio, que vive en la isla y maneja la **[Pousada CostaVerde](https://pousadacostaverde.com)**; la información de rutas de arriba es la misma te alojes donde te alojes.

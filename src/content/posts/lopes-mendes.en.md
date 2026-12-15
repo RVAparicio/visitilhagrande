@@ -98,4 +98,4 @@ The escuna **return leaves from Mangues** (the beach right next to Pouso — you
 
 ## Where to stay for Lopes Mendes
 
-You can't sleep or camp on the beach: the base is **Vila do Abraão**, where the T10 trail and the boats start. In the interest of full transparency: this guide is written by Ricardo Aparicio, who runs **Pousada Costa Verde** in Abraão, about 350 m from the pier. If you stay with us, we'll book the official boat for you that same morning. It's all on **[Where to stay for Lopes Mendes](https://pousadacostaverde.com/en/where-to-stay-lopes-mendes/)**. And if you stay somewhere else, everything on this page works just the same.
+You can't sleep or camp on the beach: the base is **Vila do Abraão**, where the T10 trail and the boats start. In the interest of full transparency: this guide is written by Ricardo Aparicio, who runs **Pousada Costa Verde** in Abraão, about 350 m from the pier. There's more about it on **[Where to stay for Lopes Mendes](https://pousadacostaverde.com/en/where-to-stay-lopes-mendes/)**. And if you stay somewhere else, everything on this page works just the same.

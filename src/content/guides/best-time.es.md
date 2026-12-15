@@ -1,6 +1,7 @@
 ---
 title: "La mejor época para visitar Ilha Grande (mes a mes)"
-description: "Cuándo ir a Ilha Grande, Brasil: clima, temporadas, gente y precios mes a mes — y los meses de temporada baja que un local elegiría para el mejor equilibrio."
+seoTitle: "Clima en Isla Grande (Ilha Grande): mejor época mes a mes"
+description: "Cuándo ir a Isla Grande (Ilha Grande), Brasil: clima, temporadas, gente y precios mes a mes, y los meses de temporada baja que elegiría un local."
 lang: "es"
 slug: "cuando-visitar-ilha-grande"
 translationKey: "best-time"

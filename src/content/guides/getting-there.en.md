@@ -169,4 +169,4 @@ Why so rarely? Because this isn't an open-ocean crossing: the island sits **~21 
 
 ## Booking the shared transfer
 
-The shared van + speedboat transfer is usually arranged through a pousada in Abraão. In the interest of full transparency: this guide is written by Ricardo Aparicio, who lives on the island and runs **[Pousada CostaVerde](https://pousadacostaverde.com)** — so if you're staying with us we can book the transfer for you, and if you're not, any reputable pousada can do the same. Either way, the route information above is the same.
+The shared van + speedboat transfer is usually arranged through the pousada you're staying at: ask for it when you book, since any reputable pousada in Abraão can do it. In the interest of full transparency: this guide is written by Ricardo Aparicio, who lives on the island and runs **[Pousada CostaVerde](https://pousadacostaverde.com)**; the route information above is the same wherever you stay.

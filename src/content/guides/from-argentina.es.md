@@ -1,7 +1,7 @@
 ---
 title: "Ilha Grande desde Argentina: cómo llegar, pagar sin perder plata y cuántas noches quedarte"
-seoTitle: "Ilha Grande desde Argentina: cómo llegar y cómo pagar"
-description: "Cómo viajar a Ilha Grande desde Argentina, por alguien que vive en la isla: la ruta vía Río, el pago con tarjeta y Pix, cuántas noches y los errores."
+seoTitle: "Isla Grande desde Argentina: cómo llegar y cómo pagar"
+description: "Cómo viajar a Isla Grande (Ilha Grande) desde Argentina, por alguien que vive en la isla: la ruta vía Río, cómo pagar con tarjeta y Pix y cuántas noches."
 lang: "es"
 slug: "ilha-grande-desde-argentina"
 translationKey: "arrival"

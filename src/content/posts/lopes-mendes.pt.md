@@ -98,4 +98,4 @@ A volta da escuna **sai do Mangues** (a praia bem ao lado do Pouso — você atr
 
 ## Onde ficar para ir a Lopes Mendes
 
-Na praia não dá para dormir nem acampar: a base é a **Vila do Abraão**, de onde saem a trilha T10 e os barcos. Com total transparência: quem escreve este guia é o Ricardo Aparicio, que toca a **Pousada Costa Verde**, no Abraão, a uns 350 m do cais. Se você se hospedar com a gente, reservamos o barco oficial na mesma manhã. Contamos tudo em **[Onde ficar para ir a Lopes Mendes](https://pousadacostaverde.com/pousada-perto-de-lopes-mendes/)**. E se você ficar em outro lugar, tudo o que está nesta página vale do mesmo jeito.
+Na praia não dá para dormir nem acampar: a base é a **Vila do Abraão**, de onde saem a trilha T10 e os barcos. Com total transparência: quem escreve este guia é o Ricardo Aparicio, que toca a **Pousada Costa Verde**, no Abraão, a uns 350 m do cais. Contamos como é em **[Onde ficar para ir a Lopes Mendes](https://pousadacostaverde.com/pousada-perto-de-lopes-mendes/)**. E se você ficar em outro lugar, tudo o que está nesta página vale do mesmo jeito.

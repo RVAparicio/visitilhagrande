@@ -169,4 +169,4 @@ Pourquoi si peu ? Parce qu'on ne traverse pas l'océan ouvert : l'île est à **
 
 ## Réserver le transfert partagé
 
-Le transfert partagé van + vedette se réserve en général via une pousada d'Abraão. En toute transparence : ce guide est écrit par Ricardo Aparicio, qui vit sur l'île et gère la **[Pousada CostaVerde](https://pousadacostaverde.com)** — donc si vous logez chez nous, nous pouvons réserver le transfert pour vous, et sinon, n'importe quelle pousada sérieuse fera de même. Dans tous les cas, les informations d'itinéraire ci-dessus restent les mêmes.
+Le transfert partagé van + vedette se réserve en général via la pousada où vous logez : demandez-le en réservant, n'importe quelle pousada sérieuse d'Abraão s'en charge. En toute transparence : ce guide est écrit par Ricardo Aparicio, qui vit sur l'île et gère la **[Pousada CostaVerde](https://pousadacostaverde.com)** ; les informations d'itinéraire ci-dessus restent les mêmes, où que vous logiez.
