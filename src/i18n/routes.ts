@@ -65,6 +65,12 @@ export const routes = {
     pt: 'ilha-grande-saindo-do-rio',
     es: 'ilha-grande-desde-argentina',
   },
+  wildlife: {
+    en: 'ilha-grande-wildlife',
+    fr: 'faune-ilha-grande',
+    pt: 'fauna-ilha-grande',
+    es: 'animales-ilha-grande',
+  },
   about: {
     en: 'about',
     fr: 'a-propos',
@@ -84,6 +90,7 @@ export const guideNav: { route: RouteKey; translationKey: string; label: UIKey }
   { route: 'beaches', translationKey: 'beaches', label: 'nav_beaches' },
   { route: 'trails', translationKey: 'trails', label: 'nav_trails' },
   { route: 'itineraries', translationKey: 'itineraries', label: 'nav_itineraries' },
+  { route: 'wildlife', translationKey: 'wildlife', label: 'nav_wildlife' },
   { route: 'bestTime', translationKey: 'best-time', label: 'nav_best_time' },
   { route: 'food', translationKey: 'food', label: 'nav_food' },
   { route: 'money', translationKey: 'money', label: 'nav_money' },
@@ -96,7 +103,7 @@ export const guideNav: { route: RouteKey; translationKey: string; label: UIKey }
 export const journeyMoments: { title: UIKey; items: RouteKey[] }[] = [
   { title: 'journey_before', items: ['bestTime', 'gettingThere', 'arrival', 'money'] },
   { title: 'journey_arrive', items: ['whereToStay', 'food', 'faq'] },
-  { title: 'journey_island', items: ['beaches', 'trails', 'itineraries'] },
+  { title: 'journey_island', items: ['beaches', 'trails', 'itineraries', 'wildlife'] },
 ];
 
 // Etiqueta corta de una guía según su translationKey (migas de pan).

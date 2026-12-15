@@ -40,6 +40,8 @@ export const GUIDE_PLACES: Record<string, string[]> = {
   money: ['boat-tours', 'dois-rios', 'lopes-mendes', 'angra-islands'],
   arrival: ['boat-tours', 'lagoons', 'pico-do-papagaio', 'dois-rios'],
   faq: ['remote-beaches', 'lopes-mendes', 'boat-tours', 'historic-circuit', 'feiticeira'],
+  // tortugas en las lagunas, delfines en los paseos, coatíes y puma del lado de Dois Rios
+  wildlife: ['lagoons', 'boat-tours', 'dois-rios', 'remote-beaches', 'lopes-mendes'],
 };
 
 // Encuadre de cada foto (por archivo): pos = gravedad del recorte real (sharp:

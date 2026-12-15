@@ -26,6 +26,7 @@ export type UIKey =
   | 'nav_itineraries'
   | 'nav_money'
   | 'nav_arrival'
+  | 'nav_wildlife'
   | 'nav_label'
   | 'menu'
   | 'menu_close'
@@ -107,6 +108,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     nav_itineraries: "Itinerary",
     nav_money: "Paying & money",
     nav_arrival: "From Rio de Janeiro",
+    nav_wildlife: "Wildlife",
     nav_label: "Main",
     menu: "Menu",
     menu_close: "Close",
@@ -183,6 +185,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     nav_itineraries: "Itinéraire",
     nav_money: "Payer sur place",
     nav_arrival: "Depuis Rio de Janeiro",
+    nav_wildlife: "Animaux",
     nav_label: "Principal",
     menu: "Menu",
     menu_close: "Fermer",
@@ -259,6 +262,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     nav_itineraries: "Roteiro",
     nav_money: "Como pagar",
     nav_arrival: "Saindo do Rio",
+    nav_wildlife: "Animais",
     nav_label: "Principal",
     menu: "Menu",
     menu_close: "Fechar",
@@ -335,6 +339,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     nav_itineraries: "Itinerario",
     nav_money: "Cómo pagar",
     nav_arrival: "Desde Argentina",
+    nav_wildlife: "Animales",
     nav_label: "Principal",
     menu: "Menú",
     menu_close: "Cerrar",
