@@ -21,7 +21,7 @@ heroAlt: "Vue aérienne de la plage de Lopes Mendes, Ilha Grande"
 related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-09
+updatedDate: 2026-12-14
 faq:
   - q: "Comment aller à la plage de Lopes Mendes ?"
     a: "À pied, les sentiers T10 + T11 depuis Abraão font environ 7,2 km et 2h30–3h15 l'aller simple : une vraie randonnée en forêt. En bateau, l'escuna (35 R$ l'aller) ou le taxi-boat, plus rapide, traverse depuis Abraão, puis il reste ~1 km de sentier depuis Pouso (30–40 min). Le plus malin : y aller à pied et revenir en bateau."
@@ -95,3 +95,7 @@ Le retour de l'escuna **part de Mangues** (la plage juste à côté de Pouso —
 - **Ne ratez pas le dernier bateau.** Partez tôt pour arriver à la plage avec de la marge — si vous entrez à pied et manquez le bateau du retour, c'est la marche du retour, et la forêt s'assombrit vite.
 - **Ne prenez pas le sentier à la légère après la pluie.** Ça glisse — ralentissez, surtout dans les descentes.
 - **N'arrivez pas les mains vides.** Emportez au moins 2 litres d'eau par personne et votre propre nourriture : la plage est gardée sauvage et le sable ouvert offre peu d'ombre. Et méfiez-vous des vagues du large — douces, mais bien réelles.
+
+## Où dormir pour aller à Lopes Mendes
+
+On ne peut ni dormir ni camper sur la plage : la base, c'est **Vila do Abraão**, d'où partent le sentier T10 et les bateaux. En toute transparence : ce guide est écrit par Ricardo Aparicio, qui tient la **Pousada Costa Verde**, à Abraão, à environ 350 m du quai. Si vous logez chez nous, nous vous réservons le bateau officiel le matin même. Tout est expliqué sur **[Où dormir pour aller à Lopes Mendes](https://pousadacostaverde.com/fr/ou-dormir-lopes-mendes/)**. Et si vous logez ailleurs, tout ce qui est sur cette page reste valable.

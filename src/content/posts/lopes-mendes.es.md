@@ -21,7 +21,7 @@ heroAlt: "Vista aérea de la playa de Lopes Mendes, Ilha Grande"
 related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-09
+updatedDate: 2026-12-14
 faq:
   - q: "¿Cuánto se tarda caminando a Lopes Mendes?"
     a: "Por los senderos T10 + T11 desde Abraão son unos 7,2 km y 2h30–3h15 solo de ida, según tu ritmo: una caminata real por la selva, bastante exigente. Ida y vuelta a pie son cinco a seis horas de sendero, así que lo que conviene es ir caminando y volver en barco."
@@ -95,3 +95,7 @@ La escuna de **regreso sale de Mangues** (la playa justo al lado de Pouso, volv�
 - **No te pierdas el último barco.** Salí temprano para llegar a la playa con margen — si entrás a pie y perdés el barco de la vuelta, te volvés caminando, y la selva oscurece rápido.
 - **No te tomes el sendero a la ligera después de la lluvia.** Resbala — bajá el ritmo, sobre todo en las bajadas.
 - **No llegues con las manos vacías.** Llevá al menos 2 litros de agua por persona y tu propia comida: la playa se mantiene salvaje y la arena abierta tiene poca sombra. Y ojo con las olas del mar abierto — suaves, pero es swell de verdad.
+
+## Dónde dormir para ir a Lopes Mendes
+
+En la playa no se puede dormir ni acampar: la base es **Vila do Abraão**, de donde salen el sendero T10 y los barcos. Con total transparencia: esta guía la escribe Ricardo Aparicio, que maneja la **Pousada Costa Verde**, en Abraão, a unos 350 m del muelle. Si te quedás con nosotros, te reservamos el barco oficial esa misma mañana. Lo contamos en **[Dónde dormir para ir a Lopes Mendes](https://pousadacostaverde.com/es/donde-dormir-lopes-mendes/)**. Y si te alojás en otro lado, todo lo de esta página te sirve igual.

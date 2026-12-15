@@ -21,7 +21,7 @@ heroAlt: "Aerial view of Lopes Mendes beach, Ilha Grande"
 related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-09
+updatedDate: 2026-12-14
 faq:
   - q: "How do I get to Lopes Mendes: hike or boat?"
     a: "On foot, trails T10 + T11 from Abraão are about 7.2 km and 2h30–3h15 one way, a real jungle hike. By boat, the escuna (R$35 one way) or the faster taxi-boat crosses from Abraão, and you walk the last ~1 km from Pouso (30–40 min). The smart move is to hike in and come back by boat."
@@ -95,3 +95,7 @@ The escuna **return leaves from Mangues** (the beach right next to Pouso — you
 - **Don't miss the last boat.** Start early so you reach the beach with plenty of margin — if you walk in and miss the return boat, you're walking back, and the forest gets dark fast.
 - **Don't take the trail lightly after rain.** It gets slippery — slow down, especially on the descents.
 - **Don't arrive empty-handed.** Carry at least 2 litres of water per person and your own food: the beach is kept wild and the open sand has little shade. And mind the open-sea surf — it's gentle but it's real swell.
+
+## Where to stay for Lopes Mendes
+
+You can't sleep or camp on the beach: the base is **Vila do Abraão**, where the T10 trail and the boats start. In the interest of full transparency: this guide is written by Ricardo Aparicio, who runs **Pousada Costa Verde** in Abraão, about 350 m from the pier. If you stay with us, we'll book the official boat for you that same morning. It's all on **[Where to stay for Lopes Mendes](https://pousadacostaverde.com/en/where-to-stay-lopes-mendes/)**. And if you stay somewhere else, everything on this page works just the same.

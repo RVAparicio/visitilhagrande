@@ -21,7 +21,7 @@ heroAlt: "Vista aérea da praia de Lopes Mendes, Ilha Grande"
 related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-09
+updatedDate: 2026-12-14
 faq:
   - q: "Como chegar em Lopes Mendes?"
     a: "A pé, pelas trilhas T10 + T11 saindo do Abraão: cerca de 7,2 km e 2h30–3h15 só de ida, uma caminhada de verdade pela mata. De barco, a escuna (R$35 só ida) ou o táxi-boat, mais rápido, saem do Abraão, e o último trecho é a pé: ~1 km de trilha desde o Pouso (30–40 min). A jogada é ir a pé e voltar de barco."
@@ -95,3 +95,7 @@ A volta da escuna **sai do Mangues** (a praia bem ao lado do Pouso — você atr
 - **Não perca o último barco.** Saia cedo para chegar à praia com folga — se você for a pé e perder o barco da volta, vai voltar a pé, e a mata escurece rápido.
 - **Não encare a trilha com leveza depois de chuva.** Ela fica escorregadia — vá com calma, principalmente nas descidas.
 - **Não chegue de mãos vazias.** Leve pelo menos 2 litros de água por pessoa e a sua própria comida: a praia é mantida selvagem e a areia aberta tem pouca sombra. E cuidado com as ondas do mar aberto — são suaves, mas é swell de verdade.
+
+## Onde ficar para ir a Lopes Mendes
+
+Na praia não dá para dormir nem acampar: a base é a **Vila do Abraão**, de onde saem a trilha T10 e os barcos. Com total transparência: quem escreve este guia é o Ricardo Aparicio, que toca a **Pousada Costa Verde**, no Abraão, a uns 350 m do cais. Se você se hospedar com a gente, reservamos o barco oficial na mesma manhã. Contamos tudo em **[Onde ficar para ir a Lopes Mendes](https://pousadacostaverde.com/pousada-perto-de-lopes-mendes/)**. E se você ficar em outro lugar, tudo o que está nesta página vale do mesmo jeito.
