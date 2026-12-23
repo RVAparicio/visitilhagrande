@@ -9,7 +9,7 @@ updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Qual é o melhor mês para visitar a Ilha Grande?"
-    a: "Para o melhor equilíbrio entre calor, tranquilidade e preços menores, mire nos meses de baixa — de abril a junho e de setembro a novembro. Um favorito local é março: ainda quente e com clima de verão, mas depois do Carnaval, quando as chuvas diminuem e os preços caem. Dia de semana é sempre mais tranquilo que fim de semana."
+    a: "Para o melhor equilíbrio entre calor, tranquilidade e preços menores, mire nos meses de baixa — de abril a junho e de setembro a novembro. Um favorito local é março: ainda quente e com clima de verão, mas depois do Carnaval, quando há menos gente e os preços caem. Dia de semana é sempre mais tranquilo que fim de semana."
   - q: "Quando é a alta temporada na Ilha Grande?"
     a: "Nas férias de verão brasileiras: do fim de dezembro (Réveillon) até o Carnaval (fevereiro ou início de março), mais as semanas de férias de julho. São os períodos mais movimentados e caros, e os feriados prolongados também enchem a ilha."
   - q: "Chove muito na Ilha Grande?"
@@ -26,7 +26,7 @@ A resposta curta: a **melhor época para visitar a Ilha Grande são as estaçõe
 
 A ilha fica mais movimentada e cara nas **férias de verão brasileiras** (do fim de dezembro ao Carnaval) e de novo em **julho**. É uma ilha de mata atlântica, então o verão é a época mais quente e animada, mas também a mais chuvosa; o inverno (junho–agosto) é mais seco e calmo, porém um pouco mais frio. Abaixo, o panorama completo, estação por estação.
 
-> **A escolha do local: março.** Ainda está quente e o mar está bom, mas as chuvas fortes de verão já diminuíram, o Carnaval passou e os preços caíram — enquanto a ilha ainda tem a energia do verão. Para mim, é a melhor combinação de calor, dias secos e bom custo-benefício.
+> **A escolha do local: março.** Ainda está quente e o mar está bom, o Carnaval passou e os preços caíram — enquanto a ilha ainda tem a energia do verão. Pode chover, porque ainda é época de chuvas. Para mim, é a melhor combinação de calor, mar e bom custo-benefício.
 
 ## De relance
 
@@ -36,6 +36,27 @@ A ilha fica mais movimentada e cara nas **férias de verão brasileiras** (do fi
 | **Outono** | abr–jun | Quente, mais estável, menos chuva | Baixo–médio | O melhor equilíbrio geral |
 | **Inverno** | jun–ago | Mais fresco, mais seco, céu limpo | Baixo (exceto julho) | Trilhas, sossego, dias limpos |
 | **Primavera** | set–nov | Esquentando, chuva ocasional | Baixo–médio | Ótimo equilíbrio antes do verão |
+
+### Temperatura e chuva mês a mês
+
+São médias de 30 anos de **Angra dos Reis**, no continente, segundo a [Climatempo](https://www.climatempo.com.br/climatologia/769/angradosreis-rj). Servem para comparar os meses, não para adivinhar um dia: na ilha o tempo muda rápido.
+
+| Mês | Mínima e máxima | Chuva |
+|---|---|---|
+| **Janeiro** | 22–27 °C | 302 mm |
+| **Fevereiro** | 22–27 °C | 219 mm |
+| **Março** | 22–26 °C | 239 mm |
+| **Abril** | 20–25 °C | 143 mm |
+| **Maio** | 18–23 °C | 102 mm |
+| **Junho** | 17–22 °C | 63 mm |
+| **Julho** | 16–22 °C | 67 mm |
+| **Agosto** | 16–22 °C | 61 mm |
+| **Setembro** | 18–23 °C | 107 mm |
+| **Outubro** | 19–24 °C | 143 mm |
+| **Novembro** | 19–24 °C | 209 mm |
+| **Dezembro** | 21–26 °C | 247 mm |
+
+Os meses mais secos são **junho, julho e agosto**. Os mais chuvosos, **janeiro, dezembro e março**.
 
 ## Verão · dezembro a março
 

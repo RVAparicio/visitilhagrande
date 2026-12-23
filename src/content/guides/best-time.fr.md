@@ -10,7 +10,7 @@ updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Quel est le meilleur mois pour visiter Ilha Grande ?"
-    a: "Pour le meilleur équilibre entre chaleur, calme et petits prix, visez les mois creux — d'avril à juin et de septembre à novembre. Un favori local est mars : encore chaud et estival, mais après le Carnaval, quand les pluies se calment et les prix baissent. En semaine, c'est toujours plus tranquille que le week-end."
+    a: "Pour le meilleur équilibre entre chaleur, calme et petits prix, visez les mois creux — d'avril à juin et de septembre à novembre. Un favori local est mars : encore chaud et estival, mais après le Carnaval, quand il y a moins de monde et que les prix baissent. En semaine, c'est toujours plus tranquille que le week-end."
   - q: "Quand est la haute saison à Ilha Grande ?"
     a: "Pendant les vacances d'été brésiliennes : de fin décembre (Nouvel An / Réveillon) au Carnaval (février ou début mars), plus les semaines de vacances de juillet. Ce sont les périodes les plus fréquentées et les plus chères, et les longs week-ends (feriados) sont aussi très chargés."
   - q: "Pleut-il beaucoup à Ilha Grande ?"
@@ -27,7 +27,7 @@ La réponse courte : la **meilleure période pour visiter Ilha Grande, ce sont l
 
 L'île est la plus fréquentée et la plus chère pendant les **vacances d'été brésiliennes** (de fin décembre au Carnaval) et de nouveau en **juillet**. C'est une île de forêt tropicale : l'été est la période la plus chaude et la plus animée, mais aussi la plus pluvieuse ; l'hiver (juin–août) est plus sec et plus calme, mais un peu plus frais. Voici le tableau complet, saison par saison.
 
-> **Le choix du local : mars.** Il fait encore chaud et la mer est bonne, mais les fortes pluies d'été se sont calmées, le Carnaval est passé et les prix ont baissé — alors que l'île garde encore son énergie estivale. Pour moi, c'est le meilleur mélange entre chaleur, journées sèches et bon rapport qualité-prix.
+> **Le choix du local : mars.** Il fait encore chaud et la mer est bonne, le Carnaval est passé et les prix ont baissé — alors que l'île garde encore son énergie estivale. Il peut pleuvoir, car c'est encore la saison des pluies. Pour moi, c'est le meilleur mélange entre chaleur, mer et bon rapport qualité-prix.
 
 ## En un coup d'œil
 
@@ -37,6 +37,27 @@ L'île est la plus fréquentée et la plus chère pendant les **vacances d'été
 | **Automne** | avr.–juin | Chaud, plus stable, moins de pluie | Faible–moyenne | Le meilleur équilibre |
 | **Hiver** | juin–août | Plus frais, plus sec, ciel dégagé | Faible (sauf juillet) | Randonnée, calme, ciel clair |
 | **Printemps** | sept.–nov. | Se réchauffe, pluie occasionnelle | Faible–moyenne | Bel équilibre avant l'été |
+
+### Température et pluie mois par mois
+
+Ce sont des moyennes sur 30 ans pour **Angra dos Reis**, sur le continent, selon [Climatempo](https://www.climatempo.com.br/climatologia/769/angradosreis-rj). Elles servent à comparer les mois, pas à prévoir un jour précis : sur l'île, le temps change vite.
+
+| Mois | Minimale et maximale | Pluie |
+|---|---|---|
+| **Janvier** | 22–27 °C | 302 mm |
+| **Février** | 22–27 °C | 219 mm |
+| **Mars** | 22–26 °C | 239 mm |
+| **Avril** | 20–25 °C | 143 mm |
+| **Mai** | 18–23 °C | 102 mm |
+| **Juin** | 17–22 °C | 63 mm |
+| **Juillet** | 16–22 °C | 67 mm |
+| **Août** | 16–22 °C | 61 mm |
+| **Septembre** | 18–23 °C | 107 mm |
+| **Octobre** | 19–24 °C | 143 mm |
+| **Novembre** | 19–24 °C | 209 mm |
+| **Décembre** | 21–26 °C | 247 mm |
+
+Les mois les plus secs sont **juin, juillet et août**. Les plus pluvieux, **janvier, décembre et mars**.
 
 ## Été · décembre à mars
 

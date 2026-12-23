@@ -9,7 +9,7 @@ updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "What is the best month to visit Ilha Grande?"
-    a: "For the best balance of warm weather, calmer crowds and lower prices, aim for the shoulder months — roughly April to June and September to November. A local favourite is March: still hot and summery, but after Carnival, when the rains ease and prices drop. Midweek is always quieter than weekends."
+    a: "For the best balance of warm weather, calmer crowds and lower prices, aim for the shoulder months — roughly April to June and September to November. A local favourite is March: still hot and summery, but after Carnival, when there are fewer people and prices drop. Midweek is always quieter than weekends."
   - q: "When is the high season on Ilha Grande?"
     a: "The Brazilian summer holidays: from late December (New Year / Réveillon) through Carnival (February or early March), plus the July winter-holiday weeks. These are the busiest and most expensive times, and long weekends (feriados) get crowded too."
   - q: "Does it rain a lot on Ilha Grande?"
@@ -26,7 +26,7 @@ The short answer: the **best time to visit Ilha Grande is the shoulder seasons �
 
 The island is busiest and most expensive in the **Brazilian summer holidays** (late December to Carnival) and again in **July**. It's a tropical rainforest island, so the summer is the hottest and liveliest time but also the wettest; the winter (June–August) is drier and calmer but a little cooler. Below is the full picture, season by season.
 
-> **The local's pick: March.** It's still hot and the sea is warm, but the heavy summer rains have eased, Carnival is over and prices have come down — while the island still has its summer energy. For me it's the best mix of warm weather, dry days and good value.
+> **The local's pick: March.** It's still hot and the sea is warm, Carnival is over and prices have come down — while the island still has its summer energy. It can rain, as it's still the rainy season. For me it's the best mix of warm weather, sea and good value.
 
 ## At a glance
 
@@ -36,6 +36,27 @@ The island is busiest and most expensive in the **Brazilian summer holidays** (l
 | **Autumn** | Apr–Jun | Warm, more stable, less rain | Low–medium | Best all-round balance |
 | **Winter** | Jun–Aug | Cooler, drier, clearer skies | Low (except July) | Hiking, quiet, clear days |
 | **Spring** | Sep–Nov | Warming up, occasional rain | Low–medium | Great balance before summer |
+
+### Temperature and rain, month by month
+
+These are 30-year averages for **Angra dos Reis**, on the mainland, from [Climatempo](https://www.climatempo.com.br/climatologia/769/angradosreis-rj). Use them to compare months, not to predict a given day: island weather changes fast.
+
+| Month | Low and high | Rain |
+|---|---|---|
+| **January** | 22–27 °C | 302 mm |
+| **February** | 22–27 °C | 219 mm |
+| **March** | 22–26 °C | 239 mm |
+| **April** | 20–25 °C | 143 mm |
+| **May** | 18–23 °C | 102 mm |
+| **June** | 17–22 °C | 63 mm |
+| **July** | 16–22 °C | 67 mm |
+| **August** | 16–22 °C | 61 mm |
+| **September** | 18–23 °C | 107 mm |
+| **October** | 19–24 °C | 143 mm |
+| **November** | 19–24 °C | 209 mm |
+| **December** | 21–26 °C | 247 mm |
+
+The driest months are **June, July and August**. The rainiest are **January, December and March**.
 
 ## Summer · December to March
 
