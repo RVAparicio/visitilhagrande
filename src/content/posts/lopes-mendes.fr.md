@@ -21,7 +21,7 @@ heroAlt: "Vue aérienne de la plage de Lopes Mendes, Ilha Grande"
 related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-14
+updatedDate: 2026-12-23
 faq:
   - q: "Comment aller à la plage de Lopes Mendes ?"
     a: "À pied, les sentiers T10 + T11 depuis Abraão font environ 7,2 km et 2h30–3h15 l'aller simple : une vraie randonnée en forêt. En bateau, l'escuna (35 R$ l'aller) ou le taxi-boat, plus rapide, traverse depuis Abraão, puis il reste ~1 km de sentier depuis Pouso (30–40 min). Le plus malin : y aller à pied et revenir en bateau."
@@ -77,12 +77,14 @@ Les bateaux ne peuvent pas accoster à Lopes Mendes même — quel que soit le c
 
 Le retour de l'escuna **part de Mangues** (la plage juste à côté de Pouso — vous y revenez à pied) à **15h30** toute l'année *(+16h30 et 17h30 en haute saison, pour les longues soirées d'été)*.
 
-> **Bien réserver — et ce qu'il faut éviter**
+> ⛔ **Ne prenez jamais un taxi-boat au hasard sur le front de mer d'Abraão.** Vous risquez de payer un aller-retour et de tout simplement ne jamais être récupéré — puis de payer à nouveau pour rentrer. Cela arrive vraiment, quoi qu'en disent les habitants.
+
+> **Bien réserver : les bonnes pratiques**
 >
-> - **Partez le matin.** Cela ne vaut pas la peine de traverser après midi — et à midi, le Brésil s'arrête pour déjeuner, si bien que le front de mer se vide.
-> - **Réservez uniquement par le canal officiel :** l'**escuna** à son guichet, ou le taxi-boat via la **Central de Táxi-Boat** officielle. Les taxi-boats officiels sont **jaune et noir** et vous remettent un **bracelet**, pour qu'ils sachent qu'ils doivent venir vous chercher au retour.
-> - **Ne prenez jamais un taxi-boat au hasard sur le front de mer.** Vous risquez de payer un aller-retour et de tout simplement ne jamais être récupéré — puis de payer à nouveau pour rentrer. Cela arrive vraiment, quoi qu'en disent les habitants.
-> - **L'heure de votre retour en taxi-boat est fixée au moment de l'achat** (15h, 16h ou 17h, récupération à la Praia do Pouso) — tenez-vous-y. Ils organisent leurs bateaux en fonction de cela ; si vous vous présentez pour un horaire plus tardif et qu'il est complet, ils ne vous prendront pas.
+> - **Partez le matin.** Cela ne vaut pas la peine de partir après midi : à cette heure-là, la pause déjeuner est sacrée, et vous aurez du mal à trouver un taxi-boat pour vous emmener.
+> - **Réservez uniquement par les canaux officiels :** l'**escuna** à son guichet (Equipe Athos, Equipe Lopes) ; le **taxi-boat** via la **Central de Táxi-Boat** officielle (des gens en t-shirt moitié jaune, moitié noir).
+> - **Comment vous reconnaît-on au retour ?** Simple : on vous met un **bracelet** au départ, pour que l'embarquement du retour se passe sans problème. Le passager est ainsi bien plus facile à identifier.
+> - **L'heure de votre retour en taxi-boat est fixée au moment de l'achat** (15h, 16h ou 17h, récupération à la Praia do Pouso). Respectez l'heure de départ et soyez ponctuel : ils organisent leurs bateaux en fonction de cela ; si vous vous présentez pour un horaire plus tardif et qu'il est complet, ils ne vous prendront pas.
 
 **Une note sur les horaires des taxi-boats :** ils annoncent un départ toutes les 30 minutes à partir de 9h, mais chaque bateau a besoin d'un groupe minimum avant de partir — donc, de façon réaliste, comptez sur **~10h30** pour votre première traversée fiable, puis toutes les 30 minutes jusqu'à midi.
 
@@ -90,8 +92,8 @@ Le retour de l'escuna **part de Mangues** (la plage juste à côté de Pouso —
 
 ![Un surfeur sur une vague à Lopes Mendes, Ilha Grande](../../assets/lopes-mendes-surfer-ilha-grande.jpg)
 
-- **Ne sous-estimez pas l'aller-retour à pied sur une journée entière.** Dans les deux sens, c'est cinq à six heures de sentier avant le moindre temps de plage. À moins de vouloir la longue randonnée, marchez dans un sens et prenez un bateau dans l'autre.
-- **Ne partez pas sans le bracelet officiel de retour.** C'est lui qui fait qu'un bateau vient vous chercher — récupérez-le avant de partir ; sans lui, le retour se fait à pied.
+- **Ne sous-estimez pas l'aller-retour à pied sur une journée entière.** Dans les deux sens, c'est cinq à six heures de sentier avant le moindre temps de plage. À moins de vouloir la longue randonnée, faites l'aller à pied et prenez un bateau au retour depuis Pouso.
+- **Ne partez pas sans le bracelet si vous avez acheté l'aller-retour.** On vous le met au départ et il facilite beaucoup l'embarquement du retour. Si vous êtes venu à pied, vous pouvez prendre n'importe quel taxi-boat pour rentrer.
 - **Ne ratez pas le dernier bateau.** Partez tôt pour arriver à la plage avec de la marge — si vous entrez à pied et manquez le bateau du retour, c'est la marche du retour, et la forêt s'assombrit vite.
 - **Ne prenez pas le sentier à la légère après la pluie.** Ça glisse — ralentissez, surtout dans les descentes.
 - **N'arrivez pas les mains vides.** Emportez au moins 2 litres d'eau par personne et votre propre nourriture : la plage est gardée sauvage et le sable ouvert offre peu d'ombre. Et méfiez-vous des vagues du large — douces, mais bien réelles.

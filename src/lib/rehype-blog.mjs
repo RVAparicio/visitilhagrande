@@ -36,6 +36,8 @@ const LONG_CALLOUT = 420;
 const AVOID_TITLE =/^(qu[ée] evitar|what to avoid|[àa] [ée]viter|o que evitar)$/i;
 const AVOID_WORDS = /(evitar|avoid|[ée]viter)/i;
 const WARN_START = /^\s*(⚠|🚫|⛔)/u;
+// ⛔ = advertencia fuerte (rojo), encima del tinte de aviso.
+const DANGER_START = /^\s*⛔/u;
 const EMOJI_START = /^\s*\p{Extended_Pictographic}/u;
 // «Tip de local — …», «Consejo: …», «Local tip — …», «Astuce de local — …», «Dica — …»
 const LOCAL_TIP = /^(tip de local|consejo de local|consejo|local tip|tip|astuce de local|astuce|conseil de local|conseil|dica de local|dica)\b/i;
@@ -192,6 +194,7 @@ export default function rehypeBlog() {
         const txt = textOf(node);
         const title = firstStrongText(node).trim();
         if (EMOJI_START.test(txt)) addClass(node, 'callout--emoji');
+        if (DANGER_START.test(txt)) addClass(node, 'callout--danger');
         // 6: aviso LARGO (texto extenso o más de dos bloques): se presenta con
         //    filete y tinte mínimo en vez de una caja de color (solo cambia la clase).
         const blocks = (node.children || []).filter((c) => isEl(c)).length;

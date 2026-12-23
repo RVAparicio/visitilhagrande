@@ -55,6 +55,9 @@
   --warning-wash: #fff5dc;
   --warning-ink: #6b4a00;
   --warning-line: #e2a52a;   /* filete decorativo de avisos */
+  --danger-wash: #fdecea;
+  --danger-ink: #8f1d14;
+  --danger-line: #c8372b;
 
   /* Foco: 3 px + 3 px de separación; color según la superficie */
   --focus: #12303a;
@@ -2245,6 +2248,14 @@ html.menu-open { overflow: hidden; }
   background: var(--warning-wash);
 }
 .prose blockquote.callout--warn > p:first-child > strong:first-child { color: var(--warning-ink); }
+
+/* Advertencia fuerte (callout que empieza con ⛔): roja */
+.prose blockquote.callout--warn.callout--danger {
+  border-left: 3px solid var(--danger-line);
+  border-radius: 0 var(--radius-panel) var(--radius-panel) 0;
+  background: var(--danger-wash);
+}
+.prose blockquote.callout--danger > p:first-child > strong:first-child { color: var(--danger-ink); }
 
 /* Secciones «Qué evitar» completas (div.avoid de rehype): aviso largo */
 .avoid {

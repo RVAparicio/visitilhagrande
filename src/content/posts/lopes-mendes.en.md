@@ -21,7 +21,7 @@ heroAlt: "Aerial view of Lopes Mendes beach, Ilha Grande"
 related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-14
+updatedDate: 2026-12-23
 faq:
   - q: "How do I get to Lopes Mendes: hike or boat?"
     a: "On foot, trails T10 + T11 from Abraão are about 7.2 km and 2h30–3h15 one way, a real jungle hike. By boat, the escuna (R$35 one way) or the faster taxi-boat crosses from Abraão, and you walk the last ~1 km from Pouso (30–40 min). The smart move is to hike in and come back by boat."
@@ -77,12 +77,14 @@ Boats can't land at Lopes Mendes itself — whichever way you come, you finish o
 
 The escuna **return leaves from Mangues** (the beach right next to Pouso — you walk back over) at **3:30 pm** all year *(+4:30 & 5:30 in high season, for the long summer evenings)*.
 
-> **Book it right — and what to avoid**
+> ⛔ **Never grab a random taxi-boat off the Abraão waterfront.** You risk paying for a round trip and simply never being picked up — then paying again to get back. It really happens, whatever locals tell you.
+
+> **Book it right: good practice**
 >
-> - **Go in the morning.** It isn't worth heading over after noon — and at midday Brazil stops for lunch, so the waterfront empties out.
-> - **Book through the official channel only:** the **escuna** at its ticket desk, or the taxi-boat through the official **Central de Táxi-Boat**. The official taxi-boats are **yellow-and-black** and give you a **wristband** so they know to collect you for the return.
-> - **Never grab a random taxi-boat off the waterfront.** You risk paying for a round trip and simply never being picked up — then paying again to get back. It really happens, whatever locals tell you.
-> - **Your taxi-boat return time is fixed when you buy** (3, 4 or 5 pm, picked up back at **Praia do Pouso**) — stick to it. They plan their boats around it; turn up for a later one and if it's full, they won't take you.
+> - **Go in the morning.** It isn't worth leaving after noon: stopping for lunch at that hour is sacred here, so you'll struggle to find a taxi-boat to take you.
+> - **Book through official channels only:** the **escuna** at its ticket desk (Equipe Athos, Equipe Lopes); the **taxi-boat** through the official **Central de Táxi-Boat** (people in half-yellow, half-black T-shirts).
+> - **How do they know you on the way back?** Simple: they put a **wristband** on you when you leave, so you have no trouble boarding for the return. It makes passengers much easier to identify.
+> - **Your taxi-boat return time is fixed when you buy** (3, 4 or 5 pm, picked up back at **Praia do Pouso**). Respect the departure time and be punctual: they plan their boats around it; turn up for a later one and if it's full, they won't take you.
 
 **A note on taxi-boat timing:** they advertise a departure every 30 minutes from 9 am, but each boat needs a minimum group before it goes — so realistically count on **~10:30** for your first dependable crossing, then every 30 minutes until noon.
 
@@ -90,8 +92,8 @@ The escuna **return leaves from Mangues** (the beach right next to Pouso — you
 
 ![A surfer on a wave at Lopes Mendes, Ilha Grande](../../assets/lopes-mendes-surfer-ilha-grande.jpg)
 
-- **Don't underestimate the full-day round trip on foot.** Both ways it's five to six hours of trail before any beach time. Unless you want the long hike, walk one way and take a boat the other.
-- **Don't set off without the official return wristband.** It's what gets a boat to collect you — pick it up before you leave; without it, you're walking back.
+- **Don't underestimate the full-day round trip on foot.** Both ways it's five to six hours of trail before any beach time. Unless you want the long hike, walk there and take a boat back from Pouso.
+- **Don't set off without the wristband if you bought a round trip.** They put it on you when you leave, and it makes boarding for the return much easier. If you walked there, you can take any taxi-boat back.
 - **Don't miss the last boat.** Start early so you reach the beach with plenty of margin — if you walk in and miss the return boat, you're walking back, and the forest gets dark fast.
 - **Don't take the trail lightly after rain.** It gets slippery — slow down, especially on the descents.
 - **Don't arrive empty-handed.** Carry at least 2 litres of water per person and your own food: the beach is kept wild and the open sand has little shade. And mind the open-sea surf — it's gentle but it's real swell.

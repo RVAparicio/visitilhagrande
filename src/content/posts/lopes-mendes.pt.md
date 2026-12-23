@@ -21,7 +21,7 @@ heroAlt: "Vista aérea da praia de Lopes Mendes, Ilha Grande"
 related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-14
+updatedDate: 2026-12-23
 faq:
   - q: "Como chegar em Lopes Mendes?"
     a: "A pé, pelas trilhas T10 + T11 saindo do Abraão: cerca de 7,2 km e 2h30–3h15 só de ida, uma caminhada de verdade pela mata. De barco, a escuna (R$35 só ida) ou o táxi-boat, mais rápido, saem do Abraão, e o último trecho é a pé: ~1 km de trilha desde o Pouso (30–40 min). A jogada é ir a pé e voltar de barco."
@@ -77,12 +77,14 @@ Os barcos não atracam na própria Lopes Mendes — seja qual for o caminho, voc
 
 A volta da escuna **sai do Mangues** (a praia bem ao lado do Pouso — você atravessa a pé de volta) às **15h30** o ano todo *(+16h30 e 17h30 na alta temporada, para aproveitar os longos entardeceres de verão)*.
 
-> **Reserve do jeito certo — e o que evitar**
+> ⛔ **Nunca pegue um táxi-boat qualquer na orla de Abraão.** Você corre o risco de pagar pela ida e volta e simplesmente nunca ser buscado — e aí pagar de novo para voltar. Isso acontece de verdade, digam o que os locais disserem.
+
+> **Reserve do jeito certo: boas práticas**
 >
-> - **Vá de manhã.** Não vale a pena atravessar depois do meio-dia — e na hora do almoço o Brasil para para almoçar, então a orla fica vazia.
-> - **Reserve apenas pelo canal oficial:** a **escuna** na bilheteria dela, ou o táxi-boat pela **Central de Táxi-Boat** oficial. Os táxi-boats oficiais são **amarelo e preto** e dão a você uma **pulseira**, assim eles sabem que precisam buscá-lo na volta.
-> - **Nunca pegue um táxi-boat qualquer na orla.** Você corre o risco de pagar pela ida e volta e simplesmente nunca ser buscado — e aí pagar de novo para voltar. Isso acontece de verdade, digam o que os locais disserem.
-> - **O horário da sua volta de táxi-boat é definido na hora da compra** (15h, 16h ou 17h, com retirada na própria Praia do Pouso) — respeite-o. Eles organizam os barcos com base nele; se você aparecer para um horário mais tarde e estiver lotado, não vão levá-lo.
+> - **Vá de manhã.** Não vale a pena sair depois do meio-dia: nesse horário, parar para o almoço é sagrado, então vai ser difícil encontrar um táxi-boat que leve você.
+> - **Reserve apenas pelos canais oficiais:** a **escuna** na bilheteria dela (Equipe Athos, Equipe Lopes); o **táxi-boat** pela **Central de Táxi-Boat** oficial (pessoal de camiseta metade amarela, metade preta).
+> - **Como identificam você na volta?** Simples: colocam uma **pulseira** em você na saída, para que não tenha problemas no embarque de volta. Assim fica muito mais fácil identificar o passageiro.
+> - **O horário da sua volta de táxi-boat é definido na hora da compra** (15h, 16h ou 17h, com retirada na própria Praia do Pouso). Respeite o horário de saída e seja pontual: eles organizam os barcos com base nele; se você aparecer para um horário mais tarde e estiver lotado, não vão levá-lo.
 
 **Uma observação sobre os horários do táxi-boat:** eles anunciam uma saída a cada 30 minutos a partir das 9h, mas cada barco precisa de um grupo mínimo antes de partir — então, na prática, conte com **~10h30** para a sua primeira travessia garantida, e depois a cada 30 minutos até o meio-dia.
 
@@ -90,8 +92,8 @@ A volta da escuna **sai do Mangues** (a praia bem ao lado do Pouso — você atr
 
 ![Um surfista numa onda em Lopes Mendes, Ilha Grande](../../assets/lopes-mendes-surfer-ilha-grande.jpg)
 
-- **Não subestime o bate-volta de um dia inteiro a pé.** Nos dois sentidos, são cinco a seis horas de trilha antes de qualquer tempo de praia. A não ser que você queira mesmo a caminhada longa, vá a pé por um lado e volte de barco pelo outro.
-- **Não saia sem a pulseira oficial de retorno.** É ela que garante que um barco te recolha — pegue antes de sair; sem ela, a volta é a pé.
+- **Não subestime o bate-volta de um dia inteiro a pé.** Nos dois sentidos, são cinco a seis horas de trilha antes de qualquer tempo de praia. A não ser que você queira mesmo a caminhada longa, faça a ida a pé e volte de barco a partir de Pouso.
+- **Não saia sem a pulseira se comprou ida e volta.** Ela é colocada na saída e facilita muito o embarque de volta. Se você foi a pé, na volta pode pegar qualquer táxi-boat.
 - **Não perca o último barco.** Saia cedo para chegar à praia com folga — se você for a pé e perder o barco da volta, vai voltar a pé, e a mata escurece rápido.
 - **Não encare a trilha com leveza depois de chuva.** Ela fica escorregadia — vá com calma, principalmente nas descidas.
 - **Não chegue de mãos vazias.** Leve pelo menos 2 litros de água por pessoa e a sua própria comida: a praia é mantida selvagem e a areia aberta tem pouca sombra. E cuidado com as ondas do mar aberto — são suaves, mas é swell de verdade.

@@ -21,7 +21,7 @@ heroAlt: "Vista aérea de la playa de Lopes Mendes, Ilha Grande"
 related: [boat-tours, dois-rios, walkable-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-14
+updatedDate: 2026-12-23
 faq:
   - q: "¿Cuánto se tarda caminando a Lopes Mendes?"
     a: "Por los senderos T10 + T11 desde Abraão son unos 7,2 km y 2h30–3h15 solo de ida, según tu ritmo: una caminata real por la selva, bastante exigente. Ida y vuelta a pie son cinco a seis horas de sendero, así que lo que conviene es ir caminando y volver en barco."
@@ -77,12 +77,14 @@ Los barcos no pueden atracar en la propia Lopes Mendes — llegues como llegues,
 
 La escuna de **regreso sale de Mangues** (la playa justo al lado de Pouso, volvés caminando hasta ahí) a las **15:30** todo el año *(+16:30 y 17:30 en temporada alta, para aprovechar las largas tardes de verano)*.
 
-> **Reservá bien, y qué evitar**
+> ⛔ **Nunca tomes un taxi-boat cualquiera en el frente marítimo de Abraão.** Te arriesgás a pagar la ida y vuelta y, sencillamente, que nunca te recojan, y luego pagar otra vez para volver. Pasa de verdad, digan lo que digan los locales.
+
+> **Reservá bien: buenas prácticas**
 >
-> - **Andá por la mañana.** No vale la pena cruzar después del mediodía, y a esa hora Brasil para para almorzar, así que el frente marítimo se vacía.
-> - **Reservá solo por el canal oficial:** la **escuna** en su taquilla, o el taxi-boat a través de la **Central de Táxi-Boat** oficial. Los taxi-boats oficiales son **amarillos y negros** y te dan una **pulsera**, para saber que deben recogerte de regreso.
-> - **Nunca tomes un taxi-boat cualquiera en el frente marítimo.** Te arriesgás a pagar la ida y vuelta y, sencillamente, que nunca te recojan, y luego pagar otra vez para volver. Pasa de verdad, digan lo que digan los locales.
-> - **La hora de tu regreso en taxi-boat queda fija al comprar** (15:00, 16:00 o 17:00, te recogen en la propia Praia do Pouso): respetala. Planifican sus barcos en función de ella; si te presentás a uno más tarde y está lleno, no te van a llevar.
+> - **Andá por la mañana.** No vale la pena salir después del mediodía: a esa hora es religioso parar para el almuerzo, así que te va a ser difícil encontrar un taxi-boat que te lleve.
+> - **Reservá solo por canales oficiales:** la **escuna** en su taquilla (Equipe Athos, Equipe Lopes); el **taxi-boat** a través de la **Central de Táxi-Boat** oficial (gente con remeras mitad amarilla, mitad negra).
+> - **¿Cómo te identifican para volver?** Simple: te ponen una **pulsera** al salir, para que no tengas inconvenientes en el embarque de vuelta. Así es mucho más fácil identificar al pasajero.
+> - **La hora de tu regreso en taxi-boat queda fija al comprar** (15:00, 16:00 o 17:00, te recogen en la propia Praia do Pouso). Respetá el horario de salida y sé puntual: planifican sus barcos en función de eso; si te presentás a uno más tarde y está lleno, no te van a llevar.
 
 **Una nota sobre los horarios del taxi-boat:** anuncian una salida cada 30 minutos desde las 9:00, pero cada barco necesita un grupo mínimo antes de partir, así que, de forma realista, contá con las **~10:30** para tu primera travesía fiable, y luego cada 30 minutos hasta el mediodía.
 
@@ -90,8 +92,8 @@ La escuna de **regreso sale de Mangues** (la playa justo al lado de Pouso, volv�
 
 ![Un surfista en una ola en Lopes Mendes, Ilha Grande](../../assets/lopes-mendes-surfer-ilha-grande.jpg)
 
-- **No subestimes la ida y vuelta a pie de día entero.** De los dos lados son cinco a seis horas de sendero antes de cualquier rato de playa. A menos que quieras la caminata larga, caminá para un lado y tomá un barco para el otro.
-- **No salgas sin la pulsera oficial de regreso.** Es la que hace que el barco te pase a buscar — pedila antes de arrancar; sin ella, la vuelta es caminando.
+- **No subestimes la ida y vuelta a pie de día entero.** De los dos lados son cinco a seis horas de sendero antes de cualquier rato de playa. A menos que quieras la caminata larga, caminá la ida y tomá un barco a la vuelta desde Pouso.
+- **No salgas sin la pulsera si compraste ida y vuelta.** Te la ponen al salir y hace mucho más fácil el embarque de regreso. Si fuiste caminando, para la vuelta podés tomar cualquier taxi-boat.
 - **No te pierdas el último barco.** Salí temprano para llegar a la playa con margen — si entrás a pie y perdés el barco de la vuelta, te volvés caminando, y la selva oscurece rápido.
 - **No te tomes el sendero a la ligera después de la lluvia.** Resbala — bajá el ritmo, sobre todo en las bajadas.
 - **No llegues con las manos vacías.** Llevá al menos 2 litros de agua por persona y tu propia comida: la playa se mantiene salvaje y la arena abierta tiene poca sombra. Y ojo con las olas del mar abierto — suaves, pero es swell de verdad.
