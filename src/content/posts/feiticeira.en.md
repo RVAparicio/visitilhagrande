@@ -22,7 +22,7 @@ heroAlt: "The Cachoeira da Feiticeira waterfall in the rainforest, Ilha Grande"
 related: [historic-circuit, walkable-beaches, dois-rios]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "How do I walk to the Feiticeira Waterfall?"
     a: "From Vila do Abraão on trails T1 + T2, starting at the yellow ranger booth at the Parque Estadual entrance. It is ~3.9 km to the beach, with a single climb to ~160 m: ~1h40–2h one way including the detour to the waterfall."
@@ -42,17 +42,18 @@ In an Ilha Grande summer the forest turns into a sauna. The temperature can touc
 
 ## The route, leg by leg
 
-It begins on **trail T1**, at the **entrance of the Ilha Grande State Park**, where you'll spot a **yellow ranger booth** (*guarita amarela*) and the first fork.
+It begins on **trail T1**, at the **entrance of the Ilha Grande State Park**, where you'll spot a **yellow ranger booth** (*guarita amarela*).
 
 | Leg | What you do |
 |---|---|
-| **1. First fork (at the booth)** | **Left**: a gentle climb to the old **aqueduct**, passing the 19th-century [**Lazareto ruins**](/abraao-historic-circuit/) (an old quarantine hospital). |
-| **2. The aqueduct** | The natural decision point: carry on, or turn back? A fine place to stop, an honest place to commit. |
-| **3. The climb** | One sustained climb to a max of only **~160 m**, then a descent almost back to sea level. |
-| **4. Second fork (near the bottom)** | **Left** climbs you back up to the cold roar of the **Cachoeira da Feiticeira** — plunge straight in and swim. Hugely worth it. |
-| **5. To the beach** | Rejoin **T2** and head **north** to **Praia de Feiticeira**. |
+| **1. Straight along the waterfront** | Keep straight on along the Beira-Mar to the 19th-century [**Lazareto ruins**](/abraao-historic-circuit/) (an old quarantine hospital). No turns. |
+| **2. The only fork, a Y** | **Left**: a gentle climb to the old **aqueduct**. |
+| **3. The aqueduct** | The natural decision point: carry on, or turn back? A fine place to stop, an honest place to commit. |
+| **4. The climb** | One sustained climb to a max of only **~160 m**, then a descent almost back to sea level. |
+| **5. The waterfall turn-off (near the bottom)** | **Left** climbs you back up to the cold roar of the **Cachoeira da Feiticeira** — plunge straight in and swim. Hugely worth it. |
+| **6. To the beach** | Rejoin **T2** and head **north** to **Praia de Feiticeira**. |
 
-*Note:* at the first fork, **right** stays at sea level out to [**Praia Preta**](/beaches-near-abraao-on-foot/) and [**Praia do Galego**](/beaches-near-abraao-on-foot/) — an optional beach add-on, best done on the way out.
+*Note:* along the waterfront, at sea level, you have [**Praia Preta**](/beaches-near-abraao-on-foot/) and [**Praia do Galego**](/beaches-near-abraao-on-foot/) — an optional beach add-on, best done on the way out.
 
 **Totals:** to the beach with the waterfall, **~1h40–2h** one way; back without it, **~1h20–1h40**.
 
@@ -70,4 +71,4 @@ Unlike [Dois Rios](/dois-rios-ilha-grande/), here a boat home is genuinely easy:
 
 - **Don't linger past 15:30 on the beach.** Because Feiticeira is the *last stop* of the most popular tours, the boats land late in the day and the little beach fills up. Have your beach time and be heading back **before 15:30** to enjoy it before the crowds arrive.
 - **Don't set off without repellent and proper shoes.** The forest is humid and buggy, and the stone, timber and red clay are slippery — hiking shoes save your ankles.
-- **Don't feel you have to repeat the waterfall on the way home.** Skipping the second-fork detour on the return trims a real chunk off the time (~1h20–1h40 instead of ~2h) — do the plunge once, on the way out, when the heat has earned it.
+- **Don't feel you have to repeat the waterfall on the way home.** Skipping the waterfall detour on the return trims a real chunk off the time (~1h20–1h40 instead of ~2h) — do the plunge once, on the way out, when the heat has earned it.

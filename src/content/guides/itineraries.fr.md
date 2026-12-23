@@ -6,7 +6,7 @@ lang: "fr"
 slug: "itineraire-ilha-grande"
 translationKey: "itineraries"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-09
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Combien de jours faut-il pour découvrir Ilha Grande ?"
@@ -21,7 +21,7 @@ faq:
     a: "Oui, 1 à 2 jours à l'avance, toujours à l'intérieur d'une agence physique de Vila do Abraão — jamais à partir d'un numéro de téléphone proposé dans la rue. La vedette pour rejoindre l'île, en revanche, ne nécessite en général pas de réservation : elle part fréquemment et le billet s'achète au quai."
 ---
 
-« Je viens d'arriver. Et maintenant, je fais quoi ? » Cette question, je l'entends presque tous les matins, et elle arrive presque toujours collée à l'autre : « combien de jours je reste ? ». Ce guide répond aux deux, jour par jour, avec des horaires et des prix réels. Il est écrit par quelqu'un qui vit sur l'île depuis presque sept ans — et qui ne vous vend aucune excursion.
+« Je viens d'arriver. Et maintenant, je fais quoi ? » Cette question, je l'entends presque tous les matins, et elle arrive presque toujours collée à l'autre : « combien de jours je reste ? ». Ce guide répond aux deux, jour par jour, avec des horaires et des prix réels. Il est écrit par quelqu'un qui vit sur l'île depuis plus de sept ans — et qui ne vous vend aucune excursion.
 
 **Réponse courte : restez au moins 5 nuits ; l'idéal, 7 ou plus. Vous n'en avez que 2 ou 3 ? Il y a un programme pour ça aussi, et c'est un bon programme — il est plus bas, préparé avec le même soin.**
 
@@ -42,6 +42,14 @@ Pourquoi est-ce que j'insiste sur cinq ou plus ? Trois raisons concrètes :
 Et une chose encore, dite avec respect : si vous n'avez pu obtenir que 2 ou 3 nuits, venez quand même. Ce n'est pas un demi-voyage — c'est un voyage court bien mené. La seule chose qui n'a pas de sens, c'est l'excursion d'une seule journée (je vous explique pourquoi plus bas).
 
 > 🧭 Le pas-à-pas pour arriver — ports, vedettes, prix — se trouve dans [comment aller à Ilha Grande](/fr/comment-aller-a-ilha-grande/). Et si vous arrivez de l'étranger via Rio, il y a un guide dédié : [De Rio de Janeiro à Ilha Grande](/fr/de-rio-de-janeiro-a-ilha-grande/).
+
+## Ilha Grande ou Paraty ?
+
+**Ilha Grande, sans hésiter.** J'y habite, alors prenez-le pour ce que c'est : l'avis de quelqu'un qui a choisi cette île.
+
+Paraty est une jolie ville ancienne, et pour la plage on va en général jusqu'à Trindade. On en fait vite le tour. Ilha Grande, c'est autre chose : environ **113 plages**, dont beaucoup redevenues sauvages, **16 sentiers balisés**, tous les services nécessaires au village et pas une seule voiture. Il y a un programme pour chaque jour, et une semaine ne suffit pas pour tout parcourir : on repart toujours avec l'envie d'en voir plus.
+
+S'il vous reste des jours, passez-en un ou deux à Paraty, qui est [sur le chemin](/fr/comment-aller-a-ilha-grande/#depuis-paraty). Mais s'il faut n'en choisir qu'une, pour moi il n'y a pas de comparaison.
 
 ## Avant les programmes : comment fonctionne une journée sur l'île
 
@@ -78,7 +86,7 @@ Trois nuits, c'est : une après-midi d'arrivée, **deux journées complètes** e
 
 ### L'après-midi d'arrivée : le village et la première plage
 
-Traversez tôt si vous le pouvez : les dernières vedettes depuis Angra partent vers **17h30–18h00**, et arriver de jour change tout. Posez vos affaires, parcourez le village et dégourdissez-vous les jambes jusqu'à **Praia Preta**, à **~10 minutes à pied** par un chemin plat, avec son sable sombre. Passez dans une agence et **réservez l'excursion du Jour 2** (rappel : 1 à 2 jours à l'avance). Le soir, une feijoada chez Banana da Terra — les deux adresses que je recommande sont dans [où manger](/fr/ou-manger-ilha-grande/).
+Traversez tôt si vous le pouvez : les dernières vedettes partent à **18h30** de tous les ports, et arriver de jour change tout. Posez vos affaires, parcourez le village et dégourdissez-vous les jambes jusqu'à **Praia Preta**, à **~10 minutes à pied** par un chemin plat, avec son sable sombre. Passez dans une agence et **réservez l'excursion du Jour 2** (rappel : 1 à 2 jours à l'avance). Le soir, une feijoada chez Banana da Terra — les trois adresses que je recommande sont dans [où manger](/fr/ou-manger-ilha-grande/).
 
 ### Jour 1 : Lopes Mendes, le joyau
 
@@ -155,7 +163,7 @@ Les jours 1 à 4 sont ceux des programmes précédents. Ce qui s'ajoute :
 
 ### Jour 5 : Dois Rios, la marche chargée d'histoire
 
-Le T14 : **7,2 km, ~2h30 à l'aller** par l'Estrada de Dois Rios, une large piste de gravier qui fonctionne par tous les temps. De l'autre côté : une ancienne prison de haute sécurité (1904–1994) démolie et transformée en musée, un hameau avec de la cuisine caiçara, et les fameuses rivières couleur « Coca-Cola », teintées de tanin. Le site appartient à l'UERJ et la police pénitentiaire procède à un contrôle tranquille à l'arrivée — cela fait partie du folklore du lieu.
+Le T14 : **7,2 km, ~2h30 à l'aller** par l'Estrada de Dois Rios, une large piste de gravier qui fonctionne par tous les temps. De l'autre côté : une ancienne prison de haute sécurité (1904–1994) démolie et transformée en musée (du mardi au dimanche, 10h00–16h00), un hameau avec de la cuisine caiçara, et les fameuses rivières couleur « Coca-Cola », teintées de tanin. Le site appartient à l'UERJ et la police pénitentiaire procède à un contrôle tranquille à l'arrivée — cela fait partie du folklore du lieu.
 
 > 🥾 La journée type : **quitter Abraão à 8h00, arriver vers 10h30, plage et musée, puis reprendre le chemin du retour à pied à 15h30 au plus tard** — vous rentrez vers 18h00, de jour. Ne comptez pas sur un bateau pour revenir : aucun n'a d'horaire fixe ; il arrive qu'un bateau informel parte (~150–200 R$ par personne), et s'il ne réunit pas de quoi payer le carburant, il ne part pas. Aucun service sur le chemin (eau et nourriture pour toute la journée) et **ne prenez pas « le raccourci »** : le sentier parallèle est envahi par la végétation et impraticable.
 
@@ -177,7 +185,7 @@ Tous les sentiers, avec distances et durées officielles, sont dans [les sentier
 
 **Avec des enfants.** L'île enchante les familles avec des enfants d'environ 10 ans et plus ; en dessous, le terrain de sable, de pavés et de sentiers devient exigeant. Quelques ajustements : que le premier bateau soit la **Meia Volta** (~6 h, ~150 R$, eaux calmes — idéale pour les nageurs peu assurés), le Circuit Historique convient aux enfants comme aux grands-parents, et pour Lopes Mendes, le taxi-boat (~15 min de traversée). Où loger selon votre groupe : c'est dans [où dormir à Ilha Grande](/fr/ou-dormir-ilha-grande/).
 
-**Pour les aventuriers.** Le Papagaio au lever du soleil est votre grande journée. Ajoutez des extensions à pied depuis Dois Rios : le **T15 vers Caxadaço** (une crique avec belvédère, des plongeons depuis les rochers et un bon snorkeling) ou le **T16 vers Parnaioca** (7,5 km / 2 h, une plage isolée avec un camping simple pour y passer la nuit). Et si vous êtes un groupe de 10 au plus, la **location privée d'un bateau (~1 500 R$ la sortie)** compose la journée sur mesure — divisée entre 8, le chiffre confortable, elle cesse d'être un luxe.
+**Pour les aventuriers.** Le Papagaio au lever du soleil est votre grande journée. Ajoutez des extensions à pied depuis Dois Rios : le **T15 vers Caxadaço** (une crique avec belvédère, des plongeons depuis les rochers et un bon snorkeling) ou le **T16 vers Parnaioca** (7,5 km / 3–4 h, une plage isolée avec un camping simple pour y passer la nuit). Et si vous êtes un groupe de 10 au plus, la **location privée d'un bateau (~1 500 R$ la sortie)** compose la journée sur mesure — divisée entre 8, le chiffre confortable, elle cesse d'être un luxe.
 
 ## La règle d'or : laissez le ciel décider
 
@@ -210,4 +218,4 @@ Une dernière note pratique : sur l'île, il n'y a **ni distributeur ni bureau d
 
 ## Une note de transparence
 
-Ce guide est écrit par **Ricardo Aparicio**, qui vit à Ilha Grande depuis presque sept ans et gère la **[Pousada Costa Verde](https://pousadacostaverde.com)**, à Vila do Abraão. Ici, nous ne vendons ni excursions ni tours, et nous ne touchons de commission sur rien de ce qui apparaît dans ces pages : c'est le même itinéraire que je dessine sur un bout de papier à quiconque débarque en demandant quoi faire — que vous logiez chez nous ou non.
+Ce guide est écrit par **Ricardo Aparicio**, qui vit à Ilha Grande depuis plus de sept ans et gère la **[Pousada Costa Verde](https://pousadacostaverde.com)**, à Vila do Abraão. Ici, nous ne vendons ni excursions ni tours, et nous ne touchons de commission sur rien de ce qui apparaît dans ces pages : c'est le même itinéraire que je dessine sur un bout de papier à quiconque débarque en demandant quoi faire — que vous logiez chez nous ou non.

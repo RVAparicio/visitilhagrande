@@ -5,7 +5,7 @@ lang: "pt"
 slug: "melhor-epoca-ilha-grande"
 translationKey: "best-time"
 publishedDate: 2026-06-10
-updatedDate: 2026-06-10
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Qual é o melhor mês para visitar a Ilha Grande?"
@@ -18,6 +18,8 @@ faq:
     a: "Sim — a água é agradável na maior parte do ano, mais quente no verão e um pouco mais fria no inverno. Dá para nadar e mergulhar de snorkel o ano inteiro; a diferença entre as estações é o movimento e a chuva, não a temperatura."
   - q: "Quando é mais tranquilo na Ilha Grande?"
     a: "Fora dos picos de férias brasileiros — ou seja, os meses de baixa (abril–junho, setembro–novembro), evitando Carnaval, Réveillon, Páscoa, julho e feriados prolongados. Chegue no meio da semana e muitas vezes terá as trilhas e as praias mais calmas quase só para você."
+  - q: "O que fazer na Ilha Grande quando chove?"
+    a: "Não tem muita coisa: é uma ilha para ficar ao ar livre. Tem gente que faz trilha mesmo assim, com capa de chuva; o resto passeia pelas lojinhas da vila, come sem pressa num restaurante ou fica na hospedagem. Vale escolher uma com streaming e jogos de tabuleiro."
 ---
 
 A resposta curta: a **melhor época para visitar a Ilha Grande são as estações de baixa — de abril a junho e de setembro a novembro**. Você pega água quente para nadar, boas chances de dias limpos, muito menos gente e preços bem mais baixos do que no auge do verão.
@@ -72,6 +74,15 @@ Além dos feriados, a Vila do Abraão tem o seu próprio calendário que vale co
 - **Carnaval** — a maior festa do ano, e bem movimentada.
 
 Se você prefere ter as trilhas e praias só para você, planeje fora dessas datas; se quer a ilha no seu auge festivo, planeje *para* elas — mas reserve cedo.
+
+## O que fazer se chover?
+
+A verdade: não tem muita coisa. É uma ilha para ficar ao ar livre, e com chuva o ritmo cai. O que o pessoal faz:
+
+- **Sair do mesmo jeito.** Tem gente que põe a capa de chuva e vai fazer trilha. Se é o seu caso, vá com cuidado: o chão escorrega.
+- **Passear pela vila.** Em vez do shopping, as lojinhas daqui, pequenas e humildes, e alguma galeria.
+- **Comer bem e sem pressa.** É o dia de [sentar num bom restaurante](/pt/onde-comer-ilha-grande/).
+- **Ficar dentro.** Procure uma hospedagem com **streaming** e, se tiver jogos de tabuleiro, melhor. Pergunte antes de reservar.
 
 ## O que o clima significa para a sua viagem
 

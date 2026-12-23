@@ -21,7 +21,7 @@ heroAlt: "Vue aérienne de la crique de Caxadaço, Ilha Grande, eau turquoise et
 related: [lagoons, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-09
+updatedDate: 2026-12-23
 faq:
   - q: "Quelle excursion en bateau choisir, et à quel prix ?"
     a: "Pour le sud en pleine mer, Super Sul (~300 R$) réunit le meilleur du sud en une journée et Volta à Ilha (~200 R$) fait le tour complet de l'île. Pour l'eau calme du nord, Meia Volta (~150 R$) passe par les deux lagunes, et l'excursion Gruta do Acaiá (~200 R$) ajoute la grotte marine. Ces prix sont indicatifs, par personne, et varient selon la saison ; pour une journée entière, prenez une lancha plutôt qu'un CF."
@@ -98,6 +98,19 @@ Les prix ci-dessous sont **indicatifs, par personne et fluctuent** selon la sais
 **La location privée se paie au bateau, pas à la personne :** environ **1 500 R$ la sortie** (~1 400–2 000 R$), un total à partager entre jusqu'à 10 passagers. Horaires sur mesure (pas de retour après ~17 h 30) ; déjeuner : à demander à la réservation.
 
 Je n'ai volontairement pas nommé d'opérateurs ici — les bateaux et les prix changent souvent de mains dans le coin. N'importe quelle agence du front de mer d'Abraão vend ces mêmes excursions ; le tableau ci-dessus vous dit à quoi vous attendre, et pour les excursions à la journée, insistez pour une lancha.
+
+## Que demander avant de réserver une excursion
+
+Quatre questions, avant de payer ou de verser un acompte :
+
+1. **Quel est le prix final ?** Comme dans tout lieu touristique : combien vous paierez au total.
+2. **À quelle heure part-on, et à quelle heure revient-on ?**
+3. **Où embarque-t-on ?** Demandez l'endroit exact.
+4. **Jusqu'à quelle heure puis-je annuler et être remboursé ?** Presque tous ont une règle semblable : jusqu'à environ 1 heure avant le départ. Faites-vous confirmer la vôtre.
+
+C'est cette dernière qui crée le plus de confusion. Si vous prévenez 5 minutes avant, cela compte comme un *no-show* (vous ne vous êtes pas présenté) et rien n'est remboursé. Et cela arrive : une soirée trop arrosée de caipirinhas, un repas mal passé, et le matin vous n'êtes pas en état de monter dans un bateau.
+
+> ⏰ **L'astuce, c'est un réveil.** Si l'excursion part à 9h30, réglez-le tôt, voyez comment vous vous sentez et, si vous n'y allez pas, prévenez à 8h00.
 
 ## CF ou lancha ? Bien choisir son bateau
 

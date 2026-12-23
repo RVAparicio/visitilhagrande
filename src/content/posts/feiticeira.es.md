@@ -22,7 +22,7 @@ heroAlt: "La cascada Cachoeira da Feiticeira en la selva, Ilha Grande"
 related: [historic-circuit, walkable-beaches, dois-rios]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "¿Cómo se llega a pie a la Cachoeira da Feiticeira?"
     a: "Desde Vila do Abraão por los senderos T1 + T2, arrancando en la caseta amarilla de guardaparques de la entrada del Parque Estadual. Son ~3,9 km hasta la playa, con una única subida hasta ~160 m: ~1h40–2h de ida con el desvío a la cascada."
@@ -42,17 +42,18 @@ En un verano de Ilha Grande la selva se vuelve un sauna. La temperatura puede ro
 
 ## El recorrido, tramo a tramo
 
-Arranca en el **sendero T1**, en la **entrada del Parque Estadual de Ilha Grande**, donde vas a ver una **caseta amarilla de guardaparques** (*guarita amarela*) y la primera bifurcación.
+Arranca en el **sendero T1**, en la **entrada del Parque Estadual de Ilha Grande**, donde vas a ver una **caseta amarilla de guardaparques** (*guarita amarela*).
 
 | Tramo | Qué hacés |
 |---|---|
-| **1. Primera bifurcación (en la caseta)** | **A la izquierda**: subida suave hasta el viejo **acueducto**, pasando por las [**ruinas del Lazareto**](/es/circuito-historico-abraao/) (un viejo hospital de cuarentena del siglo XIX). |
-| **2. El acueducto** | El punto natural de decisión: ¿seguir o volver? Un buen lugar para parar, y un lugar honesto para comprometerte. |
-| **3. La subida** | Una única subida sostenida hasta un máximo de apenas **~160 m**, y después un descenso de vuelta casi al nivel del mar. |
-| **4. Segunda bifurcación (cerca del final)** | **A la izquierda**, subís de nuevo hasta el rugido frío de la **Cachoeira da Feiticeira** — tirate directo y nadá. Vale enormemente la pena. |
-| **5. Hasta la playa** | Volvé al **T2** y andá hacia el **norte**, a la **Praia de Feiticeira**. |
+| **1. Derecho por la costanera** | Seguí siempre recto por la Beira-Mar hasta las [**ruinas del Lazareto**](/es/circuito-historico-abraao/) (un viejo hospital de cuarentena del siglo XIX). No hay que doblar. |
+| **2. La única bifurcación, en Y** | **A la izquierda**: subida suave hasta el viejo **acueducto**. |
+| **3. El acueducto** | El punto natural de decisión: ¿seguir o volver? Un buen lugar para parar, y un lugar honesto para comprometerte. |
+| **4. La subida** | Una única subida sostenida hasta un máximo de apenas **~160 m**, y después un descenso de vuelta casi al nivel del mar. |
+| **5. El desvío de la cascada (cerca del final)** | **A la izquierda**, subís de nuevo hasta el rugido frío de la **Cachoeira da Feiticeira** — tirate directo y nadá. Vale enormemente la pena. |
+| **6. Hasta la playa** | Volvé al **T2** y andá hacia el **norte**, a la **Praia de Feiticeira**. |
 
-*Nota:* en la primera bifurcación, **a la derecha** el camino se queda a nivel del mar hacia la [**Praia Preta**](/es/playas-caminando-desde-abraao/) y la [**Praia do Galego**](/es/playas-caminando-desde-abraao/) — un agregado de playa opcional, mejor a la ida.
+*Nota:* sobre la costanera, a nivel del mar, tenés la [**Praia Preta**](/es/playas-caminando-desde-abraao/) y la [**Praia do Galego**](/es/playas-caminando-desde-abraao/) — un agregado de playa opcional, mejor a la ida.
 
 **Totales:** hasta la playa con la cascada, **~1h40–2h** de ida; la vuelta sin la cascada, **~1h20–1h40**.
 
@@ -70,4 +71,4 @@ A diferencia de [Dois Rios](/es/dois-rios-ilha-grande/), acá el barco de vuelta
 
 - **No te quedes en la playa pasadas las 15:30.** Como Feiticeira es la *última parada* de los paseos más populares, los barcos desembarcan a última hora del día y la playita se llena. Disfrutá tu rato de playa y andá emprendiendo la vuelta **antes de las 15:30**, para gozarla antes de que llegue la multitud.
 - **No salgas sin repelente y sin calzado adecuado.** La selva es húmeda y con muchos bichos, y la piedra, la madera y la arcilla roja resbalan — las zapatillas de trekking te salvan los tobillos.
-- **No sientas que tenés que repetir la cascada en la vuelta.** Saltarte el desvío de la segunda bifurcación al regreso te ahorra un buen pedazo de tiempo (~1h20–1h40 en vez de ~2h) — date el chapuzón una sola vez, a la ida, cuando el calor ya te lo ganó.
+- **No sientas que tenés que repetir la cascada en la vuelta.** Saltarte el desvío de la cascada al regreso te ahorra un buen pedazo de tiempo (~1h20–1h40 en vez de ~2h) — date el chapuzón una sola vez, a la ida, cuando el calor ya te lo ganó.

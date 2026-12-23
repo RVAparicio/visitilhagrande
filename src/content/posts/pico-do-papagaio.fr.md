@@ -9,7 +9,7 @@ hubs: [trails]
 hubAnchors:
   trails: "pico-do-papagaio"
 excerpt: "La marche la plus exigeante de l'île : un sommet à 982 m, l'aube sur la baie, et pourquoi la nuit il faut un guide accrédité par l'INEA."
-summary: "C'est la marche la plus exigeante de l'île : sentier T13, ~12 km aller-retour, 5 à 7 h de marche et un sommet à 982 m, le deuxième point le plus haut de l'île. Depuis Abraão, vous prenez l'Estrada de Dois Rios et marchez environ 2 km en montée jusqu'à l'entrée du sentier. De jour, le guide n'est pas obligatoire ; entre 17 h et 7 h, un guide accrédité par l'INEA est obligatoire, environ 230–380 R$ par personne."
+summary: "C'est la marche la plus exigeante de l'île : sentier T13, ~12 km aller-retour, 5 à 7 h de marche et un sommet à 982 m, le point le plus haut de l'île accessible à pied. Depuis Abraão, vous prenez l'Estrada de Dois Rios et marchez environ 2 km en montée jusqu'à l'entrée du sentier. De jour, le guide n'est pas obligatoire ; entre 17 h et 7 h, un guide accrédité par l'INEA est obligatoire, environ 230–380 R$ par personne."
 facts:
   - { label: "Sentier", value: "T13 · ~12 km aller-retour" }
   - { label: "Sommet", value: "982 m" }
@@ -21,7 +21,7 @@ heroAlt: "Le sommet du Pico do Papagaio au lever du soleil, Ilha Grande"
 related: [dois-rios, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "Le Pico do Papagaio est-il difficile, et faut-il un guide ?"
     a: "C'est la randonnée la plus exigeante de l'île : sentier T13, ~12 km aller-retour, près de 1 km de dénivelé et 5 à 7 h de marche jusqu'au sommet, à 982 m. De jour, le guide n'est pas obligatoire ; entre 17h et 7h, donc pour la montée à l'aube, un guide accrédité par l'INEA pour le Parque Estadual da Ilha Grande est obligatoire."
@@ -29,13 +29,13 @@ faq:
     a: "Environ 230 à 380 R$ par personne pour la montée guidée à l'aube. Presque toutes les agences d'Abraão la vendent, mais mieux vaut choisir le guide vous-même et vérifier qu'il est accrédité par l'INEA."
 ---
 
-Vous quittez Abraão vers 2 heures du matin, dans le noir, sur des jambes qui n'ont rien à faire debout à cette heure. Pendant trois heures vous montez près d'un kilomètre vertical à la lampe frontale, et votre monde tout entier se réduit au bout de sentier devant vous et au souffle des gens autour de vous. Puis vous débouchez à **982 m** — le deuxième point le plus haut de l'île — et le ciel se met à bouger. Rouge, puis un indigo profond, puis blanc, puis un bleu jaunâtre pâle, et enfin le soleil lui-même se hisse hors de la mer. C'est comme regarder l'aube par le hublot d'un avion, sauf que vous êtes venu à pied. Les nuages montent vous rendre visite. Personne ne parle beaucoup. Après la nuit que vous venez de passer, arriver ressemble moins à atteindre un point de vue qu'à être pardonné pour quelque chose.
+Vous quittez Abraão vers 2 heures du matin, dans le noir, sur des jambes qui n'ont rien à faire debout à cette heure. Pendant trois heures vous montez près d'un kilomètre vertical à la lampe frontale, et votre monde tout entier se réduit au bout de sentier devant vous et au souffle des gens autour de vous. Puis vous débouchez à **982 m** — le point le plus haut de l'île accessible à pied — et le ciel se met à bouger. Rouge, puis un indigo profond, puis blanc, puis un bleu jaunâtre pâle, et enfin le soleil lui-même se hisse hors de la mer. C'est comme regarder l'aube par le hublot d'un avion, sauf que vous êtes venu à pied. Les nuages montent vous rendre visite. Personne ne parle beaucoup. Après la nuit que vous venez de passer, arriver ressemble moins à atteindre un point de vue qu'à être pardonné pour quelque chose.
 
 ## Le lever du soleil depuis le sommet
 
 ![Randonneurs au sommet du Pico do Papagaio au lever du soleil au-dessus de la baie, Ilha Grande](../../assets/pico-do-papagaio-summit-sunrise-hikers-ilha-grande.jpg)
 
-Voilà pourquoi les gens s'infligent ça. À l'**est**, toute la baie s'ouvre — les montagnes empilées jusqu'à l'horizon, la densité et l'immensité brute de la mer — et par temps clair, le continent de l'autre côté de l'eau. Alors pourquoi le lever et pas le coucher du soleil ? Regardez vers l'**ouest** depuis le sommet et vous aurez votre réponse : à peine quelques mètres plus haut que vous se dresse la **Pedra d'Água** (~1 035 m), le véritable point culminant de l'île, exactement là où il faut pour barrer un coucher de soleil net. Le spectacle, ici, c'est donc l'aube — et l'aube vaut bien un réveil qu'aucun humain ne devrait avoir à respecter.
+Voilà pourquoi les gens s'infligent ça. À l'**est**, toute la baie s'ouvre — les montagnes empilées jusqu'à l'horizon, la densité et l'immensité brute de la mer — et par temps clair, le continent de l'autre côté de l'eau. Alors pourquoi le lever et pas le coucher du soleil ? Regardez vers l'**ouest** depuis le sommet et vous aurez votre réponse : à peine quelques mètres plus haut que vous se dresse la **Pedra d'Água** (~1 035 m), le véritable point culminant de l'île, inaccessible et interdit d'accès, exactement là où il faut pour barrer un coucher de soleil net. Le spectacle, ici, c'est donc l'aube — et l'aube vaut bien un réveil qu'aucun humain ne devrait avoir à respecter.
 
 Là-haut, avant que les couleurs n'arrivent, il fait froid et presque silencieux — juste le vent, les premiers oiseaux qui réveillent la forêt sous vos pieds, et les gens qui ont grimpé avec vous.
 

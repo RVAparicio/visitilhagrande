@@ -6,7 +6,7 @@ lang: "es"
 slug: "cuando-visitar-ilha-grande"
 translationKey: "best-time"
 publishedDate: 2026-06-10
-updatedDate: 2026-06-10
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "¿Cuál es el mejor mes para visitar Ilha Grande?"
@@ -19,6 +19,8 @@ faq:
     a: "Sí — el agua es agradable la mayor parte del año, más cálida en verano y un poco más fría en invierno. Se puede nadar y hacer snorkel todo el año; la diferencia real entre temporadas es la cantidad de gente y la lluvia, no la temperatura."
   - q: "¿Cuándo es más tranquilo en Ilha Grande?"
     a: "Fuera de los picos de vacaciones brasileños — o sea, los meses de temporada baja (abril–junio, septiembre–noviembre), evitando Carnaval, Réveillon, Semana Santa, julio y los fines de semana largos. Llegá entre semana y muchas veces vas a tener los senderos y las playas más tranquilas casi para vos."
+  - q: "¿Qué se puede hacer en Ilha Grande si llueve?"
+    a: "No hay mucho: es una isla para estar afuera. Algunos salen igual a caminar con capa de lluvia; el resto recorre los localcitos de la villa, come sin apuro en un restaurante o se queda en el alojamiento. Conviene elegir uno con streaming y juegos de mesa."
 ---
 
 La respuesta corta: la **mejor época para visitar Ilha Grande son las temporadas bajas — de abril a junio y de septiembre a noviembre**. Tenés mar cálido para nadar, buenas chances de días despejados, mucha menos gente y precios bastante más bajos que en pleno verano.
@@ -73,6 +75,15 @@ Más allá de los feriados, Vila do Abraão tiene su propia agenda que vale tene
 - **Carnaval** — la fiesta más grande del año, y muy concurrida.
 
 Si preferís tener los senderos y las playas para vos, planificá fuera de esas fechas; si querés la isla en su punto más festivo, planificá *para* ellas — pero reservá con tiempo.
+
+## ¿Qué hacer si llueve?
+
+La verdad: no hay mucho. Es una isla para estar afuera, y con lluvia el ritmo baja. Lo que hace la gente:
+
+- **Salir igual.** Hay quien se pone la capa de lluvia y se va a hacer un sendero. Si es lo tuyo, andá con cuidado: el suelo resbala.
+- **Pasear por la villa.** En vez del shopping, los localcitos de acá, chicos y humildes, y alguna galería.
+- **Comer bien y sin apuro.** Es el día para [sentarte en un buen restaurante](/es/donde-comer-ilha-grande/).
+- **Quedarte adentro.** Buscá un alojamiento con **streaming**, y si tiene juegos de mesa, mejor. Preguntalo antes de reservar.
 
 ## Qué significa el clima para tu viaje
 

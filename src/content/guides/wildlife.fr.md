@@ -6,7 +6,7 @@ lang: "fr"
 slug: "faune-ilha-grande"
 translationKey: "wildlife"
 publishedDate: 2026-12-15
-updatedDate: 2026-12-15
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Y a-t-il des serpents venimeux à Ilha Grande ?"
@@ -128,7 +128,7 @@ Et si vous avez de la chance, regardez leur dos : le père porte les petits auta
 
 ## À éviter
 
-- **Nourrir les animaux.** Ni les ouistitis, ni les coatis, ni l'opossum qui fouille les poubelles. Un animal qui apprend à quémander finit par entrer dans les maisons, se battre et, tôt ou tard, mal finir. Rangez votre nourriture et fermez bien le sac poubelle. Pas non plus les poissons des lagunes : le pain et les biscuits ne sont pas leur nourriture.
+- **Nourrir les animaux.** Ni les ouistitis, ni les coatis, ni l'opossum qui fouille les poubelles. Un animal qui apprend à quémander finit par entrer dans les maisons, se battre et, tôt ou tard, mal finir. Rangez votre nourriture et fermez bien le sac poubelle.
 - **Sortir une étoile de mer de l'eau pour la photo.** Cela la tue. Regardez-la sous l'eau.
 - **Toucher ou poursuivre les tortues.** Elles doivent remonter respirer tranquillement. Même chose pour l'hippocampe : regardez de loin et sans flash.
 - **Remettre à l'eau le manchot qui se repose sur le sable.** Il n'est pas échoué : il reprend des forces. Ne le touchez pas et prévenez votre pousada.
@@ -142,4 +142,4 @@ Et si vous avez de la chance, regardez leur dos : le père porte les petits auta
 
 ## Une note de transparence
 
-Ce guide est écrit par **Ricardo Aparicio**, qui vit à Ilha Grande depuis presque sept ans et tient la **[Pousada Costa Verde](https://pousadacostaverde.com)**, à Vila do Abraão. Les informations sur les animaux viennent des inventaires scientifiques de l'île (les recensements d'oiseaux d'Alves et ses collègues, les études sur les reptiles et amphibiens publiées par l'Université de São Paulo et celles de l'UERJ à Dois Rios) et de ce que nous voyons chaque jour au village. Les photos montrent chaque espèce à titre de référence, et toutes n'ont pas été prises sur l'île. L'information est la même, que vous logiez chez nous ou non.
+Ce guide est écrit par **Ricardo Aparicio**, qui vit à Ilha Grande depuis plus de sept ans et tient la **[Pousada Costa Verde](https://pousadacostaverde.com)**, à Vila do Abraão. Les informations sur les animaux viennent des inventaires scientifiques de l'île (les recensements d'oiseaux d'Alves et ses collègues, les études sur les reptiles et amphibiens publiées par l'Université de São Paulo et celles de l'UERJ à Dois Rios) et de ce que nous voyons chaque jour au village. Les photos montrent chaque espèce à titre de référence, et toutes n'ont pas été prises sur l'île. L'information est la même, que vous logiez chez nous ou non.

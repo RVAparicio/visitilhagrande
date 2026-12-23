@@ -6,7 +6,7 @@ lang: "en"
 slug: "ilha-grande-wildlife"
 translationKey: "wildlife"
 publishedDate: 2026-12-15
-updatedDate: 2026-12-15
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Are there venomous snakes on Ilha Grande?"
@@ -128,7 +128,7 @@ And if you're lucky, look at their backs: the father carries the babies as much 
 
 ## What to avoid
 
-- **Feeding the animals.** Not the marmosets, not the coatis, not the opossum going through the rubbish. An animal that learns to beg ends up getting into houses, fighting and, sooner or later, coming to a bad end. Put your food away and close the rubbish bag properly. Not the fish in the lagoons either: bread and biscuits aren't their food.
+- **Feeding the animals.** Not the marmosets, not the coatis, not the opossum going through the rubbish. An animal that learns to beg ends up getting into houses, fighting and, sooner or later, coming to a bad end. Put your food away and close the rubbish bag properly.
 - **Taking a starfish out of the water for a photo.** It kills it. Look at it under water.
 - **Touching or chasing turtles.** They need to come up and breathe in peace. Same with seahorses: watch from a distance and without flash.
 - **Putting a penguin resting on the sand back in the sea.** It isn't stranded: it's getting its strength back. Don't touch it, and let your guesthouse know.
@@ -142,4 +142,4 @@ And if you're lucky, look at their backs: the father carries the babies as much 
 
 ## A note on transparency
 
-This guide is written by **Ricardo Aparicio**, who has lived on Ilha Grande for almost seven years and runs **[Pousada CostaVerde](https://pousadacostaverde.com)**, in Vila do Abraão. The wildlife facts come from the island's scientific inventories (the bird surveys by Alves and colleagues, the reptile and amphibian studies published by the University of São Paulo and those by UERJ at Dois Rios) and from what we see every day in the village. The photos show each species for reference and not all of them were taken on the island. The information is the same whether you stay with us or not.
+This guide is written by **Ricardo Aparicio**, who has lived on Ilha Grande for more than seven years and runs **[Pousada CostaVerde](https://pousadacostaverde.com)**, in Vila do Abraão. The wildlife facts come from the island's scientific inventories (the bird surveys by Alves and colleagues, the reptile and amphibian studies published by the University of São Paulo and those by UERJ at Dois Rios) and from what we see every day in the village. The photos show each species for reference and not all of them were taken on the island. The information is the same whether you stay with us or not.

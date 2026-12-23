@@ -6,7 +6,7 @@ lang: "pt"
 slug: "roteiro-ilha-grande"
 translationKey: "itineraries"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-09
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Quantos dias eu preciso para conhecer a Ilha Grande?"
@@ -21,7 +21,7 @@ faq:
     a: "Sim, com 1 ou 2 dias de antecedência, sempre dentro de uma agência física da Vila do Abraão — nunca por um telefone oferecido na rua. Já a lancha para chegar à ilha em geral não precisa de reserva: sai com frequência e a passagem se compra no cais."
 ---
 
-"Cheguei. E agora, o que eu faço?" Essa pergunta eu escuto quase toda manhã, e quase sempre vem grudada na outra: "quantos dias eu fico?". Este guia responde as duas, dia a dia, com horários e preços reais. Quem conta é alguém que mora na ilha há quase sete anos — e que não vende passeio nenhum.
+"Cheguei. E agora, o que eu faço?" Essa pergunta eu escuto quase toda manhã, e quase sempre vem grudada na outra: "quantos dias eu fico?". Este guia responde as duas, dia a dia, com horários e preços reais. Quem conta é alguém que mora na ilha há mais de sete anos — e que não vende passeio nenhum.
 
 **Resposta curta: fique no mínimo 5 noites; o ideal, 7 ou mais. Só conseguiu 2 ou 3 — um feriadão? Também tem plano, e é um bom plano — está logo abaixo, montado com o mesmo carinho.**
 
@@ -42,6 +42,14 @@ Por que eu insisto em cinco ou mais? Três razões concretas:
 E mais uma coisa, dita com respeito: se você só conseguiu emendar 2 ou 3 noites num feriadão, venha do mesmo jeito. Não é meia viagem — é uma viagem curta bem-feita. A única coisa que não faz sentido é o bate-volta de um dia (mais abaixo explico o porquê).
 
 > 🧭 O passo a passo para chegar — cais, lanchas, preços — está em [como chegar na Ilha Grande](/pt/como-chegar-na-ilha-grande/). E se você sai do Rio ou de São Paulo, tem um guia específico, com ônibus, transfers e horários: [Ilha Grande saindo do Rio](/pt/ilha-grande-saindo-do-rio/).
+
+## Ilha Grande ou Paraty?
+
+**Ilha Grande, sempre.** Eu moro aqui, então tome pelo que é: a opinião de quem escolheu esta ilha.
+
+Paraty é uma bonita cidade antiga, e para praia o costume é ir até Trindade. Dá para conhecer rápido. A Ilha Grande é outra coisa: cerca de **113 praias**, muitas delas selvagens de novo, **16 trilhas sinalizadas**, todos os serviços de que você precisa na vila e nenhum carro. Tem programa para todos os dias, e uma semana não basta para percorrer tudo: você sempre vai embora querendo mais.
+
+Se sobrarem dias, passe um ou dois em Paraty, que fica [no caminho](/pt/como-chegar-na-ilha-grande/#de-paraty). Mas, se tiver que escolher uma só, para mim não tem comparação.
 
 ## Antes dos planos: como funciona um dia na ilha
 
@@ -78,7 +86,7 @@ Três noites são: uma tarde de chegada, **dois dias completos** e uma manhã de
 
 ### Tarde da chegada: a vila e a primeira praia
 
-Atravesse cedo se puder: as últimas lanchas saindo de Angra partem **~17h30–18h**, e chegar com luz muda tudo. Deixe as coisas, caminhe pela vila e estique as pernas até a **Praia Preta**, a **~10 minutos a pé** por caminho plano, com sua areia escura. Passe numa agência e **reserve o passeio do Dia 2** (lembre-se: 1–2 dias de antecedência). À noite, uma feijoada no Banana da Terra — os dois endereços que eu recomendo estão em [onde comer](/pt/onde-comer-ilha-grande/).
+Atravesse cedo se puder: as últimas lanchas saem às **18h30** de todos os portos, e chegar com luz muda tudo. Deixe as coisas, caminhe pela vila e estique as pernas até a **Praia Preta**, a **~10 minutos a pé** por caminho plano, com sua areia escura. Passe numa agência e **reserve o passeio do Dia 2** (lembre-se: 1–2 dias de antecedência). À noite, uma feijoada no Banana da Terra — os três lugares que eu recomendo estão em [onde comer](/pt/onde-comer-ilha-grande/).
 
 ### Dia 1: Lopes Mendes, a joia
 
@@ -155,7 +163,7 @@ Os dias 1 a 4 são os dos planos anteriores. O que se soma:
 
 ### Dia 5: Dois Rios, a caminhada com história
 
-A T14: **7,2 km, ~2h30 só ida** pela Estrada de Dois Rios, um caminho largo de cascalho que funciona com qualquer tempo. Do outro lado: um ex-presídio de segurança máxima (1904–1994) demolido e transformado em museu, uma vilinha com comida caiçara e os famosos rios cor de "Coca-Cola", tingidos de tanino. O terreno pertence à UERJ e a polícia penal faz um registro tranquilo na chegada — faz parte do folclore do lugar.
+A T14: **7,2 km, ~2h30 só ida** pela Estrada de Dois Rios, um caminho largo de cascalho que funciona com qualquer tempo. Do outro lado: um ex-presídio de segurança máxima (1904–1994) demolido e transformado em museu (terça a domingo, 10h–16h), uma vilinha com comida caiçara e os famosos rios cor de "Coca-Cola", tingidos de tanino. O terreno pertence à UERJ e a polícia penal faz um registro tranquilo na chegada — faz parte do folclore do lugar.
 
 > 🥾 O dia típico: **sair do Abraão às 8h, chegar ~10h30, praia e museu, e começar a volta a pé às 15h30 no máximo** — você chega ~18h, ainda com luz. Não conte com barco de volta: não existe nenhum com horário; às vezes sai um informal (~R$150–200 por pessoa) que, se não juntar gente para o combustível, não sai. Não há serviços no caminho (água e comida para o dia inteiro) e **não pegue "o atalho"**: a trilha paralela está tomada pela vegetação e intransitável.
 
@@ -177,7 +185,7 @@ Todas as trilhas, com distâncias e tempos oficiais, estão em [trilhas de Ilha 
 
 **Com crianças.** A ilha encanta famílias com filhos de ~10 anos para cima; para os menores, o terreno de areia, pedra e trilha fica puxado. Ajustes pontuais: o primeiro barco ser a **Meia Volta** (~6 h, ~R$150, águas calmas — ideal para quem não nada com confiança), o Circuito Histórico serve para crianças e avós, e para Lopes Mendes o táxi-boat resolve (~15 min de travessia). Onde vale a pena se hospedar conforme o grupo está em [onde ficar na Ilha Grande](/pt/onde-ficar-ilha-grande/).
 
-**Para aventureiros.** Papagaio ao amanhecer é o seu dia grande. Acrescente extensões a pé a partir de Dois Rios: a **T15 até Caxadaço** (enseada com mirante, saltos das pedras e bom snorkel) ou a **T16 até Parnaioca** (7,5 km / 2 h, praia remota com camping simples para pernoitar). E se vocês forem um grupo de até 10, o **fretamento privado de barco (~R$1.500 a saída)** monta o dia sob medida — dividido entre 8, o número confortável, deixa de ser luxo.
+**Para aventureiros.** Papagaio ao amanhecer é o seu dia grande. Acrescente extensões a pé a partir de Dois Rios: a **T15 até Caxadaço** (enseada com mirante, saltos das pedras e bom snorkel) ou a **T16 até Parnaioca** (7,5 km / 3–4 h, praia remota com camping simples para pernoitar). E se vocês forem um grupo de até 10, o **fretamento privado de barco (~R$1.500 a saída)** monta o dia sob medida — dividido entre 8, o número confortável, deixa de ser luxo.
 
 ## A regra de ouro: deixe o céu decidir
 
@@ -210,4 +218,4 @@ Um detalhe de calendário: algumas rotas de barco dependem de mar bom e podem n�
 
 ## Uma nota de transparência
 
-Quem escreve este guia é o **Ricardo Aparicio**, que mora em Ilha Grande há quase sete anos e toca a **[Pousada Costa Verde](https://pousadacostaverde.com)**, em Vila do Abraão. Aqui não vendemos passeios nem excursões, nem ganhamos comissão por nada do que aparece: este é o mesmo roteiro que eu desenho num papel para qualquer pessoa que chega perguntando o que fazer — você venha com a gente ou não.
+Quem escreve este guia é o **Ricardo Aparicio**, que mora em Ilha Grande há mais de sete anos e toca a **[Pousada Costa Verde](https://pousadacostaverde.com)**, em Vila do Abraão. Aqui não vendemos passeios nem excursões, nem ganhamos comissão por nada do que aparece: este é o mesmo roteiro que eu desenho num papel para qualquer pessoa que chega perguntando o que fazer — você venha com a gente ou não.

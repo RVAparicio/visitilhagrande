@@ -21,7 +21,7 @@ heroAlt: "Vista aérea da enseada de Caxadaço, Ilha Grande, água turquesa e ar
 related: [lagoons, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-09
+updatedDate: 2026-12-23
 faq:
   - q: "Quanto custam os passeios de barco na Ilha Grande?"
     a: "Preços aproximados por pessoa, que variam com a temporada: Meia Volta ~R$150, Volta à Ilha ~R$200, Gruta do Acaiá ~R$200, Ilhas Paradisíacas ~R$170–180 e Super Sul ~R$300. O fretamento privado é cobrado por barco: cerca de R$1.500 por saída, dividido entre até 10 passageiros."
@@ -100,6 +100,19 @@ Os preços abaixo são **aproximados, por pessoa e oscilam** conforme a temporad
 **O fretamento privado tem preço por barco, não por pessoa:** cerca de **R$1.500 por passeio** (~R$1.400–2.000), um total que você divide entre até 10 passageiros. Horário sob medida (sem retorno depois das ~17h30); almoço: consultar na reserva.
 
 Não citei nomes de operadores de propósito — barcos e preços mudam de mãos com frequência por aqui. Qualquer agência da orla do Abraão vende esses mesmos passeios; a tabela acima diz o que esperar e, para os passeios de dia inteiro, insista numa lancha.
+
+## O que perguntar antes de reservar um passeio
+
+Quatro perguntas, antes de pagar ou deixar um sinal:
+
+1. **Qual é o valor final?** Como em todo lugar turístico: quanto você vai pagar no total.
+2. **A que horas sai e a que horas volta?**
+3. **De onde é o embarque?** Peça o ponto exato.
+4. **Até que horas posso cancelar e receber o dinheiro de volta?** Quase todos têm uma política parecida: até mais ou menos 1 hora antes da saída. Confirme a sua.
+
+Essa última é a que mais gera confusão. Se você avisa 5 minutos antes, conta como *no-show* (você não apareceu) e não devolvem nada. E acontece: uma noite de muita caipirinha, uma comida que caiu mal, e de manhã você não está em condições de subir num barco.
+
+> ⏰ **O truque é um despertador.** Se o passeio sai às 9h30, coloque para cedo, veja como você está e, se não for, avise às 8h.
 
 ## CF ou lancha? Escolhendo o seu barco
 

@@ -9,7 +9,7 @@ hubs: [trails]
 hubAnchors:
   trails: "pico-do-papagaio"
 excerpt: "The most demanding walk on the island: a 982 m summit, sunrise over the bay, and why at night you need an INEA-accredited guide."
-summary: "This is the most demanding walk on the island: trail T13, ~12 km round trip, 5–7 h of walking and a summit at 982 m, the island's second-highest point. From Abraão you take the Estrada de Dois Rios and walk about 2 km uphill to the trailhead. By day a guide is not required; between 5 PM and 7 AM an INEA-accredited guide is mandatory, roughly R$230–R$380 per person."
+summary: "This is the most demanding walk on the island: trail T13, ~12 km round trip, 5–7 h of walking and a summit at 982 m, the highest point on the island you can reach on foot. From Abraão you take the Estrada de Dois Rios and walk about 2 km uphill to the trailhead. By day a guide is not required; between 5 PM and 7 AM an INEA-accredited guide is mandatory, roughly R$230–R$380 per person."
 facts:
   - { label: "Trail", value: "T13 · ~12 km round trip" }
   - { label: "Summit", value: "982 m" }
@@ -21,7 +21,7 @@ heroAlt: "The Pico do Papagaio summit at sunrise, Ilha Grande"
 related: [dois-rios, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "How hard is Pico do Papagaio, and do I need a guide?"
     a: "It is the toughest hike on the island: trail T13, ~12 km return, almost 1 km of climbing and 5 to 7 hours of walking to a 982 m summit. By day a guide is not compulsory; between 5 PM and 7 AM, which means the sunrise climb, a guide accredited by INEA for the Parque Estadual da Ilha Grande is required by law."
@@ -29,13 +29,13 @@ faq:
     a: "Around R$230–R$380 per person for a guided sunrise climb. Almost any agency in Abraão will sell it, but it is better to arrange the guide yourself and check they are INEA-accredited; being on CADASTUR is not enough."
 ---
 
-You leave Abraão at around 2 in the morning, in the dark, on legs that have no business being awake. For three hours you climb almost a vertical kilometre by head-torch, and your whole world shrinks to the patch of trail in front of you and the breathing of the people around you. Then you step out at **982 m** — the island's second-highest point — and the sky starts to move. Red, then a deep indigo, then white, then a pale yellowish blue, and finally the sun itself lifts out of the sea. It's like watching dawn from the window of a plane, except you walked here. Clouds drift up to visit you. Nobody talks much. After the night you've had, arriving feels less like reaching a viewpoint and more like being forgiven for something.
+You leave Abraão at around 2 in the morning, in the dark, on legs that have no business being awake. For three hours you climb almost a vertical kilometre by head-torch, and your whole world shrinks to the patch of trail in front of you and the breathing of the people around you. Then you step out at **982 m** — the highest point on the island you can reach on foot — and the sky starts to move. Red, then a deep indigo, then white, then a pale yellowish blue, and finally the sun itself lifts out of the sea. It's like watching dawn from the window of a plane, except you walked here. Clouds drift up to visit you. Nobody talks much. After the night you've had, arriving feels less like reaching a viewpoint and more like being forgiven for something.
 
 ## Sunrise from the summit
 
 ![Hikers on the Pico do Papagaio summit at sunrise above the bay, Ilha Grande](../../assets/pico-do-papagaio-summit-sunrise-hikers-ilha-grande.jpg)
 
-That's the reason people put themselves through this. To the **east** the whole bay opens up — mountains stacked into the distance, the sheer density and enormity of the sea — and on a clear day, the mainland across the water. So why sunrise and not sunset? Look **west** from the summit and you'll see your answer: just a few metres taller than you stands **Pedra d'Água** (~1,035 m), the island's true high point, sitting exactly where it needs to to block a clean sunset. So the show here is the dawn — and the dawn is worth setting an alarm clock no human should obey.
+That's the reason people put themselves through this. To the **east** the whole bay opens up — mountains stacked into the distance, the sheer density and enormity of the sea — and on a clear day, the mainland across the water. So why sunrise and not sunset? Look **west** from the summit and you'll see your answer: just a few metres taller than you stands **Pedra d'Água** (~1,035 m), the island's true high point, inaccessible and off-limits, sitting exactly where it needs to to block a clean sunset. So the show here is the dawn — and the dawn is worth setting an alarm clock no human should obey.
 
 Up top, before the colours come, it's cold and almost silent — just wind, the first birds waking the forest below you, and the people who climbed it with you.
 

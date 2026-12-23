@@ -6,7 +6,7 @@ lang: "pt"
 slug: "como-pagar-ilha-grande"
 translationKey: "money"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Tem caixa eletrônico ou banco em Ilha Grande?"
@@ -21,7 +21,7 @@ faq:
     a: "Hoje não: a cobrança está suspensa desde 10 de novembro de 2026, quando a Prefeitura rescindiu o contrato com a empresa que operava o sistema, e no início de dezembro confirmou que não há previsão de retorno. Não tem QR pra pagar nem comprovante pra guardar. Quando era cobrada, custava R$50 com reserva em hospedagem registrada, R$100 sem; se a cobrança voltar, confira valores e regras na hora de reservar."
 ---
 
-De vez em quando desce alguém da lancha no cais da Vila do Abraão com uma pergunta: "onde fica o caixa eletrônico?". A cara que a pessoa faz ao ouvir a resposta é sempre a mesma. Então melhor te contar agora, com a antecedência que faltou pra ela: **em Ilha Grande não tem caixa eletrônico, nem banco, nem casa de câmbio. O Pix manda, o cartão acompanha e o dinheiro vivo não faz falta.** Tudo se resolve no continente, antes de subir no barco. Como fazer isso direito, passo a passo, quem te conta é alguém que mora na ilha há quase sete anos.
+De vez em quando desce alguém da lancha no cais da Vila do Abraão com uma pergunta: "onde fica o caixa eletrônico?". A cara que a pessoa faz ao ouvir a resposta é sempre a mesma. Então melhor te contar agora, com a antecedência que faltou pra ela: **em Ilha Grande não tem caixa eletrônico, nem banco, nem casa de câmbio. O Pix manda, o cartão acompanha e o dinheiro vivo não faz falta.** Tudo se resolve no continente, antes de subir no barco. Como fazer isso direito, passo a passo, quem te conta é alguém que mora na ilha há mais de sete anos.
 
 ## A resposta curta: o que levar na carteira
 
@@ -88,6 +88,14 @@ A **Taxa Viva** é a taxa ambiental de acesso à ilha — e, no momento em que e
 
 Nenhuma surpresa pra você: como no resto do Brasil, os **10% de serviço** já vêm na conta. Se o atendimento foi bom, é só pagar; um extra é bem-vindo, mas ninguém espera. Pedir pra tirar só cabe se o serviço foi de fato ruim; recusar de cara é malvisto. Onde vale a pena sentar pra comer, a gente conta em [onde comer em Ilha Grande](/pt/onde-comer-ilha-grande/).
 
+## Quanto se gasta por dia?
+
+**Não existe um número, e seria desajeitado da minha parte te dar um.** Depende de cada bolso: tem gente que vem e se dá todos os gostos, e gente que cuida de cada real.
+
+O que eu posso te dar é uma conta fácil: **pense no que você gastaria por dia no Rio e some uns 20 a 30%.**
+
+E deixe sempre uma **reserva para imprevistos**, disponível no cartão ou no Pix. Se você calcula tudo no limite, uma dor de cabeça e um remédio na farmácia podem comer um dia de orçamento.
+
 ## O que evitar (os erros clássicos com o dinheiro)
 
 - **Contar com caixa eletrônico.** Não tem. Não é que fica longe ou que às vezes quebra: não existe.
@@ -98,4 +106,4 @@ Nenhuma surpresa pra você: como no resto do Brasil, os **10% de serviço** já 
 
 ## Uma nota de transparência
 
-Quem escreve este guia é o **Ricardo Aparicio**, que mora em Ilha Grande há quase sete anos e toca a **[Pousada Costa Verde](https://pousadacostaverde.com)**, em Vila do Abraão. Escrevo pra você chegar com o dinheiro resolvido e a cabeça livre pro que importa — a informação é a mesma, você se hospede com a gente ou não.
+Quem escreve este guia é o **Ricardo Aparicio**, que mora em Ilha Grande há mais de sete anos e toca a **[Pousada Costa Verde](https://pousadacostaverde.com)**, em Vila do Abraão. Escrevo pra você chegar com o dinheiro resolvido e a cabeça livre pro que importa — a informação é a mesma, você se hospede com a gente ou não.

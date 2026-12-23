@@ -6,7 +6,7 @@ lang: "en"
 slug: "ilha-grande-travel-tips"
 translationKey: "faq"
 publishedDate: 2026-06-10
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Are there ATMs on Ilha Grande?"
@@ -18,7 +18,7 @@ faq:
   - q: "Is there mobile signal and Wi-Fi?"
     a: "Near the coast and the village all three networks (Claro, TIM, Vivo) work, but coverage drops as soon as you head inland or to remoter beaches — so Claro is the only one I'd recommend, by far the most reliable. Village Wi-Fi is patchy: fine for messaging, but not for serious remote work. If you need to work online, choose a place with Starlink (still uncommon in the village)."
   - q: "Are mosquitoes a problem on Ilha Grande?"
-    a: "Yes — bring repellent and sunblock, both essential. As well as regular mosquitoes there are 'borrachudos', tiny biting midges on the beaches that leave itchy welts. Dengue exists on the island at times, so cover up at dawn and dusk and use repellent."
+    a: "Yes — bring repellent and sunblock, both essential. As well as regular mosquitoes there are 'borrachudos', little black flies on the beaches that bite hard and leave itchy welts. In more than seven years on the island I have heard of just one case of dengue, and that person was already ill on arrival; even so, cover up at dawn and dusk and use repellent."
   - q: "Is Ilha Grande safe?"
     a: "Very. It's one of the safest places I know — a small community of around 6,000 residents with a strong, shared intolerance of theft, so problems are rare."
   - q: "How should I pack for Ilha Grande?"
@@ -32,7 +32,7 @@ faq:
   - q: "Is there nightlife on Ilha Grande? Is it a party island?"
     a: "Yes, there's a small but real nightlife scene, and the lovely thing is it's all concentrated in one spot about 1 km along the beach from the centre, because the nature reserve doesn't allow noise pollution anywhere else. There you'll find around five bars and a club within about 50 metres of each other, aimed at a younger crowd: a floating bar with live music and reggae, a chilled lounge-and-electronic spot, a more dressed-up chic bar, a place for dinner with live shows, and a nightclub. Because it's so neatly sectioned off, the rest of the village stays peaceful, so you can have both a quiet nature stay and a night out without one spoiling the other."
   - q: "Are there rules I should know on the beaches? Is Ilha Grande protected?"
-    a: "Yes, the whole island is a strict nature reserve and state park, and part of a UNESCO World Heritage Site (the \"Paraty and Ilha Grande\" listing). On the beaches it's strictly forbidden to light fires, barbecue, sell or offer services, leave any rubbish such as cans or glass, or feed the wildlife, and dogs shouldn't be on the beach. Please follow the signs, carry out everything you bring in, and help keep it as wild and clean as you found it."
+    a: "Yes, the whole island is a strict nature reserve and state park, and part of a UNESCO World Heritage Site (the \"Paraty and Ilha Grande\" listing). On the beaches it's strictly forbidden to light fires, barbecue, sell or offer services, leave any rubbish such as cans or glass, or feed wild animals such as monkeys, and dogs shouldn't be on the beach. Please follow the signs, carry out everything you bring in, and help keep it as wild and clean as you found it."
   - q: "Do I need cash to get a boat back from the beaches?"
     a: "No. The boats back, for example from Lopes Mendes, take card. If there's no phone signal out at the beach, and usually there isn't, they board you anyway and charge you back in Abraão where the signal is fine. So don't stress about carrying cash just for the return trip."
   - q: "Do people speak English on Ilha Grande? Do I need Portuguese?"
@@ -43,9 +43,20 @@ faq:
     a: "The tip is already on the bill — a 10% service charge called the serviço. If you were well looked after, just pay it; adding a small extra for the waiter is welcome but genuinely not expected. You're within your rights to have the 10% removed only if the service was truly poor, and flatly refusing it outright is frowned upon. One more thing at the table: blowing your nose into a handkerchief or napkin reads as very poor manners in Brazil — excuse yourself to the banheiro instead (that's the word for bathroom; a public one is a banheiro público)."
   - q: "Are there public toilets when travelling via Angra dos Reis?"
     a: "Yes — at Angra's main Santa Luzia pier there are genuinely clean public banheiros, maintained constantly. There's no need to buy something at a café just to use a toilet; shops will even send you to the public ones, because they're better."
+  - q: "What documents do I need to enter Brazil?"
+    a: "With a passport from the United States, Canada or Australia you need an electronic visa, which you get before you travel. With a UK or European Union passport you need no visa for tourism of up to 90 days. From Argentina, the physical national ID card (DNI) is enough, with at least 100 to 120 days left before it expires. Confirm with the consulate and your airline."
 ---
 
 Ilha Grande is wonderfully wild — no cars, no banks, real rainforest — and that's exactly its charm. It also means a few practical things are worth knowing before you come: there are **no ATMs**, the **tap water isn't drinkable**, **power cuts** happen, and the **mosquitoes** are real. None of it is a problem if you arrive prepared. Here's everything, from someone who lives here.
+
+## Documents to enter Brazil
+
+- **United States, Canada and Australia:** passport plus an **electronic visa** (e-Visa), which you get before you travel on the [official site](https://brazil.vfsevisa.com/).
+- **United Kingdom and European Union:** passport; no visa for tourism of up to 90 days. The safest is to have 6 months left on it.
+- **Argentina:** the **physical national ID card (DNI)** is enough, valid and in good condition (the digital one on your phone doesn't work). My advice: at least **100 to 120 days** left before it expires.
+- **Other countries:** it depends on your nationality. Check with the Brazilian consulate before you buy your flight.
+
+Rules change: confirm them with the consulate and your airline before you travel.
 
 ## Money: bring a card, not a wallet of cash
 

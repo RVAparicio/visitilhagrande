@@ -6,7 +6,7 @@ lang: "en"
 slug: "ilha-grande-itinerary"
 translationKey: "itineraries"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-09
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "How many days do I need on Ilha Grande?"
@@ -21,7 +21,7 @@ faq:
     a: "Yes, 1 or 2 days ahead, always inside a physical agency in Vila do Abraão — never through a phone number offered on the street. The speedboat to reach the island, on the other hand, generally needs no booking: it runs frequently and you buy the ticket at the pier."
 ---
 
-"I've just arrived — what do I do now?" I hear that question almost every morning, and it almost always comes glued to the other one: "how many days should I stay?" This guide answers both, day by day, with real times and prices. It's told by someone who has lived on the island for almost seven years — and who isn't selling you a single tour.
+"I've just arrived — what do I do now?" I hear that question almost every morning, and it almost always comes glued to the other one: "how many days should I stay?" This guide answers both, day by day, with real times and prices. It's told by someone who has lived on the island for more than seven years — and who isn't selling you a single tour.
 
 **Short answer: stay at least 5 nights; ideally, 7 or more. Only have 2 or 3? There's a plan for that too, and it's a good plan — it's below, built with the same care.**
 
@@ -42,6 +42,14 @@ Why do I insist on five or more? Three concrete reasons:
 And one more thing, said with respect: if you could only manage 2 or 3 nights, come anyway. It's not half a trip — it's a short trip done well. The only thing that truly makes no sense is the single-day excursion (I explain why below).
 
 > 🧭 The step-by-step for getting here — ports, speedboats, prices — is in [how to get to Ilha Grande](/how-to-get-to-ilha-grande/). And if you're arriving from abroad via Rio, there's a dedicated guide: [Rio de Janeiro to Ilha Grande](/rio-de-janeiro-to-ilha-grande/).
+
+## Ilha Grande or Paraty?
+
+**Ilha Grande, every time.** I live here, so take it for what it is: the opinion of someone who chose this island.
+
+Paraty is a pretty old town, and for the beach people usually head out to Trindade. You can see it quickly. Ilha Grande is something else: around **113 beaches**, many of them wild again, **16 marked trails**, every service you need in the village and not a single car. There's a plan for every day, and a week isn't enough to cover it all: you always leave wanting more.
+
+If you have days to spare, give Paraty one or two; it's [on the way](/how-to-get-to-ilha-grande/#from-paraty). But if you have to pick just one, for me there's no comparison.
 
 ## Before the plans: how a day on the island works
 
@@ -78,7 +86,7 @@ Three nights means: an arrival afternoon, **two full days** and a departure morn
 
 ### Arrival afternoon: the village and your first beach
 
-Cross early if you can: the last speedboats from Angra leave **~17:30–18:00**, and arriving in daylight changes everything. Drop your bags, walk the village and stretch your legs to **Praia Preta**, **~10 minutes on foot** along a flat path, with its dark sand. Stop by an agency and **book your Day 2 tour** (remember: 1–2 days ahead). In the evening, a feijoada at Banana da Terra — the two addresses I recommend are in [where to eat](/where-to-eat-ilha-grande/).
+Cross early if you can: the last speedboats leave at **18:30** from every port, and arriving in daylight changes everything. Drop your bags, walk the village and stretch your legs to **Praia Preta**, **~10 minutes on foot** along a flat path, with its dark sand. Stop by an agency and **book your Day 2 tour** (remember: 1–2 days ahead). In the evening, a feijoada at Banana da Terra — the three places I recommend are in [where to eat](/where-to-eat-ilha-grande/).
 
 ### Day 1: Lopes Mendes, the crown jewel
 
@@ -155,7 +163,7 @@ Days 1 to 4 are the same as the plans above. What's added:
 
 ### Day 5: Dois Rios, the hike with history
 
-The T14: **7.2 km, ~2h30 one way** along the Estrada de Dois Rios, a wide gravel road that works in any weather. On the other side: a former maximum-security prison (1904–1994), demolished and turned into a museum, a small village with caiçara food, and the famous "Coca-Cola" rivers, stained by tannin. The site belongs to UERJ (Rio's state university) and the prison police do a calm check-in when you arrive — it's part of the local folklore.
+The T14: **7.2 km, ~2h30 one way** along the Estrada de Dois Rios, a wide gravel road that works in any weather. On the other side: a former maximum-security prison (1904–1994), demolished and turned into a museum (Tuesday to Sunday, 10:00–16:00), a small village with caiçara food, and the famous "Coca-Cola" rivers, stained by tannin. The site belongs to UERJ (Rio's state university) and the prison police do a calm check-in when you arrive — it's part of the local folklore.
 
 > 🥾 The classic day: **leave Abraão at 8:00, arrive ~10:30, beach and museum, and start the walk back at 15:30 at the very latest** — you're back ~18:00, in daylight. Don't count on a boat back: there's no scheduled one; sometimes an informal boat runs (~R$150–200 per person) and if it doesn't gather enough passengers for the fuel, it doesn't leave. There are no services along the way (water and food for the whole day) and **don't take "the shortcut"**: the parallel trail is overgrown and impassable.
 
@@ -177,7 +185,7 @@ Every trail, with official distances and times, is in [the trails of Ilha Grande
 
 **With kids.** The island is wonderful for families with children of about 10 and up; for younger ones, the terrain of sand, cobblestones and trails gets demanding. A few tweaks: make the first boat the **Meia Volta** (~6 h, ~R$150, calm waters — ideal for less confident swimmers), the Historic Circuit works for kids and grandparents alike, and reach Lopes Mendes by taxi-boat (~15 min crossing). Where each kind of group should sleep is in [where to stay on Ilha Grande](/where-to-stay-ilha-grande/).
 
-**For adventurers.** Papagaio at dawn is your big day. Add extensions on foot from Dois Rios: the **T15 to Caxadaço** (a cove with a lookout, rock jumps and good snorkelling) or the **T16 to Parnaioca** (7.5 km / 2 h, a remote beach with a simple campsite for an overnight stay). And if you're a group of up to 10, a **private boat charter (~R$1,500 per outing)** builds the day to your measure — split between 8, the comfortable number, it stops being a luxury.
+**For adventurers.** Papagaio at dawn is your big day. Add extensions on foot from Dois Rios: the **T15 to Caxadaço** (a cove with a lookout, rock jumps and good snorkelling) or the **T16 to Parnaioca** (7.5 km / 3–4 h, a remote beach with a simple campsite for an overnight stay). And if you're a group of up to 10, a **private boat charter (~R$1,500 per outing)** builds the day to your measure — split between 8, the comfortable number, it stops being a luxury.
 
 ## The golden rule: let the sky decide
 
@@ -210,4 +218,4 @@ One last practical note: on the island there are **no ATMs and no exchange offic
 
 ## A note on transparency
 
-This guide is written by **Ricardo Aparicio**, who has lived on Ilha Grande for almost seven years and runs the **[Pousada CostaVerde](https://pousadacostaverde.com)** in Vila do Abraão. We don't sell boat tours or excursions here, and we earn no commission on anything mentioned: this is the same itinerary I sketch on a piece of paper for anyone who arrives asking what to do — whether you stay with us or not.
+This guide is written by **Ricardo Aparicio**, who has lived on Ilha Grande for more than seven years and runs the **[Pousada CostaVerde](https://pousadacostaverde.com)** in Vila do Abraão. We don't sell boat tours or excursions here, and we earn no commission on anything mentioned: this is the same itinerary I sketch on a piece of paper for anyone who arrives asking what to do — whether you stay with us or not.

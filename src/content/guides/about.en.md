@@ -23,7 +23,7 @@ I'm the son of Argentine parents, born in São Paulo, Brazil, and raised in Arge
 
 I met my wife in Córdoba, where I was living at the time; she's from Buenos Aires. We started travelling a lot — and one day she fell in love with this place and asked if we could come and live here. A year later we had the pousada. We set it all in motion in 2018 and stepped off the boat onto the island on **29 September 2019**, just before the pandemic. After years in the city's endless inflationary loop, we wanted to try something completely different.
 
-From the start it was easier than we expected. The island welcomed us — even through the pandemic — and with every day we've understood it a little better and blended a little more into its nature. Almost seven years on, this is home.
+From the start it was easier than we expected. The island welcomed us — even through the pandemic — and with every day we've understood it a little better and blended a little more into its nature. More than seven years on, this is home.
 
 > *"This place hides countless mirrors among its peaceful trees and gentle waterfalls. Wise nature has polished them with centuries of patience. Whoever dares to lean in and look may see themselves, perhaps, for the first time. Its gift is not to give back your figure; it reveals the being that dwells within it.*
 >

@@ -6,7 +6,7 @@ lang: "fr"
 slug: "payer-a-ilha-grande"
 translationKey: "money"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-09
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Y a-t-il des distributeurs automatiques ou des banques à Ilha Grande ?"
@@ -21,7 +21,7 @@ faq:
     a: "Pas pour l'instant : la perception est suspendue depuis le 10 novembre 2026, quand la mairie d'Angra a résilié le contrat avec l'entreprise qui gérait le système, et début décembre elle a confirmé qu'aucune date de reprise n'est prévue. Il n'y a ni QR à payer ni justificatif à garder. Quand elle était perçue, c'était 50 R$ avec un hébergement enregistré, 100 R$ sinon ; si la perception reprend, revérifiez tarifs et règles au moment de réserver."
 ---
 
-De temps en temps, quelqu'un débarque au quai de Vila do Abraão, le portefeuille plein d'euros, avec une question : « où y a-t-il un distributeur ? ». La tête qu'il fait en entendant la réponse est toujours la même. Alors autant vous le dire maintenant, avec l'avance dont cette personne aurait eu besoin : **à Ilha Grande, il n'y a ni distributeurs automatiques, ni banques, ni bureau de change. Le Pix est roi, la carte l'accompagne, et les espèces ne sont pas nécessaires.** Tout se règle sur le continent, avant de monter dans le bateau. Comment bien s'y prendre, pas à pas — raconté par quelqu'un qui vit sur l'île depuis presque sept ans.
+De temps en temps, quelqu'un débarque au quai de Vila do Abraão, le portefeuille plein d'euros, avec une question : « où y a-t-il un distributeur ? ». La tête qu'il fait en entendant la réponse est toujours la même. Alors autant vous le dire maintenant, avec l'avance dont cette personne aurait eu besoin : **à Ilha Grande, il n'y a ni distributeurs automatiques, ni banques, ni bureau de change. Le Pix est roi, la carte l'accompagne, et les espèces ne sont pas nécessaires.** Tout se règle sur le continent, avant de monter dans le bateau. Comment bien s'y prendre, pas à pas — raconté par quelqu'un qui vit sur l'île depuis plus de sept ans.
 
 ## La réponse courte : ce qu'il faut avoir dans son portefeuille
 
@@ -93,6 +93,14 @@ La **Taxa Viva** est l'écotaxe environnementale d'accès à l'île — et à l'
 
 C'est simple : les **10 % de service** (le *serviço*) sont déjà inclus dans l'addition. Si le service a été bon, on paie et c'est tout. Un extra par-dessus est bienvenu, mais personne ne l'attend. Demander à le retirer ne se fait que si le service a été vraiment mauvais ; le refuser par principe est mal vu. Où cela vaut la peine de s'attabler, on vous le raconte dans [où manger à Ilha Grande](/fr/ou-manger-ilha-grande/).
 
+## Combien dépense-t-on par jour ?
+
+**Il n'y a pas de chiffre, et ce serait maladroit de ma part de vous en donner un.** Cela dépend de chaque budget : certains viennent et se font tous les plaisirs, d'autres comptent chaque réal.
+
+Ce que je peux vous donner, c'est un calcul simple : **estimez ce que vous dépenseriez par jour à Rio et ajoutez 20 à 30 %.**
+
+Et gardez toujours une **réserve pour les imprévus**, disponible sur votre carte ou dans votre application Pix. Si vous calculez au plus juste, un mal de tête et une boîte de comprimés à la pharmacie peuvent manger une journée de budget.
+
 ## À éviter (les erreurs classiques avec l'argent)
 
 - **Arriver sans rien avoir réglé.** Le bateau n'est pas l'endroit pour découvrir que votre appli de paiement exige une vérification de plusieurs jours. Pix testé et carte activée pour l'étranger — tout cela avant de traverser.
@@ -103,4 +111,4 @@ C'est simple : les **10 % de service** (le *serviço*) sont déjà inclus dans l
 
 ## Une note de transparence
 
-Ce guide est écrit par **Ricardo Aparicio**, qui vit à Ilha Grande depuis presque sept ans et tient la **[Pousada Costa Verde](https://pousadacostaverde.com)**, à Vila do Abraão. Je l'écris pour que vous arriviez avec la question de l'argent déjà réglée, l'esprit libre pour ce qui compte — c'est la même information, que vous logiez chez nous ou non.
+Ce guide est écrit par **Ricardo Aparicio**, qui vit à Ilha Grande depuis plus de sept ans et tient la **[Pousada Costa Verde](https://pousadacostaverde.com)**, à Vila do Abraão. Je l'écris pour que vous arriviez avec la question de l'argent déjà réglée, l'esprit libre pour ce qui compte — c'est la même information, que vous logiez chez nous ou non.

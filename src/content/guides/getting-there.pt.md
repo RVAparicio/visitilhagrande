@@ -6,7 +6,7 @@ lang: "pt"
 slug: "como-chegar-na-ilha-grande"
 translationKey: "getting-there"
 publishedDate: 2026-06-10
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Existe ponte ou aeroporto na Ilha Grande?"
@@ -16,9 +16,9 @@ faq:
   - q: "De qual porto é melhor sair?"
     a: "Conceição de Jacareí tem a travessia mais curta (uns 20 minutos de lancha) e é a mais prática saindo do Rio; o mar ali costuma ser calmo, igual ao de Angra dos Reis. Mangaratiba é a mais perto do Rio por estrada (~106 km), mas costuma ter o mar mais agitado e só uma saída por dia."
   - q: "Precisa reservar as lanchas com antecedência? Dá para comprar online?"
-    a: "Não existe compra online da passagem de lancha: você compra no cais. Elas saem a cada hora, das ~8h às ~18h/18h30, então em geral não há problema — a não ser que você chegue em cima da última saída do dia. Com o transfer compartilhado, a passagem já vem resolvida de antemão."
+    a: "Não precisa: a passagem de lancha é vendida no cais, e também há venda online. Elas saem a cada hora, das ~8h às 18h30, então em geral não há problema — a não ser que você chegue em cima da última saída do dia. Com o transfer compartilhado, a passagem já vem resolvida de antemão."
   - q: "Os barcos cancelam com mau tempo?"
-    a: "Quase nunca: em quase sete anos morando na ilha, as travessias foram canceladas duas vezes. As embarcações são grandes e fechadas, e a baía é protegida — é mar contido, não oceano aberto. Se você reservou, te atravessam; e não precisa deixar noites de folga por causa disso."
+    a: "Quase nunca: em mais de sete anos morando na ilha, as travessias foram canceladas duas vezes. As embarcações são grandes e fechadas, e a baía é protegida — é mar contido, não oceano aberto. Se você reservou, te atravessam; e não precisa deixar noites de folga por causa disso."
   - q: "Vou de carro: onde deixo?"
     a: "Os três portos (Conceição, Angra e Mangaratiba) têm estacionamentos cobertos e descobertos, ~R$35 por dia (até ~R$50 na alta temporada), com serviço de valet que pega o carro no cais. Funcionam mais ou menos das 7h às 18h."
   - q: "O que é a Taxa Viva Angra?"
@@ -40,8 +40,8 @@ Sem tempo? Aqui vai o essencial por ponto de partida:
 | **Rio de Janeiro** | Transfer compartilhado van + lancha | ~3 h (baixa) · 3h30–4 h (alta) | ~R$200 |
 | **Rio (econômico)** | Ônibus Costa Verde + lancha | ~4–5 h | ~R$70–80 (ônibus) + ~R$80–100 (lancha) |
 | **São Paulo** | Ônibus até Angra dos Reis, depois barco | ~7–9 h | varia |
-| **Paraty** | Ônibus até Angra dos Reis, depois barco | ~2h30–3 h | ~R$15–18 (ônibus) + ~R$80–100 (lancha) |
-| **Mangaratiba** | Barca CCR até o Abraão | ~1h30 | ~R$22,50 (barca) |
+| **Paraty** | Ônibus até Angra dos Reis, depois barco | ~2h30–3 h | R$27,50 (ônibus) + ~R$80–100 (lancha) |
+| **Mangaratiba** | Barca pública até o Abraão | ~1h30 | ~R$20,50 (barca) |
 
 > Os preços são aproximados e mudam com a temporada: a lancha costuma custar ~R$80 na baixa e ~R$100 na alta. Use como referência, não como orçamento.
 
@@ -59,10 +59,10 @@ Sem tempo? Aqui vai o essencial por ponto de partida:
 Algumas coisas que vale saber antes de escolher a rota:
 
 - **Você sempre atravessa de barco.** Sua última parada no continente é um dos três portos acima; de lá, um barco leva você ao Abraão.
-- **As lanchas saem a cada hora, das ~8h às ~18h/18h30.** Chegue ao porto antes da última — depois disso, não há mais travessia até o dia seguinte.
-- **Não existe compra online da passagem de lancha:** você compra no cais, na hora. (Com o transfer compartilhado, já vai tudo resolvido de antemão.)
+- **As lanchas saem a cada hora, das ~8h às 18h30.** Chegue ao porto antes da última — depois disso, não há mais travessia até o dia seguinte.
+- **A passagem de lancha é vendida no cais, na hora, e também há venda online.** (Com o transfer compartilhado, já vai tudo resolvido de antemão.)
 - **Tipos de barco que você vai ouvir falar:**
-  - **Barca (CCR):** a barca pública, grande, lenta e barata. Estável e confortável, mas com poucas saídas por dia.
+  - **Barca:** a barca pública, grande, lenta e barata. Estável e confortável, mas com poucas saídas por dia.
   - **Flex Boat / lancha:** rápida e frequente — a escolha mais comum. Um pouco mais cara que a barca.
   - **Escuna:** mais para os passeios em volta da ilha, não para chegar até ela.
   - **Taxi boat:** barquinhos particulares — use só em último caso (veja as dicas abaixo).
@@ -101,21 +101,21 @@ Não há barco direto de São Paulo, e, sendo sincero, é o ponto de partida men
 
 - **De ônibus:** a Viação Reunidas Paulista liga o terminal **Tietê** (metrô Portuguesa-Tietê, linha 1 azul) a **Angra dos Reis** — cerca de seis saídas por dia, ~7h30, a partir de uns R$80 (reserve pela ClickBus).
 - **Da rodoviária ao cais:** a rodoviária de Angra fica a ~2 km do cais de Santa Luzia (as lanchas para o Abraão). Com malas, nem pense em ir a pé: um **Uber sai ~R$15** e te deixa na porta.
-- **Acerte o horário:** as últimas lanchas saem por volta das 18h/18h30. O truque é o **ônibus noturno** (sai de São Paulo ~22h, chega a Angra ~7h): você desembarca com o dia inteiro para atravessar. Continua funcionando.
+- **Acerte o horário:** as últimas lanchas saem às 18h30. O truque é o **ônibus noturno** (sai de São Paulo ~22h, chega a Angra ~7h): você desembarca com o dia inteiro para atravessar. Continua funcionando.
 - **Via Paraty:** muita gente pega um ônibus direto para **Paraty**, fica um ou dois dias e depois segue para Angra — veja [De Paraty](#de-paraty).
 
 ## De Paraty
 
 Paraty fica na mesma costa, então a rota é curta:
 
-- Pegue um **ônibus de Paraty a Angra dos Reis** — os ônibus locais saem mais ou menos a cada 30 minutos (~2 h, ~R$15); há também dois ônibus turísticos por dia (~R$18).
+- Pegue um **ônibus de Paraty a Angra dos Reis** — os ônibus locais da Colitur saem mais ou menos a cada 30 minutos (~2 h, R$27,50); há também dois ônibus turísticos por dia (~R$18).
 - De Angra, pegue uma **barca ou lancha** até a Vila do Abraão (lancha ~R$80; na alta ~R$100).
 
 ## De Mangaratiba
 
-Mangaratiba é o **porto mais perto do Rio por estrada** (~106 km), atendido pela barca pública **CCR Barcas**:
+Mangaratiba é o **porto mais perto do Rio por estrada** (~106 km), atendido pela barca pública:
 
-- **Travessia:** ~1h30, por ~R$22,50.
+- **Travessia:** ~1h30, por ~R$20,50.
 - **Horário:** uma única ida por dia (~8h) e um retorno no fim da tarde (~17h30). Perdeu, não tem outra.
 - **Atenção:** esse trecho de mar costuma ser **agitado** — evite se você enjoa fácil. (A barca, por outro lado, é um barco gigantesco: aguenta condições que nenhuma lancha atravessa.)
 
@@ -123,8 +123,8 @@ Mangaratiba é o **porto mais perto do Rio por estrada** (~106 km), atendido pel
 
 | Porto | Distância do Rio | Travessia até o Abraão | Mar | Saídas |
 |---|---|---|---|---|
-| **Conceição de Jacareí** | ~130 km | ~20 min (lancha) | Geralmente calmo | A cada 1 h, ~8h–18h30 |
-| **Angra dos Reis** | ~160 km | ~30 min (lancha) / ~1h30 (barca) | Geralmente calmo | A cada 1 h, ~8h–18h30 |
+| **Conceição de Jacareí** | ~130 km | ~20 min (lancha) | Geralmente calmo | A cada 1 h, 8h–18h30 |
+| **Angra dos Reis** | ~160 km | ~30 min (lancha) / ~1h30 (barca) | Geralmente calmo | A cada 1 h, 8h–18h30 |
 | **Mangaratiba** | ~106 km — a mais perto por estrada | ~1h30 (barca) | O mais agitado | Uma ida por dia (~8h) |
 
 Em Angra, as **lanchas saem do cais de Santa Luzia** e a **barca, do Cais da Lapa** — são dois pontos diferentes; confirme qual é o seu.
@@ -143,13 +143,13 @@ Informação que quase nenhum guia tem e que muda a viagem de quem vem dirigindo
 
 A pergunta de ansiedade número um de quem tem voo de volta — e a resposta honesta de quem mora aqui:
 
-**Quase nunca. Em quase sete anos morando na ilha, as travessias foram canceladas duas vezes.**
+**Quase nunca. Em mais de sete anos morando na ilha, as travessias foram canceladas duas vezes.**
 
 Por que tão pouco? Porque isso aqui não é travessia de oceano aberto: a ilha fica a **~21 km** do continente e a baía é **protegida** — a entrada é contida por uma ilha, é mar fechado. E as embarcações não são barquinhos: as lanchas da travessia são barcos fechados para ~50 passageiros, com dois motores de 300 hp. Para não ter travessia, precisa haver um impedimento de verdade — uma tempestade séria.
 
 - **O que cancela primeiro:** o taxi boat (de longe o mais precário — mais um motivo para evitá-los). A barca de Mangaratiba, por outro lado, é um barco gigantesco que já navegou em condições extremas.
 - **Se você reservou, te atravessam** — e no mesmo tipo de embarcação que contratou: nunca vão te passar de uma lancha para um taxi boat. A comunidade daqui é fechada e orgulhosa da sua ilha; o passageiro é bem tratado.
-- **O risco real é outro:** chegar ao porto em cima da última saída (~18h/18h30) **sem nada reservado**. Aí sim você pode dormir no continente. Seja previdente — este guia existe para isso.
+- **O risco real é outro:** chegar ao porto em cima da última saída (18h30) **sem nada reservado**. Aí sim você pode dormir no continente. Seja previdente — este guia existe para isso.
 - **Ilhado na ilha? Ninguém fica ilhado.** Condições extremas são previstas e avisadas com antecedência.
 - **Noites de folga por precaução? Não precisa.** Se acontecer o quase-impossível, avise sua hospedagem e seu transfer: no máximo você perde uma noite, no dia seguinte se resolve.
 

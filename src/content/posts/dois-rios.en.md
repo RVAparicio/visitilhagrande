@@ -22,7 +22,7 @@ heroAlt: "Aerial of Dois Rios bay, Ilha Grande, a horseshoe beach where a river 
 related: [lopes-mendes, pico-do-papagaio, boat-tours]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "Can you visit the old prison at Dois Rios?"
     a: "Yes: the prison ran from 1904 to 1994, when it was demolished and turned into a museum. The whole site belongs to UERJ, and when you arrive the prison police still posted there give you a calm check. Give the beach and the museum a few unhurried hours."
@@ -40,7 +40,7 @@ A dramatic beach in a cove **between two steep mountains**, framed by the two fr
 
 ![Aerial of the abandoned Cândido Mendes prison ruins at Dois Rios, Ilha Grande](../../assets/dois-rios-prison-ruins-ilha-grande.jpg)
 
-It's also a place with an unusual past. **A coffee plantation, then a vast *fazenda*, then one of Brazil's most infamous prisons** — and it's one of the very few spots on earth reclaimed *from* being a prison (and from becoming a mass-tourism resort) and kept, instead, meticulously preserved. **The jail was demolished in 1994 and turned into a museum.** The whole site belongs to **UERJ**, the State University of Rio de Janeiro, so no one can settle, live or buy a plot here — the few families who remain are heirs of the old prison guards, still guarding their heritage. **The story goes that caimans were once released into the rivers** to discourage prisoners from escaping by water; in the end, so they say, the people ended up eating the caimans. When you arrive, the penal police still posted here do a quiet check-in. Very few travellers ever make it out this far.
+It's also a place with an unusual past. **A coffee plantation, then a vast *fazenda*, then one of Brazil's most infamous prisons** — and it's one of the very few spots on earth reclaimed *from* being a prison (and from becoming a mass-tourism resort) and kept, instead, meticulously preserved. **The jail was demolished in 1994 and turned into a museum.** The museum opens Tuesday to Sunday, 10:00–16:00; it is closed on Mondays. The whole site belongs to **UERJ**, the State University of Rio de Janeiro, so no one can settle, live or buy a plot here — the few families who remain are heirs of the old prison guards, still guarding their heritage. **The story goes that caimans were once released into the rivers** to discourage prisoners from escaping by water; in the end, so they say, the people ended up eating the caimans. When you arrive, the penal police still posted here do a quiet check-in. Very few travellers ever make it out this far.
 
 ## Getting there on foot: T14
 

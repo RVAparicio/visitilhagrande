@@ -22,7 +22,7 @@ heroAlt: "La cascade Cachoeira da Feiticeira dans la forêt tropicale, Ilha Gran
 related: [historic-circuit, walkable-beaches, dois-rios]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "Comment aller à pied à la cascade de la Feiticeira ?"
     a: "Depuis Vila do Abraão par les sentiers T1 + T2, en partant de la guérite jaune des gardes à l'entrée du Parque Estadual. Il y a ~3,9 km jusqu'à la plage, avec une seule montée jusqu'à ~160 m : ~1h40–2h l'aller avec le détour par la cascade."
@@ -42,17 +42,18 @@ L'été à Ilha Grande, la forêt se change en sauna. La température peut frôl
 
 ## L'itinéraire, étape par étape
 
-Il commence sur le **sentier T1**, à l'**entrée du Parc d'État d'Ilha Grande**, où vous repérerez une **guérite jaune** de gardes (*guarita amarela*) et la première bifurcation.
+Il commence sur le **sentier T1**, à l'**entrée du Parc d'État d'Ilha Grande**, où vous repérerez une **guérite jaune** de gardes (*guarita amarela*).
 
 | Étape | Ce que vous faites |
 |---|---|
-| **1. Première bifurcation (à la guérite)** | **À gauche** : montée douce jusqu'au vieil **aqueduc**, en passant par les [**ruines du Lazareto**](/fr/circuit-historique-abraao/) (un ancien hôpital de quarantaine du XIXe siècle). |
-| **2. L'aqueduc** | Le point de décision naturel : continuer ou faire demi-tour ? Un bel endroit où s'arrêter, un endroit honnête où s'engager. |
-| **3. La montée** | Une seule montée soutenue jusqu'à un maximum d'à peine **~160 m**, puis une descente qui ramène presque au niveau de la mer. |
-| **4. Deuxième bifurcation (près du bas)** | **À gauche**, on remonte vers le grondement froid de la **Cachoeira da Feiticeira** — plongez-y directement et baignez-vous. Ça en vaut largement la peine. |
-| **5. Vers la plage** | Rejoignez le **T2** et filez vers le **nord** jusqu'à la **Praia de Feiticeira**. |
+| **1. Tout droit par le front de mer** | Continuez toujours tout droit par la Beira-Mar jusqu'aux [**ruines du Lazareto**](/fr/circuit-historique-abraao/) (un ancien hôpital de quarantaine du XIXe siècle). Il ne faut pas tourner. |
+| **2. La seule bifurcation, en Y** | **À gauche** : montée douce jusqu'au vieil **aqueduc**. |
+| **3. L'aqueduc** | Le point de décision naturel : continuer ou faire demi-tour ? Un bel endroit où s'arrêter, un endroit honnête où s'engager. |
+| **4. La montée** | Une seule montée soutenue jusqu'à un maximum d'à peine **~160 m**, puis une descente qui ramène presque au niveau de la mer. |
+| **5. Le détour de la cascade (près du bas)** | **À gauche**, on remonte vers le grondement froid de la **Cachoeira da Feiticeira** — plongez-y directement et baignez-vous. Ça en vaut largement la peine. |
+| **6. Vers la plage** | Rejoignez le **T2** et filez vers le **nord** jusqu'à la **Praia de Feiticeira**. |
 
-*Note :* à la première bifurcation, **à droite**, on reste au niveau de la mer vers la [**Praia Preta**](/fr/plages-a-pied-depuis-abraao/) et la [**Praia do Galego**](/fr/plages-a-pied-depuis-abraao/) — une option plage, à faire de préférence à l'aller.
+*Note :* sur le front de mer, au niveau de la mer, vous avez la [**Praia Preta**](/fr/plages-a-pied-depuis-abraao/) et la [**Praia do Galego**](/fr/plages-a-pied-depuis-abraao/) — une option plage, à faire de préférence à l'aller.
 
 **Totaux :** jusqu'à la plage avec la cascade, **~1h40–2h** à l'aller ; retour sans elle, **~1h20–1h40**.
 
@@ -70,4 +71,4 @@ Contrairement à [Dois Rios](/fr/dois-rios-ilha-grande/), ici le bateau du retou
 
 - **Ne traînez pas sur la plage au-delà de 15h30.** Comme Feiticeira est le *dernier arrêt* des tours les plus populaires, les bateaux y débarquent en fin de journée et la petite plage se remplit. Profitez de votre temps sur le sable et reprenez le chemin du retour **avant 15h30**, pour en jouir avant que la foule n'arrive.
 - **Ne partez pas sans répulsif ni bonnes chaussures.** La forêt est humide et pleine d'insectes, et la pierre, les madriers et l'argile rouge sont glissants — des chaussures de randonnée sauvent vos chevilles.
-- **Ne vous croyez pas obligé de refaire la cascade au retour.** Sauter le détour de la deuxième bifurcation au retour retranche une vraie part du temps (~1h20–1h40 au lieu de ~2h) — faites le plongeon une fois, à l'aller, quand la chaleur l'a mérité.
+- **Ne vous croyez pas obligé de refaire la cascade au retour.** Sauter le détour de la cascade au retour retranche une vraie part du temps (~1h20–1h40 au lieu de ~2h) — faites le plongeon une fois, à l'aller, quand la chaleur l'a mérité.

@@ -21,7 +21,7 @@ heroAlt: "As ruínas do aqueduto do século XIX no Circuito Histórico (T1), Ilh
 related: [feiticeira, walkable-beaches, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "O que são as ruínas do Lazareto?"
     a: "Uma construção do século XIX, com o aqueduto ainda de pé no meio das árvores, erguida como estação de quarentena para os imigrantes que chegavam por mar e, mais tarde, transformada em leprosário. São o coração do Circuito Histórico."
@@ -47,8 +47,8 @@ Ele começa logo ali, ao lado do cais principal da **Vila do Abraão**, na **ent
 
 | Trecho | O que você faz |
 |---|---|
-| **1. Na guarita, vá à direita** | Você está na **T1** — ela te leva à [**Praia Preta**](/pt/praias-a-pe-de-abraao/), às **ruínas do Lazareto** e à [**Praia do Galego**](/pt/praias-a-pe-de-abraao/). |
-| **2. Uma segunda bifurcação** | Te conduz às piscinas naturais — o **poção** — e ao antigo **aqueduto**. |
+| **1. Da guarita, sempre reto** | Siga reto pela Beira-Mar (a orla), sem virar. É a **T1** — ela te leva à [**Praia Preta**](/pt/praias-a-pe-de-abraao/), às **ruínas do Lazareto** e à [**Praia do Galego**](/pt/praias-a-pe-de-abraao/). |
+| **2. A única bifurcação, em Y** | **À esquerda**: te conduz às piscinas naturais — o **poção** — e ao antigo **aqueduto**. |
 | **3. No aqueduto, dê meia-volta** | Este é o seu único ponto de decisão. Volte daqui em direção ao **Abraão** e você fez o circuito redondinho de **~3 km, ~1 hora**. Siga em frente e você se comprometeu com a trilha da **Feiticeira** — uma bela aventura, mas um dia bem mais longo. |
 
 Você segue o mesmo caminho o tempo todo, então não tem como se perder — só lembre que o aqueduto é onde se dá a volta. O piso é liso e plano o bastante até para avós com passo inseguro num dia seco; depois de chuva a argila avermelhada fica realmente escorregadia, então para quem anda com dificuldade (ou com carrinho de bebê) deixe para um dia seco.

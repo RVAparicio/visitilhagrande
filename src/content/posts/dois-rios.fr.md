@@ -22,7 +22,7 @@ heroAlt: "Vue aérienne de la baie de Dois Rios, Ilha Grande, plage en fer à ch
 related: [lopes-mendes, pico-do-papagaio, boat-tours]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "Peut-on visiter l'ancienne prison de Dois Rios ?"
     a: "Oui : la prison a fonctionné de 1904 à 1994, année où elle a été démolie et transformée en musée. Tout le site appartient à l'UERJ, et à l'arrivée la police pénitentiaire encore postée sur place procède à un contrôle tranquille. Comptez quelques heures sans hâte pour la plage et le musée."
@@ -40,7 +40,7 @@ Une plage spectaculaire dans une crique **entre deux montagnes escarpées**, enc
 
 ![Vue aérienne des ruines de l'ancienne prison Cândido Mendes à Dois Rios, Ilha Grande](../../assets/dois-rios-prison-ruins-ilha-grande.jpg)
 
-C'est aussi un lieu au passé hors du commun. **Une plantation de café, puis une vaste *fazenda*, puis l'une des prisons les plus tristement célèbres du Brésil** — et c'est l'un des très rares endroits au monde arraché à sa condition de prison (et à un projet de complexe touristique de masse) pour être, à la place, méticuleusement préservé. **La prison a été démolie en 1994 et transformée en musée.** Tout le site appartient à l'**UERJ**, l'Université d'État de Rio de Janeiro, si bien que personne ne peut s'y installer, y vivre ou y acheter un terrain — les quelques familles qui restent sont les héritières des anciens gardiens, qui veillent encore sur leur héritage. **On raconte qu'on avait autrefois lâché des caïmans dans les rivières** pour décourager les évasions par l'eau ; à la fin, dit-on, ce sont les gens qui ont fini par manger les caïmans. À votre arrivée, la police pénitentiaire encore postée ici procède à un discret contrôle. Très peu de voyageurs poussent jusqu'ici.
+C'est aussi un lieu au passé hors du commun. **Une plantation de café, puis une vaste *fazenda*, puis l'une des prisons les plus tristement célèbres du Brésil** — et c'est l'un des très rares endroits au monde arraché à sa condition de prison (et à un projet de complexe touristique de masse) pour être, à la place, méticuleusement préservé. **La prison a été démolie en 1994 et transformée en musée.** Le musée ouvre du mardi au dimanche, de 10h00 à 16h00 ; il est fermé le lundi. Tout le site appartient à l'**UERJ**, l'Université d'État de Rio de Janeiro, si bien que personne ne peut s'y installer, y vivre ou y acheter un terrain — les quelques familles qui restent sont les héritières des anciens gardiens, qui veillent encore sur leur héritage. **On raconte qu'on avait autrefois lâché des caïmans dans les rivières** pour décourager les évasions par l'eau ; à la fin, dit-on, ce sont les gens qui ont fini par manger les caïmans. À votre arrivée, la police pénitentiaire encore postée ici procède à un discret contrôle. Très peu de voyageurs poussent jusqu'ici.
 
 ## Y aller à pied : T14
 

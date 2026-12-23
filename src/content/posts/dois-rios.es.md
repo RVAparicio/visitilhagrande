@@ -22,7 +22,7 @@ heroAlt: "Vista aérea de la bahía de Dois Rios, Ilha Grande, playa en herradur
 related: [lopes-mendes, pico-do-papagaio, boat-tours]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "¿Se puede visitar la antigua prisión de Dois Rios?"
     a: "Sí: la prisión funcionó de 1904 a 1994, cuando fue demolida y transformada en museo. Todo el predio pertenece a la UERJ, y al llegar la policía penal que todavía está apostada ahí te hace un registro tranquilo. Vale la pena darle unas horas a la playa y al museo."
@@ -40,7 +40,7 @@ Una playa dramática en una cala **entre dos morros empinados**, enmarcada por l
 
 ![Vista aérea de las ruinas del antiguo presidio Cândido Mendes en Dois Rios, Ilha Grande](../../assets/dois-rios-prison-ruins-ilha-grande.jpg)
 
-Es, además, un sitio con un pasado fuera de lo común. **Una plantación de café, después una enorme *fazenda*, después una de las prisiones más infames de Brasil** — y es uno de los poquísimos puntos del planeta rescatado *de* ser una cárcel (y de convertirse en un resort de turismo masivo) y que, en cambio, se conservó con esmero. **La cárcel fue demolida en 1994 y transformada en museo.** Todo el predio pertenece a la **UERJ**, la Universidad del Estado de Río de Janeiro, de modo que nadie puede instalarse, vivir ni comprar un terreno acá — las pocas familias que quedan son herederas de los antiguos guardias, todavía custodiando su patrimonio. **Cuenta la historia que alguna vez soltaron caimanes en los ríos** para desalentar las fugas por agua; al final, según dicen, la gente terminó comiéndose a los caimanes. Cuando llegás, la policía penal que todavía está apostada acá te hace un registro tranquilo. Muy pocos viajeros llegan tan lejos.
+Es, además, un sitio con un pasado fuera de lo común. **Una plantación de café, después una enorme *fazenda*, después una de las prisiones más infames de Brasil** — y es uno de los poquísimos puntos del planeta rescatado *de* ser una cárcel (y de convertirse en un resort de turismo masivo) y que, en cambio, se conservó con esmero. **La cárcel fue demolida en 1994 y transformada en museo.** El museo abre de martes a domingo, de 10:00 a 16:00; los lunes está cerrado. Todo el predio pertenece a la **UERJ**, la Universidad del Estado de Río de Janeiro, de modo que nadie puede instalarse, vivir ni comprar un terreno acá — las pocas familias que quedan son herederas de los antiguos guardias, todavía custodiando su patrimonio. **Cuenta la historia que alguna vez soltaron caimanes en los ríos** para desalentar las fugas por agua; al final, según dicen, la gente terminó comiéndose a los caimanes. Cuando llegás, la policía penal que todavía está apostada acá te hace un registro tranquilo. Muy pocos viajeros llegan tan lejos.
 
 ## Cómo llegar a pie: T14
 

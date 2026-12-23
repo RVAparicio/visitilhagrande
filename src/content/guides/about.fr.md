@@ -23,7 +23,7 @@ Je suis le fils de parents argentins, né à São Paulo, au Brésil, et élevé 
 
 J'ai rencontré ma femme à Córdoba, où je vivais alors ; elle est de Buenos Aires. Nous avons beaucoup voyagé — et un jour elle est tombée amoureuse de cet endroit et m'a demandé si nous pouvions venir y vivre. Un an plus tard, nous avions la pousada. Nous avons tout lancé en 2018 et avons débarqué sur l'île le **29 septembre 2019**, juste avant la pandémie. Après des années dans la boucle inflationniste sans fin de la ville, nous voulions essayer quelque chose de complètement différent.
 
-Dès le début, ce fut plus facile que prévu. L'île nous a accueillis — même pendant la pandémie — et chaque jour nous la comprenons un peu mieux et nous fondons un peu plus dans sa nature. Près de sept ans plus tard, c'est chez nous.
+Dès le début, ce fut plus facile que prévu. L'île nous a accueillis — même pendant la pandémie — et chaque jour nous la comprenons un peu mieux et nous fondons un peu plus dans sa nature. Plus de sept ans plus tard, c'est chez nous.
 
 > *"Ce lieu cache d'innombrables miroirs parmi ses arbres paisibles et ses douces cascades. La sage nature a su les polir avec des siècles de patience. Quiconque ose s'y pencher se voit, peut-être, pour la première fois. Sa vertu ne renvoie pas la figure ; elle révèle l'être qui l'habite.*
 >

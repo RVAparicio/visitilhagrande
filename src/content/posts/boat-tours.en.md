@@ -21,7 +21,7 @@ heroAlt: "Aerial of Caxadaço cove, Ilha Grande, with turquoise water and golden
 related: [lagoons, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-09
+updatedDate: 2026-12-23
 faq:
   - q: "Which Ilha Grande boat tour is best?"
     a: "It depends on the water you want. For the open-sea south, Super Sul packs the best of the south into one day and Volta à Ilha goes all the way round the island; for calm water, Meia Volta covers both lagoons, and the Gruta do Acaiá tour adds the sea cave, the most memorable thing on the calm side if you are not claustrophobic. For a full day, pay a bit more and go in a lancha, not a CF."
@@ -100,6 +100,19 @@ Prices below are **rough, per person and fluctuate** with the season — treat t
 **Private hire is priced per boat, not per person:** about **R$1,500 per trip** (~R$1,400–2,000), a total you split between up to 10 passengers. Hours are custom (no return after ~5:30 pm); lunch: ask when booking.
 
 I haven't named operators here on purpose — boats and prices change hands often here. Any of the agencies along the Abraão waterfront sells these same tours; the table above tells you what to expect, and for the full-day tours, insist on a lancha.
+
+## What to ask before you book a tour
+
+Four questions, before you pay or leave a deposit:
+
+1. **What is the final price?** As in any tourist spot: how much it comes to in total.
+2. **What time does it leave, and what time does it get back?**
+3. **Where do we board?** Get the exact spot.
+4. **How late can I cancel and still get my money back?** Almost everyone has a similar policy: up to about 1 hour before departure. Confirm yours.
+
+That last one causes the most confusion. If you give notice 5 minutes before, it counts as a no-show and you get nothing back. And it happens: a night of too many caipirinhas, a meal that didn't agree with you, and in the morning you're in no state to get on a boat.
+
+> ⏰ **The trick is an alarm clock.** If the tour leaves at 9:30, set it early, see how you feel and, if you're not going, let them know by 8:00.
 
 ## CF or lancha? Choosing your boat
 

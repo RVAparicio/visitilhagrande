@@ -6,7 +6,7 @@ lang: "es"
 slug: "ilha-grande-desde-argentina"
 translationKey: "arrival"
 publishedDate: 2026-07-13
-updatedDate: 2026-07-13
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "¿Cómo llego a Ilha Grande desde Argentina?"
@@ -19,15 +19,19 @@ faq:
     a: "Al menos cinco noches; lo ideal, siete o más. Con cinco, la estadística juega a favor: una puede tocar con lluvia y las otras suelen ser espectaculares. Con dos o tres, si se pone feo el clima, te fuiste sin conocer la isla."
   - q: "¿Es seguro Ilha Grande para el turista argentino?"
     a: "Sí. Vila do Abraão es una villa tranquila, sin autos y con muy baja criminalidad, y hay una comunidad argentina bien nutrida. La mayor 'inseguridad' del viaje son los taxis en Río a la vuelta, no la isla."
+  - q: "¿Puedo entrar a Brasil solo con el DNI argentino?"
+    a: "Sí. Alcanza con el DNI físico, vigente y en buen estado; el digital no sirve. Conviene que le queden al menos 100 a 120 días antes del vencimiento, porque te pueden pedir unos 90 desde la entrada y algunas aerolíneas piden más."
 ---
 
-Si estás pensando en venir a **Ilha Grande desde Argentina**, esta guía es para vos. No es otra de esas notas de viajar con lo mínimo —que en el fondo termina siendo perder dos días para ahorrarte unos reales—. Es al revés: cómo hacerla bien. Te la cuenta alguien que vive en la isla hace casi siete años.
+Si estás pensando en venir a **Ilha Grande desde Argentina**, esta guía es para vos. No es otra de esas notas de viajar con lo mínimo —que en el fondo termina siendo perder dos días para ahorrarte unos reales—. Es al revés: cómo hacerla bien. Te la cuenta alguien que vive en la isla hace más de siete años.
 
 ## Antes de venir: esto no es Río ni Floripa
 
 Algo que conviene entender antes de comprar nada: **Ilha Grande no se parece a ningún otro destino de Brasil.** No es como ir a Río, a Camboriú o a Florianópolis, donde bajás del avión y ya estás en el lugar. Es una isla **aislada**: no hay autos, no hay puentes, no hay aeropuerto — acá todo se mueve **caminando o en bote**.
 
 ¿Qué significa en la práctica? Dos cosas. Que **sí o sí** vas a hacer un trasbordo para llegar. Y que **sí o sí** algún día se te va a "perder": te puede tocar una jornada de mal clima encerrado, o quedarte sin salir a una excursión porque el mar no da. En Río vas siete días y estás siete días en Río, punto; acá el ritmo es otro — y esa es, justamente, la gracia. Por eso lo primero que conviene resolver no es el vuelo ni el hotel, sino **cuántas noches le dedicás** (spoiler: cinco como mínimo — abajo el porqué).
+
+> 🪪 **¿Qué documento traer? Con el DNI alcanza.** Para entrar a Brasil no necesitás pasaporte ni visa: venís con el DNI y nada más. Eso sí, el **físico, vigente y en buen estado** — el digital del celular no sirve. Mirá el vencimiento antes de comprar el pasaje: te pueden pedir que le queden unos 90 días desde la entrada, y algunas aerolíneas piden más. Lo ideal es tener **100 o 120 días**. Ante la duda, confirmalo con tu aerolínea.
 
 ## Cómo llegar a Ilha Grande desde Argentina
 
@@ -42,7 +46,7 @@ Acá está el detalle que a los argentinos les cambia el viaje: el tramo Río–
 | Quiénes viajan | Lo que conviene | Precio aprox. por persona |
 |---|---|---|
 | **En pareja** | Transfer compartido, puerta a muelle | ~R$200 |
-| **3 personas o más** | Uber al muelle de Conceição de Jacareí + lancha | ≈ R$58–77 (el auto, ~R$230, dividido entre 3 o 4) + lancha |
+| **3 personas o más** | Uber al muelle de Conceição de Jacareí + lancha | ≈ R$63–100 (el auto, ~R$250–300, dividido entre 3 o 4) + lancha |
 
 > Los precios son aproximados y cambian con la temporada — tomalos como referencia, no como presupuesto. El precio de la lancha, con horarios y puertos, está en la guía general enlazada más abajo.
 
@@ -79,7 +83,7 @@ La solución es simple, y son dos pasos:
 
 ## Errores frecuentes del argentino (para que no los cometas)
 
-- **Creer que en Brasil está todo cerca.** Es el que más veo. Llegás a Río, te venís para acá —unos 130 km, un par de horas— y después decís "bueno, ahora me tiro a Búzios"… que está a 400 y pico de kilómetros, para el lado exactamente opuesto. La zona de Río se juega en dos ejes: **Río + norte** (Búzios, Arraial do Cabo, Cabo Frio) o **Río + sur** (Ilha Grande, Paraty). No es "o Río o isla, patria o muerte" — es elegir un eje. Dos destinos en dos semanas está perfecto (por ejemplo, cinco días en Río y siete noches acá); pero tres lugares en direcciones opuestas es pasarte las vacaciones arriba de un auto.
+- **Creer que en Brasil está todo cerca.** Es el que más veo. Llegás a Río, te venís para acá —unos 130 km, alrededor de 3 horas— y después decís "bueno, ahora me tiro a Búzios"… que está a 400 y pico de kilómetros, para el lado exactamente opuesto. La zona de Río se juega en dos ejes: **Río + norte** (Búzios, Arraial do Cabo, Cabo Frio) o **Río + sur** (Ilha Grande, Paraty). No es "o Río o isla, patria o muerte" — es elegir un eje. Dos destinos en dos semanas está perfecto (por ejemplo, cinco días en Río y siete noches acá); pero tres lugares en direcciones opuestas es pasarte las vacaciones arriba de un auto.
 - **Venir por menos de cinco noches.** Ya lo dijimos, pero es de los peores: le errás al clima un día y te quedaste sin isla.
 - **Ratonear el traslado.** Ahorrarte cinco reales en un bus para después perder quince en un taxi —y una tarde entera— es la peor economía que hay. Las vacaciones son **tu tiempo de calidad**: es cuando salís de la rutina que te aprieta todo el año, cuando descansás, comés rico, te das los gustos, te despejás. No lo cambies por unas monedas.
 

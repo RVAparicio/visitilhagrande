@@ -23,7 +23,7 @@ Sou filho de pais argentinos, nascido em São Paulo, no Brasil, e criado na Arge
 
 Conheci minha esposa em Córdoba, onde eu morava na época; ela é de Buenos Aires. Começamos a viajar muito — e um dia ela se apaixonou por este lugar e me pediu para virmos morar aqui. Um ano depois tínhamos a pousada. Pusemos tudo em marcha em 2018 e desembarcamos na ilha em **29 de setembro de 2019**, pouco antes da pandemia. Depois de anos no eterno ciclo inflacionário da cidade, queríamos experimentar algo completamente diferente.
 
-Desde o início foi mais fácil do que esperávamos. A ilha nos acolheu — mesmo durante a pandemia — e a cada dia a entendemos um pouco melhor e nos mimetizamos um pouco mais com a sua natureza. Quase sete anos depois, este é o nosso lar.
+Desde o início foi mais fácil do que esperávamos. A ilha nos acolheu — mesmo durante a pandemia — e a cada dia a entendemos um pouco melhor e nos mimetizamos um pouco mais com a sua natureza. Mais de sete anos depois, este é o nosso lar.
 
 > *"Este lugar esconde inúmeros espelhos entre suas árvores serenas e cachoeiras mansas. A sábia natureza soube poli-los com séculos de paciência. Quem se atrever a debruçar-se sobre ela se vê, talvez, pela primeira vez. Sua virtude não devolve a figura; revela o ser que nela habita.*
 >

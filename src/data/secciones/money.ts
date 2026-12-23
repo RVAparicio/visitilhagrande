@@ -1,4 +1,4 @@
-// Fotos por sección de «Cómo pagar» (9 H2). Fotos reales: H2 1 (billete) y H2 2 (puesto con Pix); apertura: calle
+// Fotos por sección de «Cómo pagar» (10 H2). Fotos reales: H2 1 (billete) y H2 2 (puesto con Pix); apertura: calle
 // comercial de Vila do Abraão. Pasada 12 (Sebastián): sin imágenes generadas con IA; el margen lo ocupan los
 // recuadros del texto como NOTAS AL MARGEN (marginNotes, abajo; GuideArticle + global.css §7d).
 import type { SectionPhoto } from '../../lib/section-photos';

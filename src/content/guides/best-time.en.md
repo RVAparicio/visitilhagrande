@@ -5,7 +5,7 @@ lang: "en"
 slug: "best-time-to-visit-ilha-grande"
 translationKey: "best-time"
 publishedDate: 2026-06-10
-updatedDate: 2026-06-10
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "What is the best month to visit Ilha Grande?"
@@ -18,6 +18,8 @@ faq:
     a: "Yes — the water is pleasant most of the year, warmest in summer and a little cooler in winter. You can swim and snorkel all year; the main difference between seasons is the crowds and the rain, not the temperature."
   - q: "When is it quietest on Ilha Grande?"
     a: "Outside the Brazilian holiday peaks — so the shoulder months (April–June, September–November), avoiding Carnival, New Year, Easter, July and long weekends. Arrive midweek and you'll often have the trails and quieter beaches almost to yourself."
+  - q: "What can you do on Ilha Grande when it rains?"
+    a: "Not much: it is an island for being outdoors. Some people hike anyway in a rain cape; the rest wander the small village shops, take their time over a meal or stay in. It helps to pick a place with streaming and board games."
 ---
 
 The short answer: the **best time to visit Ilha Grande is the shoulder seasons — roughly April to June and September to November**. You get warm, swimmable water, a good chance of clear days, far fewer people and noticeably lower prices than in peak summer.
@@ -72,6 +74,15 @@ Beyond the holidays, Vila do Abraão has its own calendar worth timing your trip
 - **Carnaval** — the biggest party of the year, and very busy.
 
 If you'd rather have the trails and beaches to yourself, plan around these dates; if you want the island at its most festive, plan *for* them — but book early.
+
+## What to do if it rains
+
+Honestly, not much. This is an island for being outdoors, and rain slows everything down. What people do:
+
+- **Go out anyway.** Some put on a rain cape and hit a trail. If that's you, take care: the ground gets slippery.
+- **Wander the village.** Instead of a mall, the small, humble shops here, and the odd gallery.
+- **Eat well and take your time.** It's the day to [sit down at a good restaurant](/where-to-eat-ilha-grande/).
+- **Stay in.** Look for a place with **streaming**, and board games if possible. Ask before you book.
 
 ## What the weather means for your trip
 

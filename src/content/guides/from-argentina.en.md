@@ -6,7 +6,7 @@ lang: "en"
 slug: "rio-de-janeiro-to-ilha-grande"
 translationKey: "arrival"
 publishedDate: 2026-07-13
-updatedDate: 2026-07-13
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "How do I get from Rio de Janeiro to Ilha Grande?"
@@ -21,7 +21,7 @@ faq:
     a: "Yes. Vila do Abraão is a calm, car-free village with very low crime. The biggest hassle of the whole trip is usually finding a taxi in Rio on the way back, not the island itself."
 ---
 
-If you're planning to reach **Ilha Grande from Rio de Janeiro**, this guide is for you. It's not another "how to do it on the cheap" piece — the kind that, deep down, means losing two days to save a few reais. It's the opposite: how to do it right. Written by someone who has lived on the island for almost seven years.
+If you're planning to reach **Ilha Grande from Rio de Janeiro**, this guide is for you. It's not another "how to do it on the cheap" piece — the kind that, deep down, means losing two days to save a few reais. It's the opposite: how to do it right. Written by someone who has lived on the island for more than seven years.
 
 ## Before you come: this isn't a beach resort you fly into
 
@@ -36,7 +36,7 @@ Rio de Janeiro is your gateway — you fly into **Galeão (GIG)**, Rio's interna
 | Your group | Best option | Rough price per person |
 |---|---|---|
 | **A couple** | Shared transfer, door to pier | ~R$200 |
-| **Three or more** | Uber to the Conceição de Jacareí pier + speedboat | ≈ R$58–77 (a ~R$230 car split 3–4 ways) + boat |
+| **Three or more** | Uber to the Conceição de Jacareí pier + speedboat | ≈ R$63–100 (a ~R$250–300 car split 3–4 ways) + boat |
 
 > Prices are approximate and change with the season — treat them as a guide, not a quote. Boat prices, with schedules and ports, are in the main guide linked below.
 
@@ -65,7 +65,7 @@ Rio de Janeiro is your gateway — you fly into **Galeão (GIG)**, Rio's interna
 
 ## Common mistakes (so you don't make them)
 
-- **Assuming everything in Brazil is close.** This is the one I see most. You land in Rio, come down here — about 130 km, a couple of hours — and then think "right, now I'll pop over to Búzios"… which is 400-plus kilometres away, in the exact opposite direction. The Rio region runs on two axes: **Rio + north** (Búzios, Arraial do Cabo, Cabo Frio) or **Rio + south** (Ilha Grande, Paraty). It isn't "Rio or the island, all or nothing" — it's about choosing an axis. Two destinations in two weeks is perfect (say, five days in Rio and seven nights here); but three places in opposite directions means spending your holiday in a car.
+- **Assuming everything in Brazil is close.** This is the one I see most. You land in Rio, come down here — about 130 km, around 3 hours — and then think "right, now I'll pop over to Búzios"… which is 400-plus kilometres away, in the exact opposite direction. The Rio region runs on two axes: **Rio + north** (Búzios, Arraial do Cabo, Cabo Frio) or **Rio + south** (Ilha Grande, Paraty). It isn't "Rio or the island, all or nothing" — it's about choosing an axis. Two destinations in two weeks is perfect (say, five days in Rio and seven nights here); but three places in opposite directions means spending your holiday in a car.
 - **Coming for fewer than five nights.** We said it already, but it's one of the worst: miss the weather on one day and you're left without the island.
 - **Skimping on the transfer.** Saving five reais on a bus only to lose fifteen on a taxi — and a whole afternoon — is the worst economy there is. A holiday is **your quality time**: it's when you step out of the routine that grips you all year, when you rest, eat well, treat yourself, clear your head. Don't trade that for loose change.
 

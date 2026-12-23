@@ -278,10 +278,10 @@ export const beaches28: Beach28[] = [
     name: 'Parnaioca',
     group: 'praias',
     desc: {
-      en: `An isolated Atlantic beach of almost 1 km, with coarse yellowish sand and open sea; once the island's largest village (>1,000 inhabitants), today an almost deserted hamlet with ruins and a chapel, no electricity or signal. Reached on foot via trail T16 from Dois Rios (~3 h) or by boat. There is a campsite for overnight stays.`,
-      fr: `Plage atlantique isolée de près de 1 km, au sable grossier jaunâtre et à la mer ouverte ; jadis le plus grand village de l'île (>1 000 habitants), aujourd'hui un hameau presque désert avec des ruines et une chapelle, sans électricité ni réseau. Accès à pied par le sentier T16 depuis Dois Rios (~3 h) ou en bateau. Camping possible pour la nuit.`,
-      pt: `Praia atlântica isolada de quase 1 km, de areia grossa amarelada e mar aberto; outrora a maior vila da ilha (>1.000 habitantes), hoje um povoado quase deserto com ruínas e uma capela, sem luz nem sinal. Chega-se a pé pela trilha T16 desde Dois Rios (~3 h) ou de barco. Há camping para pernoitar.`,
-      es: `Playa atlántica aislada de casi 1 km, de arena gruesa amarillenta y mar abierto; antaño fue la mayor villa de la isla (>1.000 hab.), hoy un caserío casi desierto con ruinas y una capilla, sin luz ni señal. Se llega a pie por la T16 desde Dois Rios (~3 h) o en barco. Hay camping para pernoctar.`,
+      en: `An isolated Atlantic beach of almost 1 km, with coarse yellowish sand and open sea; once the island's largest village (>1,000 inhabitants), today an almost deserted hamlet with ruins and a chapel, no electricity or signal. Reached on foot via trail T16 from Dois Rios (3–4 h) or by boat. There is a campsite for overnight stays.`,
+      fr: `Plage atlantique isolée de près de 1 km, au sable grossier jaunâtre et à la mer ouverte ; jadis le plus grand village de l'île (>1 000 habitants), aujourd'hui un hameau presque désert avec des ruines et une chapelle, sans électricité ni réseau. Accès à pied par le sentier T16 depuis Dois Rios (3–4 h) ou en bateau. Camping possible pour la nuit.`,
+      pt: `Praia atlântica isolada de quase 1 km, de areia grossa amarelada e mar aberto; outrora a maior vila da ilha (>1.000 habitantes), hoje um povoado quase deserto com ruínas e uma capela, sem luz nem sinal. Chega-se a pé pela trilha T16 desde Dois Rios (3–4 h) ou de barco. Há camping para pernoitar.`,
+      es: `Playa atlántica aislada de casi 1 km, de arena gruesa amarillenta y mar abierto; antaño fue la mayor villa de la isla (>1.000 hab.), hoy un caserío casi desierto con ruinas y una capilla, sin luz ni señal. Se llega a pie por la T16 desde Dois Rios (3–4 h) o en barco. Hay camping para pernoctar.`,
     },
   },
   {

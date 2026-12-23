@@ -9,7 +9,7 @@ hubs: [trails]
 hubAnchors:
   trails: "pico-do-papagaio"
 excerpt: "A caminhada mais exigente da ilha: cume a 982 m, o amanhecer sobre a baía e por que à noite é preciso guia credenciado pelo Inea."
-summary: "Esta é a caminhada mais exigente da ilha: trilha T13, ~12 km ida e volta, 5 a 7 h de caminhada e cume a 982 m, o segundo ponto mais alto da ilha. Do Abraão você pega a Estrada de Dois Rios e caminha cerca de 2 km de subida até a entrada da trilha. De dia o guia não é obrigatório; das 17h às 7h, o guia credenciado pelo Inea é obrigatório, cerca de R$230–R$380 por pessoa."
+summary: "Esta é a caminhada mais exigente da ilha: trilha T13, ~12 km ida e volta, 5 a 7 h de caminhada e cume a 982 m, o ponto mais alto da ilha aonde se pode chegar a pé. Do Abraão você pega a Estrada de Dois Rios e caminha cerca de 2 km de subida até a entrada da trilha. De dia o guia não é obrigatório; das 17h às 7h, o guia credenciado pelo Inea é obrigatório, cerca de R$230–R$380 por pessoa."
 facts:
   - { label: "Trilha", value: "T13 · ~12 km ida e volta" }
   - { label: "Cume", value: "982 m" }
@@ -21,7 +21,7 @@ heroAlt: "O cume do Pico do Papagaio ao amanhecer, Ilha Grande"
 related: [dois-rios, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "Precisa de guia para subir o Pico do Papagaio?"
     a: "De dia, não é obrigatório. Entre 17h e 7h, ou seja, para a subida do amanhecer, o guia credenciado pelo INEA para o Parque Estadual da Ilha Grande é obrigatório por lei; estar no CADASTUR não basta. Cada guia leva no máximo 6 pessoas."
@@ -31,13 +31,13 @@ faq:
     a: "É a trilha mais puxada da ilha: T13, ~12 km ida e volta, quase 1 km de desnível e 5 a 7 h de caminhada, com o cume a 982 m. A descida é tão longa quanto a subida (2,5–3,5 h) e pesa mais nos joelhos: leve bastões."
 ---
 
-Você sai do Abraão por volta das 2 da manhã, no escuro, com as pernas que não tinham a menor obrigação de estar acordadas. Por três horas você sobe quase um quilômetro na vertical à luz da lanterna de cabeça, e o seu mundo inteiro encolhe até o pedaço de trilha à sua frente e a respiração de quem está ao seu lado. Aí você chega lá em cima, a **982 m** — o segundo ponto mais alto da ilha — e o céu começa a se mover. Vermelho, depois um anil profundo, depois branco, depois um azul amarelado e pálido e, por fim, o próprio sol se levanta do mar. É como ver o amanhecer pela janela de um avião, só que você veio andando. As nuvens sobem para te visitar. Ninguém fala muito. Depois da noite que você teve, chegar lá parece menos alcançar um mirante e mais ser perdoado por alguma coisa.
+Você sai do Abraão por volta das 2 da manhã, no escuro, com as pernas que não tinham a menor obrigação de estar acordadas. Por três horas você sobe quase um quilômetro na vertical à luz da lanterna de cabeça, e o seu mundo inteiro encolhe até o pedaço de trilha à sua frente e a respiração de quem está ao seu lado. Aí você chega lá em cima, a **982 m** — o ponto mais alto da ilha aonde se pode chegar a pé — e o céu começa a se mover. Vermelho, depois um anil profundo, depois branco, depois um azul amarelado e pálido e, por fim, o próprio sol se levanta do mar. É como ver o amanhecer pela janela de um avião, só que você veio andando. As nuvens sobem para te visitar. Ninguém fala muito. Depois da noite que você teve, chegar lá parece menos alcançar um mirante e mais ser perdoado por alguma coisa.
 
 ## O amanhecer no cume
 
 ![Trilheiros no cume do Pico do Papagaio ao amanhecer sobre a baía, Ilha Grande](../../assets/pico-do-papagaio-summit-sunrise-hikers-ilha-grande.jpg)
 
-É por isso que as pessoas se submetem a tudo isso. A **leste**, a baía inteira se abre — montanhas empilhadas até o horizonte, a densidade e a imensidão do mar — e, em dia claro, o continente do outro lado da água. Então por que nascer do sol e não pôr do sol? Olhe para **oeste** do cume e você terá a resposta: poucos metros mais alto que você está a **Pedra d'Água** (~1.035 m), o verdadeiro ponto culminante da ilha, exatamente onde precisa para bloquear um pôr do sol limpo. Por isso o espetáculo aqui é o amanhecer — e o amanhecer vale despertador que nenhum ser humano deveria obedecer.
+É por isso que as pessoas se submetem a tudo isso. A **leste**, a baía inteira se abre — montanhas empilhadas até o horizonte, a densidade e a imensidão do mar — e, em dia claro, o continente do outro lado da água. Então por que nascer do sol e não pôr do sol? Olhe para **oeste** do cume e você terá a resposta: poucos metros mais alto que você está a **Pedra d'Água** (~1.035 m), o verdadeiro ponto culminante da ilha, inacessível e com acesso proibido, exatamente onde precisa para bloquear um pôr do sol limpo. Por isso o espetáculo aqui é o amanhecer — e o amanhecer vale despertador que nenhum ser humano deveria obedecer.
 
 Lá em cima, antes de as cores chegarem, faz frio e quase silêncio — só o vento, os primeiros pássaros acordando a floresta abaixo de você, e as pessoas que subiram com você.
 

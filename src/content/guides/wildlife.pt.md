@@ -6,7 +6,7 @@ lang: "pt"
 slug: "fauna-ilha-grande"
 translationKey: "wildlife"
 publishedDate: 2026-12-15
-updatedDate: 2026-12-15
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Tem cobra venenosa em Ilha Grande?"
@@ -128,7 +128,7 @@ E se tiver sorte, repare nas costas deles: o pai carrega os filhotes tanto quant
 
 ## O que evitar
 
-- **Dar comida aos bichos.** Nem aos saguis, nem aos quatis, nem ao gambá que revira o lixo. Bicho que aprende a pedir comida acaba entrando nas casas, brigando e, mais cedo ou mais tarde, se dando mal. Guarde a comida e feche bem o saco de lixo. Nem aos peixes das lagoas: pão e biscoito não são comida deles.
+- **Dar comida aos bichos.** Nem aos saguis, nem aos quatis, nem ao gambá que revira o lixo. Bicho que aprende a pedir comida acaba entrando nas casas, brigando e, mais cedo ou mais tarde, se dando mal. Guarde a comida e feche bem o saco de lixo.
 - **Tirar a estrela-do-mar da água para a foto.** Mata. Olhe embaixo d'água.
 - **Tocar ou perseguir as tartarugas.** Elas precisam subir para respirar em paz. O mesmo com o cavalo-marinho: olhe de longe e sem flash.
 - **Devolver ao mar o pinguim que descansa na areia.** Ele não está encalhado: está recuperando as forças. Não toque e avise a sua pousada.
@@ -142,4 +142,4 @@ E se tiver sorte, repare nas costas deles: o pai carrega os filhotes tanto quant
 
 ## Uma nota de transparência
 
-Quem escreve este guia é o **Ricardo Aparicio**, que mora em Ilha Grande há quase sete anos e toca a **[Pousada Costa Verde](https://pousadacostaverde.com)**, em Vila do Abraão. Os dados sobre os bichos vêm dos inventários científicos da ilha (os levantamentos de aves de Alves e colaboradores, os estudos de répteis e anfíbios publicados pela Universidade de São Paulo e os da UERJ em Dois Rios) e do que a gente vê todo dia na vila. As fotos mostram cada espécie como referência, e nem todas foram tiradas na ilha. A informação é a mesma, você se hospede com a gente ou não.
+Quem escreve este guia é o **Ricardo Aparicio**, que mora em Ilha Grande há mais de sete anos e toca a **[Pousada Costa Verde](https://pousadacostaverde.com)**, em Vila do Abraão. Os dados sobre os bichos vêm dos inventários científicos da ilha (os levantamentos de aves de Alves e colaboradores, os estudos de répteis e anfíbios publicados pela Universidade de São Paulo e os da UERJ em Dois Rios) e do que a gente vê todo dia na vila. As fotos mostram cada espécie como referência, e nem todas foram tiradas na ilha. A informação é a mesma, você se hospede com a gente ou não.

@@ -21,7 +21,7 @@ heroAlt: "Las ruinas del acueducto del siglo XIX en el Circuito Histórico (T1),
 related: [feiticeira, walkable-beaches, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "¿Qué son las ruinas del Lazareto?"
     a: "Una construcción del siglo XIX, con su acueducto todavía en pie entre los árboles, levantada como estación de cuarentena para los inmigrantes que llegaban por mar y más tarde convertida en leprosario. Son el corazón del Circuito Histórico."
@@ -47,8 +47,8 @@ Empieza justo al lado del muelle principal de **Vila do Abraão**, en la **entra
 
 | Tramo | Qué hacés |
 |---|---|
-| **1. En la caseta, a la derecha** | Estás en el **T1** — te lleva hasta la [**Praia Preta**](/es/playas-caminando-desde-abraao/), las **ruinas del Lazareto** y la [**Praia do Galego**](/es/playas-caminando-desde-abraao/). |
-| **2. Una segunda bifurcación** | Te lleva hasta las piscinas naturales — el **poção** — y el viejo **acueducto**. |
+| **1. Desde la caseta, siempre recto** | Seguí derecho por la Beira-Mar (la costanera), sin doblar. Es el **T1** — te lleva hasta la [**Praia Preta**](/es/playas-caminando-desde-abraao/), las **ruinas del Lazareto** y la [**Praia do Galego**](/es/playas-caminando-desde-abraao/). |
+| **2. La única bifurcación, en Y** | **A la izquierda**: te lleva hasta las piscinas naturales — el **poção** — y el viejo **acueducto**. |
 | **3. En el acueducto, encarás la vuelta** | Este es tu único momento de decisión. Volvé desde acá hacia **Abraão** y completaste el circuito prolijo de **~3 km, ~1 hora**. Seguí derecho y te comprometiste con la caminata de **Feiticeira** — una linda aventura, pero un día mucho más largo. |
 
 Seguís el mismo sendero todo el tiempo, así que no hay forma de perderse — solo acordate de que el acueducto es donde se gira. El piso es liso y plano de sobra incluso para abuelos de paso inseguro en un día seco; después de la lluvia la arcilla rojiza se pone realmente resbalosa, así que para quien camina con dificultad (o con cochecito) dejalo para un día seco.

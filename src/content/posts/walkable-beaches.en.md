@@ -19,7 +19,7 @@ facts:
 related: [historic-circuit, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "Which beaches can you walk to on Ilha Grande?"
     a: "From Vila do Abraão, the only place on the island you can set off on foot. Heading north, Praia Preta (~10 min, flat) and Praia do Galego, wild and with no kiosks; heading east, Praia da Júlia (~15 min), then Crena and Abraãozinho (~30 min), with restaurants. Further out, as real hikes: Palmas (about 1h40), Lopes Mendes (2h30–3h15) and Dois Rios (about 2h30)."
@@ -46,7 +46,7 @@ A flat, easy stroll and the closest escape from the village — wild little beac
 
 Follow the coastal trail east and you thread together a handful of beaches, finishing at one of my favourite spots for a relaxed day out. The path is enjoyable but a little intricate and rugged — fairly easy overall, effort medium-low, it keeps you on your toes — and slippery if it has rained.
 
-The one quirky stretch: at one point illegal houses blocked the original path, so a short scramble takes you down to the beach and along a narrow cliff-side passage (a *cornice*), with steps and slippery rocks fitted with fixed ropes. It's good fun, though not for everyone — and worth it.
+The one quirky stretch: at one point buildings put up without the proper permits got in the way of the beautiful original path. That is why the trail turns intricate and a bit slippery here. A short scramble takes you down to the beach and along a narrow cliff-side passage (a *cornice*), with steps and slippery rocks fitted with fixed ropes. It's good fun, though not for everyone — and worth it.
 
 - **Praia da Júlia** — the first stop, with a *parador* (beach bar). It's the loud, party-leaning one — crowded, pricey, music turned up — fine for the buzz, but **not where I'd eat**. *~15 min.*
 - **Comprida & Bica** — two tiny beaches just after Júlia, not especially pretty; most people simply pass through.

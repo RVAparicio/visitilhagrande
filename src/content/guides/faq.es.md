@@ -6,7 +6,7 @@ lang: "es"
 slug: "info-practica-ilha-grande"
 translationKey: "faq"
 publishedDate: 2026-06-10
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "¿Hay cajeros automáticos en Ilha Grande?"
@@ -18,7 +18,7 @@ faq:
   - q: "¿Hay señal de celular y Wi-Fi?"
     a: "Cerca de la costa y la villa los tres operadores (Claro, TIM, Vivo) andan, pero la señal cae apenas te alejás hacia el interior o playas más remotas — por eso Claro es el único que recomiendo, de lejos el más confiable. El Wi-Fi de la villa es irregular: sirve para mensajes, no para trabajo remoto serio. Si necesitás trabajar online, elegí un lugar con Starlink (todavía raro en la villa)."
   - q: "¿Los mosquitos son un problema en Ilha Grande?"
-    a: "Sí — llevá repelente y protector solar, ambos esenciales. Además de los mosquitos comunes están los borrachudos, jejenes de playa que dejan ronchas que pican. El dengue a veces aparece en la isla, así que cubrite al amanecer y al atardecer y usá repelente."
+    a: "Sí — llevá repelente y protector solar, ambos esenciales. Además de los mosquitos comunes están los borrachudos, mosquitas negras de playa que pican fuerte y dejan ronchas. En más de siete años en la isla supe de un solo caso de dengue, y esa persona ya había llegado enferma; igual, cubrite al amanecer y al atardecer y usá repelente."
   - q: "¿Es segura Ilha Grande?"
     a: "Muchísimo. Es uno de los lugares más seguros que conozco — una comunidad pequeña, de unos 6.000 vecinos, con una fuerte intolerancia colectiva al robo, así que los problemas son raros."
   - q: "¿Cómo armo el equipaje para Ilha Grande?"
@@ -32,7 +32,7 @@ faq:
   - q: "¿Hay vida nocturna en Ilha Grande? ¿Es una isla de fiesta?"
     a: "Sí, hay una movida nocturna pequeña pero real, y lo lindo es que está toda concentrada en un solo punto, a aproximadamente 1 km del centro siguiendo la playa, porque la reserva natural no permite contaminación sonora en ningún otro lado. Ahí vas a encontrar unos cinco bares y un boliche, a unos 50 metros uno del otro, pensados para un público más joven: un bar flotante con música en vivo y reggae, un lounge tranqui de electrónica, un bar chic más arreglado, un lugar para cenar con shows en vivo y una discoteca. Como está tan prolijamente delimitado, el resto de la villa queda en paz, así que podés tener a la vez una estadía tranquila en la naturaleza y una salida de noche sin que una arruine a la otra."
   - q: "¿Hay reglas que debería conocer en las playas? ¿Está protegida Ilha Grande?"
-    a: "Sí, toda la isla es una reserva natural estricta y parque estatal, y parte de un Sitio del Patrimonio Mundial de la UNESCO (la inscripción de \"Paraty e Ilha Grande\"). En las playas está terminantemente prohibido hacer fuego, hacer asado, vender u ofrecer servicios, dejar cualquier basura como latas o vidrio, o darle de comer a la fauna, y los perros no deberían estar en la playa. Por favor seguí los carteles, llevate todo lo que traigas y ayudá a mantenerla tan salvaje y limpia como la encontraste."
+    a: "Sí, toda la isla es una reserva natural estricta y parque estatal, y parte de un Sitio del Patrimonio Mundial de la UNESCO (la inscripción de \"Paraty e Ilha Grande\"). En las playas está terminantemente prohibido hacer fuego, hacer asado, vender u ofrecer servicios, dejar cualquier basura como latas o vidrio, o darles de comer a los animales silvestres, como los monos, y los perros no deberían estar en la playa. Por favor seguí los carteles, llevate todo lo que traigas y ayudá a mantenerla tan salvaje y limpia como la encontraste."
   - q: "¿Necesito efectivo para tomar un barco de vuelta desde las playas?"
     a: "No. Los barcos de vuelta, por ejemplo desde Lopes Mendes, aceptan tarjeta. Si no hay señal de celular en la playa, y por lo general no la hay, igual te embarcan y te cobran después en Abraão, donde la señal anda bien. Así que no te estreses por llevar efectivo solo para la vuelta."
   - q: "¿La gente habla inglés en Ilha Grande? ¿Necesito portugués?"
@@ -43,9 +43,20 @@ faq:
     a: "La propina ya viene en la cuenta: un 10% de servicio (serviço). Si te atendieron bien, simplemente pagalo; dejar algo extra al mozo es bienvenido, pero la verdad es que no se espera. Solo corresponde pedir que lo saquen si el servicio fue realmente malo, y rechazarlo de plano está mal visto. Otra cortesía de mesa: sonarse la nariz en la mesa se ve como de muy mala educación en Brasil — mejor excusate y andá al banheiro (esa es la palabra para baño; uno público es un banheiro público)."
   - q: "¿Hay baños públicos si viajo vía Angra dos Reis?"
     a: "Sí, y muy buenos. En el muelle principal de Santa Luzia, en Angra dos Reis, hay banheiros públicos de verdad limpios, con mantenimiento constante. No hace falta consumir en un café para poder usar un baño — los comercios hasta te mandan a los públicos, porque son mejores."
+  - q: "¿Qué documentos necesito para entrar a Brasil?"
+    a: "Desde Argentina alcanza con el DNI físico, vigente y en buen estado; conviene que le queden al menos 100 a 120 días antes del vencimiento. Con pasaporte de Estados Unidos, Canadá o Australia hace falta visa electrónica, que se saca antes de viajar. Con pasaporte de la Unión Europea o del Reino Unido no hace falta visa para turismo de hasta 90 días. Confirmalo con el consulado y tu aerolínea."
 ---
 
 Ilha Grande es maravillosamente salvaje — sin autos, sin bancos, selva atlántica de verdad — y ese es justamente su encanto. También significa que conviene saber algunas cosas prácticas antes de venir: no hay **cajeros**, el **agua de la canilla no es potable**, hay **cortes de luz** y los **mosquitos** son reales. Nada de eso es un problema si llegás preparado. Acá va todo, de alguien que vive aquí.
+
+## Documentos para entrar a Brasil
+
+- **Argentina:** alcanza con el **DNI físico, vigente y en buen estado** (el digital del celular no sirve). Mi consejo: que le queden **al menos 100 a 120 días** antes del vencimiento, porque te pueden pedir unos 90 desde la entrada, y algunas aerolíneas piden más.
+- **Estados Unidos, Canadá y Australia:** pasaporte y **visa electrónica** (e-Visa), que se saca antes de viajar en el [sitio oficial](https://brazil.vfsevisa.com/).
+- **Unión Europea y Reino Unido:** pasaporte; sin visa para turismo de hasta 90 días. Lo más seguro es que le queden 6 meses de vigencia.
+- **Otros países:** depende de la nacionalidad. Consultá con el consulado de Brasil antes de comprar el pasaje.
+
+Las reglas cambian: confirmalas con el consulado y con tu aerolínea antes de viajar.
 
 ## Dinero: traé tarjeta, no un fajo de billetes
 

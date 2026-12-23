@@ -19,7 +19,7 @@ facts:
 related: [historic-circuit, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "Quelles plages peut-on rejoindre à pied à Ilha Grande ?"
     a: "Depuis Vila do Abraão, le seul endroit de l'île d'où l'on peut partir à pied. Au nord, Praia Preta (~10 min, plat) et Praia do Galego, sauvages et sans kiosques ; à l'est, Praia da Júlia (~15 min), puis Crena et Abraãozinho (~30 min), avec des restaurants. Plus loin, de vraies randonnées : Palmas (environ 1 h 40), Lopes Mendes (2h30–3h15) et Dois Rios (environ 2h30)."
@@ -46,7 +46,7 @@ Une promenade plate et facile, l'escapade la plus proche du village — de petit
 
 Suivez le sentier côtier vers l'est et vous enchaînez une poignée de plages, pour finir dans l'un de mes coins préférés pour une journée détente. Le chemin est agréable mais un peu sinueux et accidenté — assez facile dans l'ensemble, effort moyen-faible, il vous tient en éveil — et glissant s'il a plu.
 
-Le passage insolite : à un endroit, des maisons illégales ont bloqué le chemin d'origine, si bien qu'une courte descente vous mène jusqu'à la plage puis le long d'un étroit passage à flanc de falaise (une *corniche*), avec des marches et des rochers glissants équipés de cordes fixes. C'est bien amusant, même si ce n'est pas pour tout le monde — et ça en vaut la peine.
+Le passage insolite : à un endroit, des constructions sans les permis requis ont entravé le beau sentier d'origine. Voilà pourquoi le parcours devient ici tortueux et un peu glissant. Une courte descente vous mène jusqu'à la plage puis le long d'un étroit passage à flanc de falaise (une *corniche*), avec des marches et des rochers glissants équipés de cordes fixes. C'est bien amusant, même si ce n'est pas pour tout le monde — et ça en vaut la peine.
 
 - **Praia da Júlia** — la première étape, avec un *parador* (bar de plage). C'est la plus bruyante et festive — bondée, chère, la musique à fond — sympa pour l'ambiance, mais **pas là que je mangerais**. *~15 min.*
 - **Comprida et Bica** — deux toutes petites plages juste après Júlia, sans grand charme ; la plupart des gens ne font que les traverser.

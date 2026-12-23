@@ -6,7 +6,7 @@ lang: "pt"
 slug: "ilha-grande-saindo-do-rio"
 translationKey: "arrival"
 publishedDate: 2026-07-13
-updatedDate: 2026-07-13
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Como chego a Ilha Grande saindo do Rio de Janeiro?"
@@ -21,7 +21,7 @@ faq:
     a: "Sim. Vila do Abraão é uma vila tranquila, sem carros e com criminalidade muito baixa. O maior perrengue da viagem costuma ser o táxi no Rio na volta, não a ilha."
 ---
 
-Se você está pensando em ir a **Ilha Grande saindo do Rio ou de São Paulo**, este guia é pra você. Não é mais um daqueles textos de viajar economizando até o osso — que no fundo é perder dois dias pra poupar uns trocados. É o contrário: como fazer certo. Quem escreve é alguém que mora na ilha há quase sete anos.
+Se você está pensando em ir a **Ilha Grande saindo do Rio ou de São Paulo**, este guia é pra você. Não é mais um daqueles textos de viajar economizando até o osso — que no fundo é perder dois dias pra poupar uns trocados. É o contrário: como fazer certo. Quem escreve é alguém que mora na ilha há mais de sete anos.
 
 ## Antes de vir: isto não é Cabo Frio, nem Búzios, nem Floripa
 
@@ -38,7 +38,7 @@ Aqui está o detalhe que muda a viagem, e ele é **diferente na ida e na volta**
 | Quem viaja | O que compensa | Preço aprox. por pessoa |
 |---|---|---|
 | **Casal** | Transfer compartilhado, porta a cais | ~R$200 |
-| **3 pessoas ou mais** | Uber até o cais de Conceição de Jacareí + lancha | ≈ R$58–77 (carro de ~R$230 dividido por 3 ou 4) + lancha |
+| **3 pessoas ou mais** | Uber até o cais de Conceição de Jacareí + lancha | ≈ R$63–100 (carro de ~R$250–300 dividido por 3 ou 4) + lancha |
 
 > Os preços são aproximados e mudam conforme a temporada — use como referência, não como orçamento. O preço da lancha, com horários e portos, está no guia geral linkado logo abaixo.
 
@@ -56,7 +56,7 @@ Na **volta (ilha → Rio) é transfer, sempre**, porque aqui o Uber te ferra. Em
 
 Não há barco direto de São Paulo, e, sendo honesto, é o ponto de partida menos prático — mas dá muito certo. O ônibus liga a rodoviária do **Tietê** a **Angra dos Reis** (várias saídas por dia, ~7,5 h). De Angra, o cais de Santa Luzia, com lanchas pra Abraão, fica pertinho.
 
-- **Acerte o horário:** as últimas lanchas de Angra pra ilha saem por volta das 17h30–18h. Por isso o **ônibus noturno** é o truque: sai de SP às ~22h e chega em Angra de manhã, com o dia inteiro pra atravessar sem correria.
+- **Acerte o horário:** as últimas lanchas de Angra pra ilha saem às 18h30. Por isso o **ônibus noturno** é o truque: sai de SP às ~22h e chega em Angra de manhã, com o dia inteiro pra atravessar sem correria.
 - **Via Paraty:** muita gente emenda um ou dois dias em **Paraty** antes de seguir pra Angra — vale a pena.
 
 ## O dinheiro: o que quase ninguém te avisa

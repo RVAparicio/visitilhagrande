@@ -6,7 +6,7 @@ lang: "en"
 slug: "paying-in-ilha-grande"
 translationKey: "money"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-09
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Are there ATMs or banks on Ilha Grande?"
@@ -21,7 +21,7 @@ faq:
     a: "Not right now: collection has been suspended since November 10, 2026, when the city of Angra terminated the contract with the company that ran the system, and in early December it confirmed there is no date for bringing the fee back. There's no QR code to pay and no receipt to keep. When it was charged, it was R$50 with a booking at registered accommodation, R$100 without; if collection resumes, double-check rates and rules when you book."
 ---
 
-Every so often, someone steps onto the pier at Vila do Abraão with a wallet full of dollars and one question: "Where's the nearest ATM?" The look on their face when they hear the answer is always the same. So let me tell you now, with the head start that person never got: **there are no ATMs on Ilha Grande, no banks, and no currency exchange office. Pix rules, cards back it up, and you don't need cash.** Everything gets sorted on the mainland, before you board the boat. How to do it right, step by step, from someone who has lived on the island for almost seven years.
+Every so often, someone steps onto the pier at Vila do Abraão with a wallet full of dollars and one question: "Where's the nearest ATM?" The look on their face when they hear the answer is always the same. So let me tell you now, with the head start that person never got: **there are no ATMs on Ilha Grande, no banks, and no currency exchange office. Pix rules, cards back it up, and you don't need cash.** Everything gets sorted on the mainland, before you board the boat. How to do it right, step by step, from someone who has lived on the island for more than seven years.
 
 ## What should you carry in your wallet? The short answer
 
@@ -93,6 +93,14 @@ The **Taxa Viva** is the environmental access fee for the island — and as of t
 
 Easy one: the **10% service charge** (the *serviço*) already comes on the bill. If the service was good, you pay it and that's that. Anything extra on top is welcome, but nobody expects it. Asking to have it removed is only fair if the service was genuinely bad; refusing it outright is frowned upon. Where it's worth sitting down to eat, we cover in [where to eat in Ilha Grande](/where-to-eat-ilha-grande/).
 
+## How much do you spend per day?
+
+**There's no set figure, and it would be clumsy of me to give you one.** It depends on your pocket: some people come and treat themselves to everything, others watch every real.
+
+What I can give you is an easy sum: **work out what you'd spend per day in Rio and add 20 to 30%.**
+
+And always keep a **fund for the unexpected**, available on your card or in your Pix app. If you budget to the last cent, a headache and a box of tablets from the pharmacy can eat up a day's money.
+
 ## What money mistakes should you avoid?
 
 - **Arriving with nothing sorted.** The boat is not the place to discover your payment app needs a three-day verification. Pix tested and card enabled for international use — all before you cross.
@@ -103,4 +111,4 @@ Easy one: the **10% service charge** (the *serviço*) already comes on the bill.
 
 ## A note on transparency
 
-This guide is written by **Ricardo Aparicio**, who has lived on Ilha Grande for almost seven years and runs **[Pousada CostaVerde](https://pousadacostaverde.com)**, in Vila do Abraão. I write it so you arrive with the money side solved and your head free for what matters — the information is the same whether you stay with us or not.
+This guide is written by **Ricardo Aparicio**, who has lived on Ilha Grande for more than seven years and runs **[Pousada CostaVerde](https://pousadacostaverde.com)**, in Vila do Abraão. I write it so you arrive with the money side solved and your head free for what matters — the information is the same whether you stay with us or not.

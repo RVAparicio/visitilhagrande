@@ -19,7 +19,7 @@ facts:
 related: [historic-circuit, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "Quais praias dá para ir a pé na Ilha Grande?"
     a: "Saindo da Vila do Abraão, o único lugar da ilha de onde dá para sair a pé. Rumo ao norte, Praia Preta (~10 min, plano) e Praia do Galego, selvagens e sem quiosques; rumo a leste, Praia da Júlia (~15 min) e depois Crena e Abraãozinho (~30 min), com restaurantes. Mais longe, já como trilhas de verdade: Palmas (cerca de 1h40), Lopes Mendes (2h30–3h15) e Dois Rios (cerca de 2h30)."
@@ -46,7 +46,7 @@ Uma caminhada plana e tranquila, e o escape mais próximo da vila — praiazinha
 
 Siga a trilha costeira em direção ao leste e você vai costurando uma série de praias, terminando num dos meus lugares preferidos para um dia relaxado. O caminho é agradável, mas um pouco intrincado e acidentado — bastante fácil no geral, esforço médio-baixo, exige atenção — e escorregadio se tiver chovido.
 
-O trecho peculiar: em certo ponto, casas irregulares bloquearam o caminho original, então uma curta descida te leva até a praia e por uma passagem estreita junto ao costão (uma *cornija*), com degraus e pedras escorregadias equipadas com cordas fixas. É bem divertido, embora não seja para todos — e vale a pena.
+O trecho peculiar: em certo ponto, construções sem as devidas licenças atrapalharam a bela trilha original. É por isso que aqui o caminho fica intrincado e um pouco escorregadio. Uma curta descida te leva até a praia e por uma passagem estreita junto ao costão (uma *cornija*), com degraus e pedras escorregadias equipadas com cordas fixas. É bem divertido, embora não seja para todos — e vale a pena.
 
 - **Praia da Júlia** — a primeira parada, com um *parador* (bar de praia). É a mais barulhenta e festeira — lotada, cara, com a música no volume máximo — boa para o agito, mas **não é onde eu comeria**. *~15 min.*
 - **Comprida e Bica** — duas praiazinhas logo depois da Júlia, não especialmente bonitas; a maioria das pessoas simplesmente passa por elas.

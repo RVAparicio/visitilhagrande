@@ -6,7 +6,7 @@ lang: "fr"
 slug: "quand-visiter-ilha-grande"
 translationKey: "best-time"
 publishedDate: 2026-06-10
-updatedDate: 2026-06-10
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Quel est le meilleur mois pour visiter Ilha Grande ?"
@@ -19,6 +19,8 @@ faq:
     a: "Oui — l'eau est agréable la majeure partie de l'année, plus chaude en été et un peu plus fraîche en hiver. On peut nager et faire du snorkeling toute l'année ; la vraie différence entre les saisons, c'est l'affluence et la pluie, pas la température."
   - q: "Quand est-ce le plus calme à Ilha Grande ?"
     a: "En dehors des pics de vacances brésiliens — donc les mois creux (avril–juin, septembre–novembre), en évitant le Carnaval, le Nouvel An, Pâques, juillet et les longs week-ends. Arrivez en semaine et vous aurez souvent les sentiers et les plages calmes presque pour vous."
+  - q: "Que faire à Ilha Grande quand il pleut ?"
+    a: "Pas grand-chose : c'est une île pour vivre dehors. Certains randonnent quand même avec une cape de pluie ; les autres flânent dans les petites boutiques du village, mangent sans se presser ou restent à l'hébergement. Mieux vaut en choisir un avec streaming et jeux de société."
 ---
 
 La réponse courte : la **meilleure période pour visiter Ilha Grande, ce sont les saisons creuses — d'avril à juin et de septembre à novembre**. Vous profitez d'une mer chaude et baignable, de bonnes chances de journées dégagées, de beaucoup moins de monde et de prix nettement plus bas qu'en plein été.
@@ -73,6 +75,15 @@ Au-delà des vacances, Vila do Abraão a son propre calendrier qui vaut la peine
 - **Carnaval** — la plus grande fête de l'année, et très fréquentée.
 
 Si vous préférez avoir les sentiers et les plages pour vous, planifiez en dehors de ces dates ; si vous voulez l'île la plus festive, planifiez *pour* elles — mais réservez tôt.
+
+## Que faire s'il pleut ?
+
+Honnêtement, pas grand-chose. C'est une île pour vivre dehors, et la pluie ralentit tout. Ce que font les gens :
+
+- **Sortir quand même.** Certains enfilent une cape de pluie et partent sur un sentier. Si c'est votre cas, prudence : le sol glisse.
+- **Flâner au village.** Au lieu du centre commercial, les petites boutiques d'ici, modestes, et quelques galeries.
+- **Bien manger, sans se presser.** C'est le jour pour [s'asseoir dans un bon restaurant](/fr/ou-manger-ilha-grande/).
+- **Rester à l'intérieur.** Cherchez un hébergement avec **streaming** et, si possible, des jeux de société. Demandez avant de réserver.
 
 ## Ce que la météo implique pour votre voyage
 

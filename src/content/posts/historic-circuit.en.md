@@ -21,7 +21,7 @@ heroAlt: "The 19th-century aqueduct ruins on the Historic Circuit (T1), Ilha Gra
 related: [feiticeira, walkable-beaches, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "What are the Lazareto ruins?"
     a: "A 19th-century building, with its aqueduct still standing among the trees, built as a quarantine station for immigrants arriving by sea and later turned into a leper colony. They are the heart of the Historic Circuit."
@@ -47,8 +47,8 @@ It begins right by the main pier in **Vila do Abraão**, at the **entrance of th
 
 | Leg | What you do |
 |---|---|
-| **1. At the booth, go right** | You're on **T1** — it takes you past [**Praia Preta**](/beaches-near-abraao-on-foot/), the **Lazareto ruins** and [**Praia do Galego**](/beaches-near-abraao-on-foot/). |
-| **2. A second fork** | Leads on to the natural pools — the **poção** — and the old **aqueduct**. |
+| **1. From the booth, straight on** | Keep straight along the Beira-Mar (the waterfront), no turns. This is **T1** — it takes you past [**Praia Preta**](/beaches-near-abraao-on-foot/), the **Lazareto ruins** and [**Praia do Galego**](/beaches-near-abraao-on-foot/). |
+| **2. The only fork, a Y** | **Left**: leads on to the natural pools — the **poção** — and the old **aqueduct**. |
 | **3. At the aqueduct, turn for home** | This is your only decision point. Turn back here toward **Abraão** and you've walked the tidy **~3 km, ~1 hour** circuit. Carry straight on instead and you've committed to the **Feiticeira** hike — a fine adventure, but a much longer day. |
 
 You follow the one path the whole way, so there's no getting lost — just remember the aqueduct is where you turn. Underfoot it's smooth and level enough for unsteady grandparents on a dry day; after rain the reddish clay gets genuinely slick, so for shaky walkers (or a stroller) save it for dry weather.

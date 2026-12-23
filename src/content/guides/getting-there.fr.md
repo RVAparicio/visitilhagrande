@@ -6,7 +6,7 @@ lang: "fr"
 slug: "comment-aller-a-ilha-grande"
 translationKey: "getting-there"
 publishedDate: 2026-06-10
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Y a-t-il un pont ou un aéroport à Ilha Grande ?"
@@ -16,9 +16,9 @@ faq:
   - q: "De quel port partir ?"
     a: "Conceição de Jacareí offre la traversée la plus courte (environ 20 minutes en vedette) et la plus pratique depuis Rio ; sa mer est généralement calme, comme celle d'Angra dos Reis. Mangaratiba est la plus proche de Rio par la route (~106 km), mais son bras de mer est souvent le plus agité et il n'y a qu'un seul départ par jour."
   - q: "Faut-il réserver les vedettes à l'avance ? Peut-on acheter en ligne ?"
-    a: "Il n'existe pas d'achat en ligne du billet de vedette : on l'achète au quai. Les départs ont lieu toutes les heures, de ~8h00 à ~18h00/18h30, donc en général ce n'est pas un problème — sauf si vous arrivez pour la dernière traversée de la journée. Avec un transfert partagé, le billet est déjà réglé d'avance."
+    a: "Ce n'est pas nécessaire : le billet de vedette s'achète au quai, et il existe aussi une vente en ligne. Les départs ont lieu toutes les heures, de ~8h00 à 18h30, donc en général ce n'est pas un problème — sauf si vous arrivez pour la dernière traversée de la journée. Avec un transfert partagé, le billet est déjà réglé d'avance."
   - q: "Les bateaux sont-ils annulés en cas de mauvais temps ?"
-    a: "Presque jamais : en presque sept ans sur l'île, les traversées ont été annulées deux fois. Les embarcations sont grandes et fermées, et la baie est protégée — c'est une mer intérieure, pas l'océan ouvert. Si vous avez réservé, on vous fait traverser ; et il est inutile de prévoir des nuits tampon pour ça."
+    a: "Presque jamais : en plus de sept ans sur l'île, les traversées ont été annulées deux fois. Les embarcations sont grandes et fermées, et la baie est protégée — c'est une mer intérieure, pas l'océan ouvert. Si vous avez réservé, on vous fait traverser ; et il est inutile de prévoir des nuits tampon pour ça."
   - q: "Je viens en voiture : où la laisser ?"
     a: "Les trois ports (Conceição, Angra et Mangaratiba) ont des parkings couverts et découverts, à ~35 R$ par jour (jusqu'à ~50 R$ en haute saison), avec un service de voiturier qui prend votre voiture directement au quai. Ils fonctionnent environ de 7h00 à 18h00."
   - q: "Qu'est-ce que la Taxa Viva Angra ?"
@@ -40,8 +40,8 @@ Pressé ? Voici l'essentiel selon d'où vous partez :
 | **Rio de Janeiro** | Transfert partagé van + vedette | ~3 h (basse saison) · 3h30–4 h (haute) | ~200 R$ |
 | **Rio (petit budget)** | Bus Costa Verde + vedette | ~4–5 h | ~70–80 R$ (bus) + ~80–100 R$ (vedette) |
 | **São Paulo** | Bus jusqu'à Angra dos Reis, puis bateau | ~7–9 h | variable |
-| **Paraty** | Bus jusqu'à Angra dos Reis, puis bateau | ~2h30–3 h | ~15–18 R$ (bus) + ~80–100 R$ (vedette) |
-| **Mangaratiba** | Ferry CCR jusqu'à Abraão | ~1h30 | ~22,50 R$ (ferry) |
+| **Paraty** | Bus jusqu'à Angra dos Reis, puis bateau | ~2h30–3 h | 27,50 R$ (bus) + ~80–100 R$ (vedette) |
+| **Mangaratiba** | Ferry public jusqu'à Abraão | ~1h30 | ~20,50 R$ (ferry) |
 
 > Les prix sont indicatifs et varient selon la saison : la vedette coûte en général ~80 R$ en basse saison et ~100 R$ en haute. Prenez-les comme un repère, pas comme un devis.
 
@@ -59,10 +59,10 @@ Pressé ? Voici l'essentiel selon d'où vous partez :
 Quelques repères avant de choisir votre itinéraire :
 
 - **On traverse toujours en bateau.** Votre dernier arrêt sur le continent est l'un des trois ports ci-dessus ; de là, un bateau vous emmène à Abraão.
-- **Les vedettes partent toutes les heures, de ~8h00 à ~18h00/18h30.** Arrivez au port avant la dernière — ensuite, plus de traversée jusqu'au lendemain.
-- **Il n'y a pas d'achat en ligne du billet de vedette :** on l'achète au quai, sur place. (Avec le transfert partagé, tout est déjà réglé d'avance.)
+- **Les vedettes partent toutes les heures, de ~8h00 à 18h30.** Arrivez au port avant la dernière — ensuite, plus de traversée jusqu'au lendemain.
+- **Le billet de vedette s'achète au quai, sur place, et il existe aussi une vente en ligne.** (Avec le transfert partagé, tout est déjà réglé d'avance.)
 - **Les types de bateaux à connaître :**
-  - **Barca (ferry CCR) :** le grand ferry public, lent et bon marché. Stable et confortable, mais peu de départs par jour.
+  - **Barca :** le grand ferry public, lent et bon marché. Stable et confortable, mais peu de départs par jour.
   - **Flex Boat / lancha (vedette) :** rapide et fréquente — le choix habituel. Un peu plus chère que le ferry.
   - **Escuna (goélette) :** surtout pour les excursions autour de l'île, pas pour s'y rendre.
   - **Taxi boat :** petits bateaux privés — à éviter sauf en dernier recours (voir les conseils plus bas).
@@ -101,21 +101,21 @@ Il n'y a pas de bateau direct depuis São Paulo, et c'est franchement le point d
 
 - **En bus :** la compagnie Viação Reunidas Paulista relie le terminal **Tietê** (métro Portuguesa-Tietê, ligne 1 bleue) à **Angra dos Reis** — environ six départs par jour, ~7h30 de route, à partir d'environ 80 R$ (réservez via ClickBus).
 - **De la gare routière au quai :** la gare routière d'Angra est à ~2 km du quai de Santa Luzia (les vedettes pour Abraão). Avec des valises, ne le faites pas à pied : un **Uber coûte ~15 R$**.
-- **Visez bien l'heure :** les dernières vedettes partent vers 18h00/18h30. L'astuce, c'est le **bus de nuit** (départ de São Paulo ~22h00, arrivée à Angra ~07h00) : vous débarquez avec la journée entière pour traverser. Il circule toujours.
+- **Visez bien l'heure :** les dernières vedettes partent à 18h30. L'astuce, c'est le **bus de nuit** (départ de São Paulo ~22h00, arrivée à Angra ~07h00) : vous débarquez avec la journée entière pour traverser. Il circule toujours.
 - **Via Paraty :** beaucoup prennent un bus direct pour **Paraty**, y passent un jour ou deux, puis continuent vers Angra — voir [Depuis Paraty](#depuis-paraty).
 
 ## Depuis Paraty
 
 Paraty est sur la même côte, l'itinéraire est donc court :
 
-- Prenez un **bus de Paraty à Angra dos Reis** — les bus locaux partent environ toutes les 30 minutes (~2 h, ~15 R$) ; il y a aussi deux bus touristiques par jour (~18 R$).
+- Prenez un **bus de Paraty à Angra dos Reis** — les bus locaux de Colitur partent environ toutes les 30 minutes (~2 h, 27,50 R$) ; il y a aussi deux bus touristiques par jour (~18 R$).
 - D'Angra, prenez un **ferry ou une vedette** jusqu'à Vila do Abraão (vedette ~80 R$ ; ~100 R$ en haute saison).
 
 ## Depuis Mangaratiba
 
-Mangaratiba est le **port le plus proche de Rio par la route** (~106 km), desservi par le ferry public **CCR Barcas** :
+Mangaratiba est le **port le plus proche de Rio par la route** (~106 km), desservi par le ferry public :
 
-- **Traversée :** ~1h30, pour ~22,50 R$.
+- **Traversée :** ~1h30, pour ~20,50 R$.
 - **Horaire :** un seul départ par jour (~08h00) et un retour en fin d'après-midi (~17h30). Si vous le ratez, il n'y en a pas d'autre.
 - **Attention :** ce bras de mer est souvent **agité** — à éviter si vous avez le mal de mer. (Le ferry, lui, est un navire immense : il tient des conditions qu'aucune vedette ne traverse.)
 
@@ -123,8 +123,8 @@ Mangaratiba est le **port le plus proche de Rio par la route** (~106 km), desser
 
 | Port | Distance de Rio | Traversée vers Abraão | Mer | Départs |
 |---|---|---|---|---|
-| **Conceição de Jacareí** | ~130 km | ~20 min (vedette) | Généralement calme | Toutes les heures, ~8h00–18h30 |
-| **Angra dos Reis** | ~160 km | ~30 min (vedette) / ~1h30 (ferry) | Généralement calme | Toutes les heures, ~8h00–18h30 |
+| **Conceição de Jacareí** | ~130 km | ~20 min (vedette) | Généralement calme | Toutes les heures, 8h00–18h30 |
+| **Angra dos Reis** | ~160 km | ~30 min (vedette) / ~1h30 (ferry) | Généralement calme | Toutes les heures, 8h00–18h30 |
 | **Mangaratiba** | ~106 km — la plus proche par la route | ~1h30 (ferry) | La plus agitée | Un départ par jour (~08h00) |
 
 À Angra, les **vedettes partent du quai de Santa Luzia** et le **ferry du Cais da Lapa** — ce sont deux endroits différents, vérifiez lequel vous concerne.
@@ -143,13 +143,13 @@ Une info que presque aucun guide ne donne et qui change le voyage de ceux qui lo
 
 La question d'angoisse numéro un de celui qui a un vol retour — et la réponse honnête de quelqu'un qui vit ici :
 
-**Presque jamais. En presque sept ans sur l'île, les traversées ont été annulées deux fois.**
+**Presque jamais. En plus de sept ans sur l'île, les traversées ont été annulées deux fois.**
 
 Pourquoi si peu ? Parce qu'on ne traverse pas l'océan ouvert : l'île est à **~21 km** du continent et la baie est **protégée** — son entrée est fermée par une île, c'est une mer intérieure. Et les embarcations ne sont pas des barques : les vedettes de la traversée sont des bateaux fermés d'environ 50 passagers, avec deux moteurs de 300 ch. Pour que la traversée ne se fasse pas, il faut un empêchement réel — une vraie tempête.
 
 - **Ce qui est annulé en premier :** le taxi boat (de loin le plus précaire — une raison de plus de les éviter). Le ferry de Mangaratiba, lui, est un navire gigantesque qui a déjà navigué dans des conditions extrêmes.
 - **Si vous avez réservé, on vous fait traverser** — et dans le même type d'embarcation que celle que vous avez payée : personne ne vous fera passer d'une vedette à un taxi boat. La communauté d'ici est soudée et fière de son île ; le passager est bien traité.
-- **Le vrai risque est ailleurs :** arriver au port pour la dernière traversée (~18h00/18h30) **sans rien avoir réservé**. Là, oui, vous pouvez dormir sur le continent. Soyez prévoyant — ce guide est là pour ça.
+- **Le vrai risque est ailleurs :** arriver au port pour la dernière traversée (18h30) **sans rien avoir réservé**. Là, oui, vous pouvez dormir sur le continent. Soyez prévoyant — ce guide est là pour ça.
 - **Bloqué sur l'île ? Personne ne reste bloqué.** Les conditions extrêmes se prévoient et s'annoncent à l'avance.
 - **Des nuits tampon au cas où ? Inutile.** Si le quasi-impossible arrive, prévenez votre hébergement et votre transfert : au pire vous perdez une nuit, et tout se règle le lendemain.
 

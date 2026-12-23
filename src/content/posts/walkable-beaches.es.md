@@ -19,7 +19,7 @@ facts:
 related: [historic-circuit, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "¿A qué playas se puede ir caminando en Ilha Grande?"
     a: "Desde Vila do Abraão, el único lugar desde el que podés partir a pie. Hacia el norte, Praia Preta (~10 min, llano) y Praia do Galego, salvajes y sin quioscos; hacia el este, Praia da Júlia (~15 min) y después Crena y Abraãozinho (~30 min), con restaurantes. Más lejos, como caminatas de verdad: Palmas (unos 1h40), Lopes Mendes (2h30–3h15) y Dois Rios (unas 2h30)."
@@ -46,7 +46,7 @@ Un paseo llano y sencillo, y la escapada más cercana al pueblo: pequeñas playa
 
 Seguí el sendero costero hacia el este y vas a ir enlazando un puñado de playas, terminando en uno de mis lugares favoritos para un día relajado. El camino es agradable, pero un poco intrincado y abrupto — bastante fácil en general, esfuerzo medio-bajo, te mantiene alerta — y resbaladizo si llovió.
 
-El tramo curioso: en un punto, unas casas ilegales bloquearon el camino original, así que un breve descenso te lleva hasta la playa y a lo largo de un estrecho paso al borde del acantilado (una *cornisa*), con escalones y rocas resbaladizas provistas de cuerdas fijas. Es divertido, aunque no es para todo el mundo — y vale la pena.
+El tramo curioso: en un punto, unas construcciones sin los permisos adecuados entorpecieron el bello sendero original. Por eso acá la trilla se vuelve intrincada y algo resbaladiza. Un breve descenso te lleva hasta la playa y a lo largo de un estrecho paso al borde del acantilado (una *cornisa*), con escalones y rocas resbaladizas provistas de cuerdas fijas. Es divertido, aunque no es para todo el mundo — y vale la pena.
 
 - **Praia da Júlia** — la primera parada, con un *parador* (bar de playa). Es la más ruidosa y fiestera — abarrotada, cara, con la música a todo volumen — está bien para el ambiente, pero **no es donde yo comería**. *~15 min.*
 - **Comprida y Bica** — dos playas diminutas justo después de Júlia, no especialmente bonitas; la mayoría simplemente pasa de largo.

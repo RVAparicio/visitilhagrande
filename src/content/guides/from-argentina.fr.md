@@ -6,7 +6,7 @@ lang: "fr"
 slug: "de-rio-de-janeiro-a-ilha-grande"
 translationKey: "arrival"
 publishedDate: 2026-07-13
-updatedDate: 2026-07-13
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Comment aller de Rio de Janeiro à Ilha Grande ?"
@@ -21,7 +21,7 @@ faq:
     a: "Oui. Vila do Abraão est un village calme, sans voitures, à la criminalité très faible. Le plus gros tracas du voyage, c'est souvent un taxi à Rio au retour, pas l'île elle-même."
 ---
 
-Si vous préparez votre trajet **de Rio de Janeiro à Ilha Grande**, ce guide est pour vous. Ce n'est pas un énième article « comment faire pas cher » — ce qui revient souvent à perdre deux jours pour économiser quelques réais. C'est l'inverse : comment bien le faire. Écrit par quelqu'un qui vit sur l'île depuis presque sept ans.
+Si vous préparez votre trajet **de Rio de Janeiro à Ilha Grande**, ce guide est pour vous. Ce n'est pas un énième article « comment faire pas cher » — ce qui revient souvent à perdre deux jours pour économiser quelques réais. C'est l'inverse : comment bien le faire. Écrit par quelqu'un qui vit sur l'île depuis plus de sept ans.
 
 ## Avant de partir : ce n'est ni Rio ni une station balnéaire
 
@@ -36,7 +36,7 @@ La plupart des voyageurs internationaux atterrissent à **Rio de Janeiro** (aér
 | Votre groupe | Le meilleur choix | Prix indicatif par personne |
 |---|---|---|
 | **En couple** | Transfert partagé, porte à quai | ~200 R$ |
-| **À trois ou plus** | Uber jusqu'au quai de Conceição de Jacareí + vedette | ≈ 58–77 R$ (voiture à ~230 R$ divisée par 3 ou 4) + vedette |
+| **À trois ou plus** | Uber jusqu'au quai de Conceição de Jacareí + vedette | ≈ 63–100 R$ (voiture à ~250–300 R$ divisée par 3 ou 4) + vedette |
 
 > Les prix sont indicatifs et varient selon la saison — à prendre comme repère, pas comme budget. Le prix des vedettes, avec horaires et ports, figure dans le guide principal en lien plus bas.
 
@@ -65,7 +65,7 @@ Si vous voyagez au plus juste, l'**option la moins chère** reste le bus Costa V
 
 ## Les erreurs fréquentes (pour ne pas les commettre)
 
-- **Croire qu'au Brésil tout est proche.** C'est celle que je vois le plus. Vous arrivez à Rio, vous venez jusqu'ici — environ 130 km, deux heures — puis vous vous dites « bon, maintenant je file à Búzios »… qui est à plus de 400 km, dans la direction exactement opposée. La région de Rio se joue sur deux axes : **Rio + nord** (Búzios, Arraial do Cabo, Cabo Frio) ou **Rio + sud** (Ilha Grande, Paraty). Ce n'est pas « soit Rio soit l'île » — c'est choisir un axe. Deux destinations sur deux semaines, c'est parfait (par exemple cinq jours à Rio et sept nuits ici) ; mais trois lieux dans des sens opposés, c'est passer ses vacances au volant.
+- **Croire qu'au Brésil tout est proche.** C'est celle que je vois le plus. Vous arrivez à Rio, vous venez jusqu'ici — environ 130 km, à peu près 3 heures — puis vous vous dites « bon, maintenant je file à Búzios »… qui est à plus de 400 km, dans la direction exactement opposée. La région de Rio se joue sur deux axes : **Rio + nord** (Búzios, Arraial do Cabo, Cabo Frio) ou **Rio + sud** (Ilha Grande, Paraty). Ce n'est pas « soit Rio soit l'île » — c'est choisir un axe. Deux destinations sur deux semaines, c'est parfait (par exemple cinq jours à Rio et sept nuits ici) ; mais trois lieux dans des sens opposés, c'est passer ses vacances au volant.
 - **Venir moins de cinq nuits.** On l'a déjà dit, mais c'est l'une des pires : il suffit d'un jour de mauvais temps et vous êtes reparti sans l'île.
 - **Lésiner sur le transfert.** Économiser cinq réais sur un bus pour en perdre quinze dans un taxi — et tout un après-midi de vacances — c'est la pire des économies. Vos vacances, c'est votre temps de qualité : le moment où vous sortez de la routine qui vous serre toute l'année, où vous vous reposez, où vous mangez bien, où vous vous faites plaisir. Ne l'échangez pas contre de la petite monnaie.
 

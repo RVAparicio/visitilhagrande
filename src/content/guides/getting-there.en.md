@@ -6,7 +6,7 @@ lang: "en"
 slug: "how-to-get-to-ilha-grande"
 translationKey: "getting-there"
 publishedDate: 2026-06-10
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Is there a bridge or an airport on Ilha Grande?"
@@ -16,9 +16,9 @@ faq:
   - q: "Which mainland port should I leave from?"
     a: "Conceição de Jacareí has the shortest sea crossing (about 20 minutes by speedboat) and is the most practical from Rio; its waters are generally calm, as are Angra dos Reis's. Mangaratiba is closest to Rio by road (~106 km), but its stretch of sea is usually the roughest and it has only one departure per day."
   - q: "Do I need to book the speedboats in advance? Can I buy tickets online?"
-    a: "There is no online sale of speedboat tickets: you buy them at the pier. Boats leave every hour, from ~8:00 to ~18:00/18:30, so it's rarely a problem — unless you arrive right on the last departure of the day. If you're on a shared transfer, the boat ticket is already arranged in advance."
+    a: "You don't have to: speedboat tickets are sold at the pier, and there is online sale too. Boats leave every hour, from ~8:00 to 18:30, so it's rarely a problem — unless you arrive right on the last departure of the day. If you're on a shared transfer, the boat ticket is already arranged in advance."
   - q: "Do the boats get cancelled in bad weather?"
-    a: "Almost never: in almost seven years living on the island, crossings have been cancelled twice. The boats are big and enclosed, and the bay is sheltered — it's contained water, not open ocean. If you have a booking, you'll be taken across; and there's no need to pad your itinerary with buffer nights for this."
+    a: "Almost never: in more than seven years living on the island, crossings have been cancelled twice. The boats are big and enclosed, and the bay is sheltered — it's contained water, not open ocean. If you have a booking, you'll be taken across; and there's no need to pad your itinerary with buffer nights for this."
   - q: "I'm driving: where do I leave the car?"
     a: "All three ports (Conceição, Angra and Mangaratiba) have covered and uncovered car parks, ~R$35 per day (up to ~R$50 in high season), with a valet service that collects the car right at the pier. They operate roughly 7:00 to 18:00."
   - q: "What is the Taxa Viva Angra?"
@@ -40,8 +40,8 @@ If you're in a hurry, here's the short version by starting point:
 | **Rio de Janeiro** | Shared van + speedboat transfer | ~3 h (low season) · 3.5–4 h (high) | ~R$200 |
 | **Rio (budget)** | Costa Verde bus + speedboat | ~4–5 h | ~R$70–80 (bus) + ~R$80–100 (speedboat) |
 | **São Paulo** | Bus to Angra dos Reis, then boat | ~7–9 h | varies |
-| **Paraty** | Bus to Angra dos Reis, then boat | ~2.5–3 h | ~R$15–18 (bus) + ~R$80–100 (speedboat) |
-| **Mangaratiba** | CCR ferry to Abraão | ~1h30 | ~R$22.50 (ferry) |
+| **Paraty** | Bus to Angra dos Reis, then boat | ~2.5–3 h | R$27.50 (bus) + ~R$80–100 (speedboat) |
+| **Mangaratiba** | Public ferry to Abraão | ~1h30 | ~R$20.50 (ferry) |
 
 > Prices are approximate and change with the season: the speedboat usually costs ~R$80 in low season and ~R$100 in high season. Treat them as a guide, not a quote.
 
@@ -59,10 +59,10 @@ If you're in a hurry, here's the short version by starting point:
 A few things worth knowing before you pick a route:
 
 - **You always cross by boat.** Your final stop on the mainland is one of the three ports above; from there a boat takes you to Abraão.
-- **Speedboats leave every hour, from ~8:00 to ~18:00/18:30.** Get to the port before the last one — after that there are no more crossings until the next day.
-- **There is no online sale of speedboat tickets:** you buy them at the pier, on the spot. (With a shared transfer, everything is arranged in advance.)
+- **Speedboats leave every hour, from ~8:00 to 18:30.** Get to the port before the last one — after that there are no more crossings until the next day.
+- **Speedboat tickets are sold at the pier, on the spot, and there is online sale too.** (With a shared transfer, everything is arranged in advance.)
 - **Boat types you'll hear about:**
-  - **Barca (CCR ferry):** the big, slow, cheap public ferry. Comfortable and stable, but few daily departures.
+  - **Barca:** the big, slow, cheap public ferry. Comfortable and stable, but few daily departures.
   - **Flex Boat / lancha (speedboat):** fast and frequent — the usual choice. A bit pricier than the ferry.
   - **Escuna (schooner):** mostly for day tours around the island, not transport to it.
   - **Taxi boat:** small private boats — use only as a last resort (see tips below).
@@ -101,21 +101,21 @@ There's no direct boat from São Paulo, and honestly it's the least convenient s
 
 - **By bus:** Viação Reunidas Paulista connects the **Tietê** terminal (Metro Portuguesa-Tietê, Blue Line 1) with **Angra dos Reis** — around six departures a day, roughly 7.5 hours, from about R$80 (book through ClickBus).
 - **From the bus station to the pier:** Angra's terminal is ~2 km from the Santa Luzia pier (where the speedboats to Abraão leave). With suitcases, don't walk it: an **Uber costs ~R$15**.
-- **Time it right:** the last speedboats leave around 18:00/18:30. The clever move is the **overnight bus** (leaves São Paulo ~22:00, reaches Angra ~07:00): you step off with a full day to make the crossing. It still runs.
+- **Time it right:** the last speedboats leave at 18:30. The clever move is the **overnight bus** (leaves São Paulo ~22:00, reaches Angra ~07:00): you step off with a full day to make the crossing. It still runs.
 - **Via Paraty:** many travellers take a direct bus to **Paraty**, enjoy a day or two, then continue to Angra — see [From Paraty](#from-paraty).
 
 ## From Paraty
 
 Paraty is on the same coast, so this route is short:
 
-- Take a **bus from Paraty to Angra dos Reis** — local buses run roughly every 30 minutes (~2 hours, ~R$15); there are also two daily tourist buses (~R$18).
+- Take a **bus from Paraty to Angra dos Reis** — local Colitur buses run roughly every 30 minutes (~2 hours, R$27.50); there are also two daily tourist buses (~R$18).
 - From Angra, take a **ferry or speedboat** to Vila do Abraão (speedboat ~R$80; ~R$100 in high season).
 
 ## From Mangaratiba
 
-Mangaratiba is the **closest port to Rio by road** (~106 km), served by the **CCR Barcas** public ferry:
+Mangaratiba is the **closest port to Rio by road** (~106 km), served by the public ferry:
 
-- **Crossing:** ~1h30, for ~R$22.50.
+- **Crossing:** ~1h30, for ~R$20.50.
 - **Schedule:** a single daily departure (~08:00) and a return in the late afternoon (~17:30). Miss it and there isn't another.
 - **Heads up:** this stretch of sea is usually **choppy** — avoid it if you get seasick. (The ferry itself, though, is a huge vessel: it handles conditions no speedboat would attempt.)
 
@@ -123,8 +123,8 @@ Mangaratiba is the **closest port to Rio by road** (~106 km), served by the **CC
 
 | Port | Distance from Rio | Crossing to Abraão | Sea | Departures |
 |---|---|---|---|---|
-| **Conceição de Jacareí** | ~130 km | ~20 min (speedboat) | Generally calm | Hourly, ~8:00–18:30 |
-| **Angra dos Reis** | ~160 km | ~30 min (speedboat) / ~1h30 (ferry) | Generally calm | Hourly, ~8:00–18:30 |
+| **Conceição de Jacareí** | ~130 km | ~20 min (speedboat) | Generally calm | Hourly, 8:00–18:30 |
+| **Angra dos Reis** | ~160 km | ~30 min (speedboat) / ~1h30 (ferry) | Generally calm | Hourly, 8:00–18:30 |
 | **Mangaratiba** | ~106 km — closest by road | ~1h30 (ferry) | The roughest | One departure per day (~08:00) |
 
 In Angra, the **speedboats leave from the Santa Luzia pier** and the **ferry from Cais da Lapa** — two different spots, so double-check which one you need.
@@ -143,13 +143,13 @@ A detail almost no guide covers, and it changes the trip for anyone renting a ca
 
 The number-one anxiety question for anyone with a return flight — and the honest answer from someone who lives here:
 
-**Almost never. In almost seven years living on the island, crossings have been cancelled twice.**
+**Almost never. In more than seven years living on the island, crossings have been cancelled twice.**
 
 Why so rarely? Because this isn't an open-ocean crossing: the island sits **~21 km** from the mainland, and the bay is **sheltered** — an island contains its entrance, so it's enclosed water. And the boats aren't dinghies: the speedboats on this route are enclosed vessels for ~50 passengers with two 300 hp engines. For a crossing not to happen there has to be a genuine impediment — a serious storm.
 
 - **What gets cancelled first:** the taxi boat (by far the most precarious — one more reason to avoid them). The Mangaratiba ferry, on the other hand, is a huge vessel that has sailed through extreme conditions.
 - **If you have a booking, you'll be taken across** — and on the same type of boat you paid for: no one will ever downgrade you from a speedboat to a taxi boat. The community here is close-knit and proud of its island; passengers are treated well.
-- **The real risk is something else:** arriving at the port right on the last departure (~18:00/18:30) **with nothing booked**. That's when you can end up sleeping on the mainland. Plan ahead — that's what this guide is for.
+- **The real risk is something else:** arriving at the port right on the last departure (18:30) **with nothing booked**. That's when you can end up sleeping on the mainland. Plan ahead — that's what this guide is for.
 - **Stranded on the island? Nobody gets stranded.** Extreme conditions are forecast and announced well in advance.
 - **Buffer nights just in case? Not needed.** If the near-impossible happens, tell your accommodation and your transfer: at worst you lose one night, and it's sorted the next day.
 

@@ -22,7 +22,7 @@ heroAlt: "Vista aérea da baía de Dois Rios, Ilha Grande, praia em ferradura on
 related: [lopes-mendes, pico-do-papagaio, boat-tours]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "Dá para visitar o antigo presídio de Dois Rios?"
     a: "Dá: o presídio funcionou de 1904 a 1994, quando foi demolido e virou museu. Toda a área pertence à UERJ, e na chegada a polícia penal que ainda fica ali faz uma revista tranquila. Vale reservar algumas horas para a praia e o museu."
@@ -40,7 +40,7 @@ Uma praia dramática numa enseada **entre dois morros íngremes**, emoldurada pe
 
 ![Vista aérea das ruínas do antigo presídio Cândido Mendes, em Dois Rios, Ilha Grande](../../assets/dois-rios-prison-ruins-ilha-grande.jpg)
 
-É também um lugar de passado fora do comum. **Uma plantação de café, depois uma vasta *fazenda*, depois uma das prisões mais infames do Brasil** — e é um dos pouquíssimos lugares do planeta resgatado *de* ser uma prisão (e de virar um resort de turismo de massa) e, em vez disso, mantido meticulosamente preservado. **O presídio foi demolido em 1994 e transformado em museu.** Todo o terreno pertence à **UERJ**, a Universidade do Estado do Rio de Janeiro, de modo que ninguém pode se instalar, morar ou comprar um lote aqui — as poucas famílias que restam são herdeiras dos antigos guardas, ainda cuidando da sua herança. **Conta-se que jacarés já foram soltos nos rios** para desencorajar as fugas pela água; no fim, dizem, o povo acabou comendo os jacarés. Quando você chega, a polícia penal que ainda fica por aqui faz uma checagem discreta. Pouquíssimos viajantes chegam até tão longe.
+É também um lugar de passado fora do comum. **Uma plantação de café, depois uma vasta *fazenda*, depois uma das prisões mais infames do Brasil** — e é um dos pouquíssimos lugares do planeta resgatado *de* ser uma prisão (e de virar um resort de turismo de massa) e, em vez disso, mantido meticulosamente preservado. **O presídio foi demolido em 1994 e transformado em museu.** O museu abre de terça a domingo, das 10h às 16h; às segundas fica fechado. Todo o terreno pertence à **UERJ**, a Universidade do Estado do Rio de Janeiro, de modo que ninguém pode se instalar, morar ou comprar um lote aqui — as poucas famílias que restam são herdeiras dos antigos guardas, ainda cuidando da sua herança. **Conta-se que jacarés já foram soltos nos rios** para desencorajar as fugas pela água; no fim, dizem, o povo acabou comendo os jacarés. Quando você chega, a polícia penal que ainda fica por aqui faz uma checagem discreta. Pouquíssimos viajantes chegam até tão longe.
 
 ## Como chegar a pé: T14
 

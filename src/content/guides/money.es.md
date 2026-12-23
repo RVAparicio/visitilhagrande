@@ -6,7 +6,7 @@ lang: "es"
 slug: "como-pagar-en-ilha-grande"
 translationKey: "money"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-09
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "¿Hay cajeros automáticos o bancos en Ilha Grande?"
@@ -21,7 +21,7 @@ faq:
     a: "Hoy no: el cobro está suspendido desde el 10 de noviembre de 2026, cuando la Prefeitura rescindió el contrato con la empresa que operaba el sistema, y a inicios de diciembre confirmó que no hay fecha para retomarlo. No hay QR que pagar ni comprobante que guardar. Cuando se cobraba eran R$50 con alojamiento legalizado y registrado, R$100 si no; si el cobro vuelve, chequeá valores y reglas al reservar."
 ---
 
-Cada tanto llega alguien al muelle de Vila do Abraão con la billetera llena de dólares y una pregunta: "¿dónde hay un cajero?". La cara que pone al escuchar la respuesta es siempre la misma. Así que mejor te lo digo ahora, con la anticipación que a esa persona le faltó: **en Ilha Grande no hay cajeros automáticos, ni bancos, ni casa de cambio. El Pix manda, la tarjeta acompaña y el efectivo no hace falta.** Todo se resuelve en el continente, antes de subir al barco. Cómo hacerlo bien, paso a paso, te lo cuenta alguien que vive en la isla hace casi siete años.
+Cada tanto llega alguien al muelle de Vila do Abraão con la billetera llena de dólares y una pregunta: "¿dónde hay un cajero?". La cara que pone al escuchar la respuesta es siempre la misma. Así que mejor te lo digo ahora, con la anticipación que a esa persona le faltó: **en Ilha Grande no hay cajeros automáticos, ni bancos, ni casa de cambio. El Pix manda, la tarjeta acompaña y el efectivo no hace falta.** Todo se resuelve en el continente, antes de subir al barco. Cómo hacerlo bien, paso a paso, te lo cuenta alguien que vive en la isla hace más de siete años.
 
 ## ¿Qué llevar en la billetera? La respuesta corta
 
@@ -93,6 +93,14 @@ La **Taxa Viva** es la ecotasa ambiental de acceso a la isla — y al momento de
 
 Fácil: el **10% de servicio** (el *serviço*) ya viene incluido en la cuenta. Si el servicio fue bueno, se paga y listo. Un extra por encima es bienvenido pero nadie lo espera. Pedir que lo saquen solo corresponde si el servicio fue realmente malo; rechazarlo de plano está mal visto. Dónde vale la pena sentarse a comer, te lo contamos en [dónde comer en Ilha Grande](/es/donde-comer-ilha-grande/).
 
+## ¿Cuánto se gasta por día?
+
+**No hay un número, y sería torpe de mi parte darte uno.** Depende de cada bolsillo: hay gente que viene y se da todos los gustos, y gente que cuida cada real.
+
+Lo que sí te puedo dar es una cuenta fácil: **pensá lo que gastarías por día en Río y sumale un 20 o 30 %.**
+
+Y dejá siempre un **fondo para imprevistos**, disponible en la tarjeta o en la app de Pix. Si calculás justo, un dolor de cabeza y un remedio en la farmacia te pueden comer un día de presupuesto.
+
 ## ¿Qué errores evitar con la plata? Los clásicos
 
 - **Llegar sin nada resuelto.** El barco no es el lugar para descubrir que tu app de pagos pide una verificación que tarda días. Pix probado y tarjeta habilitada para el exterior — todo antes de cruzar.
@@ -103,4 +111,4 @@ Fácil: el **10% de servicio** (el *serviço*) ya viene incluido en la cuenta. S
 
 ## Una nota de transparencia
 
-Esta guía la escribe **Ricardo Aparicio**, que vive en Ilha Grande hace casi siete años y maneja la **[Pousada CostaVerde](https://pousadacostaverde.com)**, en Vila do Abraão. La escribo para que llegues con la plata resuelta y la cabeza libre para lo que importa — la información es la misma, te alojes con nosotros o no.
+Esta guía la escribe **Ricardo Aparicio**, que vive en Ilha Grande hace más de siete años y maneja la **[Pousada CostaVerde](https://pousadacostaverde.com)**, en Vila do Abraão. La escribo para que llegues con la plata resuelta y la cabeza libre para lo que importa — la información es la misma, te alojes con nosotros o no.

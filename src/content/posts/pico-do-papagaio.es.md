@@ -9,7 +9,7 @@ hubs: [trails]
 hubAnchors:
   trails: "pico-do-papagaio"
 excerpt: "La caminata más exigente de la isla: 982 m de cima, el amanecer sobre la bahía y por qué de noche hace falta un guía del INEA."
-summary: "Es la caminata más exigente de la isla: sendero T13, ~12 km ida y vuelta, 5 a 7 h de caminata y cima a 982 m, el segundo punto más alto de la isla. Desde Abraão tomás la Estrada de Dois Rios y caminás unos 2 km cuesta arriba hasta la entrada del sendero. De día el guía no es obligatorio; entre las 17:00 y las 07:00 el guía acreditado por el INEA es obligatorio, alrededor de R$230–R$380 por persona."
+summary: "Es la caminata más exigente de la isla: sendero T13, ~12 km ida y vuelta, 5 a 7 h de caminata y cima a 982 m, el punto más alto de la isla al que se puede llegar a pie. Desde Abraão tomás la Estrada de Dois Rios y caminás unos 2 km cuesta arriba hasta la entrada del sendero. De día el guía no es obligatorio; entre las 17:00 y las 07:00 el guía acreditado por el INEA es obligatorio, alrededor de R$230–R$380 por persona."
 facts:
   - { label: "Sendero", value: "T13 · ~12 km ida y vuelta" }
   - { label: "Cima", value: "982 m" }
@@ -21,7 +21,7 @@ heroAlt: "La cima del Pico do Papagaio al amanecer, Ilha Grande"
 related: [dois-rios, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "¿Hace falta guía para subir al Pico do Papagaio?"
     a: "De día no es obligatorio. Entre las 17:00 y las 07:00, o sea para la subida del amanecer, es obligatorio por ley un guía acreditado por el INEA para el Parque Estadual da Ilha Grande; figurar en CADASTUR no alcanza. Cada guía lleva como máximo 6 personas."
@@ -31,13 +31,13 @@ faq:
     a: "Es la caminata más exigente de la isla: sendero T13, ~12 km ida y vuelta, casi 1 km de desnivel y 5 a 7 h de caminata, con la cima a 982 m. La bajada es tan larga como la subida (2,5–3,5 h) y más dura para las rodillas: llevá bastones."
 ---
 
-Salís de Abraão cerca de las 2 de la madrugada, a oscuras, con unas piernas que no tendrían por qué estar despiertas. Durante tres horas subís casi un kilómetro vertical alumbrado por la linterna frontal, y tu mundo entero se reduce al pedacito de sendero que tenés adelante y a la respiración de la gente que va con vos. Y entonces salís a cielo abierto a **982 m** — el segundo punto más alto de la isla — y el cielo empieza a moverse. Rojo, después un índigo profundo, después blanco, después un azul amarillento pálido, y al final el sol mismo se levanta del mar. Es como ver el amanecer desde la ventanilla de un avión, salvo que acá llegaste caminando. Las nubes suben a visitarte. Casi nadie habla. Después de la noche que pasaste, llegar se siente menos como alcanzar un mirador y más como si te perdonaran algo.
+Salís de Abraão cerca de las 2 de la madrugada, a oscuras, con unas piernas que no tendrían por qué estar despiertas. Durante tres horas subís casi un kilómetro vertical alumbrado por la linterna frontal, y tu mundo entero se reduce al pedacito de sendero que tenés adelante y a la respiración de la gente que va con vos. Y entonces salís a cielo abierto a **982 m** — el punto más alto de la isla al que se puede llegar a pie — y el cielo empieza a moverse. Rojo, después un índigo profundo, después blanco, después un azul amarillento pálido, y al final el sol mismo se levanta del mar. Es como ver el amanecer desde la ventanilla de un avión, salvo que acá llegaste caminando. Las nubes suben a visitarte. Casi nadie habla. Después de la noche que pasaste, llegar se siente menos como alcanzar un mirador y más como si te perdonaran algo.
 
 ## El amanecer desde la cima
 
 ![Senderistas en la cima del Pico do Papagaio al amanecer sobre la bahía, Ilha Grande](../../assets/pico-do-papagaio-summit-sunrise-hikers-ilha-grande.jpg)
 
-Esa es la razón por la que la gente se somete a esto. Hacia el **este** se abre toda la bahía — montañas apiladas hasta perderse de vista, la densidad y la inmensidad pura del mar — y, en día claro, el continente del otro lado del agua. ¿Y por qué el amanecer y no el atardecer? Mirá hacia el **oeste** desde la cima y vas a tener la respuesta: apenas unos metros más arriba que vos está la **Pedra d'Água** (~1.035 m), el verdadero punto culminante de la isla, justo donde tiene que estar para tapar un atardecer limpio. Así que acá el espectáculo es el amanecer — y el amanecer bien vale poner un despertador a una hora que ningún humano debería obedecer.
+Esa es la razón por la que la gente se somete a esto. Hacia el **este** se abre toda la bahía — montañas apiladas hasta perderse de vista, la densidad y la inmensidad pura del mar — y, en día claro, el continente del otro lado del agua. ¿Y por qué el amanecer y no el atardecer? Mirá hacia el **oeste** desde la cima y vas a tener la respuesta: apenas unos metros más arriba que vos está la **Pedra d'Água** (~1.035 m), el verdadero punto culminante de la isla, inaccesible y con el acceso prohibido, justo donde tiene que estar para tapar un atardecer limpio. Así que acá el espectáculo es el amanecer — y el amanecer bien vale poner un despertador a una hora que ningún humano debería obedecer.
 
 Arriba, antes de que lleguen los colores, hace frío y hay casi silencio — solo el viento, los primeros pájaros despertando el bosque debajo tuyo, y la gente que subió con vos.
 

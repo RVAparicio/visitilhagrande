@@ -23,7 +23,7 @@ Soy hijo de padres argentinos, nacido en São Paulo, Brasil, y criado en Argenti
 
 Conocí a mi mujer en Córdoba, donde yo vivía entonces; ella es de Buenos Aires. Empezamos a viajar mucho — y un día se enamoró de este lugar y me pidió venir a vivir acá. Un año más tarde teníamos la posada. Pusimos todo en marcha en 2018 y desembarcamos en la isla el **29 de septiembre de 2019**, justo antes de la pandemia. Después de años en el permanente bucle inflacionario de la ciudad, queríamos experimentar algo completamente diferente.
 
-Desde el principio fue más fácil de lo que esperábamos. La isla nos acogió — incluso durante la pandemia — y cada día la entendemos un poco mejor y nos mimetizamos un poco más con su naturaleza. Casi siete años después, este es nuestro hogar.
+Desde el principio fue más fácil de lo que esperábamos. La isla nos acogió — incluso durante la pandemia — y cada día la entendemos un poco mejor y nos mimetizamos un poco más con su naturaleza. Más de siete años después, este es nuestro hogar.
 
 > *"Este lugar esconde innumerables espejos entre sus apacibles árboles y mansas cascadas. La sabia naturaleza ha sabido pulirlos con siglos de paciencia. Quien se atreva a asomarse a ella se ve, acaso, por primera vez. Su virtud no devuelve la figura; revela al ser que en ella habita.*
 >

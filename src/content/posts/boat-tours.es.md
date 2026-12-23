@@ -21,7 +21,7 @@ heroAlt: "Vista aérea de la cala de Caxadaço, Ilha Grande, agua turquesa y are
 related: [lagoons, angra-islands, remote-beaches]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-09
+updatedDate: 2026-12-23
 faq:
   - q: "¿Cuánto salen las excursiones en barco en Ilha Grande?"
     a: "Precios aproximados por persona, que fluctúan con la temporada: Meia Volta ~R$150, Volta à Ilha ~R$200, Gruta do Acaiá ~R$200, Ilhas Paradisíacas ~R$170–180 y Super Sul ~R$300. El de Jerónimo ronda los R$250 y es de los pocos que incluye la comida. El alquiler privado se cobra por barco: unos R$1.500 por salida, a repartir entre hasta 10 pasajeros."
@@ -100,6 +100,19 @@ Los precios de abajo son **aproximados, por persona y fluctúan** con la tempora
 **El alquiler privado se cobra por barco, no por persona:** unos **R$1.500 por salida** (~R$1.400–2.000), un total que se reparte entre hasta 10 pasajeros. Horario a medida (sin regreso después de las ~17:30); comida: preguntar al reservar.
 
 No nombré operadores a propósito: acá los barcos y los precios cambian de manos a menudo. Cualquiera de las agencias del frente marítimo de Abraão vende estos mismos paseos; la tabla de arriba te dice qué esperar y, para los paseos de día entero, insistí en una lancha.
+
+## Qué preguntar antes de reservar un paseo
+
+Cuatro preguntas, antes de pagar o de dejar un adelanto:
+
+1. **¿Cuál es el valor final?** Como en todo lugar turístico: cuánto vas a pagar en total.
+2. **¿A qué hora sale y a qué hora vuelve?**
+3. **¿Desde dónde se embarca?** Que te digan el punto exacto.
+4. **¿Hasta qué hora puedo cancelar y que me devuelvan la plata?** Casi todos tienen una política parecida: hasta más o menos 1 hora antes de la salida. Confirmá la tuya.
+
+Esa última es la que más confusión genera. Si avisás 5 minutos antes, cuenta como *no-show* (no te presentaste) y no te devuelven nada. Y pasa: una noche de muchas caipiriñas, una comida que te cayó mal, y a la mañana no estás para subirte a un barco.
+
+> ⏰ **El truco es un despertador.** Si el paseo sale a las 9:30, ponelo temprano, fijate cómo te sentís y, si no vas a ir, avisá a las 8:00.
 
 ## ¿CF o lancha? Elegir tu barco
 

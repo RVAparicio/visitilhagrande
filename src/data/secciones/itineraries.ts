@@ -25,7 +25,7 @@ import ensenadaMirador from '../../assets/secciones/itineraries/ensenada-desde-m
 // Las fotos de entradas del blog enlazan a su entrada (post), con el pie de su Markdown.
 export default [
   {
-    h2: 2, // Antes de los planes: cómo funciona un día en la isla
+    h2: 3, // Antes de los planes: cómo funciona un día en la isla
     src: escuna,
     alt: {
       en: 'A schooner with passengers sails off Vila do Abraão, with the island’s forested hills behind',
@@ -44,7 +44,7 @@ export default [
     format: '3:2',
   },
   {
-    h2: 3, // Itinerario de 2–3 noches (Día 1: Lopes Mendes)
+    h2: 4, // Itinerario de 2–3 noches (Día 1: Lopes Mendes)
     src: lopesMendes,
     alt: {
       en: 'Aerial of Lopes Mendes beach with turquoise surf, Ilha Grande',
@@ -62,7 +62,7 @@ export default [
     format: '3:2',
   },
   {
-    h2: 4, // Itinerario de 5 noches (Día 3: Feiticeira)
+    h2: 5, // Itinerario de 5 noches (Día 3: Feiticeira)
     src: feiticeira,
     alt: {
       en: 'The Cachoeira da Feiticeira waterfall in the rainforest, Ilha Grande',
@@ -80,7 +80,7 @@ export default [
     format: '3:2',
   },
   {
-    h2: 5, // Itinerario de 7+ noches (Día 5: Dois Rios)
+    h2: 6, // Itinerario de 7+ noches (Día 5: Dois Rios)
     src: doisRios,
     alt: {
       en: 'Praia de Dois Rios: the dark river water meets the white sand beneath a forested hill',
@@ -99,7 +99,7 @@ export default [
     format: '3:2',
   },
   {
-    h2: 6, // El mismo plan, según quién viaja (aventureros: T15 a Caxadaço)
+    h2: 7, // El mismo plan, según quién viaja (aventureros: T15 a Caxadaço)
     src: caxadaco,
     alt: {
       en: 'Turquoise water in the Caxadaço cove, with two motorboats at anchor, rocks and forest down to the shore',
@@ -118,7 +118,7 @@ export default [
     format: '3:2',
   },
   {
-    h2: 7, // La regla de oro: dejá que el cielo decida
+    h2: 8, // La regla de oro: dejá que el cielo decida
     src: travessia,
     alt: {
       en: 'A passenger boat crosses the bay beneath a large white cloud resting on the mountains',
@@ -137,7 +137,7 @@ export default [
     format: '3:2',
   },
   {
-    h2: 8, // Qué evitar al armar el itinerario (subestimar los tiempos de caminata)
+    h2: 9, // Qué evitar al armar el itinerario (subestimar los tiempos de caminata)
     src: trilha,
     alt: {
       en: 'A dirt trail through low vegetation, with the rock of Pico do Papagaio on top of the hill in the distance',

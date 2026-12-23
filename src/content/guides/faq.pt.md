@@ -6,7 +6,7 @@ lang: "pt"
 slug: "dicas-praticas-ilha-grande"
 translationKey: "faq"
 publishedDate: 2026-06-10
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 author: "Ricardo Aparicio"
 faq:
   - q: "Tem caixa eletrônico na Ilha Grande?"
@@ -18,7 +18,7 @@ faq:
   - q: "Tem sinal de celular e Wi-Fi?"
     a: "Perto da costa e da vila os três operadores (Claro, TIM, Vivo) funcionam, mas o sinal cai assim que você se afasta para o interior ou praias mais distantes — por isso a Claro é a única que eu recomendo, de longe a mais confiável. O Wi-Fi da vila é irregular: bom para mensagens, ruim para trabalho remoto sério. Para trabalhar online, escolha um lugar com Starlink (ainda raro na vila)."
   - q: "Os mosquitos são um problema na Ilha Grande?"
-    a: "Sim — leve repelente e protetor solar, ambos essenciais. Além dos mosquitos comuns há os borrachudos, mosquitinhos das praias que deixam coceira e vergões. A dengue às vezes aparece na ilha, então se cubra ao amanhecer e ao entardecer e use repelente."
+    a: "Sim — leve repelente e protetor solar, ambos essenciais. Além dos mosquitos comuns há os borrachudos, mosquinhas pretas das praias que picam forte e deixam coceira e vergões. Em mais de sete anos na ilha, soube de um único caso de dengue, e a pessoa já tinha chegado doente; mesmo assim, se cubra ao amanhecer e ao entardecer e use repelente."
   - q: "A Ilha Grande é segura?"
     a: "Muito. É um dos lugares mais seguros que conheço — uma comunidade pequena, de cerca de 6.000 moradores, com forte intolerância coletiva ao roubo, então problemas são raros."
   - q: "Como fazer as malas para a Ilha Grande?"
@@ -32,7 +32,7 @@ faq:
   - q: "Tem vida noturna na Ilha Grande? É uma ilha de balada?"
     a: "Tem, sim, uma cena noturna pequena mas real, e o bacana é que fica tudo concentrado num ponto só, a cerca de 1 km do centro pela praia, porque a reserva ambiental não permite poluição sonora em nenhum outro lugar. Ali você encontra uns cinco bares e uma balada, a uns 50 metros um do outro, voltados para um público mais jovem: um bar flutuante com música ao vivo e reggae, um lounge mais tranquilo com música eletrônica, um bar chique mais arrumadinho, um lugar para jantar com shows ao vivo e uma boate. Como fica tudo tão bem separado, o resto da vila permanece tranquilo — então dá para ter ao mesmo tempo uma estadia sossegada em meio à natureza e uma noite de balada, sem que uma coisa estrague a outra."
   - q: "Existem regras que eu deveria saber nas praias? A Ilha Grande é protegida?"
-    a: "Sim, a ilha inteira é uma reserva ambiental rigorosa e parque estadual, e faz parte de um Sítio do Patrimônio Mundial da UNESCO (o conjunto \"Paraty e Ilha Grande\"). Nas praias é terminantemente proibido acender fogueira, fazer churrasco, vender ou oferecer serviços, deixar qualquer lixo como latas ou vidros, ou alimentar os animais silvestres — e cachorro não deve ficar na praia. Por favor, siga a sinalização, leve embora tudo o que você trouxer e ajude a manter o lugar tão selvagem e limpo quanto você o encontrou."
+    a: "Sim, a ilha inteira é uma reserva ambiental rigorosa e parque estadual, e faz parte de um Sítio do Patrimônio Mundial da UNESCO (o conjunto \"Paraty e Ilha Grande\"). Nas praias é terminantemente proibido acender fogueira, fazer churrasco, vender ou oferecer serviços, deixar qualquer lixo como latas ou vidros, ou alimentar animais silvestres, como os macacos — e cachorro não deve ficar na praia. Por favor, siga a sinalização, leve embora tudo o que você trouxer e ajude a manter o lugar tão selvagem e limpo quanto você o encontrou."
   - q: "Preciso de dinheiro vivo para pegar o barco de volta das praias?"
     a: "Não. Os barcos de volta, por exemplo de Lopes Mendes, aceitam cartão. Se não houver sinal de celular lá na praia, e normalmente não há, eles embarcam você do mesmo jeito e cobram depois, já no Abraão, onde o sinal funciona bem. Então não fique preocupado em levar dinheiro vivo só para a volta."
   - q: "As pessoas falam inglês na Ilha Grande? Preciso saber português?"
@@ -43,9 +43,20 @@ faq:
     a: "A gorjeta já vem na conta: são os 10% de serviço. Se você foi bem atendido, é só pagar; um extra para o garçom ou a garçonete é bem-vindo, mas sinceramente não é esperado. Você só pode pedir que tirem os 10% se o atendimento foi de fato ruim, e recusá-los de cara é muito malvisto. Uma cortesia à mesa: assoar o nariz na mesa soa como muita falta de educação no Brasil — levante-se e vá ao banheiro (é essa a palavra para o sanitário; um público é um banheiro público)."
   - q: "Onde encontro banheiro passando por Angra dos Reis a caminho da ilha?"
     a: "No cais principal de Santa Luzia, em Angra dos Reis, há banheiros públicos de verdade limpos, higienizados o tempo todo. Não precisa consumir num café só para usar o banheiro; o comércio até manda você para os públicos, porque são melhores."
+  - q: "Que documentos um estrangeiro precisa para entrar no Brasil?"
+    a: "Da Argentina, basta o DNI físico, válido e em bom estado; convém que faltem pelo menos 100 a 120 dias para vencer. Com passaporte dos Estados Unidos, do Canadá ou da Austrália é preciso visto eletrônico, tirado antes da viagem. Com passaporte da União Europeia ou do Reino Unido não é preciso visto para turismo de até 90 dias. Confirme com o consulado e a companhia aérea."
 ---
 
 A Ilha Grande é maravilhosamente selvagem — sem carros, sem bancos, mata atlântica de verdade — e é justamente esse o seu charme. Isso também significa que vale saber algumas coisas práticas antes de vir: não há **caixas eletrônicos**, a **água da torneira não é potável**, há **quedas de luz** e os **mosquitos** são reais. Nada disso é problema se você chegar preparado. Aqui vai tudo, de quem mora aqui.
+
+## Documentos para entrar no Brasil (para quem vem de fora)
+
+- **Argentina:** basta o **DNI físico, válido e em bom estado** (o digital do celular não serve). Meu conselho: que faltem **pelo menos 100 a 120 dias** para vencer, porque podem pedir uns 90 a partir da entrada, e algumas companhias aéreas pedem mais.
+- **Estados Unidos, Canadá e Austrália:** passaporte e **visto eletrônico** (e-Visa), tirado antes da viagem no [site oficial](https://brazil.vfsevisa.com/).
+- **União Europeia e Reino Unido:** passaporte; sem visto para turismo de até 90 dias. O mais seguro é ter 6 meses de validade.
+- **Outros países:** depende da nacionalidade. Consulte o consulado do Brasil antes de comprar a passagem.
+
+As regras mudam: confirme com o consulado e com a companhia aérea antes de viajar.
 
 ## Dinheiro: leve cartão, não maço de notas
 

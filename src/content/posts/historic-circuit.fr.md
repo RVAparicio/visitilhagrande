@@ -21,7 +21,7 @@ heroAlt: "Les ruines de l'aqueduc du XIXe siècle sur le Circuit Historique (T1)
 related: [feiticeira, walkable-beaches, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-02
+updatedDate: 2026-12-23
 faq:
   - q: "Que sont les ruines du Lazareto ?"
     a: "Un bâtiment du XIXe siècle, avec son aqueduc encore debout entre les arbres, construit comme station de quarantaine pour les immigrants arrivés par la mer, puis transformé en léproserie. C'est le cœur du Circuit Historique."
@@ -47,8 +47,8 @@ Elle commence juste à côté du quai principal de **Vila do Abraão**, à l'**e
 
 | Tronçon | Ce que vous faites |
 |---|---|
-| **1. À la guérite, prenez à droite** | Vous êtes sur le **T1** — il vous mène le long de la [**Praia Preta**](/fr/plages-a-pied-depuis-abraao/), des **ruines du Lazareto** et de la [**Praia do Galego**](/fr/plages-a-pied-depuis-abraao/). |
-| **2. Une deuxième bifurcation** | Vous conduit jusqu'aux piscines naturelles — le **poção** — et au vieil **aqueduc**. |
+| **1. Depuis la guérite, tout droit** | Continuez tout droit par la Beira-Mar (le front de mer), sans tourner. C'est le **T1** — il vous mène le long de la [**Praia Preta**](/fr/plages-a-pied-depuis-abraao/), des **ruines du Lazareto** et de la [**Praia do Galego**](/fr/plages-a-pied-depuis-abraao/). |
+| **2. La seule bifurcation, en Y** | **À gauche** : vous conduit jusqu'aux piscines naturelles — le **poção** — et au vieil **aqueduc**. |
 | **3. À l'aqueduc, faites demi-tour** | C'est votre seul point de décision. Repartez d'ici vers **Abraão** et vous avez bouclé le circuit bien net de **~3 km, ~1 h**. Continuez tout droit et vous vous êtes engagé dans la randonnée de la **Feiticeira** — une belle aventure, mais une journée bien plus longue. |
 
 Vous suivez le même chemin tout du long : impossible de se perdre — souvenez-vous seulement que l'aqueduc est l'endroit du demi-tour. Le sol est lisse et plat, accessible même à des grands-parents peu assurés par temps sec ; après la pluie l'argile rougeâtre devient franchement glissante, alors pour les marcheurs hésitants (ou une poussette) réservez-le aux jours secs.

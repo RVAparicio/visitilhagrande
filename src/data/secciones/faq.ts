@@ -12,7 +12,7 @@ import playaNoche from '../../assets/secciones/faq/playa-de-noche-luna-casas.jpg
 
 export default [
   {
-    h2: 2, // Internet & señal (cae en las playas remotas)
+    h2: 3, // Internet & señal (cae en las playas remotas)
     src: parnaioca,
     alt: {
       en: 'Empty sandy beach at Parnaioca with large boulders in the shallows and forested hills around the bay',
@@ -31,7 +31,7 @@ export default [
     format: '3:2',
   },
   {
-    h2: 4, // Agua (agua de vertiente de la selva)
+    h2: 5, // Agua (agua de vertiente de la selva)
     src: feiticeira,
     alt: {
       en: 'The Cachoeira da Feiticeira waterfall running down a dark rock face into a pool, surrounded by forest',
@@ -52,7 +52,7 @@ export default [
     inline: { format: '4:5' },
   },
   {
-    h2: 5, // Salud & farmacias — ilustrativa, generada con IA (3:2). Décima pasada: opción (c) — con la vela del H2 6
+    h2: 6, // Salud & farmacias — ilustrativa, generada con IA (3:2). Décima pasada: opción (c) — con la vela del H2 6
            // (en 3:2 o 16:9) la foto del H2 7 quedaba corrida 35–76 px; sin la vela, ninguna pasa de 16 px.
     src: iaBotiquin,
     ai: true,
@@ -65,7 +65,7 @@ export default [
     format: '3:2',
   },
   {
-    h2: 7, // Moverse & equipaje (calles de tierra)
+    h2: 8, // Moverse & equipaje (calles de tierra)
     src: ruaDeTerra,
     alt: {
       en: 'Unpaved sandy street in Vila do Abraão with an old whitewashed house and people walking, forested hill behind',
@@ -84,7 +84,7 @@ export default [
     format: '3:2',
   },
   {
-    h2: 8, // Qué llevar — ilustrativa, generada con IA (4:5)
+    h2: 9, // Qué llevar — ilustrativa, generada con IA (4:5)
     src: iaQueLlevar,
     ai: true,
     alt: {
@@ -96,7 +96,7 @@ export default [
     format: '4:5',
   },
   {
-    h2: 1, // Dinero: traé tarjeta, no un fajo de billetes — ilustrativa, generada con IA (3:2)
+    h2: 2, // Dinero: traé tarjeta, no un fajo de billetes — ilustrativa, generada con IA (3:2)
     src: iaTarjetaBar,
     ai: true,
     alt: {
@@ -108,7 +108,7 @@ export default [
     format: '3:2',
   },
   {
-    h2: 6, // Cortes de luz — foto real (16:9: en 3:2 corría 23–48 px la foto del H2 7)
+    h2: 7, // Cortes de luz — foto real (16:9: en 3:2 corría 23–48 px la foto del H2 7)
     // Foto real de un álbum de viaje (sin crédito: no requiere atribución); registro en auditvig/fotos-secciones.md
     src: playaNoche,
     alt: {

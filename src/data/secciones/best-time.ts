@@ -10,7 +10,7 @@ import atardecerVelero from '../../assets/secciones/best-time/playa-atardecer-ve
 // Imágenes ILUSTRATIVAS generadas con IA (ai: true): no son un lugar ni un
 // negocio real; van sin pie visible (solo alt).
 
-// Fotos por sección de «La mejor época» (8 H2; el 1, la tabla «De un vistazo», lleva una imagen ilustrativa generada con IA).
+// Fotos por sección de «La mejor época» (9 H2; el 1, la tabla «De un vistazo», lleva una imagen ilustrativa generada con IA).
 // Las de estaciones llevan el mes en que se tomaron (fecha de la cámara según Commons).
 export default [
   {
@@ -128,7 +128,7 @@ export default [
     format: '16:9',
   },
   {
-    h2: 8, // Qué significa el clima para tu viaje
+    h2: 9, // Qué significa el clima para tu viaje
     src: riacho,
     alt: {
       en: 'A stream running between moss-covered boulders in the Atlantic Forest, on the trail to Dois Rios',
