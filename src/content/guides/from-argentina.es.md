@@ -20,7 +20,7 @@ faq:
   - q: "¿Es seguro Ilha Grande para el turista argentino?"
     a: "Sí. Vila do Abraão es una villa tranquila, sin autos y con muy baja criminalidad, y hay una comunidad argentina bien nutrida. La mayor 'inseguridad' del viaje son los taxis en Río a la vuelta, no la isla."
   - q: "¿Puedo entrar a Brasil solo con el DNI argentino?"
-    a: "Sí. Alcanza con el DNI físico, vigente y en buen estado; el digital no sirve. Conviene que le queden al menos 100 a 120 días antes del vencimiento, porque te pueden pedir unos 90 desde la entrada y algunas aerolíneas piden más."
+    a: "Sí. Alcanza con el DNI físico, vigente y en buen estado; el digital no sirve. Las aerolíneas exigen al menos 90 días de vigencia desde la entrada, y a veces más: lo ideal es tener 100 o 120."
 ---
 
 Si estás pensando en venir a **Ilha Grande desde Argentina**, esta guía es para vos. No es otra de esas notas de viajar con lo mínimo —que en el fondo termina siendo perder dos días para ahorrarte unos reales—. Es al revés: cómo hacerla bien. Te la cuenta alguien que vive en la isla hace más de siete años.
@@ -31,7 +31,7 @@ Algo que conviene entender antes de comprar nada: **Ilha Grande no se parece a n
 
 ¿Qué significa en la práctica? Dos cosas. Que **sí o sí** vas a hacer un trasbordo para llegar. Y que **sí o sí** algún día se te va a "perder": te puede tocar una jornada de mal clima encerrado, o quedarte sin salir a una excursión porque el mar no da. En Río vas siete días y estás siete días en Río, punto; acá el ritmo es otro — y esa es, justamente, la gracia. Por eso lo primero que conviene resolver no es el vuelo ni el hotel, sino **cuántas noches le dedicás** (spoiler: cinco como mínimo — abajo el porqué).
 
-> 🪪 **¿Qué documento traer? Con el DNI alcanza.** Para entrar a Brasil no necesitás pasaporte ni visa: venís con el DNI y nada más. Eso sí, el **físico, vigente y en buen estado** — el digital del celular no sirve. Mirá el vencimiento antes de comprar el pasaje: te pueden pedir que le queden unos 90 días desde la entrada, y algunas aerolíneas piden más. Lo ideal es tener **100 o 120 días**. Ante la duda, confirmalo con tu aerolínea.
+> 🪪 **¿Qué documento traer? Con el DNI alcanza.** Para entrar a Brasil no necesitás pasaporte ni visa: venís con el DNI y nada más. Eso sí, el **físico, vigente y en buen estado** — el digital del celular no sirve. Mirá el vencimiento antes de comprar el pasaje: las aerolíneas, sobre todo desde Argentina, te exigen que le queden **al menos 90 días de vigencia** desde la entrada, y a veces más. Lo ideal es tener **100 o 120**.
 
 ## Cómo llegar a Ilha Grande desde Argentina
 

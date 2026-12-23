@@ -44,14 +44,13 @@ faq:
   - q: "Onde encontro banheiro passando por Angra dos Reis a caminho da ilha?"
     a: "No cais principal de Santa Luzia, em Angra dos Reis, há banheiros públicos de verdade limpos, higienizados o tempo todo. Não precisa consumir num café só para usar o banheiro; o comércio até manda você para os públicos, porque são melhores."
   - q: "Que documentos um estrangeiro precisa para entrar no Brasil?"
-    a: "Da Argentina, basta o DNI físico, válido e em bom estado; convém que faltem pelo menos 100 a 120 dias para vencer. Com passaporte dos Estados Unidos, do Canadá ou da Austrália é preciso visto eletrônico, tirado antes da viagem. Com passaporte da União Europeia ou do Reino Unido não é preciso visto para turismo de até 90 dias. Confirme com o consulado e a companhia aérea."
+    a: "Com passaporte dos Estados Unidos, do Canadá ou da Austrália é preciso visto eletrônico, tirado antes da viagem. Com passaporte da União Europeia ou do Reino Unido não é preciso visto para turismo de até 90 dias. Confirme com o consulado e a companhia aérea."
 ---
 
 A Ilha Grande é maravilhosamente selvagem — sem carros, sem bancos, mata atlântica de verdade — e é justamente esse o seu charme. Isso também significa que vale saber algumas coisas práticas antes de vir: não há **caixas eletrônicos**, a **água da torneira não é potável**, há **quedas de luz** e os **mosquitos** são reais. Nada disso é problema se você chegar preparado. Aqui vai tudo, de quem mora aqui.
 
 ## Documentos para entrar no Brasil (para quem vem de fora)
 
-- **Argentina:** basta o **DNI físico, válido e em bom estado** (o digital do celular não serve). Meu conselho: que faltem **pelo menos 100 a 120 dias** para vencer, porque podem pedir uns 90 a partir da entrada, e algumas companhias aéreas pedem mais.
 - **Estados Unidos, Canadá e Austrália:** passaporte e **visto eletrônico** (e-Visa), tirado antes da viagem no [site oficial](https://brazil.vfsevisa.com/).
 - **União Europeia e Reino Unido:** passaporte; sem visto para turismo de até 90 dias. O mais seguro é ter 6 meses de validade.
 - **Outros países:** depende da nacionalidade. Consulte o consulado do Brasil antes de comprar a passagem.

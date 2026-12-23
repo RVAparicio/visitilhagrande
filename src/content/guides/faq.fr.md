@@ -44,7 +44,7 @@ faq:
   - q: "Où trouver des toilettes propres en passant par Angra dos Reis ?"
     a: "Au quai principal de Santa Luzia, à Angra dos Reis, il y a des banheiros públicos vraiment propres et entretenus en permanence. Pas besoin de consommer dans un café pour aller aux toilettes : les commerces vous enverront même vers les toilettes publiques, parce qu'elles sont meilleures."
   - q: "Quels documents faut-il pour entrer au Brésil ?"
-    a: "Avec un passeport de l'Union européenne ou du Royaume-Uni, pas de visa pour un séjour touristique de 90 jours maximum. Avec un passeport des États-Unis, du Canada ou d'Australie, il faut un visa électronique, à obtenir avant le voyage. Depuis l'Argentine, la carte d'identité physique (DNI) suffit, avec au moins 100 à 120 jours restants avant l'expiration. Vérifiez auprès du consulat et de votre compagnie aérienne."
+    a: "Avec un passeport de l'Union européenne ou du Royaume-Uni, pas de visa pour un séjour touristique de 90 jours maximum. Avec un passeport des États-Unis, du Canada ou d'Australie, il faut un visa électronique, à obtenir avant le voyage. Vérifiez auprès du consulat et de votre compagnie aérienne."
 ---
 
 Ilha Grande est merveilleusement sauvage — pas de voitures, pas de banques, de la vraie forêt tropicale — et c'est tout son charme. Cela implique aussi quelques détails pratiques à connaître avant de venir : il n'y a **pas de distributeurs**, l'**eau du robinet n'est pas potable**, il y a des **coupures de courant**, et les **moustiques** sont bien réels. Rien de tout cela n'est un problème si vous arrivez préparé. Voici l'essentiel, par quelqu'un qui vit ici.
@@ -53,7 +53,6 @@ Ilha Grande est merveilleusement sauvage — pas de voitures, pas de banques, de
 
 - **Union européenne et Royaume-Uni :** passeport ; pas de visa pour un séjour touristique de 90 jours maximum. Le plus sûr est qu'il soit encore valable 6 mois.
 - **États-Unis, Canada et Australie :** passeport et **visa électronique** (e-Visa), à obtenir avant le voyage sur le [site officiel](https://brazil.vfsevisa.com/).
-- **Argentine :** la **carte d'identité physique (DNI)** suffit, valide et en bon état (la version numérique sur le téléphone ne marche pas). Mon conseil : qu'il lui reste **au moins 100 à 120 jours** avant l'expiration.
 - **Autres pays :** cela dépend de la nationalité. Renseignez-vous auprès du consulat du Brésil avant d'acheter votre billet.
 
 Les règles changent : vérifiez auprès du consulat et de votre compagnie aérienne avant de partir.

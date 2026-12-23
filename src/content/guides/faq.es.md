@@ -44,14 +44,14 @@ faq:
   - q: "¿Hay baños públicos si viajo vía Angra dos Reis?"
     a: "Sí, y muy buenos. En el muelle principal de Santa Luzia, en Angra dos Reis, hay banheiros públicos de verdad limpios, con mantenimiento constante. No hace falta consumir en un café para poder usar un baño — los comercios hasta te mandan a los públicos, porque son mejores."
   - q: "¿Qué documentos necesito para entrar a Brasil?"
-    a: "Desde Argentina alcanza con el DNI físico, vigente y en buen estado; conviene que le queden al menos 100 a 120 días antes del vencimiento. Con pasaporte de Estados Unidos, Canadá o Australia hace falta visa electrónica, que se saca antes de viajar. Con pasaporte de la Unión Europea o del Reino Unido no hace falta visa para turismo de hasta 90 días. Confirmalo con el consulado y tu aerolínea."
+    a: "Desde Argentina alcanza con el DNI argentino físico, vigente y en buen estado; las aerolíneas exigen al menos 90 días de vigencia desde la entrada, y a veces más: lo ideal es tener 100 o 120. Con pasaporte de Estados Unidos, Canadá o Australia hace falta visa electrónica, que se saca antes de viajar. Con pasaporte de la Unión Europea o del Reino Unido no hace falta visa para turismo de hasta 90 días. Confirmalo con el consulado y tu aerolínea."
 ---
 
 Ilha Grande es maravillosamente salvaje — sin autos, sin bancos, selva atlántica de verdad — y ese es justamente su encanto. También significa que conviene saber algunas cosas prácticas antes de venir: no hay **cajeros**, el **agua de la canilla no es potable**, hay **cortes de luz** y los **mosquitos** son reales. Nada de eso es un problema si llegás preparado. Acá va todo, de alguien que vive aquí.
 
 ## Documentos para entrar a Brasil
 
-- **Argentina:** alcanza con el **DNI físico, vigente y en buen estado** (el digital del celular no sirve). Mi consejo: que le queden **al menos 100 a 120 días** antes del vencimiento, porque te pueden pedir unos 90 desde la entrada, y algunas aerolíneas piden más.
+- **Argentina:** alcanza con el **DNI argentino físico, vigente y en buen estado** (el digital del celular no sirve). Las aerolíneas, sobre todo desde Argentina, te exigen que le queden **al menos 90 días de vigencia** desde la entrada, y a veces más: lo ideal es tener **100 o 120**.
 - **Estados Unidos, Canadá y Australia:** pasaporte y **visa electrónica** (e-Visa), que se saca antes de viajar en el [sitio oficial](https://brazil.vfsevisa.com/).
 - **Unión Europea y Reino Unido:** pasaporte; sin visa para turismo de hasta 90 días. Lo más seguro es que le queden 6 meses de vigencia.
 - **Otros países:** depende de la nacionalidad. Consultá con el consulado de Brasil antes de comprar el pasaje.

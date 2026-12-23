@@ -9,9 +9,9 @@ hubs: [beaches]
 hubAnchors:
   beaches: "aventureiro"
 excerpt: "La playa salvaje más famosa de la isla y otras cuatro, lejos de la multitud, a las que se llega por sendero o en barco."
-summary: "Aventureiro es la playa salvaje más famosa de la isla, dentro de la Reserva de Desenvolvimento Sustentável do Aventureiro: se llega en barco o por el sendero T9 desde Provetá (~4,3 km), y permanecer más de dos horas exige autorización. Palmas está sobre el sendero T10, camino a Lopes Mendes; Caxadaço, cerca de Dois Rios, es mirador y punto de clavados; Parnaioca, a la que se llega por el T16 desde Dois Rios, tiene camping; Meros tiene buen snorkel."
+summary: "Aventureiro es la playa salvaje más famosa de la isla, dentro de la Reserva de Desenvolvimento Sustentável do Aventureiro: se llega en barco o por el sendero T9 desde Provetá (~3,5 km), y permanecer más de dos horas exige autorización. Palmas está sobre el sendero T10, camino a Lopes Mendes; Caxadaço, cerca de Dois Rios, es mirador y punto de clavados; Parnaioca, a la que se llega por el T16 desde Dois Rios, tiene camping; Meros tiene buen snorkel."
 facts:
-  - { label: "Aventureiro", value: "En barco, o sendero T9 desde Provetá (~4,3 km)" }
+  - { label: "Aventureiro", value: "En barco, o sendero T9 desde Provetá (~3,5 km)" }
   - { label: "Visita a Aventureiro", value: "Más de dos horas exige autorización; los paseos paran ~1h30" }
   - { label: "Palmas", value: "Sendero T10 entre Abraão y Pouso" }
   - { label: "Caxadaço", value: "Sendero T15 o barco; mirante y clavados" }
@@ -24,7 +24,7 @@ publishedDate: 2026-12-02
 updatedDate: 2026-12-23
 faq:
   - q: "¿Cómo se llega a Aventureiro?"
-    a: "En barco (está en la ruta de la Volta à Ilha) o por tierra, por el sendero T9 desde Provetá (~4,3 km); no se llega a pie desde Abraão. Una visita corta no requiere permiso, pero quedarse más de dos horas exige autorización, por eso los paseos paran ahí cerca de 1h30."
+    a: "En barco (está en la ruta de la Volta à Ilha) o por tierra, por el sendero T9 desde Provetá (~3,5 km); no se llega a pie desde Abraão. Una visita corta no requiere permiso, pero quedarse más de dos horas exige autorización, por eso los paseos paran ahí cerca de 1h30."
   - q: "¿Se puede dormir en Aventureiro?"
     a: "Sí, se puede pasar la noche. Aventureiro es una comunidad minúscula de pescadores en un entorno totalmente salvaje: se duerme en casas de pescadores y hay alguna que otra suite que se alquila por temporada. Está dentro de la reserva biológica, así que quedarse exige autorización."
   - q: "¿Se puede acampar en Ilha Grande?"
@@ -35,7 +35,7 @@ faq:
 
 ![Praia do Aventureiro al atardecer, Ilha Grande, con su palmera inclinada](../../assets/praia-do-aventureiro-sunset-ilha-grande.jpg)
 
-La playa **salvaje** más famosa de la isla, en el lado suroeste expuesto, dentro de la **Reserva de Desenvolvimento Sustentável do Aventureiro** — remota y lejos de las demás, nada que ver con las calas a las que llegás en diez minutos. Es una antigua comunidad de pescadores famosa por la icónica palmera inclinada por el viento sobre la arena y por su fuerte oleaje atlántico. El número de visitantes y el camping están regulados. Se llega en **barco**, o por tierra mediante el **sendero T9 desde Provetá (~4,3 km)** — no a pie desde Abraão. Una visita corta no requiere permiso, pero permanecer más de **dos horas** exige autorización, razón por la cual las excursiones en barco paran allí cerca de **1h30**. Andá por el ambiente crudo, fuera del mundo, no por los bares de playa.
+La playa **salvaje** más famosa de la isla, en el lado suroeste expuesto, dentro de la **Reserva de Desenvolvimento Sustentável do Aventureiro** — remota y lejos de las demás, nada que ver con las calas a las que llegás en diez minutos. Es una antigua comunidad de pescadores famosa por la icónica palmera inclinada por el viento sobre la arena y por su fuerte oleaje atlántico. El número de visitantes y el camping están regulados. Se llega en **barco**, o por tierra mediante el **sendero T9 desde Provetá (~3,5 km)** — no a pie desde Abraão. Una visita corta no requiere permiso, pero permanecer más de **dos horas** exige autorización, razón por la cual las excursiones en barco paran allí cerca de **1h30**. Andá por el ambiente crudo, fuera del mundo, no por los bares de playa.
 
 ![Praia do Aventureiro al amanecer, Ilha Grande](../../assets/praia-do-aventureiro-sunrise-ilha-grande.jpg)
 

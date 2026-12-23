@@ -9,9 +9,9 @@ hubs: [beaches]
 hubAnchors:
   beaches: "aventureiro"
 excerpt: "A praia selvagem mais famosa da ilha e outras quatro, longe das multidões, alcançadas por trilha ou de barco."
-summary: "Aventureiro é a praia selvagem mais famosa da ilha, dentro da Reserva de Desenvolvimento Sustentável do Aventureiro: chega-se de barco ou pela trilha T9 a partir de Provetá (~4,3 km), e permanecer mais de duas horas requer autorização. Palmas fica na trilha T10, no caminho para Lopes Mendes; Caxadaço, perto de Dois Rios, é mirante e ponto de salto dos costões; Parnaioca, pela T16 a partir de Dois Rios, tem camping; Meros tem bom snorkel."
+summary: "Aventureiro é a praia selvagem mais famosa da ilha, dentro da Reserva de Desenvolvimento Sustentável do Aventureiro: chega-se de barco ou pela trilha T9 a partir de Provetá (~3,5 km), e permanecer mais de duas horas requer autorização. Palmas fica na trilha T10, no caminho para Lopes Mendes; Caxadaço, perto de Dois Rios, é mirante e ponto de salto dos costões; Parnaioca, pela T16 a partir de Dois Rios, tem camping; Meros tem bom snorkel."
 facts:
-  - { label: "Aventureiro", value: "De barco, ou trilha T9 a partir de Provetá (~4,3 km)" }
+  - { label: "Aventureiro", value: "De barco, ou trilha T9 a partir de Provetá (~3,5 km)" }
   - { label: "Visita ao Aventureiro", value: "Mais de duas horas requer autorização; passeios param ~1h30" }
   - { label: "Palmas", value: "Trilha T10 entre Abraão e Pouso" }
   - { label: "Caxadaço", value: "Trilha T15 ou barco; mirante e salto dos costões" }
@@ -24,7 +24,7 @@ publishedDate: 2026-12-02
 updatedDate: 2026-12-23
 faq:
   - q: "Como chegar ao Aventureiro?"
-    a: "De barco (está no roteiro da Volta à Ilha) ou por terra, pela trilha T9 saindo de Provetá (~4,3 km); não se chega a pé desde o Abraão. Uma visita curta não precisa de permissão, mas ficar mais de duas horas exige autorização, por isso os passeios param lá cerca de 1h30."
+    a: "De barco (está no roteiro da Volta à Ilha) ou por terra, pela trilha T9 saindo de Provetá (~3,5 km); não se chega a pé desde o Abraão. Uma visita curta não precisa de permissão, mas ficar mais de duas horas exige autorização, por isso os passeios param lá cerca de 1h30."
   - q: "Dá para dormir no Aventureiro?"
     a: "Dá, é possível passar a noite. O Aventureiro é uma comunidade minúscula de pescadores num lugar totalmente selvagem: dorme-se em casas de pescadores e há uma ou outra suíte alugada por temporada. Fica dentro da reserva biológica, então ficar exige autorização."
   - q: "Pode acampar na Ilha Grande?"
@@ -35,7 +35,7 @@ faq:
 
 ![Praia do Aventureiro ao pôr do sol, Ilha Grande, com seu coqueiro inclinado](../../assets/praia-do-aventureiro-sunset-ilha-grande.jpg)
 
-A praia **selvagem** mais famosa da ilha, no lado sudoeste exposto, dentro da **Reserva de Desenvolvimento Sustentável do Aventureiro** — remota e longe das demais, nada parecida com as enseadas a que se chega em dez minutos. É uma antiga comunidade de pescadores famosa pela icônica palmeira tombada pelo vento sobre a areia e pelas ondas fortes do Atlântico. O número de visitantes e o camping são regulados. Chega-se de **barco**, ou por terra pela **trilha T9 a partir de Provetá (~4,3 km)** — não a pé desde o Abraão. Uma visita curta não exige autorização, mas permanecer por mais de **duas horas** requer autorização, e é por isso que os passeios de barco param por ali cerca de **1h30**. Vá pelo clima cru, fora do mundo, não por quiosques de praia.
+A praia **selvagem** mais famosa da ilha, no lado sudoeste exposto, dentro da **Reserva de Desenvolvimento Sustentável do Aventureiro** — remota e longe das demais, nada parecida com as enseadas a que se chega em dez minutos. É uma antiga comunidade de pescadores famosa pela icônica palmeira tombada pelo vento sobre a areia e pelas ondas fortes do Atlântico. O número de visitantes e o camping são regulados. Chega-se de **barco**, ou por terra pela **trilha T9 a partir de Provetá (~3,5 km)** — não a pé desde o Abraão. Uma visita curta não exige autorização, mas permanecer por mais de **duas horas** requer autorização, e é por isso que os passeios de barco param por ali cerca de **1h30**. Vá pelo clima cru, fora do mundo, não por quiosques de praia.
 
 ![Praia do Aventureiro ao nascer do sol, Ilha Grande](../../assets/praia-do-aventureiro-sunrise-ilha-grande.jpg)
 

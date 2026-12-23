@@ -9,9 +9,9 @@ hubs: [beaches]
 hubAnchors:
   beaches: "aventureiro"
 excerpt: "The island's most famous wild beach and four more, far from the crowds, reached by trail or by boat."
-summary: "Aventureiro is the island's most famous wild beach, inside the Reserva de Desenvolvimento Sustentável do Aventureiro: you reach it by boat or via trail T9 from Provetá (~4.3 km), and staying more than two hours requires authorization. Palmas sits on the T10 trail on the walk to Lopes Mendes; Caxadaço, near Dois Rios, is a viewpoint and cliff-jumping spot; Parnaioca, reached by T16 from Dois Rios, has a campsite; Meros has good snorkelling."
+summary: "Aventureiro is the island's most famous wild beach, inside the Reserva de Desenvolvimento Sustentável do Aventureiro: you reach it by boat or via trail T9 from Provetá (~3.5 km), and staying more than two hours requires authorization. Palmas sits on the T10 trail on the walk to Lopes Mendes; Caxadaço, near Dois Rios, is a viewpoint and cliff-jumping spot; Parnaioca, reached by T16 from Dois Rios, has a campsite; Meros has good snorkelling."
 facts:
-  - { label: "Aventureiro", value: "By boat, or trail T9 from Provetá (~4.3 km)" }
+  - { label: "Aventureiro", value: "By boat, or trail T9 from Provetá (~3.5 km)" }
   - { label: "Visiting Aventureiro", value: "Over two hours needs authorization; tours stop ~1h30" }
   - { label: "Palmas", value: "Trail T10 between Abraão and Pouso" }
   - { label: "Caxadaço", value: "Trail T15 or boat; viewpoint and cliff-jumping" }
@@ -24,7 +24,7 @@ publishedDate: 2026-12-02
 updatedDate: 2026-12-23
 faq:
   - q: "How do I get to Aventureiro?"
-    a: "By boat (it is on the Volta à Ilha route) or overland on trail T9 from Provetá (~4.3 km); you cannot walk there from Abraão. A short visit needs no permit, but staying more than two hours requires authorisation, which is why boat tours stop there for about 1h30."
+    a: "By boat (it is on the Volta à Ilha route) or overland on trail T9 from Provetá (~3.5 km); you cannot walk there from Abraão. A short visit needs no permit, but staying more than two hours requires authorisation, which is why boat tours stop there for about 1h30."
   - q: "Can I stay overnight in Aventureiro?"
     a: "Yes, you can spend the night. Aventureiro is a tiny fishing community in completely wild surroundings: people sleep in fishermen's houses, and the odd suite is rented out for the season. It is inside the biological reserve, so staying requires authorisation."
   - q: "Can you camp on Ilha Grande?"
@@ -35,7 +35,7 @@ faq:
 
 ![Praia do Aventureiro at sunset, Ilha Grande, with its leaning palm and boulders](../../assets/praia-do-aventureiro-sunset-ilha-grande.jpg)
 
-The island's most famous *wild* beach, on the exposed south-western side inside the **Reserva de Desenvolvimento Sustentável do Aventureiro** — remote and far from the rest, nothing like the coves you can reach in ten minutes. It's a former fishing community famous for the iconic wind-bent palm leaning over the sand and for its big Atlantic swell. Visitor numbers and camping are regulated. You reach it **by boat**, or on land via **trail T9 from Provetá (~4.3 km)** — not on foot from Abraão. A short visit needs no permit, but staying more than **two hours** requires authorization, which is why boat tours pause there for about **1h30**. Come for the raw, off-grid feel, not for beach bars.
+The island's most famous *wild* beach, on the exposed south-western side inside the **Reserva de Desenvolvimento Sustentável do Aventureiro** — remote and far from the rest, nothing like the coves you can reach in ten minutes. It's a former fishing community famous for the iconic wind-bent palm leaning over the sand and for its big Atlantic swell. Visitor numbers and camping are regulated. You reach it **by boat**, or on land via **trail T9 from Provetá (~3.5 km)** — not on foot from Abraão. A short visit needs no permit, but staying more than **two hours** requires authorization, which is why boat tours pause there for about **1h30**. Come for the raw, off-grid feel, not for beach bars.
 
 ![Praia do Aventureiro at sunrise, Ilha Grande](../../assets/praia-do-aventureiro-sunrise-ilha-grande.jpg)
 

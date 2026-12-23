@@ -44,7 +44,7 @@ faq:
   - q: "Are there public toilets when travelling via Angra dos Reis?"
     a: "Yes — at Angra's main Santa Luzia pier there are genuinely clean public banheiros, maintained constantly. There's no need to buy something at a café just to use a toilet; shops will even send you to the public ones, because they're better."
   - q: "What documents do I need to enter Brazil?"
-    a: "With a passport from the United States, Canada or Australia you need an electronic visa, which you get before you travel. With a UK or European Union passport you need no visa for tourism of up to 90 days. From Argentina, the physical national ID card (DNI) is enough, with at least 100 to 120 days left before it expires. Confirm with the consulate and your airline."
+    a: "With a passport from the United States, Canada or Australia you need an electronic visa, which you get before you travel. With a UK or European Union passport you need no visa for tourism of up to 90 days. Confirm with the consulate and your airline."
 ---
 
 Ilha Grande is wonderfully wild — no cars, no banks, real rainforest — and that's exactly its charm. It also means a few practical things are worth knowing before you come: there are **no ATMs**, the **tap water isn't drinkable**, **power cuts** happen, and the **mosquitoes** are real. None of it is a problem if you arrive prepared. Here's everything, from someone who lives here.
@@ -53,7 +53,6 @@ Ilha Grande is wonderfully wild — no cars, no banks, real rainforest — and t
 
 - **United States, Canada and Australia:** passport plus an **electronic visa** (e-Visa), which you get before you travel on the [official site](https://brazil.vfsevisa.com/).
 - **United Kingdom and European Union:** passport; no visa for tourism of up to 90 days. The safest is to have 6 months left on it.
-- **Argentina:** the **physical national ID card (DNI)** is enough, valid and in good condition (the digital one on your phone doesn't work). My advice: at least **100 to 120 days** left before it expires.
 - **Other countries:** it depends on your nationality. Check with the Brazilian consulate before you buy your flight.
 
 Rules change: confirm them with the consulate and your airline before you travel.
