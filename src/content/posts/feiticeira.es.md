@@ -10,7 +10,7 @@ hubAnchors:
   trails: "feiticeira"
   beaches: "la-caminata-a-la-cascada-cachoeira-da-feiticeira"
 excerpt: "Una caminata por la selva hasta una cascada con piscina natural y, después, una playa pequeña y muy bonita con barco de vuelta."
-summary: "Una caminata un poco más larga, hacia el interior, desde Vila do Abraão por los senderos T1 + T2: pasás por las ruinas del Lazareto y el viejo acueducto, hacés una única subida sostenida hasta apenas ~160 m y llegás a la Cachoeira da Feiticeira, una cascada y una piscina natural que es una gloria en verano. Después bajás a la Praia de Feiticeira. ~3,9 km hasta la playa, ~1h40–2h de ida con la cascada y barco de vuelta fácil por ~R$35 por persona."
+summary: "Una caminata un poco más larga, hacia el interior, desde Vila do Abraão por los senderos T1 + T2: en la única bifurcación doblás a la izquierda, pasás por el poção y el viejo acueducto, hacés una única subida sostenida hasta apenas ~160 m y llegás a la Cachoeira da Feiticeira, una cascada y una piscina natural que es una gloria en verano. Después bajás a la Praia de Feiticeira. ~3,9 km hasta la playa, ~1h40–2h de ida con la cascada y barco de vuelta fácil por ~R$35 por persona."
 facts:
   - { label: "Senderos", value: "T1 + T2" }
   - { label: "Distancia", value: "~3,9 km hasta la playa · ~5,4 km el circuito completo" }
@@ -22,7 +22,7 @@ heroAlt: "La cascada Cachoeira da Feiticeira en la selva, Ilha Grande"
 related: [historic-circuit, walkable-beaches, dois-rios]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-23
+updatedDate: 2026-12-26
 faq:
   - q: "¿Cómo se llega a pie a la Cachoeira da Feiticeira?"
     a: "Desde Vila do Abraão por los senderos T1 + T2, arrancando en la caseta amarilla de guardaparques de la entrada del Parque Estadual. Son ~3,9 km hasta la playa, con una única subida hasta ~160 m: ~1h40–2h de ida con el desvío a la cascada."
@@ -46,14 +46,13 @@ Arranca en el **sendero T1**, en la **entrada del Parque Estadual de Ilha Grande
 
 | Tramo | Qué hacés |
 |---|---|
-| **1. Derecho por la costanera** | Seguí siempre recto por la Beira-Mar hasta las [**ruinas del Lazareto**](/es/circuito-historico-abraao/) (un viejo hospital de cuarentena del siglo XIX). No hay que doblar. |
-| **2. La única bifurcación, en Y** | **A la izquierda**: subida suave hasta el viejo **acueducto**. |
-| **3. El acueducto** | El punto natural de decisión: ¿seguir o volver? Un buen lugar para parar, y un lugar honesto para comprometerte. |
-| **4. La subida** | Una única subida sostenida hasta un máximo de apenas **~160 m**, y después un descenso de vuelta casi al nivel del mar. |
-| **5. El desvío de la cascada (cerca del final)** | **A la izquierda**, subís de nuevo hasta el rugido frío de la **Cachoeira da Feiticeira** — tirate directo y nadá. Vale enormemente la pena. |
-| **6. Hasta la playa** | Volvé al **T2** y andá hacia el **norte**, a la **Praia de Feiticeira**. |
+| **1. La única bifurcación, en Y** | Desde la caseta, **a la izquierda**: pasás por el **poção**, cruzás el río y subís suave hasta el viejo **acueducto**. Ojo, que el camino está mal señalizado. |
+| **2. El acueducto** | El punto natural de decisión: ¿seguir o volver? **A la izquierda** sigue el **T2** a la Feiticeira; **a la derecha** se vuelve a la costa. Un buen lugar para parar, y un lugar honesto para comprometerte. |
+| **3. La subida** | Una única subida sostenida hasta un máximo de apenas **~160 m**, y después un descenso de vuelta casi al nivel del mar. |
+| **4. El desvío de la cascada (cerca del final)** | **A la izquierda**, subís de nuevo hasta el rugido frío de la **Cachoeira da Feiticeira** — tirate directo y nadá. Vale enormemente la pena. |
+| **5. Hasta la playa** | Volvé al **T2** y andá hacia el **norte**, a la **Praia de Feiticeira**. |
 
-*Nota:* sobre la costanera, a nivel del mar, tenés la [**Praia Preta**](/es/playas-caminando-desde-abraao/) y la [**Praia do Galego**](/es/playas-caminando-desde-abraao/) — un agregado de playa opcional, mejor a la ida.
+*Nota:* si en la Y seguís derecho por la costanera, a nivel del mar, tenés la [**Praia Preta**](/es/playas-caminando-desde-abraao/), las [**ruinas del Lazareto**](/es/circuito-historico-abraao/) (un viejo hospital de cuarentena del siglo XIX) y la [**Praia do Galego**](/es/playas-caminando-desde-abraao/). No quedan camino a la cascada: son un desvío opcional, mejor a la ida.
 
 **Totales:** hasta la playa con la cascada, **~1h40–2h** de ida; la vuelta sin la cascada, **~1h20–1h40**.
 

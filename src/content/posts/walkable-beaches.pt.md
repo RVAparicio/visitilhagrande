@@ -19,7 +19,7 @@ facts:
 related: [historic-circuit, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-23
+updatedDate: 2026-12-26
 faq:
   - q: "Quais praias dá para ir a pé na Ilha Grande?"
     a: "Saindo da Vila do Abraão, o único lugar da ilha de onde dá para sair a pé. Rumo ao norte, Praia Preta (~10 min, plano) e Praia do Galego, selvagens e sem quiosques; rumo a leste, Praia da Júlia (~15 min) e depois Crena e Abraãozinho (~30 min), com restaurantes. Mais longe, já como trilhas de verdade: Palmas (cerca de 1h40), Lopes Mendes (2h30–3h15) e Dois Rios (cerca de 2h30)."
@@ -40,7 +40,7 @@ Uma caminhada plana e tranquila, e o escape mais próximo da vila — praiazinha
 - **Praia Preta** — uma meia-lua selvagem de areia escura, de aparência quase vulcânica, limpa e silenciosa, o escape mais próximo da vila. *~10 min a pé, plano.*
 - **Praia do Galego** — tranquila e um pouco mais adiante, com água deliciosamente limpa, alcançada passando o costão do rio e as ruínas do antigo *lazareto* (o histórico hospital de quarentena). *Um pouco além da Praia Preta, plano.*
 
-> **Bom saber.** Todo esse trecho ao norte é o [**Circuito Histórico**](/pt/circuito-historico-abraao/) (trilha T1): praticamente plano, abrangendo o antigo aqueduto, a Praia Preta, a Praia do Galego e as ruínas do *lazareto*. Conte com **40 min** no ritmo de um casal jovem, até **1 h** num ritmo mais leve. Selvagem do começo ao fim — leve a sua própria comida e água.
+> **Bom saber.** Esse trecho ao norte faz parte do [**Circuito Histórico**](/pt/circuito-historico-abraao/) (trilha T1): praticamente plano, com a Praia Preta, as ruínas do *lazareto* e a Praia do Galego pela orla. O antigo aqueduto fica no outro ramo, à esquerda na bifurcação. Conte com **40 min** no ritmo de um casal jovem, até **1 h** num ritmo mais leve. Selvagem do começo ao fim — leve a sua própria comida e água.
 
 ## Rumo a leste: Júlia, Crena e Abraãozinho
 

@@ -6,7 +6,7 @@ lang: "pt"
 slug: "roteiro-ilha-grande"
 translationKey: "itineraries"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-23
+updatedDate: 2026-12-26
 author: "Ricardo Aparicio"
 faq:
   - q: "Quantos dias eu preciso para conhecer a Ilha Grande?"
@@ -110,7 +110,7 @@ Escolha **um** da tabela de passeios. A regra simples: **se amanhecer nublado, V
 
 ### Manhã da saída: o Circuito Histórico
 
-Antes do barco, o **Circuito Histórico (T1)**: ~3 km, em torno de **1 hora**, plano e fácil, para a família inteira. Começa na guarita amarela do parque, ao lado do cais, e emenda o aqueduto do século XIX, o poção, a Praia Preta, a Praia do Galego e as ruínas do Lazareto. **O aqueduto é o ponto de retorno** — se seguir reto, você entra sem querer na caminhada da [Feiticeira](/pt/cachoeira-da-feiticeira-ilha-grande/).
+Antes do barco, o **Circuito Histórico (T1)**: ~3 km, em torno de **1 hora**, plano e fácil, para a família inteira. Começa na guarita amarela do parque, ao lado do cais, e tem uma única bifurcação, em Y: **reto pela orla** ficam a Praia Preta, as ruínas do Lazareto e a Praia do Galego; **à esquerda**, o poção e, atravessando o rio, o aqueduto do século XIX. **No aqueduto, vire à direita para voltar à costa** — à esquerda, você entra sem querer na caminhada da [Feiticeira](/pt/cachoeira-da-feiticeira-ilha-grande/).
 Só tem 2 noites? Mesmo esqueleto, um dia completo em vez de dois: fique com **Lopes Mendes** (ou com o passeio de barco, se o único dia completo amanhecer nublado) e mantenha o Circuito Histórico na manhã da saída. Tem 4? Acrescente o segundo passeio de barco do plano seguinte.
 
 ## Roteiro de 5 noites: o equilíbrio

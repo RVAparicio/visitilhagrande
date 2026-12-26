@@ -10,7 +10,7 @@ hubAnchors:
   trails: "feiticeira"
   beaches: "the-waterfall-walk-cachoeira-da-feiticeira"
 excerpt: "A jungle walk to a waterfall and natural pool, then down to a small, very pretty beach with an easy boat home."
-summary: "A slightly longer walk inland from Vila do Abraão on trails T1 + T2: past the Lazareto ruins and the old aqueduct, one sustained climb to a max of only ~160 m, and on to the Cachoeira da Feiticeira, a waterfall and natural pool that is glorious in summer. Then you drop down to Praia de Feiticeira. ~3.9 km to the beach, ~1h40–2h one way with the waterfall, and an easy boat back for ~R$35 per person."
+summary: "A slightly longer walk inland from Vila do Abraão on trails T1 + T2: left at the only fork, past the poção and the old aqueduct, one sustained climb to a max of only ~160 m, and on to the Cachoeira da Feiticeira, a waterfall and natural pool that is glorious in summer. Then you drop down to Praia de Feiticeira. ~3.9 km to the beach, ~1h40–2h one way with the waterfall, and an easy boat back for ~R$35 per person."
 facts:
   - { label: "Trails", value: "T1 + T2" }
   - { label: "Distance", value: "~3.9 km to the beach · ~5.4 km for the full circuit" }
@@ -22,7 +22,7 @@ heroAlt: "The Cachoeira da Feiticeira waterfall in the rainforest, Ilha Grande"
 related: [historic-circuit, walkable-beaches, dois-rios]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-23
+updatedDate: 2026-12-26
 faq:
   - q: "How do I walk to the Feiticeira Waterfall?"
     a: "From Vila do Abraão on trails T1 + T2, starting at the yellow ranger booth at the Parque Estadual entrance. It is ~3.9 km to the beach, with a single climb to ~160 m: ~1h40–2h one way including the detour to the waterfall."
@@ -46,14 +46,13 @@ It begins on **trail T1**, at the **entrance of the Ilha Grande State Park**, wh
 
 | Leg | What you do |
 |---|---|
-| **1. Straight along the waterfront** | Keep straight on along the Beira-Mar to the 19th-century [**Lazareto ruins**](/abraao-historic-circuit/) (an old quarantine hospital). No turns. |
-| **2. The only fork, a Y** | **Left**: a gentle climb to the old **aqueduct**. |
-| **3. The aqueduct** | The natural decision point: carry on, or turn back? A fine place to stop, an honest place to commit. |
-| **4. The climb** | One sustained climb to a max of only **~160 m**, then a descent almost back to sea level. |
-| **5. The waterfall turn-off (near the bottom)** | **Left** climbs you back up to the cold roar of the **Cachoeira da Feiticeira** — plunge straight in and swim. Hugely worth it. |
-| **6. To the beach** | Rejoin **T2** and head **north** to **Praia de Feiticeira**. |
+| **1. The only fork, a Y** | From the booth, go **left**: you pass the **poção**, cross the river and climb gently to the old **aqueduct**. Watch out, the path is poorly signposted. |
+| **2. The aqueduct** | The natural decision point: carry on, or turn back? **Left** is the **T2** to Feiticeira; **right** takes you back to the coast. A fine place to stop, an honest place to commit. |
+| **3. The climb** | One sustained climb to a max of only **~160 m**, then a descent almost back to sea level. |
+| **4. The waterfall turn-off (near the bottom)** | **Left** climbs you back up to the cold roar of the **Cachoeira da Feiticeira** — plunge straight in and swim. Hugely worth it. |
+| **5. To the beach** | Rejoin **T2** and head **north** to **Praia de Feiticeira**. |
 
-*Note:* along the waterfront, at sea level, you have [**Praia Preta**](/beaches-near-abraao-on-foot/) and [**Praia do Galego**](/beaches-near-abraao-on-foot/) — an optional beach add-on, best done on the way out.
+*Note:* if you go straight on at the Y, along the waterfront at sea level, you have [**Praia Preta**](/beaches-near-abraao-on-foot/), the [**Lazareto ruins**](/abraao-historic-circuit/) (an old 19th-century quarantine hospital) and [**Praia do Galego**](/beaches-near-abraao-on-foot/). They are not on the way to the waterfall: they are an optional detour, best done on the way out.
 
 **Totals:** to the beach with the waterfall, **~1h40–2h** one way; back without it, **~1h20–1h40**.
 

@@ -19,7 +19,7 @@ facts:
 related: [historic-circuit, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-23
+updatedDate: 2026-12-26
 faq:
   - q: "Quelles plages peut-on rejoindre à pied à Ilha Grande ?"
     a: "Depuis Vila do Abraão, le seul endroit de l'île d'où l'on peut partir à pied. Au nord, Praia Preta (~10 min, plat) et Praia do Galego, sauvages et sans kiosques ; à l'est, Praia da Júlia (~15 min), puis Crena et Abraãozinho (~30 min), avec des restaurants. Plus loin, de vraies randonnées : Palmas (environ 1 h 40), Lopes Mendes (2h30–3h15) et Dois Rios (environ 2h30)."
@@ -40,7 +40,7 @@ Une promenade plate et facile, l'escapade la plus proche du village — de petit
 - **Praia Preta** — un croissant sauvage de sable sombre, presque volcanique, propre et tranquille, l'escapade la plus proche du bourg. *~10 min à pied, plat.*
 - **Praia do Galego** — paisible et un peu plus loin, avec une eau délicieusement propre, atteinte en passant l'éperon de la rivière et les ruines de l'ancien *lazareto* (l'hôpital historique de quarantaine). *Un peu au-delà de Praia Preta, plat.*
 
-> **Bon à savoir.** Tout ce tronçon nord constitue le [**Circuit Historique**](/fr/circuit-historique-abraao/) (sentier T1) : pratiquement plat, il englobe l'ancien aqueduc, Praia Preta, Praia do Galego et les ruines du *lazareto*. Comptez **40 min** au rythme d'un jeune couple, jusqu'à **1 h** à une allure plus tranquille. Sauvage de bout en bout — emportez votre propre nourriture et de l'eau.
+> **Bon à savoir.** Ce tronçon nord fait partie du [**Circuit Historique**](/fr/circuit-historique-abraao/) (sentier T1) : pratiquement plat, avec Praia Preta, les ruines du *lazareto* et Praia do Galego par le front de mer. L'ancien aqueduc se trouve sur l'autre branche, à gauche à la bifurcation. Comptez **40 min** au rythme d'un jeune couple, jusqu'à **1 h** à une allure plus tranquille. Sauvage de bout en bout — emportez votre propre nourriture et de l'eau.
 
 ## Cap à l'est : Júlia, Crena et Abraãozinho
 

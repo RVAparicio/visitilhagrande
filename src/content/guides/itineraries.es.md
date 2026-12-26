@@ -6,7 +6,7 @@ lang: "es"
 slug: "itinerario-ilha-grande"
 translationKey: "itineraries"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-23
+updatedDate: 2026-12-26
 author: "Ricardo Aparicio"
 faq:
   - q: "¿Cuántos días necesito para conocer Ilha Grande?"
@@ -110,7 +110,7 @@ Elegí **uno** de la tabla de paseos. La regla simple: **si amanece gris, Volta 
 
 ### Mañana de salida: el Circuito Histórico
 
-Antes del barco, el **Circuito Histórico (T1)**: ~3 km, alrededor de **1 hora**, llano y fácil, apto para toda la familia. Arranca en la caseta amarilla del parque, junto al muelle, y encadena el acueducto del siglo XIX, el poção, Praia Preta, Praia do Galego y las ruinas del Lazareto. **El acueducto es el punto de vuelta** — si seguís de largo, te metés sin querer en la caminata de [Feiticeira](/es/cascada-feiticeira-ilha-grande/).
+Antes del barco, el **Circuito Histórico (T1)**: ~3 km, alrededor de **1 hora**, llano y fácil, apto para toda la familia. Arranca en la caseta amarilla del parque, junto al muelle, y tiene una sola bifurcación, en Y: **derecho por la costanera** están Praia Preta, las ruinas del Lazareto y Praia do Galego; **a la izquierda**, el poção y, cruzando el río, el acueducto del siglo XIX. **En el acueducto, doblá a la derecha para volver a la costa** — a la izquierda te metés sin querer en la caminata de [Feiticeira](/es/cascada-feiticeira-ilha-grande/).
 ¿Tenés solo 2 noches? Mismo esqueleto, un día completo en vez de dos: quedate con **Lopes Mendes** (o con el paseo en barco, si el único día completo amanece gris) y mantené el Circuito Histórico en la mañana de salida. ¿Tenés 4? Sumá el segundo paseo en barco del plan siguiente.
 
 ## Itinerario de 5 noches: el equilibrio

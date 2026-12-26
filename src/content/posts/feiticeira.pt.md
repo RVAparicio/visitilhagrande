@@ -10,7 +10,7 @@ hubAnchors:
   trails: "feiticeira"
   beaches: "a-caminhada-da-cachoeira-cachoeira-da-feiticeira"
 excerpt: "Uma caminhada pela mata até uma cachoeira com piscina natural e, depois, uma praia pequena e muito bonita, com barco de volta."
-summary: "Uma caminhada um pouco mais longa mata adentro desde a Vila do Abraão, pelas trilhas T1 + T2: passa pelas ruínas do Lazareto e pelo antigo aqueduto, faz uma única subida contínua até no máximo ~160 m e chega à Cachoeira da Feiticeira, uma queda d'água e piscina natural que é gloriosa no verão. Depois você desce até a Praia de Feiticeira. ~3,9 km até a praia, ~1h40–2h na ida com a cachoeira e barco de volta fácil por ~R$35 por pessoa."
+summary: "Uma caminhada um pouco mais longa mata adentro desde a Vila do Abraão, pelas trilhas T1 + T2: na única bifurcação você vira à esquerda, passa pelo poção e pelo antigo aqueduto, faz uma única subida contínua até no máximo ~160 m e chega à Cachoeira da Feiticeira, uma queda d'água e piscina natural que é gloriosa no verão. Depois você desce até a Praia de Feiticeira. ~3,9 km até a praia, ~1h40–2h na ida com a cachoeira e barco de volta fácil por ~R$35 por pessoa."
 facts:
   - { label: "Trilhas", value: "T1 + T2" }
   - { label: "Distância", value: "~3,9 km até a praia · ~5,4 km o circuito completo" }
@@ -22,7 +22,7 @@ heroAlt: "A Cachoeira da Feiticeira em meio à mata, Ilha Grande"
 related: [historic-circuit, walkable-beaches, dois-rios]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-23
+updatedDate: 2026-12-26
 faq:
   - q: "Como chegar a pé na Cachoeira da Feiticeira?"
     a: "Saindo da Vila do Abraão pelas trilhas T1 + T2, a partir da guarita amarela na entrada do Parque Estadual. São ~3,9 km até a praia, com uma única subida até ~160 m: ~1h40–2h de ida com o desvio até a cachoeira."
@@ -46,14 +46,13 @@ Começa na **trilha T1**, na **entrada do Parque Estadual da Ilha Grande**, onde
 
 | Trecho | O que você faz |
 |---|---|
-| **1. Reto pela orla** | Siga sempre reto pela Beira-Mar até as [**ruínas do Lazareto**](/pt/circuito-historico-abraao/) (um antigo hospital de quarentena do século XIX). Não é preciso virar. |
-| **2. A única bifurcação, em Y** | **À esquerda**: subida suave até o antigo **aqueduto**. |
-| **3. O aqueduto** | O ponto de decisão natural: continuar ou voltar? Um bom lugar para parar e um lugar honesto para se comprometer. |
-| **4. A subida** | Uma única subida contínua até no máximo apenas **~160 m**, e depois uma descida de volta para quase o nível do mar. |
-| **5. O desvio da cachoeira (perto do fim)** | **À esquerda**, sobe de novo até o estrondo frio da **Cachoeira da Feiticeira** — dá para mergulhar direto e nadar. Vale muito a pena. |
-| **6. Até a praia** | Volte à **T2** e siga para o **norte** até a **Praia de Feiticeira**. |
+| **1. A única bifurcação, em Y** | Da guarita, **à esquerda**: você passa pelo **poção**, atravessa o rio e faz uma subida suave até o antigo **aqueduto**. Atenção, o caminho é mal sinalizado. |
+| **2. O aqueduto** | O ponto de decisão natural: continuar ou voltar? **À esquerda** segue a **T2** para a Feiticeira; **à direita** você volta à costa. Um bom lugar para parar e um lugar honesto para se comprometer. |
+| **3. A subida** | Uma única subida contínua até no máximo apenas **~160 m**, e depois uma descida de volta para quase o nível do mar. |
+| **4. O desvio da cachoeira (perto do fim)** | **À esquerda**, sobe de novo até o estrondo frio da **Cachoeira da Feiticeira** — dá para mergulhar direto e nadar. Vale muito a pena. |
+| **5. Até a praia** | Volte à **T2** e siga para o **norte** até a **Praia de Feiticeira**. |
 
-*Nota:* pela orla, no nível do mar, você tem a [**Praia Preta**](/pt/praias-a-pe-de-abraao/) e a [**Praia do Galego**](/pt/praias-a-pe-de-abraao/) — um acréscimo opcional de praia, melhor na ida.
+*Nota:* se na bifurcação você seguir reto pela orla, no nível do mar, tem a [**Praia Preta**](/pt/praias-a-pe-de-abraao/), as [**ruínas do Lazareto**](/pt/circuito-historico-abraao/) (um antigo hospital de quarentena do século XIX) e a [**Praia do Galego**](/pt/praias-a-pe-de-abraao/). Não ficam no caminho da cachoeira: são um desvio opcional, melhor na ida.
 
 **Totais:** até a praia com a cachoeira, **~1h40–2h** só na ida; na volta sem ela, **~1h20–1h40**.
 

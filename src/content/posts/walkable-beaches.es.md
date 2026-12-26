@@ -19,7 +19,7 @@ facts:
 related: [historic-circuit, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-23
+updatedDate: 2026-12-26
 faq:
   - q: "¿A qué playas se puede ir caminando en Ilha Grande?"
     a: "Desde Vila do Abraão, el único lugar desde el que podés partir a pie. Hacia el norte, Praia Preta (~10 min, llano) y Praia do Galego, salvajes y sin quioscos; hacia el este, Praia da Júlia (~15 min) y después Crena y Abraãozinho (~30 min), con restaurantes. Más lejos, como caminatas de verdad: Palmas (unos 1h40), Lopes Mendes (2h30–3h15) y Dois Rios (unas 2h30)."
@@ -40,7 +40,7 @@ Un paseo llano y sencillo, y la escapada más cercana al pueblo: pequeñas playa
 - **Praia Preta** — una media luna salvaje de arena oscura, de aspecto casi volcánico, limpia y tranquila, la escapada más cercana al pueblo. *~10 min a pie, llano.*
 - **Praia do Galego** — apacible y un poco más adelante, con un agua estupenda y limpia; se llega pasando el saliente del río y las ruinas del antiguo *lazareto* (el histórico hospital de cuarentena). *Un poco más allá de Praia Preta, llano.*
 
-> **Bueno saber.** Todo este tramo norte es el [**Circuito Histórico**](/es/circuito-historico-abraao/) (sendero T1): prácticamente llano, abarcando el antiguo acueducto, Praia Preta, Praia do Galego y las ruinas del *lazareto*. Calculá unos **40 min** al ritmo de una pareja joven, hasta **1 h** a un paso más tranquilo. Salvaje de principio a fin: llevá tu propia comida y agua.
+> **Bueno saber.** Este tramo norte es parte del [**Circuito Histórico**](/es/circuito-historico-abraao/) (sendero T1): prácticamente llano, con Praia Preta, las ruinas del *lazareto* y Praia do Galego por la costanera. El antiguo acueducto queda por la otra rama, a la izquierda en la bifurcación. Calculá unos **40 min** al ritmo de una pareja joven, hasta **1 h** a un paso más tranquilo. Salvaje de principio a fin: llevá tu propia comida y agua.
 
 ## Hacia el este: Júlia, Crena y Abraãozinho
 

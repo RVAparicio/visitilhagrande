@@ -19,7 +19,7 @@ facts:
 related: [historic-circuit, feiticeira, lopes-mendes]
 author: "Ricardo Aparicio"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-23
+updatedDate: 2026-12-26
 faq:
   - q: "Which beaches can you walk to on Ilha Grande?"
     a: "From Vila do Abraão, the only place on the island you can set off on foot. Heading north, Praia Preta (~10 min, flat) and Praia do Galego, wild and with no kiosks; heading east, Praia da Júlia (~15 min), then Crena and Abraãozinho (~30 min), with restaurants. Further out, as real hikes: Palmas (about 1h40), Lopes Mendes (2h30–3h15) and Dois Rios (about 2h30)."
@@ -40,7 +40,7 @@ A flat, easy stroll and the closest escape from the village — wild little beac
 - **Praia Preta** — a wild crescent of dark, almost volcanic-looking sand, clean and quiet, the closest escape from town. *~10 min on foot, flat.*
 - **Praia do Galego** — peaceful and a touch further on, with lovely clean water, reached past the river outcrop and the ruins of the old *lazareto* (the historic quarantine hospital). *A little beyond Praia Preta, flat.*
 
-> **Good to know.** This whole northern stretch is the [**Historic Circuit**](/abraao-historic-circuit/) (trail T1): practically flat, taking in the old aqueduct, Praia Preta, Praia do Galego and the *lazareto* ruins. Reckon on **40 min** at a young couple's pace, up to **1 h** at a gentler one. Wild throughout — carry your own food and water.
+> **Good to know.** This northern stretch is part of the [**Historic Circuit**](/abraao-historic-circuit/) (trail T1): practically flat, with Praia Preta, the *lazareto* ruins and Praia do Galego along the waterfront. The old aqueduct is on the other branch, left at the fork. Reckon on **40 min** at a young couple's pace, up to **1 h** at a gentler one. Wild throughout — carry your own food and water.
 
 ## Heading east: Júlia, Crena & Abraãozinho
 

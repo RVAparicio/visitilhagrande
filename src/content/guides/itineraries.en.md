@@ -6,7 +6,7 @@ lang: "en"
 slug: "ilha-grande-itinerary"
 translationKey: "itineraries"
 publishedDate: 2026-12-02
-updatedDate: 2026-12-23
+updatedDate: 2026-12-26
 author: "Ricardo Aparicio"
 faq:
   - q: "How many days do I need on Ilha Grande?"
@@ -110,7 +110,7 @@ Pick **one** from the tours table. The simple rule: **if the day dawns grey, Vol
 
 ### Departure morning: the Historic Circuit
 
-Before your boat, the **Historic Circuit (T1)**: ~3 km, about **1 hour**, flat and easy, suitable for the whole family. It starts at the park's yellow hut next to the pier and strings together the 19th-century aqueduct, the poção (a natural swimming hole), Praia Preta, Praia do Galego and the ruins of the Lazareto. **The aqueduct is your turning point** — carry straight on and you'll wander into the [Feiticeira](/feiticeira-waterfall-ilha-grande/) hike without meaning to.
+Before your boat, the **Historic Circuit (T1)**: ~3 km, about **1 hour**, flat and easy, suitable for the whole family. It starts at the park's yellow hut next to the pier and has only one fork, a Y: **straight on along the waterfront** are Praia Preta, the ruins of the Lazareto and Praia do Galego; **left** are the poção (a natural swimming hole) and, across the river, the 19th-century aqueduct. **At the aqueduct, turn right to get back to the coast** — turn left and you'll wander into the [Feiticeira](/feiticeira-waterfall-ilha-grande/) hike without meaning to.
 Only have 2 nights? Same skeleton, one full day instead of two: keep **Lopes Mendes** (or the boat tour, if your only full day dawns grey) and hold onto the Historic Circuit for the departure morning. Have 4? Add the second boat tour from the next plan.
 
 ## The 5-night itinerary: the sweet spot
