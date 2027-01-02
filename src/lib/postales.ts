@@ -20,6 +20,8 @@ export const GUIDE_OPENER: Record<string, { post: string; file: string }> = {
   // Aventureiro, parada de la Volta à Ilha: la isla entera, del otro lado de
   // Abraão (antes Lopes Mendes aérea, que repetía la foto del H2 3)
   itineraries: { post: 'remote-beaches', file: 'praia-do-aventureiro-leaning-palm-ilha-grande.jpg' },
+  // «Qué hacer»: Lopes Mendes desde el aire, lo primero que recomienda la guía
+  'things-to-do': { post: 'lopes-mendes', file: 'lopes-mendes-aerial-ilha-grande.jpg' },
   // el bar flotante de Lagoa Azul: comer y beber en el paseo
   food: { post: 'lagoons', file: 'lagoa-azul-floating-bar-ilha-grande.jpg' },
   // «Desde Argentina» (es) / «Desde Río» (en, fr, pt): llegar a la isla; Lopes Mendes, la playa que más se busca
@@ -36,6 +38,7 @@ export const GUIDE_PLACES: Record<string, string[]> = {
   'where-to-stay': ['feiticeira', 'lopes-mendes', 'dois-rios', 'pico-do-papagaio', 'lagoons'],
   'best-time': ['lopes-mendes', 'lagoons', 'remote-beaches', 'boat-tours', 'dois-rios'],
   itineraries: ['lagoons', 'pico-do-papagaio', 'dois-rios', 'boat-tours', 'feiticeira', 'angra-islands', 'remote-beaches', 'historic-circuit'],
+  'things-to-do': ['lagoons', 'boat-tours', 'feiticeira', 'pico-do-papagaio', 'dois-rios', 'angra-islands', 'remote-beaches'],
   food: ['boat-tours', 'lopes-mendes', 'feiticeira'],
   money: ['boat-tours', 'dois-rios', 'lopes-mendes', 'angra-islands'],
   arrival: ['boat-tours', 'lagoons', 'pico-do-papagaio', 'dois-rios'],
