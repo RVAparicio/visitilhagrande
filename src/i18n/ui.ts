@@ -154,7 +154,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     contact_success: 'Thank you — your message has been sent. I’ll get back to you soon.',
     faq_title: 'Frequently asked questions',
     author_prefix: 'Written by',
-    author_bio: 'Lives on Ilha Grande · runs Pousada CostaVerde · listed in Lonely Planet',
+    author_bio: 'Lives on Ilha Grande · runs Pousada CostaVerde · recommended in Lonely Planet',
     footer_disclosure:
       'This guide is written and kept up to date by Ricardo Aparicio, who lives on Ilha Grande and runs Pousada CostaVerde. Recommendations come from local, first-hand experience.',
   },
@@ -232,7 +232,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     contact_success: 'Merci — votre message a été envoyé. Je vous répondrai bientôt.',
     faq_title: 'Questions fréquentes',
     author_prefix: 'Écrit par',
-    author_bio: 'Vit à Ilha Grande · gère la Pousada CostaVerde · cité dans le Lonely Planet',
+    author_bio: 'Vit à Ilha Grande · gère la Pousada CostaVerde · recommandée dans le Lonely Planet',
     footer_disclosure:
       "Ce guide est rédigé et tenu à jour par Ricardo Aparicio, qui vit à Ilha Grande et gère la Pousada CostaVerde. Les recommandations reposent sur une expérience locale et de première main.",
   },
@@ -310,7 +310,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     contact_success: 'Obrigado — sua mensagem foi enviada. Retornarei em breve.',
     faq_title: 'Perguntas frequentes',
     author_prefix: 'Escrito por',
-    author_bio: 'Mora na Ilha Grande · administra a Pousada CostaVerde · citado no Lonely Planet',
+    author_bio: 'Mora na Ilha Grande · administra a Pousada CostaVerde · recomendada no Lonely Planet',
     footer_disclosure:
       'Este guia é escrito e mantido por Ricardo Aparicio, que mora na Ilha Grande e administra a Pousada CostaVerde. As recomendações vêm da experiência local, em primeira mão.',
   },
@@ -388,7 +388,7 @@ export const ui: Record<Lang, Record<UIKey, string>> = {
     contact_success: 'Gracias — tu mensaje fue enviado. Te responderé pronto.',
     faq_title: 'Preguntas frecuentes',
     author_prefix: 'Escrito por',
-    author_bio: 'Vive en Ilha Grande · gestiona la Pousada CostaVerde · citado en Lonely Planet',
+    author_bio: 'Vive en Ilha Grande · gestiona la Pousada CostaVerde · recomendada en Lonely Planet',
     footer_disclosure:
       'Esta guía la escribe y mantiene Ricardo Aparicio, que vive en Ilha Grande y gestiona la Pousada CostaVerde. Las recomendaciones surgen de la experiencia local, de primera mano.',
   },

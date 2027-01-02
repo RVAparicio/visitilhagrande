@@ -6,7 +6,7 @@ lang: "pt"
 slug: "onde-ficar-ilha-grande"
 translationKey: "where-to-stay"
 publishedDate: 2026-06-10
-updatedDate: 2027-01-01
+updatedDate: 2027-01-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Onde ficar na Ilha Grande?"
@@ -64,7 +64,7 @@ Para um orçamento mais apertado, **MPB** é o hostel que eu indicaria. É atend
 
 Com total transparência: **é a pousada que eu administro**, então leve minhas palavras com a devida reserva — mas prefiro muito mais dizer isso abertamente do que fingir que este guia não tem um autor. E sim: pela própria lógica acima, a Costa Verde também é atendida pelo dono — eu.
 
-A Costa Verde é uma **casa rústica** — que é o que uma *pousada* realmente é no Brasil: a casa do dono, aberta aos hóspedes. Fica no **lado oeste calçado** do Abraão (fácil com bagagem) e é voltada para **adultos e trilheiros** — aliás, **não recebemos crianças**. Nossos hóspedes são em grande parte trilheiros, então colocamos **colchões ortopédicos** para as pernas cansadas, além de smart TVs, **Starlink** caso precise trabalhar, e os ponchos e guarda-chuvas que poucos lugares emprestam. Muito bem avaliada no Booking e citada no **Lonely Planet Brazil** (edição impressa de 50 anos); o resto — fotos, avaliações — você vê em **[pousadacostaverde.com](https://pousadacostaverde.com)**.
+A Costa Verde é uma **casa rústica** — que é o que uma *pousada* realmente é no Brasil: a casa do dono, aberta aos hóspedes. Fica no **lado oeste calçado** do Abraão (fácil com bagagem) e é voltada para **adultos e trilheiros** — aliás, **não recebemos crianças**. Nossos hóspedes são em grande parte trilheiros, então colocamos **colchões ortopédicos** para as pernas cansadas, além de smart TVs, **Starlink** caso precise trabalhar, e os ponchos e guarda-chuvas que poucos lugares emprestam. Muito bem avaliada no Booking e recomendada no guia **Lonely Planet Brasil** (edição em espanhol, 2024); o resto — fotos, avaliações — você vê em **[pousadacostaverde.com](https://pousadacostaverde.com)**.
 
 E se não for o ideal para você, as opções acima e abaixo são realmente boas. O objetivo deste guia é uma ótima viagem — não uma reserva.
 

@@ -4,7 +4,7 @@ description: "Qui se cache derrière Visit Ilha Grande : Ricardo Aparicio, qui v
 lang: "fr"
 slug: "a-propos"
 translationKey: "about"
-updatedDate: 2026-06-23
+updatedDate: 2027-01-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Qui écrit ce guide ?"
@@ -42,7 +42,7 @@ Je pense que vous méritez de savoir qui vous parle, alors disons-le clairement 
 ## Pourquoi vous pouvez faire confiance aux informations
 
 - Je **vis à Ilha Grande toute l'année depuis 2019** — ce n'est pas écrit depuis un bureau ailleurs.
-- La Pousada CostaVerde figure parmi les **meilleurs hébergements d'Ilha Grande** dans **Lonely Planet Brazil** (édition imprimée *50 Years of Travel*), et notée **9,5 sur Booking.com** et **9,8 sur Expedia** — un signe que le savoir local est bien réel.
+- La Pousada Costa Verde est **recommandée dans le guide Lonely Planet Brasil** (édition espagnole, 2024) et notée **9,5 sur Booking.com** et **9,8 sur Expedia** — un signe que le savoir local est bien réel.
 
 ## Me contacter
 

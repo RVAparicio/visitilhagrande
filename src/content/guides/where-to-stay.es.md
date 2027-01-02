@@ -6,7 +6,7 @@ lang: "es"
 slug: "donde-dormir-ilha-grande"
 translationKey: "where-to-stay"
 publishedDate: 2026-06-10
-updatedDate: 2026-12-02
+updatedDate: 2027-01-02
 author: "Ricardo Aparicio"
 faq:
   - q: "¿Dónde conviene dormir en Ilha Grande?"
@@ -48,7 +48,7 @@ Para un presupuesto más ajustado, **MPB** es el hostel que te marcaría. Lo ati
 
 Con total transparencia: **es la pousada que yo manejo**, así que tomá mis palabras con la debida reserva — pero prefiero mil veces decírtelo de frente que fingir que esta guía no tiene autor. Y sí: por la misma lógica de arriba, CostaVerde también está atendida por su dueño — yo.
 
-CostaVerde es una **casa rústica** — que es lo que una *pousada* realmente es en Brasil: la casa del dueño, abierta a los huéspedes. Está en el **lado oeste empedrado** de Abraão (fácil con equipaje) y está pensada para **adultos y senderistas** (*trilheiros*, como les dicen acá) — de hecho, **no recibimos niños**. Nuestros huéspedes son en su mayoría senderistas, así que pusimos **colchones ortopédicos** para las piernas cansadas, además de smart TVs, **Starlink** por si necesitás trabajar, y los ponchos y paraguas que pocos lugares prestan. Muy bien calificada en Booking y mencionada en el **Lonely Planet** impreso; el resto — fotos, reseñas — lo podés ver en **[pousadacostaverde.com](https://pousadacostaverde.com)**.
+CostaVerde es una **casa rústica** — que es lo que una *pousada* realmente es en Brasil: la casa del dueño, abierta a los huéspedes. Está en el **lado oeste empedrado** de Abraão (fácil con equipaje) y está pensada para **adultos y senderistas** (*trilheiros*, como les dicen acá) — de hecho, **no recibimos niños**. Nuestros huéspedes son en su mayoría senderistas, así que pusimos **colchones ortopédicos** para las piernas cansadas, además de smart TVs, **Starlink** por si necesitás trabajar, y los ponchos y paraguas que pocos lugares prestan. Muy bien calificada en Booking y recomendada en la guía **Lonely Planet Brasil** (edición en español, 2024); el resto — fotos, reseñas — lo podés ver en **[pousadacostaverde.com](https://pousadacostaverde.com)**.
 
 Y si no es lo ideal para vos, las opciones de arriba y abajo son realmente buenas. El objetivo de esta guía es un buen viaje — no una reserva.
 

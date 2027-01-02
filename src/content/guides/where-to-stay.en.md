@@ -6,7 +6,7 @@ lang: "en"
 slug: "where-to-stay-ilha-grande"
 translationKey: "where-to-stay"
 publishedDate: 2026-06-10
-updatedDate: 2026-12-02
+updatedDate: 2027-01-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Where should I stay on Ilha Grande?"
@@ -48,7 +48,7 @@ On a tighter budget, **MPB** is the hostel I'd point you to. It's run by its own
 
 Full disclosure: **this is the pousada I run**, so take my word with the appropriate pinch of salt — but I'd far rather tell you openly than pretend this guide doesn't have an author. And yes: by the very logic above, CostaVerde is owner-run too — by me.
 
-CostaVerde is a **rustic house** — which is really what a *pousada* is in Brazil: the owner's home, opened to guests. It's on the **cobbled west side** of Abraão (easy with luggage) and is geared to **adults and hikers** — in fact, we **don't take children**. Most of our guests are trekkers, so we've put in **orthopedic mattresses** for tired legs, along with smart TVs, **Starlink** if you need to work online, and the ponchos and umbrellas few places lend. Very well rated on Booking and mentioned in the printed **Lonely Planet**; the rest — photos, reviews — is at **[pousadacostaverde.com](https://pousadacostaverde.com)**.
+CostaVerde is a **rustic house** — which is really what a *pousada* is in Brazil: the owner's home, opened to guests. It's on the **cobbled west side** of Abraão (easy with luggage) and is geared to **adults and hikers** — in fact, we **don't take children**. Most of our guests are trekkers, so we've put in **orthopedic mattresses** for tired legs, along with smart TVs, **Starlink** if you need to work online, and the ponchos and umbrellas few places lend. Very well rated on Booking and recommended in the **Lonely Planet Brasil** guidebook (Spanish edition, 2024); the rest — photos, reviews — is at **[pousadacostaverde.com](https://pousadacostaverde.com)**.
 
 And if it isn't the right fit for you, the options above and below are genuinely good. The point of this guide is a great trip — not a booking.
 

@@ -5,7 +5,7 @@ lang: "fr"
 slug: "ou-dormir-ilha-grande"
 translationKey: "where-to-stay"
 publishedDate: 2026-06-10
-updatedDate: 2026-12-02
+updatedDate: 2027-01-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Où faut-il dormir à Ilha Grande ?"
@@ -47,7 +47,7 @@ Pour un budget serré, **MPB** est l'auberge que je vous indiquerais. Elle est t
 
 En toute transparence : **c'est la pousada que je gère**, alors prenez mes mots avec le recul qui s'impose — mais je préfère de loin vous le dire ouvertement que faire comme si ce guide n'avait pas d'auteur. Et oui : par la logique même décrite ci-dessus, CostaVerde est aussi tenue par son propriétaire — moi.
 
-CostaVerde est une **maison rustique** — ce qu'est vraiment une *pousada* au Brésil : la maison du propriétaire, ouverte aux hôtes. Elle est sur le **côté ouest pavé** d'Abraão (facile avec des bagages) et pensée pour les **adultes et les randonneurs** — d'ailleurs, nous **n'accueillons pas d'enfants**. Nos hôtes sont surtout des marcheurs, alors nous avons mis des **matelas orthopédiques** pour les jambes fatiguées, des smart TV, le **Starlink** si vous devez travailler, et les ponchos et parapluies que peu d'endroits prêtent. Très bien notée sur Booking et citée dans le **Lonely Planet** imprimé ; le reste — photos, avis — est sur **[pousadacostaverde.com](https://pousadacostaverde.com)**.
+CostaVerde est une **maison rustique** — ce qu'est vraiment une *pousada* au Brésil : la maison du propriétaire, ouverte aux hôtes. Elle est sur le **côté ouest pavé** d'Abraão (facile avec des bagages) et pensée pour les **adultes et les randonneurs** — d'ailleurs, nous **n'accueillons pas d'enfants**. Nos hôtes sont surtout des marcheurs, alors nous avons mis des **matelas orthopédiques** pour les jambes fatiguées, des smart TV, le **Starlink** si vous devez travailler, et les ponchos et parapluies que peu d'endroits prêtent. Très bien notée sur Booking et recommandée dans le guide **Lonely Planet Brasil** (édition espagnole, 2024) ; le reste — photos, avis — est sur **[pousadacostaverde.com](https://pousadacostaverde.com)**.
 
 Et si ce n'est pas ce qu'il vous faut, les options au-dessus et en dessous sont vraiment bien. Le but de ce guide, c'est un beau voyage — pas une réservation.
 

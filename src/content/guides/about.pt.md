@@ -4,7 +4,7 @@ description: "Quem está por trás do Visit Ilha Grande: Ricardo Aparicio, que m
 lang: "pt"
 slug: "sobre"
 translationKey: "about"
-updatedDate: 2026-06-23
+updatedDate: 2027-01-02
 author: "Ricardo Aparicio"
 faq:
   - q: "Quem escreve este guia?"
@@ -42,7 +42,7 @@ Acho que você merece saber quem está falando com você, então vou dizer clara
 ## Por que você pode confiar nas informações
 
 - **Moro na Ilha Grande o ano todo desde 2019** — isto não é escrito de uma mesa em outro lugar.
-- A Pousada CostaVerde está entre os **melhores lugares para ficar na Ilha Grande** no **Lonely Planet Brazil** (edição impressa *50 Years of Travel*) e avaliada com **9,5 no Booking.com** e **9,8 na Expedia** — sinal de que o conhecimento local aqui é de verdade.
+- A Pousada Costa Verde é **recomendada no guia Lonely Planet Brasil** (edição em espanhol, 2024) e avaliada com **9,5 no Booking.com** e **9,8 na Expedia** — sinal de que o conhecimento local aqui é de verdade.
 
 ## Entrar em contato
 
