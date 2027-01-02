@@ -169,4 +169,4 @@ Por que tão pouco? Porque isso aqui não é travessia de oceano aberto: a ilha 
 
 ## Reservando o transfer compartilhado
 
-O transfer compartilhado van + lancha costuma ser organizado pela pousada onde você vai ficar: peça na hora de reservar, porque qualquer pousada séria do Abraão faz isso. Com total transparência: este guia é escrito pelo Ricardo Aparicio, que mora na ilha e administra a **[Pousada CostaVerde](https://pousadacostaverde.com)**; as informações de rota acima são as mesmas, fique onde ficar.
+O transfer compartilhado van + lancha costuma ser organizado pela [pousada onde você vai ficar](/pt/onde-ficar-ilha-grande/): peça na hora de reservar, porque qualquer pousada séria do Abraão faz isso. Com total transparência: este guia é escrito pelo Ricardo Aparicio, que mora na ilha e administra a **[Pousada CostaVerde](https://pousadacostaverde.com)**; as informações de rota acima são as mesmas, fique onde ficar.

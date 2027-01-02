@@ -67,7 +67,7 @@ Uma coisa para colocar no orçamento: a ilha é **bem mais cara que o continente
 
 - **Sinal de celular:** perto da costa e da vila, os três operadores (Claro, TIM, Vivo) funcionam — mas o sinal cai assim que você se afasta para o interior ou praias mais distantes. **A Claro é a única que eu recomendo**: de longe a mais confiável, enquanto as outras são ruins longe da costa. Leve um chip da Claro se puder.
 - **Wi-Fi** na vila: mais ou menos. Chega por rádio, serve para mensagens e planejamento, mas não é confiável para trabalho remoto de verdade.
-- Se você **precisa trabalhar online**, escolha uma hospedagem com **Starlink**. Ainda é raro na vila (nossa pousada tem duas antenas Starlink), então pergunte antes de reservar.
+- Se você **precisa trabalhar online**, escolha uma [hospedagem na Ilha Grande](/pt/onde-ficar-ilha-grande/) com **Starlink**. Ainda é raro na vila (nossa pousada tem duas antenas Starlink), então pergunte antes de reservar.
 
 ## A Taxa Viva Angra (taxa de acesso): hoje não se cobra
 

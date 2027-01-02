@@ -60,7 +60,7 @@ Os meses mais secos são **junho, julho e agosto**. Os mais chuvosos, **janeiro,
 
 ## Verão · dezembro a março
 
-Alta temporada. O clima é quente e úmido, o mar está no auge do calor e a Vila do Abraão está no seu ponto mais animado — mas é também o trecho mais **chuvoso**, com temporais repentinos à tarde, e de longe o mais **movimentado e caro**. **Réveillon** e **Carnaval** são os picos absolutos: reserve hospedagem e barcos com bastante antecedência, ou evite-os se prefere calma. A chuva pode deixar as trilhas escorregadias e às vezes atrapalha os [passeios de barco](/pt/passeios-de-barco-ilha-grande/).
+Alta temporada. O clima é quente e úmido, o mar está no auge do calor e a Vila do Abraão está no seu ponto mais animado — mas é também o trecho mais **chuvoso**, com temporais repentinos à tarde, e de longe o mais **movimentado e caro**. **Réveillon** e **Carnaval** são os picos absolutos: reserve [hospedagem](/pt/onde-ficar-ilha-grande/) e barcos com bastante antecedência, ou evite-os se prefere calma. A chuva pode deixar as trilhas escorregadias e às vezes atrapalha os [passeios de barco](/pt/passeios-de-barco-ilha-grande/).
 
 ## Outono · abril a junho
 
